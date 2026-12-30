@@ -39,6 +39,7 @@
 {"url": "https://github.com/bkelly-lab/jkp-data/blob/5795c66cb9296da342b1910a8a972808375be196/README.md", "kind": "git_revision", "commit": "5795c66cb9296da342b1910a8a972808375be196"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc", "kind": "git_revision", "commit": "1fda0cc6fee3d614e9413c67dfa4e4f5985182cc"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/4d6baf48705cfc57f7220cd6b1f85d4d04cef86f", "kind": "git_revision", "commit": "4d6baf48705cfc57f7220cd6b1f85d4d04cef86f"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/7d5c690006b635a972dbd334e0321ab549869640", "kind": "git_revision", "commit": "7d5c690006b635a972dbd334e0321ab549869640"}
 {"url": "https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources", "kind": "git_revision", "commit": "eb6e13dbd430ab3dfc9770d19a419defa99b626f"}
 {"url": "https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/qlib/contrib/strategy/signal_strategy.py", "kind": "git_revision", "commit": "8a165037314818e6d6b93dc165841e5582063a74"}
 {"url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019", "kind": "public_document", "bytes": 76406, "sha256": "7027b5448c5ef10cb083b96d850808ef5400ac662236528d4df452c1b10e8d19", "retrieved_utc": "2026-12-30T20:03:10+00:00"}
@@ -69,6 +70,7 @@
 {"url": "https://ideas.repec.org/a/oup/rfinst/v29y2016i1p104-147..html", "kind": "public_document", "bytes": 31338, "sha256": "ce5bab52829ab400041a6b7eb6fbd7715c37b27222c17cfb7bfc3d1b4a691b3d", "retrieved_utc": "2026-12-30T20:03:23+00:00"}
 {"url": "https://ideas.repec.org/a/oup/rfinst/v33y2020i5p2223-2273..html", "kind": "public_document", "bytes": 33013, "sha256": "e033b95106280b0cede69072043570ca78ff60e4f7bbc33b2bfac4d8c2af3ecc", "retrieved_utc": "2026-12-30T20:03:16+00:00"}
 {"url": "https://ideas.repec.org/a/taf/ufajxx/v58y2002i4p36-52.html", "kind": "public_document", "bytes": 52598, "sha256": "efd939c63a1c635002859a74d48349471ccec1a63affda5c8991ba6aef4015cd", "retrieved_utc": "2026-12-30T20:24:02+00:00"}
+{"url": "https://ideas.repec.org/p/nbr/nberwo/11310.html", "kind": "public_document", "bytes": 52396, "sha256": "f25371f1747c22d65cd934405994af21633b022a47420aa3329f13bb00eac5de", "retrieved_utc": "2026-12-30T21:44:25+00:00"}
 {"url": "https://ideas.repec.org/p/nbr/nberwo/22208.html", "kind": "public_document", "bytes": 78428, "sha256": "0cf604786cf99dd962fb7d694a3e7ebd3d732a3fc72e1d2bf1bfafbe789fa88f", "retrieved_utc": "2026-12-30T20:03:28+00:00"}
 {"url": "https://ideas.repec.org/p/nbr/nberwo/23394.html", "kind": "public_document", "bytes": 111501, "sha256": "3d1cff6d8e4cb5f908ff93f5a7d4c73ccd0f6484b3e9eb34b4dd02b1d75ceedc", "retrieved_utc": "2026-12-30T20:03:26+00:00"}
 {"url": "https://investor.apple.com/dividend-history/default.aspx", "kind": "audit_input", "key": "apple_actions"}
