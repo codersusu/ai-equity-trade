@@ -56,7 +56,7 @@ def data(symbols):
             if max(time)<lower:
                 continue
             fields=[block.column(j).to_pylist() for j in range(1,len(columns))]
-            for epoch,s,o,h,l,c,v in zip(time,*fields):
+            for epoch,s,o,h,l,c,v in zip(time,*fields, strict=True):
                 if epoch<lower or s not in symbols:
                     continue
                 d,m=slot(epoch)

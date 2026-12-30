@@ -4,10 +4,10 @@ import numpy as np
 import pandas as pd
 
 from account import replay, Scenario
-from market import (OUT, RAW, Intent, FUNDS, MinuteBook, screen_history, spy_history,
-                    stock_history, prior_and_close, yahoo)
+from market import (OUT, Intent, FUNDS, MinuteBook, screen_history, spy_history,
+                    stock_history, prior_and_close)
 from signals import screens
-from stats import circular, compounds, performance
+from stats import circular, compounds
 
 LEDGERS = Path(".cache/ledgers")
 

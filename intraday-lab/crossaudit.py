@@ -61,7 +61,7 @@ def recording():
         if len(records[t]) != 1:
             continue
         prices = next(iter(records[t]))
-        for s, p in zip(TICKERS, prices):
+        for s, p in zip(TICKERS, prices, strict=True):
             if p is not None and p.is_finite() and p>0:
                 raw_day[t.date().isoformat()][s][t.strftime("%H:%M")].append((t.second, p))
     return raw_day
@@ -195,7 +195,7 @@ def reconstruct(raw,rule,prev=None):
         pnl = credit-debit
         observed = [float(published["ret"]), float(order["gross_bp"]), float(order["net_bp"])]
         expected = [pnl/capital, (exit_[1]/entry[1]-1)*10000, 10000*pnl/(q*entry[1])]
-        for a,b in zip(observed, expected):
+        for a,b in zip(observed, expected, strict=True):
             require(isclose(a, float(b), abs_tol=1e-10, rel_tol=1e-10), date, a, b)
         available -= debit
         receivable += credit

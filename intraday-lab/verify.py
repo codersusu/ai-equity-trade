@@ -113,7 +113,7 @@ def verify():
         close(h["signals"], int(h["trades"])+misses[name], name, "orders")
         by_year = defaultdict(list)
         fills = []
-        for z, x in zip(rows, r):
+        for z, x in zip(rows, r, strict=True):
             day = z["date"]
             by_year[day[:4]].append(x)
             check(0 <= int(z["fills"]) <= int(z["orders"]) <= (3 if name[0] == "C" else 1),
@@ -185,7 +185,7 @@ def series(rows, h, tag, field="ret"):
         close(h["ex_top5_pct"], total(sorted(r)[:-5]), tag)
     if "ex_best_year_pct" in h:
         years = defaultdict(list)
-        for day, y in zip(days,r):
+        for day, y in zip(days,r, strict=True):
             years[day[:4]].append(y)
         best = max(years, key=lambda a: total(years[a]))
         check(h["best_year"] == best, tag)
@@ -209,7 +209,7 @@ def capacity(rule,folder=""):
         rows = [z for z in data if z["pricing"]==mode]
         r = series(rows,h,(rule,mode))
         equity = 30000.
-        for x,z in zip(r,rows):
+        for x,z in zip(r,rows, strict=True):
             close(x*equity,z["pnl"],rule,mode,z["date"])
             equity += float(z["pnl"])
         close(equity-30000,h["net_usd"],rule,mode)
@@ -332,10 +332,10 @@ def international():
             check({z["date"] for z in rows if int(z["orders"])}==ordered,key,"clock")
             close(len(ordered),h["signals"],key)
             c=float(h["cost_bp"])/1e4
-            close(total(x+c*int(z["orders"]) for x,z in zip(r,rows)),h["free_pct"],key)
-            close(total(x-c*int(z["orders"]) for x,z in zip(r,rows)),h["stress_pct"],key)
-            close(total(x-.05*int(z["unresolved"]) for x,z in zip(r,rows)),h["outage_5pct_pct"],key)
-            for x,z in zip(r,rows):
+            close(total(x+c*int(z["orders"]) for x,z in zip(r,rows, strict=True)),h["free_pct"],key)
+            close(total(x-c*int(z["orders"]) for x,z in zip(r,rows, strict=True)),h["stress_pct"],key)
+            close(total(x-.05*int(z["unresolved"]) for x,z in zip(r,rows, strict=True)),h["outage_5pct_pct"],key)
+            for x,z in zip(r,rows, strict=True):
                 expected=int(z["date"] in ordered and local[z["date"]]["valid"]=="False")
                 close(z["unresolved"],expected,key,z["date"])
                 if not int(z["orders"]):
@@ -365,7 +365,7 @@ def international():
             zpath=[dict(z,ret=float(z["ret"])+(5-fee)*int(z["active"])/1e4) for z in rows]
             r=series(zpath,h,(s,tag))
             if s=="1321.T" and tag=="offshore":
-                for x,y in zip(r,ref):
+                for x,y in zip(r,ref, strict=True):
                     close(x,y["ret"],s,tag)
     print("Reconciled 10 clock-aligned paths and all 15 Japanese fee scenarios.")
 
@@ -427,7 +427,7 @@ def transfer():
         close(300*total(r),fees[rule]["net_total_usd"],rule)
         annual=defaultdict(list)
         count=unknown=0
-        for z,x in zip(rows,r):
+        for z,x in zip(rows,r, strict=True):
             d=z["date"]
             annual[d[:4]].append(x)
             orders=t.pop((rule,d),[])
@@ -476,7 +476,7 @@ def cycle():
     for name,h in summary.items():
         rows=daily[name]
         r=series(rows,h,name)
-        for z,y in zip(rows,r):
+        for z,y in zip(rows,r, strict=True):
             if int(z["fills"]):
                 a=orders.pop((name,z["date"]))
                 check(z["scheduled"]==z["full"]=="1",name,z["date"])
@@ -563,8 +563,8 @@ def world_cycle():
         close(sum(int(z["order"]) for z in rows),h["orders"],s)
         close(sum(int(z["unknown"]) for z in rows),h["unresolved"],s)
         for label,fee in (("low_fee_pct",.0005),("gross_pct",0.),("stress_pct",2*cost)):
-            close(total(x+(cost-fee)*int(z["order"]) for x,z in zip(r,rows)),h[label],s,label)
-        close(total(x-.05*int(z["unknown"]) for x,z in zip(r,rows)),h["outage_5pct_pct"],s)
+            close(total(x+(cost-fee)*int(z["order"]) for x,z in zip(r,rows, strict=True)),h[label],s,label)
+        close(total(x-.05*int(z["unknown"]) for x,z in zip(r,rows, strict=True)),h["outage_5pct_pct"],s)
         for z in rows:
             if z["unknown"]=="1":
                 close(z["ret"],-cost,s,z["date"])
@@ -597,7 +597,7 @@ def stability():
         if k[1]=="original":
             ref=baselines[k[0]]
             check([z["date"] for z in rows]==[z["date"] for z in ref],k)
-            for x,y in zip(rows,ref):
+            for x,y in zip(rows,ref, strict=True):
                 close(x["ret"],y["ret"],k,x["date"])
                 check(x["orders"]==y["orders"] and x["fills"]==y["fills"],k,x["date"])
     print("Reconciled three original ledgers and 18 one-at-a-time variations.")

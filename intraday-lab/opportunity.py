@@ -1,6 +1,5 @@
 """Post-holdout retail economics for B.S, with explicit counterfactuals."""
 import argparse
-from pathlib import Path
 import numpy as np
 import pandas as pd
 
@@ -38,7 +37,7 @@ def spread_cost(t):
             key = max(k for k in (1000, 5000, 10000, 20000) if k <= nominal < 50000)
             saving += nominal * (.5-.5*v.loc[(z.symbol, key), field])/1e4
         return saving
-    return pd.DataFrame({k: t.apply(lambda z: adjustment(z,k), axis=1)
+    return pd.DataFrame({k: t.apply(lambda z, k=k: adjustment(z,k), axis=1)
                          for k in ["approx_quoted_bp", "effective_bp"]})
 
 

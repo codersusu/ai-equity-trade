@@ -13,7 +13,7 @@ import exchange_calendars as xc
 from cycle_history import monthly
 from linkage import STAGES
 from market import OUT, RAW, valid_ohlc, yahoo
-from sources import fetch, FUNDS
+from sources import fetch
 from stats import (circular, compounds, holm, performance)
 from world import MARKETS
 

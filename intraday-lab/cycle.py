@@ -80,7 +80,7 @@ def main(preview):
         for s in (("SPY",) if source=="A" else FUNDS):
             rule=f"M.{source}.{s}"
             pool=orders(book,source,s)
-            for tag,(start,end) in zip(stages,SPLIT[source]):
+            for tag,(start,end) in zip(stages,SPLIT[source][:len(stages)], strict=True):
                 period=(cal.dates>=start)&(cal.dates<=end)
                 for label,flag in (("other",~mask),("turn",mask)):
                     chosen=[o for o in pool if flag[o.day]]

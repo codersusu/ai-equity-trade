@@ -26,7 +26,7 @@ def read_files(symbols):
     for month in ["08", "09", "10"]:
         for firm, name in [("NITE", "nite" + month + ".zip"),
                            ("CDRG", "cit" + month + ".txt")]:
-            def parse(src):
+            def parse(src, firm=firm, month=month):
                 data = pd.read_csv(src, sep="|", usecols=COLUMNS, encoding="utf-8-sig",
                                    low_memory=False)
                 assert data.RprtEntityCd.eq(firm).all()

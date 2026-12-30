@@ -145,7 +145,7 @@ def us(tables, ledgers, group, stages):
         else:
             orders = signals.panel(book)
     for rule in sorted(orders):
-        for stage, (start, end) in zip(stages, SPLIT[group]):
+        for stage, (start, end) in zip(stages, SPLIT[group][:len(stages)], strict=True):
             if rule == "A.F" and stage == "development":
                 start = "2013-03-01"
             slots = 3 if group == "C" else 1
@@ -166,7 +166,7 @@ def us(tables, ledgers, group, stages):
 def international(tables, ledgers, stages):
     for name in world.MARKETS:
         prior = {}
-        for stage, (start, end) in zip(stages, SPLIT["D"]):
+        for stage, (start, end) in zip(stages, SPLIT["D"][:len(stages)], strict=True):
             frame = world.sample(name, start, end)
             tables["world_quality"].append(dict(period=stage, **frame[1]))
             for side in ("U", "D"):
