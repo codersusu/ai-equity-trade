@@ -1176,6 +1176,337 @@
         ]
       }
     },
+    "settlement_labels": {
+      "apple": {
+        "date_count_exceptions": {
+          "trading": 4,
+          "treasury": 0
+        },
+        "events": 35,
+        "november": [
+          {
+            "bill_count": 2,
+            "cns_label_count": 2,
+            "cns_label_on_record_day": false,
+            "implied_ex": "2012-11-07",
+            "record": "2012-11-12",
+            "treasury_quote_on_record_day": false,
+            "xnys_count": 3
+          },
+          {
+            "bill_count": 2,
+            "cns_label_count": 2,
+            "cns_label_on_record_day": false,
+            "implied_ex": "2013-11-06",
+            "record": "2013-11-11",
+            "treasury_quote_on_record_day": false,
+            "xnys_count": 3
+          },
+          {
+            "bill_count": 2,
+            "cns_label_count": 2,
+            "cns_label_on_record_day": true,
+            "implied_ex": "2014-11-06",
+            "record": "2014-11-10",
+            "treasury_quote_on_record_day": true,
+            "xnys_count": 2
+          },
+          {
+            "bill_count": 2,
+            "cns_label_count": 2,
+            "cns_label_on_record_day": true,
+            "implied_ex": "2015-11-05",
+            "record": "2015-11-09",
+            "treasury_quote_on_record_day": true,
+            "xnys_count": 2
+          },
+          {
+            "bill_count": 2,
+            "cns_label_count": 2,
+            "cns_label_on_record_day": true,
+            "implied_ex": "2016-11-03",
+            "record": "2016-11-07",
+            "treasury_quote_on_record_day": true,
+            "xnys_count": 2
+          },
+          {
+            "bill_count": 1,
+            "cns_label_count": 1,
+            "cns_label_on_record_day": true,
+            "implied_ex": "2017-11-10",
+            "record": "2017-11-13",
+            "treasury_quote_on_record_day": true,
+            "xnys_count": 1
+          },
+          {
+            "bill_count": 1,
+            "cns_label_count": 1,
+            "cns_label_on_record_day": false,
+            "implied_ex": "2018-11-08",
+            "record": "2018-11-12",
+            "treasury_quote_on_record_day": false,
+            "xnys_count": 2
+          },
+          {
+            "bill_count": 1,
+            "cns_label_count": 1,
+            "cns_label_on_record_day": false,
+            "implied_ex": "2019-11-07",
+            "record": "2019-11-11",
+            "treasury_quote_on_record_day": false,
+            "xnys_count": 2
+          },
+          {
+            "bill_count": 1,
+            "cns_label_count": 1,
+            "cns_label_on_record_day": true,
+            "implied_ex": "2020-11-06",
+            "record": "2020-11-09",
+            "treasury_quote_on_record_day": true,
+            "xnys_count": 1
+          }
+        ]
+      },
+      "bill_no_equity": [
+        "2012-04-06",
+        "2012-10-29",
+        "2015-04-03"
+      ],
+      "cns_all_periods_including_identity_samples": {
+        "archives": {
+          "2004q4": {
+            "observed_dates": 60,
+            "rows": 164945
+          },
+          "201103a": {
+            "observed_dates": 10,
+            "rows": 64405
+          },
+          "201103b": {
+            "observed_dates": 13,
+            "rows": 82730
+          },
+          "201201b": {
+            "observed_dates": 11,
+            "rows": 64889
+          },
+          "201202a": {
+            "observed_dates": 10,
+            "rows": 59343
+          },
+          "201204a": {
+            "observed_dates": 9,
+            "rows": 53283
+          },
+          "201210b": {
+            "observed_dates": 13,
+            "rows": 73131
+          },
+          "201211a": {
+            "observed_dates": 9,
+            "rows": 45078
+          },
+          "201311a": {
+            "observed_dates": 9,
+            "rows": 55205
+          },
+          "201404b": {
+            "observed_dates": 11,
+            "rows": 63684
+          },
+          "201411a": {
+            "observed_dates": 9,
+            "rows": 56243
+          },
+          "201504a": {
+            "observed_dates": 9,
+            "rows": 57298
+          },
+          "201511a": {
+            "observed_dates": 9,
+            "rows": 55307
+          },
+          "201611a": {
+            "observed_dates": 9,
+            "rows": 37083
+          },
+          "201709a": {
+            "observed_dates": 9,
+            "rows": 39953
+          },
+          "201711a": {
+            "observed_dates": 10,
+            "rows": 46765
+          },
+          "201811a": {
+            "observed_dates": 9,
+            "rows": 42970
+          },
+          "201812a": {
+            "observed_dates": 10,
+            "rows": 45547
+          },
+          "201910a": {
+            "observed_dates": 9,
+            "rows": 34127
+          },
+          "201911a": {
+            "observed_dates": 9,
+            "rows": 34373
+          },
+          "202011a": {
+            "observed_dates": 9,
+            "rows": 45354
+          },
+          "202102a": {
+            "observed_dates": 10,
+            "rows": 59224
+          }
+        },
+        "extra_separators": 92,
+        "observed_dates": 266,
+        "rows": 1280937
+      },
+      "cns_selected_windows_since_2012": {
+        "bill_dates": 183,
+        "bill_no_cns_label": [
+          "2012-04-06",
+          "2015-04-03"
+        ],
+        "cns_label_no_bill": [
+          "2012-10-30",
+          "2018-12-05"
+        ],
+        "cns_label_no_xnys": [
+          "2012-10-29",
+          "2012-10-30",
+          "2018-12-05"
+        ],
+        "observed_dates": 183,
+        "xnys_no_cns_label": [
+          "2012-11-12",
+          "2013-11-11",
+          "2014-11-11",
+          "2015-11-11",
+          "2016-11-11",
+          "2018-11-12",
+          "2019-10-14",
+          "2019-11-11",
+          "2020-11-11"
+        ],
+        "xnys_sessions": 189
+      },
+      "end": "2021-03-31",
+      "equity_no_bill": [
+        "2012-10-08",
+        "2012-11-12",
+        "2013-10-14",
+        "2013-11-11",
+        "2014-10-13",
+        "2014-11-11",
+        "2015-10-12",
+        "2015-11-11",
+        "2016-10-10",
+        "2016-11-11",
+        "2017-10-09",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11"
+      ],
+      "qqq": {
+        "change_supplement_accepted_et": "2011-03-22T11:07:50-04:00",
+        "cns_cross_check": {
+          "2004": {
+            "comparable_prior_close": 0,
+            "exact_prior_close": 0,
+            "identifier_matches_editions": [
+              2004,
+              2005
+            ],
+            "max_abs_price_difference_usd": null,
+            "not_map_on_previous_trading_date": [],
+            "not_map_on_settlement_date": [
+              "2004-12-01"
+            ],
+            "observed_ranges": {
+              "QQQ": {
+                "first": "2004-10-01",
+                "last": "2004-12-01"
+              },
+              "QQQQ": {
+                "first": "2004-12-02",
+                "last": "2004-12-31"
+              }
+            },
+            "rows_by_symbol": {
+              "QQQ": 38,
+              "QQQQ": 21
+            }
+          },
+          "2011": {
+            "comparable_prior_close": 6,
+            "exact_prior_close": 6,
+            "identifier_matches_editions": [
+              2011
+            ],
+            "max_abs_price_difference_usd": "0.00",
+            "not_map_on_previous_trading_date": [],
+            "not_map_on_settlement_date": [
+              "2011-03-23"
+            ],
+            "observed_ranges": {
+              "QQQ": {
+                "first": "2011-03-24",
+                "last": "2011-03-31"
+              },
+              "QQQQ": {
+                "first": "2011-03-01",
+                "last": "2011-03-23"
+              }
+            },
+            "rows_by_symbol": {
+              "QQQ": 6,
+              "QQQQ": 17
+            }
+          },
+          "2012": {
+            "comparable_prior_close": 17,
+            "exact_prior_close": 17,
+            "identifier_matches_editions": [
+              2012,
+              2013
+            ],
+            "max_abs_price_difference_usd": "0.00",
+            "not_map_on_previous_trading_date": [],
+            "not_map_on_settlement_date": [],
+            "observed_ranges": {
+              "QQQ": {
+                "first": "2012-01-17",
+                "last": "2012-02-14"
+              }
+            },
+            "rows_by_symbol": {
+              "QQQ": 17
+            }
+          }
+        },
+        "consistent_identifier_2011_to_2013": true,
+        "different_identifiers_2004_and_2011": true,
+        "labels_in_prospectus": {
+          "2004": "QQQ",
+          "2005": "QQQQ",
+          "2011": "QQQQ",
+          "2012": "QQQQ",
+          "2013": "QQQ"
+        }
+      },
+      "start": "2012-01-01",
+      "stock_sessions": 2326,
+      "treasury_quotes": 2312
+    },
     "spy_unit_checks_2019_2020": {
       "cap_bp_above_prior_close": 200,
       "one_share_pct_of_1000_min_median_max": [
@@ -1528,6 +1859,60 @@
       "sha256": "f0396ee6dfaa3a60ce676c593a026f8cfbb9bcd72af7b6aa8450c68a5d3ac98a",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv"
     },
+    "bill_2012": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-30T21:31:24+00:00",
+      "sha256": "079bd2794dc126acbf0c0e13953baa60a9c7db7c104d7e099375ebeaad744ffd",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2012/all?type=daily_treasury_bill_rates&field_tdr_date_value=2012&page&_format=csv"
+    },
+    "bill_2013": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-30T21:31:25+00:00",
+      "sha256": "19ba4498b15996aa78cd7395cc4b4c807e150a84f9e518673f68d50d62271390",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2013/all?type=daily_treasury_bill_rates&field_tdr_date_value=2013&page&_format=csv"
+    },
+    "bill_2014": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-30T21:31:27+00:00",
+      "sha256": "a8a674730d6a42b9a696c02e9c91a29e9e90df565affbf714e8f81c7802e1836",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2014/all?type=daily_treasury_bill_rates&field_tdr_date_value=2014&page&_format=csv"
+    },
+    "bill_2015": {
+      "bytes": 13083,
+      "retrieved_utc": "2026-12-30T21:31:29+00:00",
+      "sha256": "3bc18da6656ed036a3ab0920640758a424706f3a1164ed01cf56e83febe2e47b",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_bill_rates&field_tdr_date_value=2015&page&_format=csv"
+    },
+    "bill_2016": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-30T21:31:31+00:00",
+      "sha256": "8660f61da6177d55912d14786b4d5bce0174d715e59a0fdf8ae1cee36982cd06",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_bill_rates&field_tdr_date_value=2016&page&_format=csv"
+    },
+    "bill_2017": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-30T21:31:32+00:00",
+      "sha256": "acebac7efd6ae1641dd266d69cd95d7c0df5907b5e03964fd8dddd5d18a17c7f",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_bill_rates&field_tdr_date_value=2017&page&_format=csv"
+    },
+    "bill_2018": {
+      "bytes": 13875,
+      "retrieved_utc": "2026-12-30T21:31:34+00:00",
+      "sha256": "6f037e225a3f296613f620404667971df9f202743e70540d9ffbf5c7d30a3a51",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_bill_rates&field_tdr_date_value=2018&page&_format=csv"
+    },
+    "bill_2020": {
+      "bytes": 15589,
+      "retrieved_utc": "2026-12-30T21:31:36+00:00",
+      "sha256": "cc29ccb650fe49ce04781e97332cecba11c20e466b053a08d6fb15b6b24dbd20",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_bill_rates&field_tdr_date_value=2020&page&_format=csv"
+    },
+    "bill_2021": {
+      "bytes": 15581,
+      "retrieved_utc": "2026-12-30T21:32:36+00:00",
+      "sha256": "e45398cf008aeca21679fe1ebcc7d051add07f0819ef62723fe472a1ea00377d",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_bill_rates&field_tdr_date_value=2021&page&_format=csv"
+    },
     "bmy_cvr_8k": {
       "bytes": 40781,
       "retrieved_utc": "2026-12-30T20:55:20+00:00",
@@ -1599,6 +1984,138 @@
       "retrieved_utc": "2026-12-30T20:55:03+00:00",
       "sha256": "98434f779c0336209108d515737caae5ef9d844a95784b632291d51ce5189aea",
       "url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm"
+    },
+    "cns_2004q4": {
+      "bytes": 3393447,
+      "retrieved_utc": "2026-12-30T21:31:46+00:00",
+      "sha256": "a5eadd73fd41d62dd2d43c68825c2d3e0f5cca912dc3673d58d59e4707e61169",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q4.zip"
+    },
+    "cns_201103a": {
+      "bytes": 1511499,
+      "retrieved_utc": "2026-12-30T21:31:49+00:00",
+      "sha256": "8de092608c1f1bbb04810fb3aea3a6c9884caf1f5c83c40d31d77c23f8f1da9f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103a.zip"
+    },
+    "cns_201103b": {
+      "bytes": 1946046,
+      "retrieved_utc": "2026-12-30T21:31:42+00:00",
+      "sha256": "671505601f192c466db5499ce994bd3864094ef98f8b38b8aad6e7727ca52b62",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103b.zip"
+    },
+    "cns_201201b": {
+      "bytes": 1521656,
+      "retrieved_utc": "2026-12-30T21:31:40+00:00",
+      "sha256": "c24d0f3d161f46dcf03cf371f4cafc5a71d0b65306f31612f825f3304fad323b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201201b.zip"
+    },
+    "cns_201202a": {
+      "bytes": 1391660,
+      "retrieved_utc": "2026-12-30T21:31:38+00:00",
+      "sha256": "bea020223830d955c1f95c44b92dc05d579c2233cb886873d0eac243d6207034",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201202a.zip"
+    },
+    "cns_201204a": {
+      "bytes": 1248006,
+      "retrieved_utc": "2026-12-30T21:32:27+00:00",
+      "sha256": "9fed6988b52d0521cfb0959f56ae20c33b4042185e78bf499124cc73cae0b851",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201204a.zip"
+    },
+    "cns_201210b": {
+      "bytes": 1717759,
+      "retrieved_utc": "2026-12-30T21:31:13+00:00",
+      "sha256": "fd9f62af4c8f4c494876c7356a7ee3fffea41d9b4913359c3b47e1ce41ac18df",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201210b.zip"
+    },
+    "cns_201211a": {
+      "bytes": 1062723,
+      "retrieved_utc": "2026-12-30T21:31:15+00:00",
+      "sha256": "bdb1a7afdf95882e75e1c1bac2c3e422943e30bc22120fa23d02bc029c81024f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201211a.zip"
+    },
+    "cns_201311a": {
+      "bytes": 1297186,
+      "retrieved_utc": "2026-12-30T21:31:17+00:00",
+      "sha256": "9f4c9733004c6c2561f6cdf3aa42ab81eb9dccd698993995d5d814992eca62a5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201311a.zip"
+    },
+    "cns_201404b": {
+      "bytes": 1499328,
+      "retrieved_utc": "2026-12-30T21:31:21+00:00",
+      "sha256": "5694873211774be4eb021c3cbdfe56411a3e65eae2ecc711e98184c5da0071fa",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201404b.zip"
+    },
+    "cns_201411a": {
+      "bytes": 1317829,
+      "retrieved_utc": "2026-12-30T21:32:29+00:00",
+      "sha256": "3af88b1f7c28766bbd564f35bb1ea488cdbe84aa7e56a89aa2049c986640b9a6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201411a.zip"
+    },
+    "cns_201504a": {
+      "bytes": 1347108,
+      "retrieved_utc": "2026-12-30T21:32:31+00:00",
+      "sha256": "d7b4b89ecb6cf7ba1b6c5a3cabe16444a8f6c4fa17fe30a4cb9108c6e9718c88",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201504a.zip"
+    },
+    "cns_201511a": {
+      "bytes": 1240169,
+      "retrieved_utc": "2026-12-30T21:32:34+00:00",
+      "sha256": "910529662056fb1750a8d0b69ce7fa8b430e48886c8a38909ddfa2856b619510",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201511a.zip"
+    },
+    "cns_201611a": {
+      "bytes": 845577,
+      "retrieved_utc": "2026-12-30T21:32:36+00:00",
+      "sha256": "fa92a7812be96f2c86900abb6bdddc3b5e10f8cdfa2a783cf425bb0e034058ed",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201611a.zip"
+    },
+    "cns_201709a": {
+      "bytes": 909262,
+      "retrieved_utc": "2026-12-30T21:31:19+00:00",
+      "sha256": "8e9ec2a0d4e83d01a8a8820d29b7fafcbcb57aa6d167a33974ae5e86c2631f9b",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201709a.zip"
+    },
+    "cns_201711a": {
+      "bytes": 1059895,
+      "retrieved_utc": "2026-12-30T21:32:38+00:00",
+      "sha256": "039240d9ae2249da8474d93bf5a39557d9740bd66d0d9ce62099a7233a0c7fc7",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201711a.zip"
+    },
+    "cns_201811a": {
+      "bytes": 971954,
+      "retrieved_utc": "2026-12-30T21:31:23+00:00",
+      "sha256": "3830f5f8e4428f9a2c46b1325683253151bf6735c5c8793b624ec3c6f672b696",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201811a.zip"
+    },
+    "cns_201812a": {
+      "bytes": 1025564,
+      "retrieved_utc": "2026-12-30T21:31:25+00:00",
+      "sha256": "492e13db21068c309d5b9dfd95a440fa31b0b99a057925c23a981af4d094172f",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201812a.zip"
+    },
+    "cns_201910a": {
+      "bytes": 776219,
+      "retrieved_utc": "2026-12-30T21:31:27+00:00",
+      "sha256": "00f2d3913a3d470773decb3f0be117283a624fc7053223ee3ef783007a461ab5",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201910a_0.zip"
+    },
+    "cns_201911a": {
+      "bytes": 780338,
+      "retrieved_utc": "2026-12-30T21:31:29+00:00",
+      "sha256": "4aae6bf703725c824c23b1a16902095d0891d3fc9d63790f26cee6b0e14555b7",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201911a.zip"
+    },
+    "cns_202011a": {
+      "bytes": 1016519,
+      "retrieved_utc": "2026-12-30T21:32:40+00:00",
+      "sha256": "1a149e574dad29e39cf784c631d07c74546cac97fc7bef9ec9f378de39409434",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202011a.zip"
+    },
+    "cns_202102a": {
+      "bytes": 1324168,
+      "retrieved_utc": "2026-12-30T21:32:42+00:00",
+      "sha256": "44531d3f8f89182ea519eba8b9f19be56527175bdb4ab51349bcd1a1479e1c31",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202102a.zip"
     },
     "edgar_2019q4": {
       "bytes": 2635174,
@@ -2055,6 +2572,48 @@
       "retrieved_utc": "2026-12-30T20:15:21+00:00",
       "sha256": "9672a321be6a16421dcbab8405542f463978f4184f9f0c13be3df864aec6bb71",
       "url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm"
+    },
+    "qqq_485_2004": {
+      "bytes": 310552,
+      "retrieved_utc": "2026-12-30T21:26:30+00:00",
+      "sha256": "6717aeb7345edea08d57e44eb9f354aaf10723135bab076d238257d46ace39a7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677404000023/d13831.txt"
+    },
+    "qqq_485_2005": {
+      "bytes": 312928,
+      "retrieved_utc": "2026-12-30T21:25:49+00:00",
+      "sha256": "fae27263ad8fb452e5b29b68e2696a53b13e478da931422f35857b42a97e0df6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677405000077/d16120_s-6.txt"
+    },
+    "qqq_485_2011": {
+      "bytes": 1183031,
+      "retrieved_utc": "2026-12-30T21:25:48+00:00",
+      "sha256": "7a6e2e1d4f99b3aaed2f8571a5ebdaae49c3cc7dd083c385fcbc177a8c16039e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911003685/a10-18718_1485bpos.htm"
+    },
+    "qqq_485_2012": {
+      "bytes": 1230347,
+      "retrieved_utc": "2026-12-30T21:26:24+00:00",
+      "sha256": "463b31009b396cdc3c20726710f3d684e768baa9b64728f3b845716498f5fe99",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912005092/a11-30095_1485bpos.htm"
+    },
+    "qqq_485_2013": {
+      "bytes": 1373621,
+      "retrieved_utc": "2026-12-30T21:26:21+00:00",
+      "sha256": "d5a61de0b0d6e3b084b220caa8ca9c00da68976b11e82b6e73a96abdf1abc46b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465913006545/a12-28280_1485bpos.htm"
+    },
+    "qqq_change_2011": {
+      "bytes": 1417,
+      "retrieved_utc": "2026-12-30T21:25:43+00:00",
+      "sha256": "dd820d151221bcf079e41bd754358086351d571c08c97f1987a9e289042b87c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/a11-3083_6497.htm"
+    },
+    "qqq_change_index": {
+      "bytes": 7077,
+      "retrieved_utc": "2026-12-30T21:25:45+00:00",
+      "sha256": "d02d8f272a5bf833d4b605cfba0ccf17379a58ca87163e6f248e7e53317b76dc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/0001104659-11-015699-index.html"
     },
     "qqq_map": {
       "bytes": 61,

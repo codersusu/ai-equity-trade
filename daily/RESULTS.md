@@ -218,6 +218,27 @@
 
 最后一项的简单倒推在 [2017-09-05](https://www.sec.gov/newsroom/press-releases/2017-68-0) 前取 2 个交易日，此后取 1 个。2012、2013、2018 和 2019 年 11 月的观测分别为 3、3、2、2 个交易日。这里只验证倒推会失误，尚未逐日重建所有交收日。
 
+### 交易日、利率报价日和结算标签不能互换
+
+用 [XNYS 日历](https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xnys.csv)、[美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019)和 [SEC 交割失败文件](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)独立检查。22 个压缩包共 1,280,937 行、266 个不同的结算日期。对账只看不同日期的集合。逐文件可复算的数字和定义见[代码](audit/settlement.py)与[口径](DATA.md)。
+
+| 比较区间 | 样本 | 差异 |
+|---|---|---|
+| 2012-01-01 至 2021-03-31 | 2,326 个股票交易日，2,312 个 13 周短票报价日 | 17 日只有股票交易，3 日只有短票报价 |
+| 上述期间抽取 19 个半月窗口 | 968,857 条 SEC 交割记录，189 个股票交易日，183 个短票报价日，183 个不同的结算日期 | 9 个交易日没有结算标签。3 个结算日期没有股票交易，分别为 [2012-10-29、30](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201210b.zip) 与 [2018-12-05](https://www.sec.gov/files/data/fails-deliver-data/cnsfails201812a.zip) |
+| 相同窗口的两组 183 日 | 共同 181 日 | [2012-04-06](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201204a.zip) 和 [2015-04-03](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201504a.zip) 有报价无结算标签，2012-10-30 和 2018-12-05 相反 |
+
+对苹果 35 次现金分红，数一数从因子推断除息日的**次日**到登记日（含）的日期个数。用股票交易日计数相对简化规则有 4 次偏差，换成短票报价日则为 0 次。进一步查了 2012–2020 每年 11 月上半月的 9 个 SEC 文件。四个异常登记日 [2012-11-12](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201211a.zip)、[2013-11-11](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201311a.zip)、[2018-11-12](https://www.sec.gov/files/data/fails-deliver-data/cnsfails201811a.zip)、[2019-11-11](https://www.sec.gov/files/data/fails-deliver-data/cnsfails201911a.zip) 都有股票交易，均无短票报价和结算标签。其余五次 11 月登记日三者都有。
+
+这支持“跨市场日历错位可能解释四个异常”的判断。样本按问题选择，没有估计普遍发生率。**缺少交割失败记录不能证明当天不交收，出现记录也不代表投资者收到现金。** 即使在 35 个事件上恰好相符，短票报价日仍会在上述四个反例中与结算标签不同，不能替代交收日历。
+
+### 交易代码与申报日期发生冲突时
+
+- [2004 年招募书](https://www.sec.gov/Archives/edgar/data/1067839/000120677404000023/d13831.txt)的 Market Symbol 为 QQQ。[2005 年招募书](https://www.sec.gov/Archives/edgar/data/1067839/000120677405000077/d16120_s-6.txt)为 QQQQ，两者证券标识一致。后者在净值比较表下注明 2004 年 11 月底以前采用 Amex 美东 16:15 的价格，从 12 月 1 日起当月采用 Nasdaq 16:00 的价格。该注释针对这张表，不把所有早年 ETF 收盘都设为 16:15。
+- [2011 年 1 月招募书](https://www.sec.gov/Archives/edgar/data/1067839/000110465911003685/a10-18718_1485bpos.htm)为 QQQQ。[补充文件](https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/a11-3083_6497.htm)于[3 月 22 日 11:07:50 美东受理](https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/0001104659-11-015699-index.html)，说明改为 QQQ。[2012 年 1 月 30 日版本](https://www.sec.gov/Archives/edgar/data/1067839/000110465912005092/a11-30095_1485bpos.htm)的 Market Symbol 仍写 QQQQ，[2013 年版本](https://www.sec.gov/Archives/edgar/data/1067839/000110465913006545/a12-28280_1485bpos.htm)写 QQQ。后三份年度版本的证券标识一致，与 2004 年的不同。不凭一份最新文件覆盖所有历史。
+- 联查 [2004 年第四季度](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q4.zip)、2011 年 3 月[前半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103a.zip)与[后半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103b.zip)、[2012 年 1 月下半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201201b.zip)与[2 月上半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201202a.zip)的 SEC 历史文件。相应证券标识在各自期间匹配。共 99 个含目标证券的日期，其中 [LEAN 代码表](https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv)按结算标签日对应有 2 次差异，分别在 2004-12-01 与 2011-03-23。改用前一个股票交易日对应时差异为 0。2012 年所查的 17 条都是 QQQ。
+- SEC 说明价格栏在可得时是前一日收盘价。其中能与样例前一交易日价格比较的仅有 23 条，均相等。标签对齐结果与该定义相容，仍未独立证明第一笔新代码交易的时刻。**这些记录不能填补缺失的 1,588 根日线，更不能用作开盘价。**
+
 ### 跨市场信号究竟赶得上哪一次开盘
 
 读取固定版本 [exchange_calendars 测试日历](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)。纽约 2019 年 252 个日历标签、三次美东 13 时提前收市与公告核对，东京的 241 日与交易所年统计相符。多伦多、巴黎的测试文件在 2019-10-04、09-27 截止。统一取 **2019 年 1–8 月**，保留 9 月查找下一次开盘。数据是开源项目的历史测试样例，海外六个其他市场尚未逐日用交易所原件验证。

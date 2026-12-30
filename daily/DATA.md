@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。111 个输入，214,242,371 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。149 个输入，247,988,224 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -21,6 +21,14 @@
 | 已核验 [交易日历项目](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)、[纽交所 2019 公告](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx)、[内阁府](https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv)、[JPX 月报](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-07.html)和[市场总表](https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf) | 交易日重合、夏令时、半日市、跨国信号时差、日本整手约束 | 项目测试文件的年份覆盖不同，历史运行须换成逐市场核实的完整日历。证券交易时间、外汇与银行结算日历分设 |
 | 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
 | 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
+
+### 公开交割记录怎样用于对账
+
+[SEC 交割失败文件说明](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)列明这是 NSCC 连续净额交收系统中未交割的余额。2008 年 9 月 16 日以前还有 10,000 股的披露下限。2009 年 7 月起改为半月包，通常上半月数据在当月末可见，下半月约在次月 15 日可见。没有准时承诺。余额不是每日新增，不能跨日相加当成新事件。失败可能来自多种原因，不能解释成卖空或可借库存。
+
+- 本轮取 22 个包，仅用于[日历、代码与价格抽查](RESULTS.md)。覆盖 2004 年第四季度、2011 年 3 月、2012 年 1 月下半月与 2 月上半月、2012–2020 各年 11 月上半月，以及休市、交收变化和补充对照窗口。完整清单及每包行数见 [settlement_labels](evidence/round1.json)。这些是基于已知事件挑选的质检窗口。
+- [解析器](audit/settlement.py)校验压缩成员、日期、文件尾记录数和数量校验值。首个半月包对应当月 1–14 日，后半包从 15 日起，限于所查文件。2004 年三个文本里 92 条多出分隔符，只作日期与数量核对。证券标识只在本地比较，不上传原始行。持仓现金不使用这里的价格或日期自动解冻。
+- [财政部 13 周票据](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019)逐年读取 2012 年至 2021 年一季度。报价缺失只说明该档案没有观测。现金利息需要另行验证券商付息安排、报价到达、票据实际买卖和到期日期。
 
 ### 可用的免费补充资料
 
@@ -149,7 +157,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
 | 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 十五份基金申报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
 | 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
-| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 核了费用、整股预算、原始隔夜跳空和订单类型限制，尚无成交引擎 |
+| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 已证实股票、票据和结算标签存在差异。核了费用、整股预算、隔夜跳空与订单限制。尚缺获准使用的完整交收日历和实际到账时钟，未建立成交引擎 |
 | 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |
 
 验收失败时先缩小可辩护的结论，不能改用今日股票名单、假定零成本或凭最后报价把退出抹平。若关键缺失无法修补，保留失败记录并停止对应分支。

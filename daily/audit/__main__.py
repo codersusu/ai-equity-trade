@@ -17,6 +17,7 @@ from . import (
     international,
     japan,
     markets,
+    settlement,
     valuation,
 )
 from .sources import CACHE, REFERENCE, URLS, fetch, inputs, require, save_json
@@ -53,6 +54,7 @@ def evaluate(index):
             "tse_dec_2019": jpx,
             "market_clocks": timing,
             "history": history.audit(files),
+            "settlement_labels": settlement.audit(files),
             "security_keys_2019q4": identity.audit(files),
             "quarter_end_valuations": valuation.audit(files),
             "country_funds": international.audit(files),
