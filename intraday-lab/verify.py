@@ -667,6 +667,143 @@ def growth():
     print("Reconciled the 13 growth estimates and 39 pairs of upper endpoints.")
 
 
+def prints():
+    """Rebuild the order universe and match counts from the published audit."""
+    keys=("rule","date","symbol")
+    def key(r):
+        return tuple(r[k] for k in keys)
+    flags={(r["date"],r["symbol"]) for r in read("transfer/flags") if r["rule"]=="T.X"}
+    requested=[r for r in read("orders") if r["rule"] in {"B.S","C.X"}]
+    requested.extend(dict(r,symbol="QQQ") for r in read("cycle/orders") if r["rule"]=="M.B.QQQ")
+    requested.extend(r for r in read("transfer/orders")
+                     if r["rule"]=="T.X" and (r["date"],r["symbol"]) in flags)
+    model=indexed(requested,*keys)
+    observed=read("prints/events")
+    report=indexed(observed,*keys)
+    check(set(model)==set(report) and len(report)==529,"TRF orders")
+    groups=defaultdict(list)
+    months=defaultdict(set)
+    counts=Counter()
+    for r in observed:
+        k=key(r)
+        for col in ("qty","entry_sec","exit_sec","gross_bp"):
+            close(r[col],model[k][col],col,k)
+        ok=r["date"]<"2026-12-01"
+        check(r["available"]==str(int(ok)),k,"publication lag")
+        if ok:
+            m=r["date"][:7].replace("-","")
+            months[m].add((r["date"],r["symbol"]))
+            counts[m]+=1
+        groups[r["rule"]].append(r)
+        for offset in ("early","same","late"):
+            lags=[r[f"{offset}_{leg}_lag"] for leg in ("entry","exit")]
+            check(all(t=="" or (ok and 0<=int(t)<60) for t in lags),k,offset,"timing")
+            check(bool(r[offset+"_delta_bp"])==all(z!="" for z in lags),k,offset,"pairing")
+        for leg in ("entry","exit"):
+            lag=r["same_"+leg+"_lag"]
+            a,b=[r[f"{leg}_shares_{h}"] for h in (12,60)]
+            if ok:
+                check(0<=float(a)<=float(b) and (float(b)>0)==(lag!="")
+                      and (float(a)>0)==(lag!="" and int(lag)<12),k,"volume",leg)
+            else:
+                check(a==b=="",k,"unpublished")
+    coverage=read("prints/coverage")
+    registered={r["file"] for r in DictReader((DIRECTORY.parent/"print_inputs.csv").read_text(
+        encoding="utf-8").splitlines())}
+    check(len(coverage)==len(months)==len(registered)==39 and set(indexed(coverage,"file"))==registered
+          and sum(counts.values())==522,"TRF coverage")
+    for r in coverage:
+        m=r["file"][6:12]
+        check(int(r["orders"])==counts[m] and int(r["symbol_days"])==len(months[m]) and
+              0<=int(r["window_prints"])<=int(r["same_day_prints"])<=int(r["rows"]),m,"TRF totals")
+    def compare_errors(h,pairs,col):
+        changes=[float(r[col]) for r in pairs]
+        check(len(changes)==int(h["pairs"]),col,"TRF denominator")
+        fields=["mean_delta_bp","med_delta_bp","med_abs_bp","p95_abs_bp","max_abs_bp"]
+        if not changes:
+            check(all(h[q]=="" for q in fields),col,"empty")
+            return
+        a=sorted(abs(y) for y in changes)
+        i,j=divmod(95*(len(a)-1),100)
+        quantile=(a[i]*(100-j)+a[min(i+1,len(a)-1)]*j)/100
+        values=[fmean(changes),median(changes),median(a),quantile,max(a)]
+        for field,v in zip(fields,values,strict=True):
+            close(h[field],v,h["rule"],field)
+    clock=indexed(read("prints/clock"),"rule","offset_sec")
+    summary=indexed(read("prints/summary"),"rule","seconds")
+    check(len(clock)==12 and len(summary)==8 and len(groups)==4,"TRF groups")
+    for name,pool in groups.items():
+        available=[z for z in pool if z["available"]=="1"]
+        for n in (12,60):
+            h=summary[name,str(n)]
+            sizes=(len(pool),len(available),len(pool)-len(available))
+            check(sizes==tuple(int(h[k]) for k in ("orders","published","unpublished")),name,n)
+            eligible=set(map(key,available))
+            for side in ("entry","exit"):
+                times={key(r):int(r["same_"+side+"_lag"]) for r in available
+                       if r["same_"+side+"_lag"] and int(r["same_"+side+"_lag"])<n}
+                eligible.intersection_update(times)
+                close(h[side+"_hits"],len(times),name,n)
+                if times:
+                    close(h[side+"_med_lag"],median(times.values()),name,n)
+            sample=[report[idx] for idx in eligible]
+            compare_errors(h,sample,"same_delta_bp")
+            large=sum(all(float(r[f"{leg}_shares_{n}"])>=int(r["qty"]) for leg in ("entry","exit"))
+                      for r in sample)
+            check(large==int(h["both_at_least_order_size"]),name,n,"order size")
+        shifts=[("early",-60),("same",0),("late",60)]
+        complete=[z for z in available if all(z[a+"_delta_bp"] for a,_ in shifts)]
+        for off,sec in shifts:
+            compare_errors(clock[name,str(sec)],complete,off+"_delta_bp")
+    print("Reconciled 529 order references, 39 TRF files, both time windows and shifted clocks.")
+
+
+def policy_prints():
+    """The NYSE TRF slice must agree with the separate pooled event audit."""
+    facilities={"ADF","Carteret","Chicago","NYSE_TRF"}
+    files=indexed(read("prints/policy_files"),"facility")
+    check(set(files)==facilities,"event venues")
+    records=indexed(read("prints/policy_event"),"facility","seconds")
+    check(set(records)=={(k,v) for k in facilities|{"pooled"} for v in ("1","12","60")},
+          "event window count")
+    qqq=indexed(read("prints/events"),"rule","date","symbol")["B.S","2025-04-09","QQQ"]
+    file=indexed(read("prints/coverage"),"file")["FNYXsh202504.zip"]
+    check(file["rows"]==files["NYSE_TRF"]["rows"],"two readers disagree on TRF totals")
+    for v in facilities:
+        check(0<=int(files[v]["event_prints"])<=int(files[v]["rows"]),v,"policy volume")
+    for horizon in (1,12,60):
+        h=str(horizon)
+        pooled=records["pooled",h]
+        for side in ("entry","exit"):
+            candidates=[records[z,h][side+"_lag"] for z in facilities]
+            lag=min([int(z) for z in candidates if z!=""],default=None)
+            check(pooled[side+"_lag"]==("" if lag is None else str(lag)),h,side,"pooled first second")
+            for col in ("_shares","_prints"):
+                close(sum(float(records[z,h][side+col]) for z in facilities),pooled[side+col],h,side)
+            original=qqq["same_"+side+"_lag"]
+            expected=original if original!="" and int(original)<horizon else ""
+            check(expected==records["NYSE_TRF",h][side+"_lag"],h,side,"aggregate TRF")
+            if horizon>1:
+                close(qqq[f"{side}_shares_{h}"],records["NYSE_TRF",h][side+"_shares"],h,side)
+        for v in facilities|{"pooled"}:
+            r=records[v,h]
+            for side in ("entry","exit"):
+                wait=r[side+"_lag"]
+                count=int(r[side+"_prints"])
+                check((count>0)==(float(r[side+"_shares"])>0)==(wait!=""),h,v,side)
+                if wait:
+                    check(0<=int(wait)<horizon,h,v,side,"late")
+            complete=r["entry_lag"]!="" and r["exit_lag"]!=""
+            check(complete==(r["gross_bp"]!="")== (r["delta_bp"]!=""),h,v,"missing")
+            if complete:
+                close(float(r["gross_bp"])-float(qqq["gross_bp"]),r["delta_bp"],h,v)
+                if v=="NYSE_TRF":
+                    close(r["delta_bp"],qqq["same_delta_bp"],h,v,"price discrepancy")
+                if horizon<60:
+                    close(r["gross_bp"],records[v,"60"]["gross_bp"],h,v,"first observed price")
+    print("Reconciled the four separate event-date facilities and the pooled QQQ result.")
+
+
 if __name__ == "__main__":
     from argparse import ArgumentParser
     cli=ArgumentParser(description=__doc__)
@@ -687,3 +824,5 @@ if __name__ == "__main__":
         overlap()
         transfer()
         identity()
+        prints()
+        policy_prints()
