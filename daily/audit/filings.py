@@ -69,8 +69,8 @@ def ms_versions(paths):
     return output
 
 
-def parse_master(lines):
-    master = {form: {} for form in FORMS}
+def parse_master(lines, forms=FORMS):
+    master = {form: {} for form in forms}
     total = 0
     for row in lines:
         if not row[:1].isdigit():

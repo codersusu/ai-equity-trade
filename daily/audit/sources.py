@@ -71,6 +71,15 @@ URLS = {
     **{f"tse_dec_{n}": f"{TSE}/st{n}_201912.pdf" for n in range(1, 10)},
     "tse_stats": "https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf",
     "h10_20191223": "https://www.federalreserve.gov/releases/h10/20191223/",
+    "midas_2019q4": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip",
+    "edgar_2019q4": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR4/master.zip",
+    "newm_merger": "https://www.sec.gov/Archives/edgar/data/1579684/000114036119020986/nc10003799x30_ex99-1.htm",
+    "legacy_gci_8k": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519295996/d722337d8k.htm",
+    "legacy_gci_25": "https://www.sec.gov/Archives/edgar/data/1635718/000087666119001159/primary_doc.xml",
+    "american_25": "https://www.sec.gov/Archives/edgar/data/1143313/000087666119001026/primary_doc.xml",
+    "arca_25": "https://www.sec.gov/Archives/edgar/data/1143362/000087666119001171/primary_doc.xml",
+    "celgene_cvr_25": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm",
+    "bmy_cvr_8k": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
@@ -146,7 +155,9 @@ def fetch(key: str, cache: Path) -> dict:
     with tempfile.TemporaryDirectory(dir=cache) as d:
         path = Path(d) / "download"
         with path.open("wb") as f:
-            read_public(url, f, (128 if key == "edgar_fsd" else 12) * MB)
+            read_public(
+                url, f, (128 if key == "edgar_fsd" else 24 if key == "midas_2019q4" else 12) * MB
+            )
         sha = digest(path)
         size = path.stat().st_size
         os.replace(path, objects / sha)

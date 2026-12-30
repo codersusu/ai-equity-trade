@@ -620,6 +620,86 @@
         "net_income_usd": 20539000000
       }
     ],
+    "security_keys_2019q4": {
+      "notices": {
+        "accession_prefix_differs_from_exchange_cik": [
+          "0000876661-19-001026",
+          "0000876661-19-001171"
+        ],
+        "accessions_25": 41,
+        "accessions_25_nse": 222,
+        "accessions_25_nse_amended": 1,
+        "ciks_25": 36,
+        "ciks_in_both": 6,
+        "exchange_counts": {
+          "NYSE": 98,
+          "NYSE American": 7,
+          "NYSE Arca": 36,
+          "Nasdaq": 81
+        },
+        "issuer_ciks_25_nse": 189,
+        "rows_25_nse": 444
+      },
+      "panel": {
+        "ETF": {
+          "additional_rank_conflicts": 5,
+          "daily_max": 2155,
+          "daily_min": 2131,
+          "distinct_tickers": 2196,
+          "first_but_not_last": 42,
+          "last_but_not_first": 64,
+          "neither_endpoint": 0,
+          "present_all_sessions": 2090,
+          "present_at_both_ends": 2090,
+          "present_first": 2132,
+          "present_last": 2154,
+          "rows": 137099,
+          "ticker_sessions": 137094,
+          "zero_in_both_trade_counts": 17553
+        },
+        "Stock": {
+          "additional_rank_conflicts": 1,
+          "daily_max": 3639,
+          "daily_min": 3616,
+          "distinct_tickers": 3706,
+          "first_but_not_last": 89,
+          "last_but_not_first": 71,
+          "neither_endpoint": 1,
+          "present_all_sessions": 3544,
+          "present_at_both_ends": 3545,
+          "present_first": 3634,
+          "present_last": 3616,
+          "rows": 232334,
+          "ticker_sessions": 232333,
+          "zero_in_both_trade_counts": 3747
+        }
+      },
+      "sessions": 64,
+      "terms_verified": [
+        "bmy_cvr_8k",
+        "celgene_8k",
+        "celgene_cvr_25",
+        "legacy_gci_8k",
+        "newm_merger"
+      ],
+      "ticker_boundaries": {
+        "CELG": [
+          "20191001",
+          "20191120",
+          37
+        ],
+        "GCI": [
+          "20191001",
+          "20191231",
+          64
+        ],
+        "NEWM": [
+          "20191001",
+          "20191119",
+          36
+        ]
+      }
+    },
     "ticker_map_qqq": {
       "2003": "QQQ",
       "2007": "QQQQ",
@@ -803,6 +883,12 @@
   },
   "schema": 1,
   "sources": {
+    "american_25": {
+      "bytes": 1078,
+      "retrieved_utc": "2026-12-30T20:55:23+00:00",
+      "sha256": "613b24e075bd33387d534343d57450b83a8b6c91a42c6f3c40b616243f493ae5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1143313/000087666119001026/primary_doc.xml"
+    },
     "apple_actions": {
       "bytes": 205385,
       "retrieved_utc": "2026-12-30T20:13:31+00:00",
@@ -814,6 +900,12 @@
       "retrieved_utc": "2026-12-30T20:15:12+00:00",
       "sha256": "e33c68c14bbd5edfd50cc64713e06b9f8b2b4a0cb728efb6a19b311876854093",
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000010/0000320193-19-000010-index.html"
+    },
+    "arca_25": {
+      "bytes": 1096,
+      "retrieved_utc": "2026-12-30T20:55:25+00:00",
+      "sha256": "0b7025fc3e2c91fe162b9e0700b9ecd94feb73d48d1b8a63a09bbf6b7aa49ed6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1143362/000087666119001171/primary_doc.xml"
     },
     "bars_aapl": {
       "bytes": 104115,
@@ -838,6 +930,12 @@
       "retrieved_utc": "2026-12-30T20:13:32+00:00",
       "sha256": "f0396ee6dfaa3a60ce676c593a026f8cfbb9bcd72af7b6aa8450c68a5d3ac98a",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv"
+    },
+    "bmy_cvr_8k": {
+      "bytes": 40781,
+      "retrieved_utc": "2026-12-30T20:55:20+00:00",
+      "sha256": "eba57059b9c9a6d88f87cd129167cf8520cc43155ff320170a11a3587b9e5995",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm"
     },
     "cal_XASX": {
       "bytes": 577884,
@@ -898,6 +996,18 @@
       "retrieved_utc": "2026-12-30T20:15:18+00:00",
       "sha256": "5ab12a097975a7df2fa4380fe474ebc2d3cf19af23411ba910d7374dbb1dee51",
       "url": "https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm"
+    },
+    "celgene_cvr_25": {
+      "bytes": 9976,
+      "retrieved_utc": "2026-12-30T20:55:03+00:00",
+      "sha256": "98434f779c0336209108d515737caae5ef9d844a95784b632291d51ce5189aea",
+      "url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm"
+    },
+    "edgar_2019q4": {
+      "bytes": 2635174,
+      "retrieved_utc": "2026-12-30T20:18:13+00:00",
+      "sha256": "881f54d411459167d7ec81606f8b961560e6da1cb9eee2741f36ac1b33d60b86",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR4/master.zip"
     },
     "edgar_fsd": {
       "bytes": 95895180,
@@ -989,6 +1099,18 @@
       "sha256": "c28f407f3de6038bc3ffb87d6a5cdc899a0675926a2c88fef53f628ca8f4b1d1",
       "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip"
     },
+    "legacy_gci_25": {
+      "bytes": 1057,
+      "retrieved_utc": "2026-12-30T20:54:34+00:00",
+      "sha256": "0a5b0e4de62c7d70735f2c3e2cd7409bd0821a785c7afebc1330375c84b0d608",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635718/000087666119001159/primary_doc.xml"
+    },
+    "legacy_gci_8k": {
+      "bytes": 64534,
+      "retrieved_utc": "2026-12-30T20:54:50+00:00",
+      "sha256": "2cd6bff4c3188fd2aa1bedc997544a5d06f9334f4627ae525ea95c70b910a538",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519295996/d722337d8k.htm"
+    },
     "linkedin_25": {
       "bytes": 1080,
       "retrieved_utc": "2026-12-30T20:15:17+00:00",
@@ -1006,6 +1128,12 @@
       "retrieved_utc": "2026-12-30T20:15:14+00:00",
       "sha256": "60441ab04e1ed30a6e7e7e243a0f7e6be5196158bf58d8ac30fc23856af0fd26",
       "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/0001564590-19-001392-index.html"
+    },
+    "midas_2019q4": {
+      "bytes": 17235618,
+      "retrieved_utc": "2026-12-30T20:53:09+00:00",
+      "sha256": "7291906f9993bbb8bc3d2c20b451c32999856c6d6738ef06fdfb644cd31c376b",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip"
     },
     "ms_facts": {
       "bytes": 52096,
@@ -1030,6 +1158,12 @@
       "retrieved_utc": "2026-12-30T20:15:11+00:00",
       "sha256": "362a85fa2861738a0214023c6f62b309cedfbde0445c4fdb00ef861b1de5ea04",
       "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/0001564590-18-019062-index.html"
+    },
+    "newm_merger": {
+      "bytes": 15545,
+      "retrieved_utc": "2026-12-30T20:54:53+00:00",
+      "sha256": "83e1781ee7ee837c5005799172aa44e34b0bdfa33e394c206bda4dc4a551ed90",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579684/000114036119020986/nc10003799x30_ex99-1.htm"
     },
     "nport_spy_2019-09-30": {
       "bytes": 453584,
