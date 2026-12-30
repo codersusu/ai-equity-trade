@@ -1,0 +1,68 @@
+{
+  "ARCX202608.csv": {
+    "bytes": 5299,
+    "retrieved_utc": "2026-12-30T20:32:12.633437+00:00",
+    "sha256": "55f57a6a03be56b6f842eed14f233dd12bf0ebe0aab1a03436dec10288894d73",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202608.csv"
+  },
+  "ARCX202608.pdf": {
+    "bytes": 95206,
+    "retrieved_utc": "2026-12-30T20:32:13.749999+00:00",
+    "sha256": "48633fd8ec089eb0e685fbe9e6a929c60bcf8971dcbcdc0cfa3ea172f2dd83da",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202608.pdf"
+  },
+  "ARCX202609.csv": {
+    "bytes": 5289,
+    "retrieved_utc": "2026-12-30T20:32:10.590312+00:00",
+    "sha256": "9c0bbc0bb00e72e5fd8d3a6c177ff7dab2d692d410ffecfbd8f5cf11c346a308",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202609.csv"
+  },
+  "ARCX202609.pdf": {
+    "bytes": 95198,
+    "retrieved_utc": "2026-12-30T20:32:11.785593+00:00",
+    "sha256": "4c22674046944dab8d06fcf9547b2d2d86864b91b3c240d8bc738f3ce3c55e1b",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202609.pdf"
+  },
+  "ARCX202610.csv": {
+    "bytes": 5286,
+    "retrieved_utc": "2026-12-30T20:32:07.836658+00:00",
+    "sha256": "568b6dc1078f726c5ef7266b9b9f152d2efb62259fe7441a33f446664e0e6ec2",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202610.csv"
+  },
+  "ARCX202610.pdf": {
+    "bytes": 95102,
+    "retrieved_utc": "2026-12-30T20:32:09.281658+00:00",
+    "sha256": "f3e8a5ffa004155cce67f3017d3eda2aaa8701b17668071d0f29c6054e83f51c",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202610.pdf"
+  },
+  "ARCX202611.csv": {
+    "bytes": 5321,
+    "retrieved_utc": "2026-12-30T20:31:33.468440+00:00",
+    "sha256": "f1e86b0ae0d19e431c359b2526e40c8ae70e7a30c42c23eef53636ed8db8cf83",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202611.csv"
+  },
+  "ARCX202611.pdf": {
+    "bytes": 95127,
+    "retrieved_utc": "2026-12-30T20:31:32.076365+00:00",
+    "sha256": "316a50147c6308ca3965787fb2de8d3b693219184662b381bf5f430253b4a5a6",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202611.pdf"
+  },
+  "ARCX202611.zip": {
+    "bytes": 46427099,
+    "retrieved_utc": "2026-12-30T20:31:36.669443+00:00",
+    "sha256": "3b7a81dd1dac9f99464ccfaf20a4cb16a90f79dfcbfb3c9c6a0ce2aa2a8b49e0",
+    "url": "https://public.s3.com/rule605/nyse/ARCX202611.zip"
+  },
+  "PARCAX201912.zip": {
+    "bytes": 3090150,
+    "retrieved_utc": "2026-12-30T20:27:11.204470+00:00",
+    "sha256": "bc7627f1c7b024546212e31948d6d29153d338331b6012f6182b3b89c0fb9320",
+    "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/PARCAX201912.zip"
+  },
+  "PARCAX202003.zip": {
+    "bytes": 3575085,
+    "retrieved_utc": "2026-12-30T20:27:12.738788+00:00",
+    "sha256": "5762429b8ae80416cb641224761a996dfacaeb654d2771d64247c3d4ff6443bd",
+    "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/PARCAX202003.zip"
+  }
+}

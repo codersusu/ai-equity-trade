@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "status": "proposal_only",
+  "currency": "USD",
+  "max_gross_exposure": 1,
+  "allow_short": false,
+  "capital_usd": [
+    1000,
+    10000,
+    100000
+  ],
+  "primary_cost": "C0",
+  "cost_scenarios": {
+    "C0": {
+      "commission": "fixed_example",
+      "other_bp_each_side": 5,
+      "extra_sessions_after_eligible": 0
+    },
+    "C1": {
+      "commission": "zero_hypothetical",
+      "other_bp_each_side": 5,
+      "extra_sessions_after_eligible": 0
+    },
+    "C2": {
+      "commission": "fixed_example",
+      "other_bp_each_side": 10,
+      "extra_sessions_after_eligible": 0
+    },
+    "C3": {
+      "commission": "fixed_example",
+      "other_bp_each_side": 25,
+      "extra_sessions_after_eligible": 0
+    },
+    "C4": {
+      "commission": "fixed_example",
+      "other_bp_each_side": 5,
+      "extra_sessions_after_eligible": 1
+    }
+  },
+  "calendar_years": {
+    "warmup": [
+      1998,
+      1999
+    ],
+    "development": [
+      2000,
+      2011
+    ],
+    "walk_forward": [
+      2012,
+      2021
+    ],
+    "restricted": [
+      2022,
+      2025
+    ],
+    "rules_only": [
+      2026,
+      2026
+    ]
+  },
+  "familywise_alpha": 0.05,
+  "one_sided": true,
+  "multiple_testing": "Holm",
+  "families": {
+    "A": {
+      "name": "spy_trend",
+      "primary": "A0",
+      "primary_usd": 10000,
+      "control": "SPY_CASH_FIXED_TRAIN_SHARE",
+      "variants": {
+        "A0": {
+          "review": "month_end",
+          "window": 10,
+          "unit": "months"
+        },
+        "A1": {
+          "review": "month_end",
+          "window": 8,
+          "unit": "months"
+        },
+        "A2": {
+          "review": "month_end",
+          "window": 12,
+          "unit": "months"
+        },
+        "A3": {
+          "review": "month_end",
+          "window": 210,
+          "unit": "sessions"
+        },
+        "A4": {
+          "review": "week_end",
+          "window": 210,
+          "unit": "sessions"
+        },
+        "A5": {
+          "review": "daily",
+          "window": 210,
+          "unit": "sessions"
+        }
+      }
+    },
+    "B": {
+      "name": "liquid_us_equity_relative_momentum",
+      "primary": "B0",
+      "primary_usd": 100000,
+      "control": "SPY_BUY_HOLD",
+      "variants": {
+        "B0": {
+          "review": "month_end",
+          "window": 11,
+          "skip": 1,
+          "unit": "months",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 500
+        },
+        "B1": {
+          "review": "month_end",
+          "window": 11,
+          "skip": 1,
+          "unit": "months",
+          "holdings": 30,
+          "retain_rank": 30,
+          "pool_limit": 500
+        },
+        "B2": {
+          "review": "month_end",
+          "window": 6,
+          "skip": 1,
+          "unit": "months",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 500
+        },
+        "B3": {
+          "review": "month_end",
+          "window": 11,
+          "skip": 1,
+          "unit": "months",
+          "holdings": 50,
+          "retain_rank": 75,
+          "pool_limit": 500
+        },
+        "B4": {
+          "review": "month_end",
+          "window": 11,
+          "skip": 1,
+          "unit": "months",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 1000
+        },
+        "B5": {
+          "review": "month_end",
+          "window": 231,
+          "skip": 21,
+          "unit": "sessions",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 500
+        },
+        "B6": {
+          "review": "week_end",
+          "window": 231,
+          "skip": 21,
+          "unit": "sessions",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 500
+        },
+        "B7": {
+          "review": "daily",
+          "window": 231,
+          "skip": 21,
+          "unit": "sessions",
+          "holdings": 30,
+          "retain_rank": 45,
+          "pool_limit": 500
+        }
+      }
+    }
+  },
+  "illustration": {
+    "annual_active_log_sd": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "true_annual_mean_log_gap": 0.03,
+    "power": 0.8,
+    "challenge_cagrs": [
+      0.5,
+      1.0
+    ],
+    "drawdown_depths": [
+      0.4,
+      0.5,
+      0.6,
+      0.8
+    ]
+  }
+}

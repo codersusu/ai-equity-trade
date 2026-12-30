@@ -1,0 +1,5 @@
+# Python 3.12. stdlib zoneinfo needs the IANA time zone database.
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+lxml==6.1.1
+pypdf==6.21.4

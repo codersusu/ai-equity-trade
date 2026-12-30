@@ -1,0 +1,184 @@
+"""Small, fixed, public validation set. No account keys, trading or price discovery."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import tempfile
+import time
+from datetime import UTC, datetime
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+
+from lxml import html
+
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / ".cache"
+REFERENCE = ROOT / "evidence" / "round1.json"
+LEAN_REV = "ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827"
+LEAN = f"https://raw.githubusercontent.com/QuantConnect/Lean/{LEAN_REV}/Data/equity/usa"
+FF = "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french"
+SEC = "https://www.sec.gov/Archives/edgar"
+SSGA = "https://www.ssga.com/library-content/products/fund-data/etfs/us"
+JPX = "https://www.jpx.co.jp/english/listing/stocks/delisted/"
+TSE = "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att"
+EXCHANGE_REV = "eb6e13dbd430ab3dfc9770d19a419defa99b626f"
+EXCHANGE_FIXTURES = f"https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/{EXCHANGE_REV}/tests/resources"
+MICS = ("XNYS", "XTKS", "XTSE", "XLON", "XASX", "XHKG", "XPAR", "XETR")
+UA = "AI-Equity-Trade/0.1 (public filing research, contact: https://github.com/codersusu/ai-equity-trade)"
+MB = 1024 * 1024
+
+
+def filing_index(cik: int, accession: str) -> str:
+    return f"{SEC}/data/{cik}/{accession.replace('-', '')}/{accession}-index.html"
+
+
+MS_10K = ("0001193125-16-662209", "0001564590-17-014900", "0001564590-18-019062")
+QUARTER_CHECKS = {
+    "apple": (320193, "0000320193-19-000010"),
+    "microsoft": (789019, "0001564590-19-001392"),
+}
+
+NPORT = {
+    # Two periods, two index fund portfolios plus a broad US market portfolio.
+    # A fund series can have several share classes. The ticker is only a label.
+    "spy": (884394, "N/A", "0001752724-19-166260", "0001752724-20-042737"),
+    "voo": (36405, "S000002839", "0001752724-19-184504", "0001752724-20-043551"),
+    "vti": (36405, "S000002848", "0001752724-19-184953", "0001752724-20-043566"),
+}
+NPORT_PERIODS = ("2019-09-30", "2019-12-31")
+
+URLS = {
+    **{f"cal_{s}": f"{EXCHANGE_FIXTURES}/{s.lower()}.csv" for s in MICS},
+    **{f"bars_{s}": f"{LEAN}/daily/{s}.zip" for s in ("spy", "qqq", "aapl")},
+    **{f"factor_{s}": f"{LEAN}/factor_files/{s}.csv" for s in ("spy", "aapl", "qqq")},
+    "qqq_map": f"{LEAN}/map_files/qqq.csv",
+    "spy_distributions": f"{SSGA}/spdr-etf-historical-distributions.xlsx",
+    "spy_nav": f"{SSGA}/navhist-us-en-spy.xlsx",
+    "spy_prospectus_2006": f"{SEC}/data/884394/000095013606000518/file001.htm",
+    "apple_actions": "https://investor.apple.com/dividend-history/default.aspx",
+    "bill": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv",
+    "fred_bill": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31",
+    **{
+        f"ff_{y}": f"{FF}/Data_Library/Historical_Archives/08%20{y}%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+        for y in (2020, 2021, 2024, 2025)
+    },
+    "jp_mom": f"{FF}/ftp/Japan_Mom_Factor_Daily_CSV.zip",
+    "jp_holidays": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
+    "jp_delist": JPX + "archives-07.html",  # resolved by year before each live fetch
+    **{f"tse_dec_{n}": f"{TSE}/st{n}_201912.pdf" for n in range(1, 10)},
+    "tse_stats": "https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf",
+    "h10_20191223": "https://www.federalreserve.gov/releases/h10/20191223/",
+    "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
+    "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
+    "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
+    **{f"ms_fy{2016 + i}": filing_index(789019, a) for i, a in enumerate(MS_10K)},
+    **{k + "_q": filing_index(*v) for k, v in QUARTER_CHECKS.items()},
+    "linkedin_8k": f"{SEC}/data/1271024/000110465916161289/a16-22816_18k.htm",
+    "linkedin_25": f"{SEC}/data/1271024/000087666116001454/primary_doc.xml",
+    "celgene_8k": f"{SEC}/data/816284/000110465919065939/tm1923405d1_8k.htm",
+    "celgene_25": f"{SEC}/data/816284/000135445719000613/primary_doc.xml",
+    "penney_8k": f"{SEC}/data/1166126/000119312521023867/d123081d8k.htm",
+    "hertz_8k": f"{SEC}/data/1657853/000110465921089858/tm2121430d1_8k.htm",
+}
+
+
+for label, (issuer, _, q3, q4) in NPORT.items():
+    for period, accession in zip(NPORT_PERIODS, (q3, q4), strict=True):
+        base = f"nport_{label}_{period}"
+        URLS[base + "_index"] = filing_index(issuer, accession)
+        URLS[base] = f"{SEC}/data/{issuer}/{accession.replace('-', '')}/primary_doc.xml"
+
+
+def require(ok, message: str) -> None:
+    if not ok:
+        raise ValueError(message)
+
+
+def digest(path: Path) -> str:
+    with path.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def read_public(url: str, file, limit: int) -> None:
+    host = urlsplit(url).hostname
+    ua = UA
+    if host in {"www.sec.gov", "data.sec.gov"}:
+        ua = os.environ.get("SEC_USER_AGENT") or UA
+        time.sleep(1.05)  # serialized, also between the two SEC hosts
+    request = Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
+    with urlopen(request, timeout=100) as response:
+        require(
+            response.status == 200 and urlsplit(response.url).scheme == "https",
+            "unexpected response",
+        )
+        size = 0
+        while chunk := response.read(1024 * 256):
+            size += len(chunk)
+            require(size <= limit, "download exceeded size limit")
+            file.write(chunk)
+        require(size > 0, "empty response")
+        length = response.headers.get("Content-Length")
+        if length:
+            require(size == int(length), "incomplete download")
+
+
+def resolve_jpx(page: bytes) -> str:
+    # JPX rolls the number in archives-NN.html each year.
+    options = html.fromstring(page).xpath("//option[normalize-space(.)='2019']/@value")
+    require(len(options) == 1, "2019 JPX archive moved or retired")
+    url = urljoin(JPX, options[0])
+    require(url.startswith(JPX) and url.endswith(".html"), "unexpected archive link")
+    return url
+
+
+def fetch(key: str, cache: Path) -> dict:
+    url = URLS[key]
+    if key == "jp_delist":
+        with tempfile.TemporaryFile() as f:
+            read_public(JPX + "index.html", f, 2 * MB)
+            f.seek(0)
+            url = resolve_jpx(f.read())
+    objects = cache / "objects"
+    objects.mkdir(exist_ok=True, parents=True)
+    with tempfile.TemporaryDirectory(dir=cache) as d:
+        path = Path(d) / "download"
+        with path.open("wb") as f:
+            read_public(url, f, (128 if key == "edgar_fsd" else 12) * MB)
+        sha = digest(path)
+        size = path.stat().st_size
+        os.replace(path, objects / sha)
+    return {
+        "url": url,
+        "bytes": size,
+        "sha256": sha,
+        "retrieved_utc": datetime.now(UTC).isoformat(timespec="seconds"),
+    }
+
+
+def inputs(index: dict, cache: Path) -> dict[str, Path]:
+    require(set(index) == set(URLS), "snapshot keys differ from source list")
+    result = {}
+    for key, row in index.items():
+        sha = row["sha256"]
+        require(len(sha) == 64 and set(sha) <= set("0123456789abcdef"), "invalid SHA-256")
+        path = cache / "objects" / sha
+        require(
+            path.is_file() and path.stat().st_size == row["bytes"] and digest(path) == sha,
+            f"{key}: cached file missing or changed",
+        )
+        result[key] = path
+    return result
+
+
+def save_json(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=path.parent) as d:
+        tmp = Path(d) / "report.json"
+        tmp.write_text(
+            json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
+            encoding="utf-8",
+        )
+        os.replace(tmp, path)

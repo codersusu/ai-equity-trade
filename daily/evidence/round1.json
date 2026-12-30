@@ -1,0 +1,1197 @@
+{
+  "checks": {
+    "apple_split": {
+      "first_split_adjusted_session": "2020-08-31",
+      "shares_after_per_before": 4
+    },
+    "edgar_2019q1": {
+      "by_form": {
+        "10-K": {
+          "accepted_at_or_after_1600": 2484,
+          "filed_date_not_acceptance_day": 448,
+          "filing_lag_median_days": 60,
+          "filing_lag_p90_days": 86,
+          "fsd": 3883,
+          "fsd_only": 0,
+          "master_filings": 4621,
+          "master_joint_filings": 192,
+          "master_only": 738,
+          "master_rows": 4870,
+          "matched": 3883,
+          "periods_with_lag": 3883
+        },
+        "10-K/A": {
+          "accepted_at_or_after_1600": 35,
+          "filed_date_not_acceptance_day": 8,
+          "filing_lag_median_days": 80.5,
+          "filing_lag_p90_days": 562,
+          "fsd": 48,
+          "fsd_only": 0,
+          "master_filings": 151,
+          "master_joint_filings": 3,
+          "master_only": 103,
+          "master_rows": 154,
+          "matched": 48,
+          "periods_with_lag": 48
+        },
+        "10-Q": {
+          "accepted_at_or_after_1600": 665,
+          "filed_date_not_acceptance_day": 93,
+          "filing_lag_median_days": 42.0,
+          "filing_lag_p90_days": 91,
+          "fsd": 1204,
+          "fsd_only": 0,
+          "master_filings": 1263,
+          "master_joint_filings": 3,
+          "master_only": 59,
+          "master_rows": 1269,
+          "matched": 1204,
+          "periods_with_lag": 1204
+        },
+        "10-Q/A": {
+          "accepted_at_or_after_1600": 36,
+          "filed_date_not_acceptance_day": 13,
+          "filing_lag_median_days": 159.0,
+          "filing_lag_p90_days": 874,
+          "fsd": 62,
+          "fsd_only": 0,
+          "master_filings": 95,
+          "master_joint_filings": 0,
+          "master_only": 33,
+          "master_rows": 95,
+          "matched": 62,
+          "periods_with_lag": 62
+        }
+      },
+      "fsd_rows": 5708,
+      "fsd_whole_minute_rows": 5708,
+      "master_rows": 297106,
+      "time_probes": {
+        "apple": {
+          "accepted_et": "2019-01-30T16:31:37-05:00",
+          "accession": "0000320193-19-000010",
+          "difference_seconds": 23,
+          "fsd_clock": "2019-01-30T16:32:00"
+        },
+        "microsoft": {
+          "accepted_et": "2019-01-30T16:09:56-05:00",
+          "accession": "0001564590-19-001392",
+          "difference_seconds": 4,
+          "fsd_clock": "2019-01-30T16:10:00"
+        }
+      }
+    },
+    "ff_revision_2000_2019": {
+      "2020_to_2021": {
+        "components": {
+          "HML": {
+            "changed_months": 237,
+            "max_abs_bp": "226.00"
+          },
+          "Mkt-RF": {
+            "changed_months": 10,
+            "max_abs_bp": "1.00"
+          },
+          "RF": {
+            "changed_months": 0,
+            "max_abs_bp": "0.00"
+          },
+          "SMB": {
+            "changed_months": 230,
+            "max_abs_bp": "109.00"
+          }
+        },
+        "months": 240
+      },
+      "2024_to_2025": {
+        "components": {
+          "HML": {
+            "changed_months": 234,
+            "max_abs_bp": "81.00"
+          },
+          "Mkt-RF": {
+            "changed_months": 159,
+            "max_abs_bp": "12.00"
+          },
+          "RF": {
+            "changed_months": 4,
+            "max_abs_bp": "1.00"
+          },
+          "SMB": {
+            "changed_months": 223,
+            "max_abs_bp": "68.00"
+          }
+        },
+        "months": 240
+      }
+    },
+    "fund_disclosures": {
+      "by_fund": {
+        "spy": {
+          "2019-09-30": {
+            "acceptance_lag_days": 49,
+            "acceptance_minus_celgene_final_session_days": -2,
+            "accepted_et": "2019-11-18T15:09:59-05:00",
+            "accession": "0001752724-19-166260",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 505,
+            "contains_celgene": true,
+            "no_ticker_element": 505,
+            "unique_isin": 505,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "100.0000",
+                "10000": "11.4340",
+                "100000": "1.1155"
+              },
+              "over_one_equal_slot": {
+                "1000": 430,
+                "10000": 20,
+                "100000": 1
+              },
+              "positive_usd_share_rows": 505,
+              "slots": 30
+            },
+            "zero_cusip_rows": 28
+          },
+          "2019-12-31": {
+            "acceptance_lag_days": 59,
+            "acceptance_minus_celgene_final_session_days": null,
+            "accepted_et": "2020-02-28T14:55:31-05:00",
+            "accession": "0001752724-20-042737",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 505,
+            "contains_celgene": false,
+            "no_ticker_element": 505,
+            "unique_isin": 505,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "100.0000",
+                "10000": "11.0650",
+                "100000": "1.1152"
+              },
+              "over_one_equal_slot": {
+                "1000": 442,
+                "10000": 23,
+                "100000": 1
+              },
+              "positive_usd_share_rows": 505,
+              "slots": 30
+            },
+            "zero_cusip_rows": 31
+          }
+        },
+        "voo": {
+          "2019-09-30": {
+            "acceptance_lag_days": 58,
+            "acceptance_minus_celgene_final_session_days": 7,
+            "accepted_et": "2019-11-27T17:01:22-05:00",
+            "accession": "0001752724-19-184504",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 511,
+            "contains_celgene": true,
+            "no_ticker_element": 511,
+            "unique_isin": 511,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "100.0000",
+                "10000": "11.4040",
+                "100000": "1.1152"
+              },
+              "over_one_equal_slot": {
+                "1000": 435,
+                "10000": 21,
+                "100000": 2
+              },
+              "positive_usd_share_rows": 511,
+              "slots": 30
+            },
+            "zero_cusip_rows": 0
+          },
+          "2019-12-31": {
+            "acceptance_lag_days": 59,
+            "acceptance_minus_celgene_final_session_days": null,
+            "accepted_et": "2020-02-28T17:11:55-05:00",
+            "accession": "0001752724-20-043551",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 509,
+            "contains_celgene": false,
+            "no_ticker_element": 509,
+            "unique_isin": 509,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "100.0000",
+                "10000": "11.0380",
+                "100000": "1.1065"
+              },
+              "over_one_equal_slot": {
+                "1000": 444,
+                "10000": 24,
+                "100000": 2
+              },
+              "positive_usd_share_rows": 508,
+              "slots": 30
+            },
+            "zero_cusip_rows": 0
+          }
+        },
+        "vti": {
+          "2019-09-30": {
+            "acceptance_lag_days": 60,
+            "acceptance_minus_celgene_final_session_days": 9,
+            "accepted_et": "2019-11-29T11:25:42-05:00",
+            "accession": "0001752724-19-184953",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 3623,
+            "contains_celgene": true,
+            "no_ticker_element": 3623,
+            "unique_isin": 3603,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "28.3600",
+                "10000": "2.4520",
+                "100000": "0.2500"
+              },
+              "over_one_equal_slot": {
+                "1000": 1364,
+                "10000": 37,
+                "100000": 3
+              },
+              "positive_usd_share_rows": 3623,
+              "slots": 30
+            },
+            "zero_cusip_rows": 0
+          },
+          "2019-12-31": {
+            "acceptance_lag_days": 59,
+            "acceptance_minus_celgene_final_session_days": null,
+            "accepted_et": "2020-02-28T17:12:55-05:00",
+            "accession": "0001752724-20-043566",
+            "apple_close_agrees_to_cent": true,
+            "common_long_rows": 3579,
+            "contains_celgene": false,
+            "no_ticker_element": 3579,
+            "unique_isin": 3560,
+            "whole_share_screen": {
+              "median_unused_slot_pct": {
+                "1000": "32.6650",
+                "10000": "2.7805",
+                "100000": "0.2718"
+              },
+              "over_one_equal_slot": {
+                "1000": 1449,
+                "10000": 43,
+                "100000": 3
+              },
+              "positive_usd_share_rows": 3572,
+              "slots": 30
+            },
+            "zero_cusip_rows": 0
+          }
+        }
+      },
+      "spy_isin_between_quarters": {
+        "first_only": 11,
+        "last_only": 11
+      },
+      "spy_vs_voo": {
+        "2019-09-30": {
+          "common_isin": 505,
+          "comparable_positive_usd_share_rows": 505,
+          "implied_price_differences_at_least_half_cent": 0,
+          "spy_only_isin": 0,
+          "voo_only_aggregate_reported_weight_bp": "5.2487",
+          "voo_only_isin": 6
+        },
+        "2019-12-31": {
+          "common_isin": 505,
+          "comparable_positive_usd_share_rows": 504,
+          "implied_price_differences_at_least_half_cent": 0,
+          "spy_only_isin": 0,
+          "voo_only_aggregate_reported_weight_bp": "4.9472",
+          "voo_only_isin": 4
+        }
+      }
+    },
+    "hand_checked_events": {
+      "celgene": {
+        "form_25_signature": "2019-11-20",
+        "terms_check": true
+      },
+      "hertz": {
+        "terms_check": true
+      },
+      "linkedin": {
+        "form_25_signature": "2016-12-08",
+        "terms_check": true
+      },
+      "penney": {
+        "terms_check": true
+      }
+    },
+    "history": {
+      "apple": {
+        "dividends_by_record_window": {
+          "at_least_threshold_usd": {
+            "0.0001": 0,
+            "0.001": 0,
+            "0.005": 0
+          },
+          "matched_events": 35,
+          "max_absolute_error_usd": "0.00006136",
+          "median_absolute_error_usd": "0.00000784",
+          "worst_date": "2012-08-09"
+        },
+        "record_interval_exceptions": [
+          {
+            "implied_ex": "2012-11-07",
+            "naive_expected": 2,
+            "record": "2012-11-12",
+            "trading_sessions": 3
+          },
+          {
+            "implied_ex": "2013-11-06",
+            "naive_expected": 2,
+            "record": "2013-11-11",
+            "trading_sessions": 3
+          },
+          {
+            "implied_ex": "2018-11-08",
+            "naive_expected": 1,
+            "record": "2018-11-12",
+            "trading_sessions": 2
+          },
+          {
+            "implied_ex": "2019-11-07",
+            "naive_expected": 1,
+            "record": "2019-11-11",
+            "trading_sessions": 2
+          }
+        ],
+        "split_count": 4
+      },
+      "calendar_days_traded": 5849,
+      "complete_series": [
+        "SPY",
+        "AAPL"
+      ],
+      "first_session": "1998-01-02",
+      "last_session": "2021-03-31",
+      "qqq_events_without_reference_bar": 24,
+      "qqq_since_19990310": {
+        "by_mapped_symbol": {
+          "QQQ": {
+            "expected": 3964,
+            "missing": 0
+          },
+          "QQQQ": {
+            "expected": 1588,
+            "missing": 1588
+          }
+        },
+        "expected": 5552,
+        "first_missing": "2004-12-01",
+        "last_missing": "2011-03-22",
+        "missing": 1588,
+        "observed": 3964
+      },
+      "spy": {
+        "chronological_ex_to_pay_days_min_median_max": [
+          17,
+          42,
+          47
+        ],
+        "chronological_payment_rows": 93,
+        "distributions": {
+          "at_least_threshold_usd": {
+            "0.0001": 66,
+            "0.001": 22,
+            "0.005": 12
+          },
+          "matched_events": 94,
+          "max_absolute_error_usd": "0.00992316",
+          "median_absolute_error_usd": "0.00029819",
+          "worst_date": "2015-06-19"
+        },
+        "nav_dates_outside_calendar": [
+          "2012-10-29",
+          "2012-10-30",
+          "2014-04-18"
+        ],
+        "nav_days": 4366,
+        "nav_first_observed_in_window": "2003-12-01",
+        "payment_dates_to_investigate": [
+          {
+            "cash_available_at": null,
+            "ex": "2006-06-16",
+            "pay_as_reported": "2006-06-16",
+            "record": "2006-06-20",
+            "status": "quarantined"
+          }
+        ],
+        "sessions_after_first_without_nav": 0,
+        "special_payment_2004_confirmed_against_filing": true
+      }
+    },
+    "japan_2019": {
+      "delisting_rows": 42,
+      "factor_date_rows": 261,
+      "factor_dates_on_national_holidays": 17,
+      "unique_issue_codes": 42,
+      "weekday_national_holidays": 17
+    },
+    "market_clocks": {
+      "ny_early_closes": [
+        "2019-07-03",
+        "2019-11-29",
+        "2019-12-24"
+      ],
+      "schedules": {
+        "XASX": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 30,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 36
+            },
+            "23:30": {
+              "minimum_minutes_until_open": -330,
+              "too_late_for_30m_lead": 132,
+              "too_late_for_60m_lead": 132
+            }
+          },
+          "distinct_target_opens": 164,
+          "last_observed_label_2019": "2019-12-31",
+          "local_labels_jan_aug": 168,
+          "local_only_labels": 4,
+          "us_only_labels": 4
+        },
+        "XETR": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 570,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": 210,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            }
+          },
+          "distinct_target_opens": 165,
+          "last_observed_label_2019": "2019-12-30",
+          "local_labels_jan_aug": 169,
+          "local_only_labels": 4,
+          "us_only_labels": 3
+        },
+        "XHKG": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 180,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": -180,
+              "too_late_for_30m_lead": 127,
+              "too_late_for_60m_lead": 127
+            }
+          },
+          "distinct_target_opens": 159,
+          "last_observed_label_2019": "2019-12-31",
+          "local_labels_jan_aug": 163,
+          "local_only_labels": 4,
+          "us_only_labels": 9
+        },
+        "XLON": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 570,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": 210,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            }
+          },
+          "distinct_target_opens": 165,
+          "last_observed_label_2019": "2019-12-31",
+          "local_labels_jan_aug": 168,
+          "local_only_labels": 3,
+          "us_only_labels": 3
+        },
+        "XNYS": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 960,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": 600,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            }
+          },
+          "distinct_target_opens": 168,
+          "last_observed_label_2019": "2019-12-31",
+          "local_labels_jan_aug": 168,
+          "local_only_labels": 0,
+          "us_only_labels": 0
+        },
+        "XPAR": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 570,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": 210,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            }
+          },
+          "distinct_target_opens": 166,
+          "last_observed_label_2019": "2019-09-27",
+          "local_labels_jan_aug": 170,
+          "local_only_labels": 4,
+          "us_only_labels": 2
+        },
+        "XTKS": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 90,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": -270,
+              "too_late_for_30m_lead": 128,
+              "too_late_for_60m_lead": 128
+            }
+          },
+          "distinct_target_opens": 156,
+          "last_observed_label_2019": "2019-12-30",
+          "local_labels_jan_aug": 160,
+          "local_only_labels": 5,
+          "us_only_labels": 13
+        },
+        "XTSE": {
+          "assumed_data_cuts_et": {
+            "17:30": {
+              "minimum_minutes_until_open": 960,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            },
+            "23:30": {
+              "minimum_minutes_until_open": 600,
+              "too_late_for_30m_lead": 0,
+              "too_late_for_60m_lead": 0
+            }
+          },
+          "distinct_target_opens": 165,
+          "last_observed_label_2019": "2019-10-04",
+          "local_labels_jan_aug": 168,
+          "local_only_labels": 3,
+          "us_only_labels": 3
+        }
+      },
+      "tokyo_sessions_2019": 241,
+      "us_signal_dates_jan_aug_2019": 168
+    },
+    "microsoft_fy2016": [
+      {
+        "accepted_et": "2016-07-28T16:12:18-04:00",
+        "accession": "0001193125-16-662209",
+        "net_income_usd": 16798000000
+      },
+      {
+        "accepted_et": "2017-08-02T16:15:01-04:00",
+        "accession": "0001564590-17-014900",
+        "net_income_usd": 16798000000
+      },
+      {
+        "accepted_et": "2018-08-03T11:03:33-04:00",
+        "accession": "0001564590-18-019062",
+        "net_income_usd": 20539000000
+      }
+    ],
+    "ticker_map_qqq": {
+      "2003": "QQQ",
+      "2007": "QQQQ",
+      "2012": "QQQ"
+    },
+    "tse_dec_2019": {
+      "by_usd": {
+        "1000": {
+          "lot_over_entire_account": 2231,
+          "lot_over_equal_slot": 3622,
+          "lot_over_slot_if_one_share_allowed": 448
+        },
+        "10000": {
+          "lot_over_entire_account": 33,
+          "lot_over_equal_slot": 3333,
+          "lot_over_slot_if_one_share_allowed": 5
+        },
+        "100000": {
+          "lot_over_entire_account": 0,
+          "lot_over_equal_slot": 448,
+          "lot_over_slot_if_one_share_allowed": 0
+        }
+      },
+      "december_removals_reconciled": 2,
+      "distinct_issue_codes": 3711,
+      "domestic_by_section_including_pro": {
+        "1": 2160,
+        "2": 488,
+        "JQG": 37,
+        "JQS": 669,
+        "Mothers": 315,
+        "TPM": 33
+      },
+      "domestic_total_including_pro": 3702,
+      "ex_pro_with_dec_30_close": 3637,
+      "excluded_non_domestic_or_special": {
+        "equity_contribution": 2,
+        "foreign": 4,
+        "preferred": 1
+      },
+      "median_lot_jpy": "143300.00",
+      "no_dec_30_close_ex_pro": 32,
+      "reference_h10_jpy_per_usd_20191220": "109.4500",
+      "sessions_in_2019": 241,
+      "shares_per_lot": 100,
+      "slots": 30,
+      "two_rows_per_issue_ex_pro": 19
+    },
+    "us_2019": {
+      "bars": {
+        "aapl": 252,
+        "qqq": 252,
+        "spy": 252
+      },
+      "bill_quotes": {
+        "common": 250,
+        "fred": 250,
+        "stock_sessions_without_treasury": [
+          "2019-10-14",
+          "2019-11-11"
+        ],
+        "treasury": 250,
+        "treasury_only_vs_stocks": [],
+        "unequal": 0
+      },
+      "nyse_sessions": 252,
+      "spy_dividends": {
+        "events": 4,
+        "ex_to_pay_days": [
+          46,
+          40,
+          41,
+          42
+        ],
+        "max_abs_error_usd": "0.00002504"
+      },
+      "spy_nav_days": 252
+    }
+  },
+  "illustrative_costs": {
+    "annual_data_cost_bp_of_start": {
+      "299": {
+        "1000": "2990",
+        "10000": "299",
+        "100000": "29.9"
+      },
+      "499": {
+        "1000": "4990",
+        "10000": "499",
+        "100000": "49.9"
+      }
+    },
+    "assumptions": {
+      "assumed_one_way_noncommission_bp": 5,
+      "constant_prices": true,
+      "price_usd": 40,
+      "replaced_slots": 2,
+      "slot_weight_pct": 8,
+      "slots": 10
+    },
+    "scenarios": {
+      "1000": {
+        "12": {
+          "annual_buy_plus_sell_usd": "3840.00",
+          "assumed_friction_usd": "1.92",
+          "commissions_usd": "38.40",
+          "cost_bp_of_start": "403.20",
+          "orders": 48,
+          "shares_per_order": 2
+        },
+        "4": {
+          "annual_buy_plus_sell_usd": "1280.00",
+          "assumed_friction_usd": "0.64",
+          "commissions_usd": "12.80",
+          "cost_bp_of_start": "134.40",
+          "orders": 16,
+          "shares_per_order": 2
+        },
+        "52": {
+          "annual_buy_plus_sell_usd": "16640.00",
+          "assumed_friction_usd": "8.32",
+          "commissions_usd": "166.40",
+          "cost_bp_of_start": "1747.20",
+          "orders": 208,
+          "shares_per_order": 2
+        }
+      },
+      "10000": {
+        "12": {
+          "annual_buy_plus_sell_usd": "38400.00",
+          "assumed_friction_usd": "19.20",
+          "commissions_usd": "48",
+          "cost_bp_of_start": "67.20",
+          "orders": 48,
+          "shares_per_order": 20
+        },
+        "4": {
+          "annual_buy_plus_sell_usd": "12800.00",
+          "assumed_friction_usd": "6.40",
+          "commissions_usd": "16",
+          "cost_bp_of_start": "22.40",
+          "orders": 16,
+          "shares_per_order": 20
+        },
+        "52": {
+          "annual_buy_plus_sell_usd": "166400.00",
+          "assumed_friction_usd": "83.20",
+          "commissions_usd": "208",
+          "cost_bp_of_start": "291.20",
+          "orders": 208,
+          "shares_per_order": 20
+        }
+      },
+      "100000": {
+        "12": {
+          "annual_buy_plus_sell_usd": "384000.00",
+          "assumed_friction_usd": "192.00",
+          "commissions_usd": "48",
+          "cost_bp_of_start": "24.00",
+          "orders": 48,
+          "shares_per_order": 200
+        },
+        "4": {
+          "annual_buy_plus_sell_usd": "128000.00",
+          "assumed_friction_usd": "64.00",
+          "commissions_usd": "16",
+          "cost_bp_of_start": "8.00",
+          "orders": 16,
+          "shares_per_order": 200
+        },
+        "52": {
+          "annual_buy_plus_sell_usd": "1664000.00",
+          "assumed_friction_usd": "832.00",
+          "commissions_usd": "208",
+          "cost_bp_of_start": "104.00",
+          "orders": 208,
+          "shares_per_order": 200
+        }
+      }
+    }
+  },
+  "schema": 1,
+  "sources": {
+    "apple_actions": {
+      "bytes": 205385,
+      "retrieved_utc": "2026-12-30T20:13:31+00:00",
+      "sha256": "a1f73f32502405772555dde911a8366780465f393c80e1184560cedb42b90015",
+      "url": "https://investor.apple.com/dividend-history/default.aspx"
+    },
+    "apple_q": {
+      "bytes": 11770,
+      "retrieved_utc": "2026-12-30T20:15:12+00:00",
+      "sha256": "e33c68c14bbd5edfd50cc64713e06b9f8b2b4a0cb728efb6a19b311876854093",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000010/0000320193-19-000010-index.html"
+    },
+    "bars_aapl": {
+      "bytes": 104115,
+      "retrieved_utc": "2026-12-30T20:13:26+00:00",
+      "sha256": "a6f609711a1f550252f95a4edfaa5ac2c6dd75ca9a1fbbb417e853d1516831fe",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/aapl.zip"
+    },
+    "bars_qqq": {
+      "bytes": 68984,
+      "retrieved_utc": "2026-12-30T20:13:26+00:00",
+      "sha256": "09de2fda712d1d54f74b4bd2215c7df8787b7e2643b79c0c2ab531d188a5c056",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/qqq.zip"
+    },
+    "bars_spy": {
+      "bytes": 103363,
+      "retrieved_utc": "2026-12-30T20:13:25+00:00",
+      "sha256": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/spy.zip"
+    },
+    "bill": {
+      "bytes": 15520,
+      "retrieved_utc": "2026-12-30T20:13:32+00:00",
+      "sha256": "f0396ee6dfaa3a60ce676c593a026f8cfbb9bcd72af7b6aa8450c68a5d3ac98a",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv"
+    },
+    "cal_XASX": {
+      "bytes": 577884,
+      "retrieved_utc": "2026-12-30T20:34:31+00:00",
+      "sha256": "b2c7f5c90fecc74c22ee4cd83d61af3e5765ab11e6ffb4ce58efcc3fbc2baad2",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xasx.csv"
+    },
+    "cal_XETR": {
+      "bytes": 552404,
+      "retrieved_utc": "2026-12-30T20:34:34+00:00",
+      "sha256": "5cb674ee19186af7784d225c6972cc7a8f5e4160be2ea311c6de41d86ffb2660",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xetr.csv"
+    },
+    "cal_XHKG": {
+      "bytes": 921779,
+      "retrieved_utc": "2026-12-30T20:34:32+00:00",
+      "sha256": "e7e1ed4ef657b4f882f7180b9bca64003aaeb1f97754b24ae79b8ae55a1bf4fb",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xhkg.csv"
+    },
+    "cal_XLON": {
+      "bytes": 553509,
+      "retrieved_utc": "2026-12-30T20:34:29+00:00",
+      "sha256": "a78bc9eb7d1859ebdf831bb05482d70c03b11dce134238e56a42492b6e9d7504",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xlon.csv"
+    },
+    "cal_XNYS": {
+      "bytes": 541094,
+      "retrieved_utc": "2026-12-30T20:34:25+00:00",
+      "sha256": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xnys.csv"
+    },
+    "cal_XPAR": {
+      "bytes": 493059,
+      "retrieved_utc": "2026-12-30T20:34:33+00:00",
+      "sha256": "84ab7e26bc55e27c7c9eab3e98ea8cb6de89fba99e9040b7f0a95d3e2619c9fa",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xpar.csv"
+    },
+    "cal_XTKS": {
+      "bytes": 694399,
+      "retrieved_utc": "2026-12-30T20:34:26+00:00",
+      "sha256": "626bb75f7c4605bbcdd1964d4995644709a2addd6188d707e4e7201984981dd5",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xtks.csv"
+    },
+    "cal_XTSE": {
+      "bytes": 486494,
+      "retrieved_utc": "2026-12-30T20:34:27+00:00",
+      "sha256": "116d9c3a6a093c6898ffe021e3a7afe1ea50f421b878cb5ecf55a23ce20d458d",
+      "url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xtse.csv"
+    },
+    "celgene_25": {
+      "bytes": 1075,
+      "retrieved_utc": "2026-12-30T20:15:20+00:00",
+      "sha256": "0b4e546fea386e2e115e477901486f73103e1519d47f7ac74bf5deff64388ce3",
+      "url": "https://www.sec.gov/Archives/edgar/data/816284/000135445719000613/primary_doc.xml"
+    },
+    "celgene_8k": {
+      "bytes": 52651,
+      "retrieved_utc": "2026-12-30T20:15:18+00:00",
+      "sha256": "5ab12a097975a7df2fa4380fe474ebc2d3cf19af23411ba910d7374dbb1dee51",
+      "url": "https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm"
+    },
+    "edgar_fsd": {
+      "bytes": 95895180,
+      "retrieved_utc": "2026-12-30T20:15:04+00:00",
+      "sha256": "49f6f0a00b6f1792d22893a3e261f7a329377048eb826079f1a16c7895b76d9d",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip"
+    },
+    "edgar_master": {
+      "bytes": 3632496,
+      "retrieved_utc": "2026-12-30T20:13:55+00:00",
+      "sha256": "d59de8263345ba7f2b0be7c445cf4300193258eb808679491415c26c3d01ddcc",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR1/master.zip"
+    },
+    "factor_aapl": {
+      "bytes": 1304,
+      "retrieved_utc": "2026-12-30T20:13:27+00:00",
+      "sha256": "86f7f2508a11259dfbb53b2f81fc8e711c8a4b97a9ee599b661079a9566801c9",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/factor_files/aapl.csv"
+    },
+    "factor_qqq": {
+      "bytes": 1871,
+      "retrieved_utc": "2026-12-30T20:47:03+00:00",
+      "sha256": "780ee5c6a9a4c3b3dbecd13f6a2faf4aa67c4802f08665b66e5e87960a77840b",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/factor_files/qqq.csv"
+    },
+    "factor_spy": {
+      "bytes": 2649,
+      "retrieved_utc": "2026-12-30T20:13:27+00:00",
+      "sha256": "ad53e292de2e7076ff36721e1dcffd1db0d04fe6813b59aeece8620fb0d4cec1",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/factor_files/spy.csv"
+    },
+    "ff_2020": {
+      "bytes": 13689,
+      "retrieved_utc": "2026-12-30T20:13:34+00:00",
+      "sha256": "c0c3726daab4ea744924791243013fac97db9ac8b4c4abb1ef89613bd281e145",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202020%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "ff_2021": {
+      "bytes": 13820,
+      "retrieved_utc": "2026-12-30T20:13:35+00:00",
+      "sha256": "81c676f216c5844bef2b9db8055a4f6bd988ca177d273026ab726a6152acb083",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202021%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "ff_2024": {
+      "bytes": 12929,
+      "retrieved_utc": "2026-12-30T20:13:36+00:00",
+      "sha256": "0b04328f5d25a6037281de3d7778ebd3932aebffba6fd4eb3fdfec44d4ba5a06",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202024%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "ff_2025": {
+      "bytes": 12885,
+      "retrieved_utc": "2026-12-30T20:13:36+00:00",
+      "sha256": "b70e34975273b2bb267236fc59679a3252cbae3dc4c8bec8d44ea14a3d9ce17e",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "fred_bill": {
+      "bytes": 4142,
+      "retrieved_utc": "2026-12-30T20:13:33+00:00",
+      "sha256": "ac1ec2877c9104f669d105a229ee61678475e0e27b324a1611bd23db12cab519",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31"
+    },
+    "h10_20191223": {
+      "bytes": 74462,
+      "retrieved_utc": "2026-12-30T20:29:15+00:00",
+      "sha256": "57e80c1baba5e44d57747c38e3f751cb046d384732f54807c3c41732a96f248f",
+      "url": "https://www.federalreserve.gov/releases/h10/20191223/"
+    },
+    "hertz_8k": {
+      "bytes": 201297,
+      "retrieved_utc": "2026-12-30T20:15:23+00:00",
+      "sha256": "40f334785023158e89a8845415b761a9ad3e3669286f958f3786c357775a7a87",
+      "url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_8k.htm"
+    },
+    "jp_delist": {
+      "bytes": 44015,
+      "retrieved_utc": "2026-12-30T20:13:45+00:00",
+      "sha256": "e4e5ef4501f8208156eee28041477c1caab421694e4506dae39a2b0de90acd85",
+      "url": "https://www.jpx.co.jp/english/listing/stocks/delisted/archives-07.html"
+    },
+    "jp_holidays": {
+      "bytes": 21538,
+      "retrieved_utc": "2026-12-30T20:13:41+00:00",
+      "sha256": "cec37a743c96995cdb9cb52b685c9003634682a9b0e1a640a6b9b96881fe964a",
+      "url": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+    },
+    "jp_mom": {
+      "bytes": 31132,
+      "retrieved_utc": "2026-12-30T20:13:36+00:00",
+      "sha256": "c28f407f3de6038bc3ffb87d6a5cdc899a0675926a2c88fef53f628ca8f4b1d1",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip"
+    },
+    "linkedin_25": {
+      "bytes": 1080,
+      "retrieved_utc": "2026-12-30T20:15:17+00:00",
+      "sha256": "988f4d081cb7bd57e7e386c7cb57c7c1878a1c2724ce1082b78310ab137c880a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1271024/000087666116001454/primary_doc.xml"
+    },
+    "linkedin_8k": {
+      "bytes": 47170,
+      "retrieved_utc": "2026-12-30T20:15:15+00:00",
+      "sha256": "de1f8847adbb1a70213d3095c30fd5394e1e0b26a9543786e86ac7757a02542e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1271024/000110465916161289/a16-22816_18k.htm"
+    },
+    "microsoft_q": {
+      "bytes": 11992,
+      "retrieved_utc": "2026-12-30T20:15:14+00:00",
+      "sha256": "60441ab04e1ed30a6e7e7e243a0f7e6be5196158bf58d8ac30fc23856af0fd26",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/0001564590-19-001392-index.html"
+    },
+    "ms_facts": {
+      "bytes": 52096,
+      "retrieved_utc": "2026-12-30T20:15:06+00:00",
+      "sha256": "c0008a5aa00b8864bd699c0e0910fd0da5cf4119984652b4ae0914423e9cf8b4",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json"
+    },
+    "ms_fy2016": {
+      "bytes": 12957,
+      "retrieved_utc": "2026-12-30T20:15:08+00:00",
+      "sha256": "a250f7205b4095047174dbee89edb76bdee060065410612933130cef50a50cad",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/0001193125-16-662209-index.html"
+    },
+    "ms_fy2017": {
+      "bytes": 12604,
+      "retrieved_utc": "2026-12-30T20:15:09+00:00",
+      "sha256": "4442c34ebd1ab4075a303ad424aa469c5a167ce07f1d002872cc3741c43336bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/0001564590-17-014900-index.html"
+    },
+    "ms_fy2018": {
+      "bytes": 12967,
+      "retrieved_utc": "2026-12-30T20:15:11+00:00",
+      "sha256": "362a85fa2861738a0214023c6f62b309cedfbde0445c4fdb00ef861b1de5ea04",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/0001564590-18-019062-index.html"
+    },
+    "nport_spy_2019-09-30": {
+      "bytes": 453584,
+      "retrieved_utc": "2026-12-30T20:19:12+00:00",
+      "sha256": "a516a35e07b5bf4a51ff32220c3de34442468c44a3dcad664ffbfe15b31ef7eb",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml"
+    },
+    "nport_spy_2019-09-30_index": {
+      "bytes": 7557,
+      "retrieved_utc": "2026-12-30T20:19:10+00:00",
+      "sha256": "15270d5642befa381c485ffa218aaf022dd58a827ba193cc3eac43b82bec1153",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/0001752724-19-166260-index.html"
+    },
+    "nport_spy_2019-12-31": {
+      "bytes": 454132,
+      "retrieved_utc": "2026-12-30T20:19:15+00:00",
+      "sha256": "24d48a999e685e4335815b6a789779495340b9906e61b45c24ab9656a82dc9ea",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420042737/primary_doc.xml"
+    },
+    "nport_spy_2019-12-31_index": {
+      "bytes": 8213,
+      "retrieved_utc": "2026-12-30T20:19:13+00:00",
+      "sha256": "e7078a2603add6070ace7ec27a4fac0da2c5085470e975aae909731a3b77eebf",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420042737/0001752724-20-042737-index.html"
+    },
+    "nport_voo_2019-09-30": {
+      "bytes": 495555,
+      "retrieved_utc": "2026-12-30T20:19:18+00:00",
+      "sha256": "8f39cda697e515b4d74a60020e8681c137c9300dfaeee33ec66c17c887b16d2f",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272419184504/primary_doc.xml"
+    },
+    "nport_voo_2019-09-30_index": {
+      "bytes": 10151,
+      "retrieved_utc": "2026-12-30T20:19:16+00:00",
+      "sha256": "c3aca54f6e14931ad5025c888cdb85da1c58c4f1dda047aeadb22bb0d7d52aee",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272419184504/0001752724-19-184504-index.html"
+    },
+    "nport_voo_2019-12-31": {
+      "bytes": 504261,
+      "retrieved_utc": "2026-12-30T20:19:21+00:00",
+      "sha256": "3ac510db43c5c3ed3d824a49bd8f375266e1c3fb2df03ca698ad0f4d1a397c1a",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272420043551/primary_doc.xml"
+    },
+    "nport_voo_2019-12-31_index": {
+      "bytes": 9836,
+      "retrieved_utc": "2026-12-30T20:19:19+00:00",
+      "sha256": "2facb0d119edad8ec311d4f60013ca7e155d047ba59fd472e26d05e0d29c4faf",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272420043551/0001752724-20-043551-index.html"
+    },
+    "nport_vti_2019-09-30": {
+      "bytes": 3307434,
+      "retrieved_utc": "2026-12-30T20:19:26+00:00",
+      "sha256": "feb4f106f80ec6516c77e5f990831962fc1cd6481744121bd9c0667053fd3658",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272419184953/primary_doc.xml"
+    },
+    "nport_vti_2019-09-30_index": {
+      "bytes": 10744,
+      "retrieved_utc": "2026-12-30T20:19:22+00:00",
+      "sha256": "6fb11415191e270508523d41967034e7ea0d9aec971b39133c932b40f38f496e",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272419184953/0001752724-19-184953-index.html"
+    },
+    "nport_vti_2019-12-31": {
+      "bytes": 3252984,
+      "retrieved_utc": "2026-12-30T20:19:31+00:00",
+      "sha256": "cf4ff71745520827bfa18add0e9ad108cd47f1aba49769cf7910b0b43c80a8a5",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272420043566/primary_doc.xml"
+    },
+    "nport_vti_2019-12-31_index": {
+      "bytes": 10415,
+      "retrieved_utc": "2026-12-30T20:19:27+00:00",
+      "sha256": "6136774509dedb58d2ae0dca8b6a82a438c294b72b1728297bb3c8e6d4fbc2bd",
+      "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272420043566/0001752724-20-043566-index.html"
+    },
+    "penney_8k": {
+      "bytes": 39549,
+      "retrieved_utc": "2026-12-30T20:15:21+00:00",
+      "sha256": "9672a321be6a16421dcbab8405542f463978f4184f9f0c13be3df864aec6bb71",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm"
+    },
+    "qqq_map": {
+      "bytes": 61,
+      "retrieved_utc": "2026-12-30T20:13:28+00:00",
+      "sha256": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv"
+    },
+    "spy_distributions": {
+      "bytes": 593652,
+      "retrieved_utc": "2026-12-30T20:13:30+00:00",
+      "sha256": "cda51ef2c83cf024abc960ef072cdb7e4b452598d762bc793a99bd1a7c50e663",
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx"
+    },
+    "spy_nav": {
+      "bytes": 280418,
+      "retrieved_utc": "2026-12-30T20:13:30+00:00",
+      "sha256": "0081c9be454d8857130feaa07a3187dcca1363488392d4ef1e7a48c48ddab065",
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx"
+    },
+    "spy_prospectus_2006": {
+      "bytes": 2392801,
+      "retrieved_utc": "2026-12-30T20:49:28+00:00",
+      "sha256": "fc379f6d949c896f317f03b2f5cc9c7f6c55b973ec23365c0aa8a86ced4afd21",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000095013606000518/file001.htm"
+    },
+    "tse_dec_1": {
+      "bytes": 219544,
+      "retrieved_utc": "2026-12-30T20:28:59+00:00",
+      "sha256": "f2bf85400ee89b4d34ee3d65f602dcf83c66202b50c0e11916403af786583729",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st1_201912.pdf"
+    },
+    "tse_dec_2": {
+      "bytes": 347188,
+      "retrieved_utc": "2026-12-30T20:29:01+00:00",
+      "sha256": "b92b42c5579876ef01c854cdbaa148089f807a7ce95c6b6d4474f4e6c44c2d59",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st2_201912.pdf"
+    },
+    "tse_dec_3": {
+      "bytes": 471685,
+      "retrieved_utc": "2026-12-30T20:29:03+00:00",
+      "sha256": "156e47e5d9903a3afa866c06f045c27bd2d4e098c9b15e755108e12389e815dc",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st3_201912.pdf"
+    },
+    "tse_dec_4": {
+      "bytes": 419527,
+      "retrieved_utc": "2026-12-30T20:29:05+00:00",
+      "sha256": "a877b72df9cc9bdd93ac9313347400e678ca0b816151426daf1b326befdafffb",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st4_201912.pdf"
+    },
+    "tse_dec_5": {
+      "bytes": 251284,
+      "retrieved_utc": "2026-12-30T20:29:06+00:00",
+      "sha256": "b5e4c12ca3c3dc1393ba721c90f291cf9f85c485152b401fcd5fb185b7796b00",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st5_201912.pdf"
+    },
+    "tse_dec_6": {
+      "bytes": 517243,
+      "retrieved_utc": "2026-12-30T20:29:08+00:00",
+      "sha256": "b0ed04ed69ec442f9936e9ced31fbb30fbceb5738a8b7ce0449d3b2485ad394b",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st6_201912.pdf"
+    },
+    "tse_dec_7": {
+      "bytes": 455108,
+      "retrieved_utc": "2026-12-30T20:29:10+00:00",
+      "sha256": "7c06e574c332bb328b47ce8323661a6a4beaee2ac3c4757e81d52d96bdee9675",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st7_201912.pdf"
+    },
+    "tse_dec_8": {
+      "bytes": 358088,
+      "retrieved_utc": "2026-12-30T20:29:12+00:00",
+      "sha256": "184a8420ab50c65f978845a08c59f615760f086bd71872971beaaae8bd0814a2",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st8_201912.pdf"
+    },
+    "tse_dec_9": {
+      "bytes": 392883,
+      "retrieved_utc": "2026-12-30T20:29:14+00:00",
+      "sha256": "cf1ff2928703f83fa734af00cd7929013e492db53b672f51d3ae1aa7dd0b6392",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj0000038zvs-att/st9_201912.pdf"
+    },
+    "tse_stats": {
+      "bytes": 142263,
+      "retrieved_utc": "2026-12-30T20:30:07+00:00",
+      "sha256": "e4f824ea202625b78cd7863fed13380a8369cb532d44a0799c31bec823bc34b2",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf"
+    }
+  }
+}

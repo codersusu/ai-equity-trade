@@ -1,0 +1,124 @@
+# 数据来源、可用时点与交易条件
+
+**截至 2026-12-30**　[结论和实测](RESULTS.md) · [候选方案](RESEARCH.md) · [复现步骤](README.md)
+
+当前能低成本核对成交日历、披露时差、持有数量、部分价格和公司行为。尚未取得足以覆盖整个研究期的可成交开盘价、历史美股证券主表和完整退市对价。**首轮支出为零。** 实测、阅读供应商说明、待验收是三个不同状态。没有把供应商宣称的完整性当作实测结果。
+
+## 1. 本轮用到什么
+
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。65 个输入，120,903,920 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+
+| 来源与状态 | 能回答的问题 | 使用界限 |
+|---|---|---|
+| 已核验 [EDGAR 主索引](https://www.sec.gov/Archives/edgar/full-index/2019/QTR1/master.zip)、[季包](https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip)、[API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)、[10-K 索引实例](https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/0001193125-16-662209-index.html) | 申报何时被接收，季包遗漏了哪些类别，同一财年如何出现不同版本 | 身份键为 CIK、accession、表单。CIK 指申报主体，无法直接标识普通股或股类。更正件不覆盖旧文件 |
+| 已核验 [SEC N-PORT](https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets)、[表单](https://www.sec.gov/files/formn-port.pdf)、[公开样本](https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml) | 公开基金历史持仓、股数与估值、ISIN 缺失、申报滞后 | 用 `repPdDate` 识别报告日，`repPdEnd` 是财年末。系列与份额类别分开。只按当时已公开的记录作预测。另有 [13F](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets)，其申报实体、资产范围和时效不同 |
+| 已核验四起 [现金并购](https://www.sec.gov/Archives/edgar/data/1271024/000110465916161289/a16-22816_18k.htm)、[混合对价](https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm)、[旧股注销](https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm)、[重整](https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_8k.htm) | 检查退出对价是否拆成现金、继承证券和附条件权利 | 8-K、Form 25、收购方与代理人公告分工不同。确认条款后还要查交易截止、选择期限、换股比例、到账和零股补偿 |
+| 已核验 [LEAN 代码库日线样本](https://github.com/QuantConnect/Lean/tree/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa)、[State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy) 与[分派表](https://www.ssga.com/us/en/intermediary/resources/documents/etf-dividend-distributions)、[Apple](https://investor.apple.com/dividend-history/default.aspx) | 1998 至 2021 年一季度的日历和公司行为核查，另查 2019 年与发行人记录及票据日历的差异 | 基金净值不同于交易价。开源代码许可不必然覆盖行情的再分发。日线与分红核对还未覆盖完整样本期。[Invesco QQQ](https://www.invesco.com/qqq-etf/en/home.html)仅查资料，需补全分红与公司行为 |
+| 已核验 [美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv)、[FRED DTB3](https://fred.stlouisfed.org/series/DTB3)、[H.10 日元](https://www.federalreserve.gov/releases/h10/20191223/) | 独立检查日历、报价单位与汇率发布时间 | DTB3 是年化贴现报价，须处理债券期限、日计数、再投资和买卖成本。H.10 是参考值，未含银行点差 |
+| 已核验 [交易日历项目](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)、[纽交所 2019 公告](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx)、[内阁府](https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv)、[JPX 月报](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-07.html)和[市场总表](https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf) | 交易日重合、夏令时、半日市、跨国信号时差、日本整手约束 | 项目测试文件的年份覆盖不同，历史运行须换成逐市场核实的完整日历。证券交易时间、外汇与银行结算日历分设 |
+| 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
+| 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
+
+### 可用的免费补充资料
+
+- [Ken French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) 有市场、规模、价值、盈利、投资、[动量](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html)和[国际因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_developed_mom.html)。用于归因和复核方向。记清地区、币种、月末持仓和再投资假设。不得把研究组合的多空收益直接当作个人账户收益。
+- [Open Source Asset Pricing](https://www.openassetpricing.com/data/) 2026 年 10 月版提示 212 个预测变量中 26 个有实质修订。[JKP](https://jkpfactors.com/) 以 93 个国家、153 个特征和 13 个主题组织研究，[方法说明](https://data.jkpfactors.com/documents/Documentation.pdf)有助于按经济机制去重。二者适合做可证伪假设的来源，不生成 365 组配置择优。
+- [Nasdaq 当日目录](https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs)可查产品及状态。[历史停牌查询](https://www.nasdaqtrader.com/Trader.aspx?id=TradingHaltSearch)页面说明只展示最近一年，空结果也可能是输入错误。完整旧档另找来源。缺日线分休市、未上市、无成交、暂停、退市和供应商漏数，禁止统一补成零收益且可成交。
+- [NYSE Daily TAQ](https://www.nyse.com/market-data/historical/daily-taq)可考虑用于开盘成交条件、分时量与 NBBO 校验，本轮未购买。[SEC 按证券的点差深度页](https://www.sec.gov/data-research/sec-markets-data/spreads-depth-individual-security)的这批档案仅为 2013 年。公开报告无法还原个人订单在开盘队列中的位置。
+- [QuantRocket](https://www.quantrocket.com/pricing/)列有 2007–2011 年美股价格免费样本，可用于金融危机时期的工程验收，需注册并另核使用权、退市与公司行为。未登录。[Alpha Vantage LISTING_STATUS](https://www.alphavantage.co/documentation/)文档支持 2010-01-01 之后的指定日期，需密钥。演示请求未给出有效历史证券表。
+- 本次 Nasdaq 历史报价网页接口的 2019 年 SPY 试取返回空行，Stooq 探测返回网页内容。它们没有通过本次可重建性检查。单次试取失败不能证明供应商整体无数据。公开价格只有在交叉核对后才能进入正式样本。
+
+SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)和[开发者资源](https://www.sec.gov/developer)。脚本单进程串行、SEC 请求间至少 1.05 秒，优先使用季度包和内容缓存。机构或个人的合规联系标识可在运行时设置，禁止提交个人邮箱、API 凭据、付费文件和签名下载地址。遇限流停止，遵从服务器要求。公开网页和免费下载都不等同于允许再分发。日本公开行情遵循 [JPX 条款](https://www.jpx.co.jp/english/term-of-use/index.html)。
+
+## 2. 美股数据采购的实际取舍
+
+优先对比「能否用得到的历史信息重建下一笔交易」。下表为文档核验，商业数据库尚未做覆盖验收。
+
+| 候选 | 用途与关键缺口 | 当前决定 |
+|---|---|---|
+| [Sharadar 直订](https://www.sharadar.com/subscribe) | [Stocks](https://www.sharadar.com/docs/stocks) 与 [Funds](https://www.sharadar.com/docs/funds) 从 1997-12 起，含活跃和已退市标的。[Actions](https://www.sharadar.com/docs/actions)、[股类主表](https://www.sharadar.com/docs/tickers)、[标普成分](https://www.sharadar.com/docs/sp500) 可联查 | 美股最值得先审的小额商业候选。先验 ETF、并购和退市样本，不预付年费 |
+| [Norgate 套餐](https://norgatedata.com/prices.php) | Platinum 美、加可追溯至 1990，澳至 1992，含退市和历史成分。[FAQ](https://norgatedata.com/data-package-faq.php)列明缺退市收益、合并对价和成分公告日期等。长期标识为 assetid，历史交易所、当时 ticker 和基本面需另核 | [试用](https://norgatedata.com/freetrial.php)三周、历史两年。[Python 接口](https://pypi.org/project/norgatedata/)依赖 Windows 更新程序。[许可第 2 条 (vi)](https://norgatedata.com/subscribe/eula.php)限制个人账户下的公开 AI 服务，即使关闭训练。自用统计交易模型有单独条件。当前不接入，价格未确认 |
+| [EODHD](https://eodhd.com/pricing) | 核查时 EOD All-World 展示 €19.99/月或 €199.90/年。[清单](https://eodhd.com/financial-apis/exchanges-api-list-of-tickers-and-trading-hours)要分别取得活跃与已退市。[退市说明](https://eodhd.com/financial-apis/delisted-stock-companies-data-2)将 2018 以前列为仅 EOD，2018 之后增加财务、分红及拆股，2021 之后增加盘中数据 | 便于多国抽样。边界年份、授权套餐、历史主体、退市完整性和本地货币仍须逐市场验收。不能由价格页推断所有数据均已包含 |
+| [Massive 证券表](https://massive.com/docs/rest/stocks/tickers/all-tickers) | 可传历史日期和 active 状态。[K 线](https://massive.com/docs/rest/stocks/aggregates/custom-bars)默认考虑拆股，缺少符合条件的成交可缺一根。[分红](https://massive.com/docs/rest/stocks/corporate-actions/dividends)单独查询 | 可作交叉核对，问清时间戳、历史权益、竞价标志与[价格](https://massive.com/pricing)，未确认实际报价 |
+| [QuantConnect Security Master](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/quantconnect/us-equity-security-master) ＋ [AlgoSeek](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/algoseek/us-equities) | 1998 年起的美股数据选项，有映射、退市、拆股、分红等。应核对退市现金处理和平台模型默认值 | 可作第二实现。平台访问、离线导出权和本地研究成本需分开询价 |
+| [CRSP](https://www.crsp.org/research/crsp-us-stock-databases/)及机构授权财务库 | PERMNO 与历史关联表适合学术复现。新版 CIZ 和旧版 FIZ 的收益定义不同 | 现无许可。不要把 CIZ 已含的退市收益再加一遍。即便有 CRSP 也要读缺失退出的文献 |
+
+### Sharadar 的具体核验卡
+
+以其自营网站普通个人条款为准，其他分销渠道重新核价和核权。表内每格为美元月费 / 年费。研究期超过十年时，短套餐不能代替全期验证。
+
+| [历史范围](https://www.sharadar.com/subscribe) | Prices | Bundle |
+|---|---:|---:|
+| 5 年 | 9 / 99 | 29 / 299 |
+| 10 年 | 19 / 199 | 49 / 399 |
+| 全历史 | 39 / 299 | 69 / 499 |
+
+- [免费样例](https://www.sharadar.com/sample)只开放特定股票、SPY 等近五年内容，元数据范围较宽。可测字段，不可由今天的道指名单推断过去的股票池。本轮只核对文档。若后续获授权，ETF 研究先看 Prices，基本面分支证据充分后再考虑 Bundle。
+- [历史价格](https://www.sharadar.com/docs/stocks)的 OHLCV 已做拆股等调整。`closeunadj` 是原始收盘，`closeadj` 还包括现金分红和分拆。`open × closeunadj / close` 至多是原始开盘估算，需核对舍入、单位与开盘成交条件。交易数量、5 美元门槛和成交额均使用当时名义口径。不得将总回报序列当作成交价。
+- [标识](https://www.sharadar.com/docs/tickers)用 permaticker 区分股类，另建同一发行人的历史关联。`scalemarketcap`、`scalerevenue` 使用历史所见最大值，禁止用于历史股票池。`lastupdated` 不等于当日第一次可见时间。[FAQ](https://www.sharadar.com/docs/faqs)关于退市覆盖的自评仍需独立验证。
+- [Actions](https://www.sharadar.com/docs/actions)的 `delisted.value` 在适用时是最后市值，不能除以股数当作清算回收。分别查 `acquisitioncash`、`acquisitionstock`。供应商以 [Celgene 为例](https://www.sharadar.com/blog/posts/corporate-actions-data)说明附条件权利未进入标准对价。交易所变更日期可能是估计值。股息除息记录还需配付款日和实际股数口径。
+- [历史成分](https://www.sharadar.com/docs/sp500)包含季度快照与变动生效日期。若缺公告时点和开闭市边界，不能回填为事前已知。[财务](https://www.sharadar.com/docs/fundamentals)优先核对 ARQ、ARY、ART 与当时申报，MRQ、MRY、MRT 含后来的版本。[时点说明](https://www.sharadar.com/blog/posts/point-in-time-fundamentals-data)不能替代源文件秒级检查。
+- [个人许可](https://www.sharadar.com/terms)限定个人非职业用途。受控机器和托管 AI 有不同条件，托管 AI 只允许有限摘录，禁止整张表、单一证券全历史或批量文件，并要求不训练且在 30 天内删除。无法确认条件时只让 AI 处理代码、合成样本和不可逆统计量。短订结束通常须在 30 天内清除含备份的原数据，完整付费年度或 12 个付费月有附条件留存例外。公开仓库仅放来源、版本、代码与获准发布且无法反推源数据的结论。购买前复核条款与执行环境。
+
+**经济性。** 即便只算 299 美元年费，单个账户要把成本摊到资金的 1% 以下，期初资金也须超过 29,900 美元。研究预算可由多个实验共享。长期实盘必需的数据、推理与基础设施应按实际支付日扣除，和交易摩擦分列。尚未授权任何购买。
+
+## 3. 美国以外的股票市场
+
+先把当地股票、本地 ETF 和美国上市的海外 ETF 分成三种工具。用美元统一比较净值，同时保留当地币种、汇兑贡献、交易时段、预扣税和基金跟踪误差。美股时段交易一只日本 ETF，只能检验该基金的可交易表现。不能据此宣称日股选股已得到验证。
+
+| 市场与顺序 | 地方规则和证据 | 进入正式研究前需要解决 |
+|---|---|---|
+| 日本，先做独立检验 | [JPX](https://www.jpx.co.jp/english/markets/other-data-services/j-quants-api/index.html)提供历史名册与日线。2018-10-01 起国内股票[统一 100 股](https://www.jpx.co.jp/english/equities/trading/domestic/03.html)，2019-07-16 起[T+2](https://www.jpx.co.jp/english/equities/clearing-settlement/tplus2-settlement-cycle/index.html)。本轮实际核了月末持仓容量和当月退市 | 零股交易渠道、现金股息、跨期证券关联和退市结算。最先检验机制能否迁移，小额实施单独评估 |
+| 加拿大，优先评估落地 | [CDS](https://www.cds.ca/solutions/cds-key-initiatives/t-1)从 2024-05-27 起采用 T+1。[CIRO 交易单位](https://www.ciro.ca/rules-and-enforcement/universal-market-integrity-rules/11-definitions)按价格分档，低于 CAD 0.10 为 1,000，低于 1 且不低于 0.10 为 500，至少 1 为 100。[TSX 零股机制](https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features)另计 | 北美时段相近，需处理交叉上市、重复敞口和 CAD。区分标准交易单位和最低可委托股数。未验全历史本地个股数据 |
+| 英国、欧洲主要交易所 | 适用的电子购买英国股票通常有 [0.5% 税费](https://www.gov.uk/tax-buy-shares)，豁免须查具体工具。英国[计划](https://www.gov.uk/government/publications/accelerated-settlement-t1)与[欧盟](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it)面向 2027-10-11 的 T+1 转换分别建表 | 先做低换手研究。区分英镑与便士、各国金融交易税、公司注册地、UCITS 可得性、汇率与净分红。不得对所有 ETF 或欧洲股票统一扣英国税 |
+| 澳大利亚 | [ASIC Moneysmart](https://moneysmart.gov.au/shares/how-to-buy-and-sell-shares)说明常规股票结算 T+2。首批美股日线到悉尼开盘最短只有约半小时余量，见[时钟检查](RESULTS.md) | 最低首次买入量、经纪商零股、公司配售与股息抵税、历史退市、AUD 和当日数据版本 |
+| 香港 | 普通应税证券[买卖双方各 0.1%，向上取整至港币整数](https://www.hkex.com.hk/Services/Rules-and-Forms-and-Fees/Fees/Securities-%28Hong-Kong%29/Trading/Transaction?sc_lang=en)，豁免和历次调税分段。[整手与碎股](https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en)、[结算](https://www.hkex.com.hk/Services/Settlement-and-Depository/Settlement?sc_lang=en)分开查 | 每股每期手数、除权、配股、停牌、台风交易制度与固定征费。未经核验不外推日线成交 |
+
+这是数据和执行的优先顺序，地区收益尚未排名。加拿大和英国等市场仅做过样例日历检查或规则核查。澳洲、香港等尚未导入逐只股票价格。券商、税收居住地、可交易产品未指定，不假定任何地区一定可开户、可买美国 ETF 或适用某个税率。
+
+### 日本数据的关键陷阱
+
+1. [J-Quants V2](https://jpx-jquants.com/en/spec/) 需要[注册和访问凭据](https://jpx-jquants.com/en/spec/quickstart)。[方案表](https://jpx-jquants.com/en/spec/data-spec)列出 Free 两年且延迟 12 周、Light 五年、Standard 十年、Premium 二十年。名册和 OHLC 的数据起点为 2008-05-07，各字段可用年限还受数据起点限制。
+2. [历史名册](https://jpx-jquants.com/en/spec/eq-master)对非营业日返回下一个营业日。请求早于覆盖起点的日期也可能返回起点快照。必须核对响应的日期和预期，否则中止。历史退市证券可在当时的名册中查找，但不含完整前身后继和上市退市时间线。与[新上市](https://www.jpx.co.jp/english/listing/stocks/new/index.html)、[退市](https://www.jpx.co.jp/english/listing/stocks/delisted/index.html)和公司公告交叉。
+3. [日线](https://jpx-jquants.com/en/spec/eq-bars-daily)限东证常规竞价，复权涵盖拆合股与部分配股，不含现金分红。配股假定全部行权。下载文件须按[调整说明](https://jpx-jquants.com/en/spec/eq-bars-daily/adj)处理。[股息接口](https://jpx-jquants.com/en/spec/fin-dividend)在方案表属 Premium，通知历史始于 2013-02-20，更早已公告的股息没有自动承接。分预测、决定、修订、除息和预计支付日。
+4. [更新时间](https://jpx-jquants.com/en/spec/data-update)约为日本时间 16:30 行情、17:30 次日名册，次日上午 8 时可能再更新。以实际到达时间入库。[更正记录](https://jpx-jquants.com/en/spec/fix-data-info)显示历史文件会替换，包含名册、配股调整及财报计划，保存版本差异。[JPX 公开日报](https://www.jpx.co.jp/english/markets/statistics-equities/daily/01.html)仅覆盖近期，月度资料会滚动下线。
+5. [2023 年推出时官方价目](https://www.jpx.co.jp/english/corporate/news/news-releases/6020/20230403-01.html)为每月 0、1,650、3,300、16,500 日元。此次当前公开定价入口受限，这些数字只作历史参照，不能作为采购报价。未注册、未付费、未下载受限数据。
+
+## 4. 应怎样保存历史信息
+
+以下是下一阶段的数据规范。现有代码只实现了用于首轮核查的子集。
+
+| 记录 | 最低字段和约束 |
+|---|---|
+| 证券身份 | 不变的证券 ID 和独立发行人 ID，股类、当时交易所 MIC、交易币种、单位、ticker 的起止有效区间和获知时间。CIK、ISIN、供应商 ID 只作可核对的桥接，容许一对多。区间重叠、反向或标识重用须隔离 |
+| 名册与状态 | 上市、首日可交易、暂停、恢复、转板、转 OTC、注销、最后交易和后继证券分开。未来知道的最后交易日不能作预测信号。记录请求日期、实际返回日期、记录来源和完整性 |
+| 日线与报价 | 本地交易日，UTC 开闭市、缩短交易、竞价和常规时段，原始 OHLCV、报价单位、货币、价格类型、交易条件、发布时间及数据版本。总回报序列和原始现金账双轨保存 |
+| 公司行为 | 公告、有效、除权、登记、付款、实际入账时间，原始股本单位、现金、换股比例、权利价值、税和可选方案。拆股改变持有数量及待成交订单，分红应收与可动用现金分开。禁止复权后再次记分红 |
+| 财务与文字 | 期间起止、币种、单位、维度、合并范围、标准标签与自定义标签、原文 URL、文档哈希、接收、首次公开、修订、抓取时间及历史版本。单季数与年内累计值先分清。计算差分时只用当时已发布的两个版本 |
+| 实验输入 | 提取脚本提交号、供应商版本、文件 SHA-256、交易日历和时区版本、参数、失配样本及排除原因。写入新快照，禁止覆盖旧原件。只在许可期限内保留 |
+
+**时点规则。** 有效时间回答“这条记录描述哪一天”，可用时间回答“那时能否知道”。原始 SEC 文件先从受理时间、实际公开时间和可证实的发布延迟中取保守的可用时点。供应商加工数据还要加入首版交付和运算完成时间。历史重建依赖有证据的公布时钟，不能把今天下载时间当成当年的发布时间。前瞻采集以真实首次取得时间为准。
+
+若只有公告日期，至少按该日当地结束后才可见处理，并附加延迟压力。若连首次公开日期也无法证明，移出主试验。`as_of(cutoff)` 只能访问可用时间不晚于截止时刻的记录，选当时最后版本。加入未来的修订、退市、股价和拆股后，旧时点的信号、持股数量和委托必须保持不变。
+
+## 5. 成交与资金账的最低要求
+
+- **时钟。** 当日收盘信息全部可用后生成目标，最早到有资格参加的下一次正常交易时段成交。记录发单、进入经纪商、转发、交易所截止、开盘和实际回报时间。纽约、[Arca](https://www.nyse.com/trade/auctions) 与 [Nasdaq](https://www.nasdaqtrader.com/content/productsservices/trading/crosses/openclose_faqs.pdf)的机制及历史版本不同。券商截止可以更早。开盘时点延后、未开盘、无有效交易、熔断和部分成交均须支持。
+- **数量与跳空。** 按下单前已知的可用现金、参考价和费用确定整股数量。不能先看开盘价再回填数量。现金上限严格的买单可用带保护价的开盘限价单，成交假设单列。没有竞价明细时，价格触及限价不自动认定成交。持有至翌日的跳空全额计入。
+- **费用和流动性。** 按实际券商与历史版本拆出佣金、平台和监管费用、税费、半点差、滑点、影响、外汇与整股余款。若以真实成交偏差计价，不再叠加已包含的点差。成交上限先用滞后成交额，开盘容量另需竞价量，全天成交量不能证明开盘能全部成交。按交易金额分桶检查撤单、延迟、部分成交及清仓天数。
+- **账户与结算。** 美股常规股票从 T+3 到 [2017-09-05 起 T+2](https://www.sec.gov/newsroom/press-releases/2017-68-0)，再到 [2024-05-28 起 T+1](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin)。按成交时适用规则和结算日历计算。主情景只动用已结算现金。允许使用未结算卖款的情景须核实[现金账户规则](https://www.federalreserve.gov/frrs/regulations/section-2208-cash-account.htm)和[经纪商限制](https://www.fidelity.com/learning-center/trading-investing/trading/avoiding-cash-trading-violations)，逐笔追踪资金来源、防止善意违规与搭便车。不能将主情景的保守自限写成所有账户的法律要求。
+- **经纪商只作示例。** [IBKR 美股收费](https://www.interactivebrokers.com/en/pricing/commissions-stocks.php)区分 Fixed、Tiered、Lite。Lite 有居民与账户条件，特定开闭盘、盘外、低于一美元等订单的月度股数占比超过 10% 涉及另行计费。不能把每天开盘换仓默认成免费。[碎股](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/fractional-share-investing-buying-slice-instead-whole-share)的成交时段、订单类型、合并路由和转出都要核实。[经纪商说明](https://www.interactivebrokers.com/en/trading/fractional-trading.php)还提示资格可能改变。
+- **利息与外汇。** [IBKR 利息](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)示例中，美元首 10,000 不计息，净资产低于 100,000 还会按比例影响适用利率。当前规则不回填过去。基线闲置现金按零，另比真实分层计息与可购买的短债。后者需要最小面额、买入、到期、结算和再投资。[SOFR](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates)和 DTB3 只能作为参照。[示例外汇费表](https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php)的低档手动换汇有最低费用，自动换汇通常含约 0.03% 调整，二者分开建模。
+- **借券与杠杆推迟。** [Reg SHO](https://www.sec.gov/investor/pubs/regsho.htm)的 locate、逐日借券可用量、[借费和抵押金](https://www.interactivebrokers.com/en/pricing/short-sale-cost.php)、召回、强制回补、股息补偿、保证金变化及隔夜缺口须独立验证。[卖空量](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files)、[空头余额](https://www.finra.org/finra-data/browse-catalog/equity-short-interest/data)和[交割失败](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)都不能代替当时的可借库存。[每日重置杠杆基金](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec)也不能用现货累计收益乘倍数代替。
+
+## 6. 进入正式回测的条件
+
+| 验收对象 | 通过条件 | 当前状态 |
+|---|---|---|
+| ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
+| 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 六份基金申报、四起退出和东证截面仅用于发现问题。美股全市场未通过 |
+| 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
+| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 只做静态成本和数据核查，尚无成交引擎 |
+| 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |
+
+验收失败时先缩小可辩护的结论，不能改用今日股票名单、假定零成本或凭最后报价把退出抹平。若关键缺失无法修补，保留失败记录并停止对应分支。
