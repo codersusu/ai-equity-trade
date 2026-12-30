@@ -107,7 +107,11 @@ def size(order, budget, sc):
     return full // 2 if sc.half_fill else full
 
 
-def replay(book, orders, start, end, sc=BASE, slots=1, detail=False):
+def replay(book, orders, start, end, sc=BASE, slots=1, detail=False, *, stock=None):
+    # The registered multi-slot rules trade stocks. Supplemental ETF baskets
+    # explicitly use ETF frictions for every leg, including minimum fees.
+    if stock is None:
+        stock = slots > 1
     cal = book.cal
     dates = cal.dates
     selection = (dates >= pd.Timestamp(start)) & (dates <= pd.Timestamp(end))
@@ -144,7 +148,7 @@ def replay(book, orders, start, end, sc=BASE, slots=1, detail=False):
                     why = "missing_entry"
                 else:
                     # Reject an unaffordable order without changing its size at the fill.
-                    debit, _, _ = economics(q, first, first, sc, slots > 1)
+                    debit, _, _ = economics(q, first, first, sc, stock)
                     if debit > slice_cash:
                         why = "exceeds_budget"
             if why:
@@ -152,7 +156,7 @@ def replay(book, orders, start, end, sc=BASE, slots=1, detail=False):
                 continue
             last = book.fill(o, False, sc.timing)
             assert first.second < last.second <= 23400
-            debit, credit, cost = economics(q, first, last, sc, slots > 1)
+            debit, credit, cost = economics(q, first, last, sc, stock)
             assert debit <= slice_cash + 1e-7
             cash -= debit
             pending[settle(day, sc.historical)] += credit
