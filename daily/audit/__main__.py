@@ -24,6 +24,7 @@ from . import (
     japan,
     markets,
     momentum_holdings,
+    nav_check,
     settlement,
     valuation,
 )
@@ -66,6 +67,7 @@ def evaluate(index):
             "market_clocks": timing,
             "review_clock": cadence.audit(files),
             "history": history.audit(files),
+            "spy_nav_reconciliation": nav_check.audit(files),
             "published_momentum": factor_audit.audit(files),
             "settlement_labels": settlement.audit(files),
             "treasury_bill_auctions": bills.audit(files),

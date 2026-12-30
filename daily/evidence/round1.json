@@ -3830,6 +3830,636 @@
         2005
       ]
     },
+    "spy_nav_reconciliation": {
+      "fiscal": {
+        "2005": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "122.85",
+            "reported_bp": 1211,
+            "start": "111.78"
+          },
+          "end_session": "2005-09-30",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": -0.65,
+              "enlarged_difference_range_bp": [
+                -1.62,
+                0.31
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 0.63,
+              "enlarged_difference_range_bp": [
+                -0.33,
+                1.6
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": -0.47,
+              "enlarged_difference_range_bp": [
+                -1.43,
+                0.5
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 0,
+            "below_50": 0,
+            "days": 253,
+            "whole_bp": {
+              "above_50": 0,
+              "below_50": 0
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": -0.65,
+              "enlarged_difference_range_bp": [
+                -1.62,
+                0.31
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 0.63,
+              "enlarged_difference_range_bp": [
+                -0.33,
+                1.6
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": -0.47,
+              "enlarged_difference_range_bp": [
+                -1.43,
+                0.5
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            }
+          },
+          "sponsor_navs": [
+            "111.78",
+            "122.85"
+          ],
+          "start_session": "2004-09-30"
+        },
+        "2006": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "133.53",
+            "reported_bp": 1064,
+            "start": "122.85"
+          },
+          "end_session": "2006-09-29",
+          "highlights": {
+            "alternative_dates": {
+              "considered": 71,
+              "july_31_display": false,
+              "july_31_enlarged": true,
+              "overlap_requires_separate_accounting": 11,
+              "within_annual_display": 24,
+              "within_enlarged_bounds": 44
+            },
+            "cash_dates_only": {
+              "difference_bp": 0.96,
+              "enlarged_difference_range_bp": [
+                0.09,
+                1.83
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 1.18,
+              "enlarged_difference_range_bp": [
+                0.31,
+                2.05
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": 3.67,
+              "enlarged_difference_range_bp": [
+                2.8,
+                4.54
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "wrong_order_diagnostic": {
+              "difference_bp": 2.21,
+              "enlarged_difference_range_bp": [
+                1.34,
+                3.08
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 0,
+            "below_50": 0,
+            "days": 251,
+            "whole_bp": {
+              "above_50": 0,
+              "below_50": 0
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "alternative_dates": {
+              "considered": 71,
+              "july_31_display": true,
+              "july_31_enlarged": true,
+              "overlap_requires_separate_accounting": 11,
+              "within_annual_display": 16,
+              "within_enlarged_bounds": 53
+            },
+            "cash_dates_only": {
+              "difference_bp": 0.18,
+              "enlarged_difference_range_bp": [
+                -0.69,
+                1.05
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 0.41,
+              "enlarged_difference_range_bp": [
+                -0.46,
+                1.27
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": 2.89,
+              "enlarged_difference_range_bp": [
+                2.02,
+                3.76
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "wrong_order_diagnostic": {
+              "difference_bp": 1.44,
+              "enlarged_difference_range_bp": [
+                0.57,
+                2.31
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "sponsor_navs": [
+            "122.85",
+            "133.520638"
+          ],
+          "start_session": "2005-09-30"
+        },
+        "2007": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "152.48",
+            "reported_bp": 1631,
+            "start": "133.53"
+          },
+          "end_session": "2007-09-28",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": -5.62,
+              "enlarged_difference_range_bp": [
+                -6.44,
+                -4.79
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 0.3,
+              "enlarged_difference_range_bp": [
+                -0.52,
+                1.12
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": 1.4,
+              "enlarged_difference_range_bp": [
+                0.58,
+                2.23
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 0,
+            "below_50": 0,
+            "days": 250,
+            "whole_bp": {
+              "above_50": 0,
+              "below_50": 0
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": -4.82,
+              "enlarged_difference_range_bp": [
+                -5.64,
+                -3.99
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 1.1,
+              "enlarged_difference_range_bp": [
+                0.28,
+                1.93
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": 2.2,
+              "enlarged_difference_range_bp": [
+                1.38,
+                3.03
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "sponsor_navs": [
+            "133.520638",
+            "152.479808"
+          ],
+          "start_session": "2006-09-29"
+        },
+        "2008": {
+          "annual_table": {
+            "above_50": 8,
+            "below_50": 6,
+            "end": "116.52",
+            "reported_bp": -2184,
+            "start": "152.48"
+          },
+          "end_session": "2008-09-30",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": -18.97,
+              "enlarged_difference_range_bp": [
+                -19.57,
+                -18.37
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -8.96,
+              "enlarged_difference_range_bp": [
+                -9.56,
+                -8.37
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": -15.18,
+              "enlarged_difference_range_bp": [
+                -15.78,
+                -14.58
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 2,
+            "below_50": 1,
+            "days": 253,
+            "whole_bp": {
+              "above_50": 2,
+              "below_50": 1
+            },
+            "within_half_bp_of_threshold": 1
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": -18.91,
+              "enlarged_difference_range_bp": [
+                -19.5,
+                -18.31
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -8.9,
+              "enlarged_difference_range_bp": [
+                -9.5,
+                -8.31
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": -15.12,
+              "enlarged_difference_range_bp": [
+                -15.72,
+                -14.52
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "sponsor_navs": [
+            "152.479808",
+            "116.52079"
+          ],
+          "start_session": "2007-09-28"
+        },
+        "2009": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "105.73",
+            "reported_bp": -690,
+            "start": "116.52"
+          },
+          "end_session": "2009-09-30",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": 15.98,
+              "enlarged_difference_range_bp": [
+                15.13,
+                16.84
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -5.48,
+              "enlarged_difference_range_bp": [
+                -6.33,
+                -4.64
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": 0.48,
+              "enlarged_difference_range_bp": [
+                -0.37,
+                1.33
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 4,
+            "below_50": 2,
+            "days": 252,
+            "whole_bp": {
+              "above_50": 4,
+              "below_50": 2
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": 16.12,
+              "enlarged_difference_range_bp": [
+                15.26,
+                16.97
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -5.35,
+              "enlarged_difference_range_bp": [
+                -6.2,
+                -4.5
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": 0.61,
+              "enlarged_difference_range_bp": [
+                -0.24,
+                1.47
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            }
+          },
+          "sponsor_navs": [
+            "116.52079",
+            "105.73223"
+          ],
+          "start_session": "2008-09-30"
+        },
+        "2010": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "114.13",
+            "reported_bp": 1008,
+            "start": "105.73"
+          },
+          "end_session": "2010-09-30",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": -4.27,
+              "enlarged_difference_range_bp": [
+                -5.29,
+                -3.26
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -0.14,
+              "enlarged_difference_range_bp": [
+                -1.15,
+                0.86
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": -0.34,
+              "enlarged_difference_range_bp": [
+                -1.35,
+                0.67
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 0,
+            "below_50": 0,
+            "days": 252,
+            "whole_bp": {
+              "above_50": 0,
+              "below_50": 0
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": -4.16,
+              "enlarged_difference_range_bp": [
+                -5.17,
+                -3.15
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": -0.03,
+              "enlarged_difference_range_bp": [
+                -1.04,
+                0.98
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            },
+            "ex_reinvestment": {
+              "difference_bp": -0.23,
+              "enlarged_difference_range_bp": [
+                -1.24,
+                0.79
+              ],
+              "within_annual_display": true,
+              "within_enlarged_bounds": true
+            }
+          },
+          "sponsor_navs": [
+            "105.73223",
+            "114.13359"
+          ],
+          "start_session": "2009-09-30"
+        },
+        "2011": {
+          "annual_table": {
+            "above_50": 0,
+            "below_50": 0,
+            "end": "113.12",
+            "reported_bp": 101,
+            "start": "114.13"
+          },
+          "end_session": "2011-09-30",
+          "highlights": {
+            "cash_dates_only": {
+              "difference_bp": 0.8,
+              "enlarged_difference_range_bp": [
+                -0.09,
+                1.7
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 5.24,
+              "enlarged_difference_range_bp": [
+                4.35,
+                6.14
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": 6.85,
+              "enlarged_difference_range_bp": [
+                5.96,
+                7.75
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "lean_close_vs_nav": {
+            "above_50": 0,
+            "below_50": 0,
+            "days": 253,
+            "whole_bp": {
+              "above_50": 0,
+              "below_50": 0
+            },
+            "within_half_bp_of_threshold": 0
+          },
+          "sponsor": {
+            "cash_dates_only": {
+              "difference_bp": 0.92,
+              "enlarged_difference_range_bp": [
+                0.02,
+                1.81
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": true
+            },
+            "due_on_ex_reinvest_paid": {
+              "difference_bp": 5.35,
+              "enlarged_difference_range_bp": [
+                4.46,
+                6.25
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            },
+            "ex_reinvestment": {
+              "difference_bp": 6.97,
+              "enlarged_difference_range_bp": [
+                6.07,
+                7.86
+              ],
+              "within_annual_display": false,
+              "within_enlarged_bounds": false
+            }
+          },
+          "sponsor_navs": [
+            "114.13359",
+            "113.124828"
+          ],
+          "start_session": "2010-09-30"
+        }
+      },
+      "flagged_date_assumed_only": "2006-07-31",
+      "plan_sha256": "f08a8a4377d1eb24ea6b80ddbffadee29010360f443221c3f15c7d88ffbaef01",
+      "reported_columns": 30,
+      "reports_with_pay_reinvestment_note": [
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2011A"
+      ]
+    },
     "spy_unit_checks_2019_2020": {
       "cap_bp_above_prior_close": 200,
       "one_share_pct_of_1000_min_median_max": [
