@@ -1010,6 +1010,297 @@
         "net_income_usd": 20539000000
       }
     ],
+    "paired_nav_unit_checks": {
+      "identity": {
+        "class_id": "C000019036",
+        "primary_ticker_in_window": "SPLG",
+        "series": "S000006983",
+        "sp500_effective": "2020-01-24",
+        "spym_ticker_effective": "2025-10-31"
+      },
+      "independent_month_ends": 15,
+      "last_day": "2021-03-31",
+      "one_share_nav_as_pct_of_1000_min_median_max": {
+        "SPLG": [
+          "3.0255",
+          "3.8347",
+          "4.6537"
+        ],
+        "SPY": [
+          "25.7658",
+          "32.6437",
+          "39.5879"
+        ]
+      },
+      "sessions_matched": 299,
+      "splg_nport_net_assets_matched": [
+        "2020-03-31",
+        "2020-06-30",
+        "2020-09-30",
+        "2020-12-31",
+        "2021-03-31"
+      ],
+      "whole_share_grids": {
+        "1000": {
+          "100": {
+            "splg_higher_notional_in_pairs": 13,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 9,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "93.9785",
+                "95.8537",
+                "97.8432"
+              ],
+              "shares_min_max": [
+                21,
+                32
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 1,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "65.2875",
+                "77.2975",
+                "97.8824"
+              ],
+              "shares_min_max": [
+                2,
+                3
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 1
+          },
+          "50": {
+            "splg_higher_notional_in_pairs": 15,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 5,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "44.7517",
+                "46.7946",
+                "48.6349"
+              ],
+              "shares_min_max": [
+                10,
+                16
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 0,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "25.7658",
+                "32.6437",
+                "39.5879"
+              ],
+              "shares_min_max": [
+                1,
+                1
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 0
+          }
+        },
+        "10000": {
+          "100": {
+            "splg_higher_notional_in_pairs": 11,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0500",
+                "1.2750",
+                "1.6150"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "97.5586",
+                "97.7708",
+                "97.9777"
+              ],
+              "shares_min_max": [
+                210,
+                323
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 5,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "95.0109",
+                "97.2857",
+                "97.9532"
+              ],
+              "shares_min_max": [
+                24,
+                38
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 0
+          },
+          "50": {
+            "splg_higher_notional_in_pairs": 11,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "48.6441",
+                "48.8271",
+                "48.9888"
+              ],
+              "shares_min_max": [
+                105,
+                161
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 3,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "45.6676",
+                "48.1489",
+                "48.9766"
+              ],
+              "shares_min_max": [
+                12,
+                19
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 0
+          }
+        },
+        "100000": {
+          "100": {
+            "splg_higher_notional_in_pairs": 15,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "10.5250",
+                "12.7750",
+                "16.1900"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "97.9548",
+                "97.9667",
+                "97.9871"
+              ],
+              "shares_min_max": [
+                2105,
+                3238
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.2350",
+                "1.5000",
+                "1.9000"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "97.6599",
+                "97.8510",
+                "97.9654"
+              ],
+              "shares_min_max": [
+                247,
+                380
+              ],
+              "target_pct": 100,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 2
+          },
+          "50": {
+            "splg_higher_notional_in_pairs": 15,
+            "splg_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "5.2600",
+                "6.3850",
+                "8.0950"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "48.9566",
+                "48.9709",
+                "48.9936"
+              ],
+              "shares_min_max": [
+                1052,
+                1619
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_nav": {
+              "commission_at_cap_usd_min_median_max": [
+                "1.0000",
+                "1.0000",
+                "1.0000"
+              ],
+              "fewer_shares_than_simple_floor": 15,
+              "reference_notional_pct_of_capital_min_median_max": [
+                "48.6429",
+                "48.8599",
+                "48.9766"
+              ],
+              "shares_min_max": [
+                123,
+                190
+              ],
+              "target_pct": 50,
+              "zero_shares": 0
+            },
+            "spy_qty_differs_nav_vs_close": 1
+          }
+        }
+      }
+    },
     "quarter_end_valuations": {
       "filers": {
         "blackrock": {
@@ -3474,6 +3765,36 @@
       "sha256": "83e1781ee7ee837c5005799172aa44e34b0bdfa33e394c206bda4dc4a551ed90",
       "url": "https://www.sec.gov/Archives/edgar/data/1579684/000114036119020986/nc10003799x30_ex99-1.htm"
     },
+    "nport_splg_2020-03-31": {
+      "bytes": 458597,
+      "retrieved_utc": "2026-12-30T22:07:18+00:00",
+      "sha256": "88d3f6f255f6851d8649ac2d5f704ee1e2a4aa3f95bf9e677f74071ffd2e78ad",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420111552/primary_doc.xml"
+    },
+    "nport_splg_2020-06-30": {
+      "bytes": 460126,
+      "retrieved_utc": "2026-12-30T22:07:20+00:00",
+      "sha256": "a01a2fa8516c788ddbe87e3ec2275cd95342b252ec60a81a22f665333c90dcc0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420177282/primary_doc.xml"
+    },
+    "nport_splg_2020-09-30": {
+      "bytes": 458582,
+      "retrieved_utc": "2026-12-30T22:07:21+00:00",
+      "sha256": "00e9d0067d7569db341e54233c66d1bc186778844432c4df14db6a81c5fd8ded",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420251343/primary_doc.xml"
+    },
+    "nport_splg_2020-12-31": {
+      "bytes": 457996,
+      "retrieved_utc": "2026-12-30T22:07:23+00:00",
+      "sha256": "5c96113efaa7ff409729e5e04183b86508cb9f0672b1518221ab19999147fc01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421043826/primary_doc.xml"
+    },
+    "nport_splg_2021-03-31": {
+      "bytes": 457853,
+      "retrieved_utc": "2026-12-30T22:07:25+00:00",
+      "sha256": "fbca32c4bd47dbe09967f00f948741b34a1f022f502c74cdd51649493a7a3020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421119066/primary_doc.xml"
+    },
     "nport_spy_2019-09-30": {
       "bytes": 453584,
       "retrieved_utc": "2026-12-30T20:19:12+00:00",
@@ -3617,6 +3938,30 @@
       "retrieved_utc": "2026-12-30T21:13:39+00:00",
       "sha256": "b675c5e4f027c0afc2cdf86df2275fbc0832a4106eb23c88e78e738572c59b5d",
       "url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv"
+    },
+    "series_2020": {
+      "bytes": 8163791,
+      "retrieved_utc": "2026-12-30T21:13:35+00:00",
+      "sha256": "69d5c01312086c3f118c121738d97344c697daf057156b4a7956bce2754f7844",
+      "url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv"
+    },
+    "splg_mandate": {
+      "bytes": 48355,
+      "retrieved_utc": "2026-12-30T22:04:27+00:00",
+      "sha256": "c1f1c559942ea259d5eb526d9aad32a29aaed9a7f3db1c9950a3c4be2b5d2424",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312519317490/d827180d497.htm"
+    },
+    "splg_nav": {
+      "bytes": 230464,
+      "retrieved_utc": "2026-12-30T22:03:28+00:00",
+      "sha256": "6bd3b142eeab45f32152cb0227c7d1c29298a1c138d53d8332f55a7e35b3f143",
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-splg.xlsx"
+    },
+    "splg_ticker": {
+      "bytes": 195580,
+      "retrieved_utc": "2026-12-30T22:03:59+00:00",
+      "sha256": "f8b329e811197b36aabebe801041e5b5ad33a85b724b64c9b510e7775b833a92",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm"
     },
     "spy_annual_2000": {
       "bytes": 73512,
@@ -3911,6 +4256,12 @@
       "retrieved_utc": "2026-12-30T20:49:28+00:00",
       "sha256": "fc379f6d949c896f317f03b2f5cc9c7f6c55b973ec23365c0aa8a86ced4afd21",
       "url": "https://www.sec.gov/Archives/edgar/data/884394/000095013606000518/file001.htm"
+    },
+    "spym_nav": {
+      "bytes": 245868,
+      "retrieved_utc": "2026-12-30T22:03:26+00:00",
+      "sha256": "65007f4a269085db5c1a6c3cfdc867195a8ec9bf222d015eb41d799abdf4ae79",
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spym.xlsx"
     },
     "tse_dec_1": {
       "bytes": 219544,

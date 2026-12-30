@@ -203,6 +203,13 @@
 {"url": "https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/quantconnect/us-equity-security-master", "kind": "public_document", "bytes": 449282, "sha256": "9638824776355ac2796e13bcaaa627c10baec531773e7775f621e5813dbf9b4e", "retrieved_utc": "2026-12-30T20:03:01+00:00"}
 {"url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/trade-fills/supported-models/equity-model", "kind": "public_document", "bytes": 454270, "sha256": "8c5be946cfe4b5012d2392cc50c6f053e80362660e7e0b4e3dfb67f202ca0c40", "retrieved_utc": "2026-12-30T20:03:05+00:00"}
 {"url": "https://www.quantrocket.com/pricing/", "kind": "public_document", "bytes": 104287, "sha256": "45d6e88774f359757fdbed98fc0f935278882725a9162e5688b4c78ead6df670", "retrieved_utc": "2026-12-30T20:04:41+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312519317490/d827180d497.htm", "kind": "audit_input", "key": "splg_mandate"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm", "kind": "audit_input", "key": "splg_ticker"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420111552/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-03-31"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420177282/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-06-30"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420251343/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-09-30"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421043826/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-12-31"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421119066/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2021-03-31"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911003685/a10-18718_1485bpos.htm", "kind": "audit_input", "key": "qqq_485_2011"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/0001104659-11-015699-index.html", "kind": "audit_input", "key": "qqq_change_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/a11-3083_6497.htm", "kind": "audit_input", "key": "qqq_change_2011"}
@@ -296,6 +303,7 @@
 {"url": "https://www.sec.gov/files/form25.pdf", "kind": "public_document", "bytes": 232919, "sha256": "874f202cbabd0df65b97c9272164ddde8604c4d894ee8a60e6671657d9036920", "retrieved_utc": "2026-12-30T20:54:38+00:00"}
 {"url": "https://www.sec.gov/files/formn-port.pdf", "kind": "public_document", "bytes": 283472, "sha256": "f953af594dee58522fc3e9fe92b9872aedce5e59a2a954281aa4fbb6d3ded2cf", "retrieved_utc": "2026-12-30T20:18:10+00:00"}
 {"url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv", "kind": "audit_input", "key": "series_2019"}
+{"url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv", "kind": "audit_input", "key": "series_2020"}
 {"url": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip", "kind": "audit_input", "key": "midas_2019q4"}
 {"url": "https://www.sec.gov/files/rules/final/2016/33-10231.pdf", "kind": "public_document", "bytes": 3741178, "sha256": "9a8b6a9783f670a22b0d8f74a438da97961b30937cc3e3a48b8b6f44a4461c9d", "retrieved_utc": "2026-12-30T21:58:58+00:00"}
 {"url": "https://www.sec.gov/files/rules/final/2024/34-99679.pdf", "kind": "public_document", "bytes": 3458479, "sha256": "d69af30d3c085a2cbb03d8cfff0af65282d0905a5b457a8acd1b7b5f38e3ffff", "retrieved_utc": "2026-12-30T20:31:36+00:00"}
@@ -327,8 +335,11 @@
 {"url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-year-end-2025.pdf", "kind": "public_document", "bytes": 728147, "sha256": "db415c49fd55ddecb6f9e3607d4d9f31e33f5f3da0960ff338463e74fd81db4e", "retrieved_utc": "2026-12-30T21:06:25+00:00"}
 {"url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-japan-year-end-2025.pdf", "kind": "public_document", "bytes": 385537, "sha256": "0d72aaefe1b9b913b05cd707941ed9f0ac2dc00709fcb11d75e1a8dbff1a1874", "retrieved_utc": "2026-12-30T21:06:21+00:00"}
 {"url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf", "kind": "public_document", "bytes": 1005924, "sha256": "e47b97382fa4bf1f71bd5ea3103a09fffac2d504c6fb52e3c9d443a8d388b2f4", "retrieved_utc": "2026-12-30T20:24:07+00:00"}
+{"url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-splg.xlsx", "kind": "audit_input", "key": "splg_nav"}
 {"url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx", "kind": "audit_input", "key": "spy_nav"}
+{"url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spym.xlsx", "kind": "audit_input", "key": "spym_nav"}
 {"url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx", "kind": "audit_input", "key": "spy_distributions"}
+{"url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-sp-500-etf-spym", "kind": "public_document", "bytes": 253900, "sha256": "fe2e1da7d46c13815676a378c2652001e4f6a9c4b83d574dd5e653a9a5ab6b92", "retrieved_utc": "2026-12-30T22:03:24+00:00"}
 {"url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy", "kind": "public_document", "bytes": 242664, "sha256": "78e9cd51899a0b156a51c58e65a37c724c423eaf279e90e5c541948108b15947", "retrieved_utc": "2026-12-30T20:48:13+00:00"}
 {"url": "https://www.ssga.com/us/en/intermediary/resources/documents/etf-dividend-distributions", "kind": "public_document", "bytes": 80192, "sha256": "6c121568ede8de681b125663e36fe85083c4a167540b4764251cb7d8730cd82d", "retrieved_utc": "2026-12-30T20:05:51+00:00"}
 {"url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.sandwich_covariance.cov_hac.html", "kind": "public_document", "bytes": 83719, "sha256": "c11fd879966c207279cef0e518a0bfc78910b799ad5b74f4d40f1be794141191", "retrieved_utc": "2026-12-30T21:37:21+00:00"}

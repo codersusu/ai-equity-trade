@@ -65,6 +65,27 @@
 
 **跳空是另一个问题。** 按开盘所在年份，以原始日线开盘与前一个收盘比较。2019 年 252 次中，没有高于上述保护价或低于等于前收 98% 的开盘。2020 年 253 次中，分别有 13 次和 14 次。若只观察这 24 个月末之后的开盘（最后一次为 2021-01-04），只有 0 次和 1 次。两种取样都没有恰好触及保护价的情形。使用原始名义价格，包含除息影响。选择两个年份是为了比较日常和压力环境，样本太短，无法推断月度检查优于每日检查，更不能据此估计成交率。[复核计算](audit/affordability.py)将下单前数量计算与事后跳空计数分开。
 
+### 同一指数，较低的每份价格有何帮助
+
+同一只基金的身份、交易代码和跟踪目标可能分别改变。[2019 年 12 月公告](https://www.sec.gov/Archives/edgar/data/1064642/000119312519317490/d827180d497.htm)明确从 **2020-01-24** 起，SPLG 从 SSGA Large Cap Index 转到 S&P 500。SEC 在 [2019](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv) 和 [2020](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv) 的名册显示系列和份额 ID 保持不变。[2025 年公告](https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm)又将代码从 SPLG 改为 SPYM，10 月 31 日生效。不能按[今天的基金名称](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-sp-500-etf-spym)往前套用同一个指数。
+
+在换指数日至 2021-03-31 的 299 个交易日，[SPLG 旧表](https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-splg.xlsx)与 [SPYM 新表](https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spym.xlsx)的净值、份额和总净资产逐日相同。按每份六位小数、合计到分核验三者关系。[五期 N-PORT](DATA.md)的净资产均与对应季末值相同。[SPY 净值表](https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx)也覆盖这 299 日。没有把另一张表当成另一个可交易品种。
+
+只比较其中 **15 个月末**，两边都用每份净值代入上一节的静态预算公式。每笔独立，从全现金起算。**净值只是测量单位大小的尺子。** 保护余量、按股计费与额外 5 bp 相同。下表的仓位与单笔佣金取各自的月末中位数。最后一列单独对照 SPY 当日原始收盘价，统计替换净值后可容纳股数变化的次数。
+
+| 本金，美元 | 目标 | SPY 仓位 | SPLG 仓位 | SPLG 更接近目标 | 佣金，美元，SPY / SPLG | SPY 计算股数变化 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1,000 | 50% | 32.6437% | 46.7946% | 15 / 15 | 1.000 / 1.000 | 0 / 15 |
+| 1,000 | 100% | 77.2975% | 95.8537% | 13 / 15 | 1.000 / 1.000 | 1 / 15 |
+| 10,000 | 50% | 48.1489% | 48.8271% | 11 / 15 | 1.000 / 1.000 | 0 / 15 |
+| 10,000 | 100% | 97.2857% | 97.7708% | 11 / 15 | 1.000 / 1.275 | 0 / 15 |
+| 100,000 | 50% | 48.8599% | 48.9709% | 15 / 15 | 1.000 / 6.385 | 1 / 15 |
+| 100,000 | 100% | 97.8510% | 97.9667% | 15 / 15 | 1.500 / 12.775 | 2 / 15 |
+
+- 在 1,000 美元、50% 目标下，SPY 只能容纳一股，SPLG 可以容纳 10 至 16 股。单价较低有助于小账户控制风险敞口，且不一定需要碎股。在满仓预算下，仍有两个月末 SPLG 的名义金额未占优。不能从单价判断哪一个回报更高。
+- 在 100,000 美元、100% 预算下，中位仓位仅相差约 0.12 个百分点，单笔佣金中位数相差 11.275 美元。该比较没有计入实际买卖价差、基金跟踪误差、税或历史费率变化。
+- 仅 SPY 从净值换到真实收盘参考，就有若干次跨过整股边界。SPLG 尚无同窗成交价验证，不能据表模拟成交。上节的 24 月样本起点和价格定义不同。[计算代码](audit/fund_units.py)和[结果](evidence/round1.json)均保留这些区分。
+
 ### 日本本地市场能买几手
 
 用 [东京证券交易所 2019 年 12 月九份股票行情表](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-07.html)和[市场总表](https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf)交叉核对。共读取 3,711 个不同代码，排除 1 个优先股代码、2 个出资证券、4 个外股及 2 个当月已退市标的。剩余 **3,702** 家与六个板块各自公布的数量逐项相符。两项退市的日期和代码与[退市公告汇总](https://www.jpx.co.jp/english/listing/stocks/delisted/archives-07.html)一致。
