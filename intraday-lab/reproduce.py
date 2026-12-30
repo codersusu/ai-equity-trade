@@ -63,6 +63,7 @@ def compare(job,roots,us_only=False):
         desired.update(x.relative_to(ROOT) for x in (ROOT/"results"/name).glob("*.csv"))
     if us_only:
         desired.discard(Path("results/world_quality.csv"))
+        desired.discard(Path("results/hourly_audit.csv"))
     actual={x.relative_to(job) for x in (job/"results").rglob("*.csv")}
     if not desired or actual!=desired:
         raise ValueError(f"CSV file set difference: {sorted(map(str,actual^desired))}")
@@ -108,6 +109,7 @@ def main(args):
             call("run.py","--preliminary","--verified")
             digest(job/".cache/preliminary/periods.csv",PRELIMINARY)
             call("run.py","--verified")
+            call("-I","-S","audit_hours.py")
         call("diagnostics.py")
         call("opportunity.py",*network)
         call("participation.py")

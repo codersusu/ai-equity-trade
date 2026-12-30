@@ -249,6 +249,60 @@ def retail():
     print("Reconciled ETF execution aggregates, cash comparisons and C.X capacity.")
 
 
+def hourly():
+    records = indexed(read("hourly_audit"), "symbol", "date")
+    summary = indexed(read("holdout"), "rule")
+    quality = indexed([x for x in read("world_quality") if x["period"] == "holdout"], "symbol")
+    paths = defaultdict(list)
+    for z in read("daily"):
+        if z["rule"].startswith("D."):
+            paths[z["rule"]].append(z)
+    check(len(paths) == 18 and len(quality) == 9, "hourly universe")
+    check(set(records) == {(key[4:], row["date"]) for key,g in paths.items() for row in g},
+          "hourly coverage")
+    for rule, rows in paths.items():
+        name = rule[4:]
+        h = summary[rule]
+        c = float(quality[name]["cost_bp"]) / 1e4
+        free, stress, accident, relaxed = [], [], [], []
+        unknown = 0
+        for row in rows:
+            key = name, row["date"]
+            a = records[key]
+            active = a["trigger"] == rule
+            check(a["trigger"] in {"D.U."+name, "D.D."+name, "flat", "partial", "absent"},
+                  rule, key)
+            if a["trigger"].startswith("D."):
+                check(a["signal_bar"] in ("ok", "no_volume"), key)
+                for prefix, states in [("", {"ok"}), ("price_only_", {"ok", "no_volume"})]:
+                    target = ("unfilled" if a["entry_bar"] not in states else
+                              "unresolved" if a["exit_bar"] not in states else "complete")
+                    check(a[prefix+"status"] == target, rule, key)
+            else:
+                check(a["status"] == a["price_only_status"] == "none", key)
+            filled = active and a["status"] in ("complete", "unresolved")
+            outage = active and a["status"] == "unresolved"
+            close(active, row["orders"], rule, key)
+            close(filled, row["fills"], rule, key)
+            close(filled, row["exposure"], rule, key)
+            ret = float(row["ret"])
+            alt = float(a["price_only_ret"]) if active else 0.
+            if outage:
+                close(ret, -c, rule, key)
+                unknown += 1
+            if a["status"] == a["price_only_status"]:
+                close(alt, ret, rule, key)
+            free.append(ret + c*filled)
+            stress.append(ret - c*filled)
+            accident.append(ret - .05*outage)
+            relaxed.append(alt)
+        close(unknown, h["unresolved"], rule)
+        for label, returns in [("frictionless", free), ("stress", stress),
+                               ("outage_5pct", accident), ("price_only", relaxed)]:
+            close(total(returns), h[label+"_pct"], rule, label)
+    print("Reconciled", len(records), "hourly instrument-days and 18 sets of volume and cost scenarios.")
+
+
 def international():
     p=DIRECTORY/"linkage"/"periods.csv"
     header,*body=p.read_text(encoding="utf-8").splitlines()
@@ -558,6 +612,7 @@ if __name__ == "__main__":
     verify()
     if opts.most or opts.all:
         retail()
+        hourly()
         international()
         cycle()
         quotes()
