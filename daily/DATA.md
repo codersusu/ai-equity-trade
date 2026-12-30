@@ -6,12 +6,13 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。83 个输入，174,831,413 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。103 个输入，185,713,803 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
 | 已核验 [EDGAR 主索引](https://www.sec.gov/Archives/edgar/full-index/2019/QTR1/master.zip)、[季包](https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip)、[API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)、[10-K 索引实例](https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/0001193125-16-662209-index.html) | 申报何时被接收，季包遗漏了哪些类别，同一财年如何出现不同版本 | 身份键为 CIK、accession、表单。CIK 指申报主体，无法直接标识普通股或股类。更正件不覆盖旧文件 |
 | 已核验 [SEC N-PORT](https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets)、[表单](https://www.sec.gov/files/formn-port.pdf)、[公开样本](https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml) | 公开基金历史持仓、股数与估值、ISIN 缺失、申报滞后 | 用 `repPdDate` 识别报告日，`repPdEnd` 是财年末。系列与份额类别分开。只按当时已公开的记录作预测。另有 [13F](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets)，其申报实体、资产范围和时效不同 |
+| 已核验[SEC 基金历史名册](https://www.sec.gov/data-research/sec-markets-data/investment-company-series-class-information)和[2019 年快照](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv)中的九个组合，另取九份 11 月底申报 | 核对 CIK、系列、份额、估值、数量、币种和受理时间，比较八个市场的单位约束 | 2,274 条入选记录不能当作全部可交易股票。未核当地交易所、实际交易单位和原始竞价。币种节点可分直接美元和 `currencyConditional` 两种 |
 | 已核验三份 2019 年末 [13F 原始文件](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets)、封面和明细 | 用持仓价值与股数独立核对当日估值。以[旧表千美元、新表美元](https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/frequently-asked-questions-about-form-13f)分别处理取整。会出现不同口径、期权、同股多行与申报滞后 | 用于复核，不作成交价。季度后可见。排除期权和以本金计量的记录。禁止将稀疏申报充当当日持仓范围 |
 | 已核验 [SEC MIDAS](https://www.sec.gov/data-research/sec-markets-data/marketstructuredata-security)、[统计定义](https://www.sec.gov/marketstructure/mar_methodology.html)及[同季退市索引](https://www.sec.gov/Archives/edgar/full-index/2019/QTR4/master.zip) | 2019 年第四季度 64 日的历史代码变动与重复，按交易所和发行人区分 25-NSE，核对 GCI 代码继承 | 名册有滞后，覆盖时段排除开盘初期。代码可复用，成交字段有范围差异，不能替代可交易股票池和全市场成交额 |
 | 已核验四起 [现金并购](https://www.sec.gov/Archives/edgar/data/1271024/000110465916161289/a16-22816_18k.htm)、[混合对价](https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm)、[旧股注销](https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm)、[重整](https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_8k.htm) | 检查退出对价是否拆成现金、继承证券和附条件权利 | 8-K、Form 25、收购方与代理人公告分工不同。确认条款后还要查交易截止、选择期限、换股比例、到账和零股补偿 |
@@ -80,10 +81,10 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 日本，先做独立检验 | [JPX](https://www.jpx.co.jp/english/markets/other-data-services/j-quants-api/index.html)提供历史名册与日线。2018-10-01 起国内股票[统一 100 股](https://www.jpx.co.jp/english/equities/trading/domestic/03.html)，2019-07-16 起[T+2](https://www.jpx.co.jp/english/equities/clearing-settlement/tplus2-settlement-cycle/index.html)。本轮实际核了月末持仓容量和当月退市 | 零股交易渠道、现金股息、跨期证券关联和退市结算。最先检验机制能否迁移，小额实施单独评估 |
 | 加拿大，优先评估落地 | [CDS](https://www.cds.ca/solutions/cds-key-initiatives/t-1)从 2024-05-27 起采用 T+1。[CIRO 交易单位](https://www.ciro.ca/rules-and-enforcement/universal-market-integrity-rules/11-definitions)按价格分档，低于 CAD 0.10 为 1,000，低于 1 且不低于 0.10 为 500，至少 1 为 100。[TSX 零股机制](https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features)另计 | 北美时段相近，需处理交叉上市、重复敞口和 CAD。区分标准交易单位和最低可委托股数。未验全历史本地个股数据 |
 | 英国、欧洲主要交易所 | 适用的电子购买英国股票通常有 [0.5% 税费](https://www.gov.uk/tax-buy-shares)，豁免须查具体工具。英国[计划](https://www.gov.uk/government/publications/accelerated-settlement-t1)与[欧盟](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it)面向 2027-10-11 的 T+1 转换分别建表 | 先做低换手研究。区分英镑与便士、各国金融交易税、公司注册地、UCITS 可得性、汇率与净分红。不得对所有 ETF 或欧洲股票统一扣英国税 |
-| 澳大利亚 | [ASIC Moneysmart](https://moneysmart.gov.au/shares/how-to-buy-and-sell-shares)说明常规股票结算 T+2。首批美股日线到悉尼开盘最短只有约半小时余量，见[时钟检查](RESULTS.md) | 最低首次买入量、经纪商零股、公司配售与股息抵税、历史退市、AUD 和当日数据版本 |
+| 澳大利亚 | [ASIC Moneysmart](https://moneysmart.gov.au/shares/how-to-buy-and-sell-shares)说明常规股票结算 T+2。首批美股日线到悉尼开盘最短只有约半小时余量，见[时钟检查](RESULTS.md) | 核对[ASX 定义](https://www.asx.com.au/content/dam/asx/rules-guidance-notes-waivers/asx-operating-rules/rules/asx_or_section_07.pdf)与[500 澳元门槛](https://www.asx.com.au/content/dam/asx/rules-guidance-notes-waivers/asx-operating-rules/rules/asx_or_procedures.pdf)在实际持仓和券商渠道中的适用性。另查公司配售、股息抵税、历史退市和 AUD |
 | 香港 | 普通应税证券[买卖双方各 0.1%，向上取整至港币整数](https://www.hkex.com.hk/Services/Rules-and-Forms-and-Fees/Fees/Securities-%28Hong-Kong%29/Trading/Transaction?sc_lang=en)，豁免和历次调税分段。[整手与碎股](https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en)、[结算](https://www.hkex.com.hk/Services/Settlement-and-Depository/Settlement?sc_lang=en)分开查 | 每股每期手数、除权、配股、停牌、台风交易制度与固定征费。未经核验不外推日线成交 |
 
-这是数据和执行的优先顺序，地区收益尚未排名。加拿大和英国等市场仅做过样例日历检查或规则核查。澳洲、香港等尚未导入逐只股票价格。券商、税收居住地、可交易产品未指定，不假定任何地区一定可开户、可买美国 ETF 或适用某个税率。
+这是数据和执行的优先顺序，地区收益尚未排名。各地做了样例日历、规则和基金申报估值核查。海外基金不是交易所名册。除另行列出的东证月报外，尚未导入当地逐股交易所价格。券商、税收居住地、可交易产品未指定，不假定任何地区一定可开户、可买美国 ETF 或适用某个税率。
 
 ### 日本数据的关键陷阱
 
@@ -132,7 +133,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 验收对象 | 通过条件 | 当前状态 |
 |---|---|---|
 | ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
-| 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 六份基金申报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
+| 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 十五份基金申报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
 | 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
 | 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 核了费用、整股预算、原始隔夜跳空和订单类型限制，尚无成交引擎 |
 | 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |

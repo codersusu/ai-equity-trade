@@ -4,6 +4,299 @@
       "first_split_adjusted_session": "2020-08-31",
       "shares_after_per_before": 4
     },
+    "country_funds": {
+      "fee_floor_scale": {
+        "aud_500_usd": "339.20",
+        "minimum_fee_only": {
+          "AUD": {
+            "bp_at_reference_notional": "122.11",
+            "local_amount": 6,
+            "usd_per_local_unit": "0.67840000"
+          },
+          "CAD": {
+            "bp_at_reference_notional": "22.57",
+            "local_amount": 1,
+            "usd_per_local_unit": "0.75227563"
+          },
+          "EUR": {
+            "bp_at_reference_notional": "99.26",
+            "local_amount": 3,
+            "usd_per_local_unit": "1.10290000"
+          },
+          "GBP": {
+            "bp_at_reference_notional": "115.46",
+            "local_amount": 3,
+            "usd_per_local_unit": "1.28290000"
+          },
+          "HKD": {
+            "bp_at_reference_notional": "69.02",
+            "local_amount": 18,
+            "usd_per_local_unit": "0.12780859"
+          },
+          "JPY": {
+            "bp_at_reference_notional": "22.09",
+            "local_amount": 80,
+            "usd_per_local_unit": "0.00920217"
+          },
+          "USD": {
+            "bp_at_reference_notional": "30.00",
+            "local_amount": 1,
+            "usd_per_local_unit": "1.00000000"
+          }
+        },
+        "published": "2019-11-25",
+        "reference_fx_date": "2019-11-22",
+        "reference_notional_usd": "333.3333"
+      },
+      "funds": {
+        "EUSA": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 535,
+              "10000": 30,
+              "100000": 1
+            },
+            "100": {
+              "1000": 618,
+              "10000": 617,
+              "100000": 535
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:51:25-05:00",
+          "class_id": "C000087836",
+          "denomination": "USD",
+          "different_issuer_country_on_used_rows": 38,
+          "ec_long_rows": 641,
+          "median_value_usd_per_share": "88.3550",
+          "reference_country": "US",
+          "row_partition": {
+            "other_issuer_code": 23,
+            "used": 618
+          },
+          "series_id": "S000028709"
+        },
+        "EWA": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 9,
+              "10000": 0,
+              "100000": 0
+            },
+            "100": {
+              "1000": 62,
+              "10000": 53,
+              "100000": 9
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:46:39-05:00",
+          "class_id": "C000011950",
+          "denomination": "AUD",
+          "different_issuer_country_on_used_rows": 2,
+          "ec_long_rows": 70,
+          "median_value_usd_per_share": "11.4954",
+          "reference_country": "AU",
+          "row_partition": {
+            "other_currency": 1,
+            "other_issuer_code": 7,
+            "used": 62
+          },
+          "series_id": "S000004246"
+        },
+        "EWC": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 45,
+              "10000": 3,
+              "100000": 0
+            },
+            "100": {
+              "1000": 86,
+              "10000": 84,
+              "100000": 45
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:45:09-05:00",
+          "class_id": "C000011969",
+          "denomination": "CAD",
+          "different_issuer_country_on_used_rows": 0,
+          "ec_long_rows": 90,
+          "median_value_usd_per_share": "36.0663",
+          "reference_country": "CA",
+          "row_partition": {
+            "other_issuer_code": 4,
+            "used": 86
+          },
+          "series_id": "S000004265"
+        },
+        "EWG": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 41,
+              "10000": 0,
+              "100000": 0
+            },
+            "100": {
+              "1000": 56,
+              "10000": 55,
+              "100000": 41
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:47:09-05:00",
+          "class_id": "C000011973",
+          "denomination": "EUR",
+          "different_issuer_country_on_used_rows": 3,
+          "ec_long_rows": 56,
+          "median_value_usd_per_share": "61.4259",
+          "reference_country": "DE",
+          "row_partition": {
+            "used": 56
+          },
+          "series_id": "S000004269"
+        },
+        "EWH": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 0,
+              "10000": 0,
+              "100000": 0
+            },
+            "100": {
+              "1000": 36,
+              "10000": 21,
+              "100000": 0
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:45:03-05:00",
+          "class_id": "C000011951",
+          "denomination": "HKD",
+          "different_issuer_country_on_used_rows": 12,
+          "ec_long_rows": 43,
+          "median_value_usd_per_share": "4.2860",
+          "reference_country": "HK",
+          "row_partition": {
+            "other_currency": 6,
+            "other_issuer_code": 1,
+            "used": 36
+          },
+          "series_id": "S000004247"
+        },
+        "EWJ": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 125,
+              "10000": 4,
+              "100000": 0
+            },
+            "100": {
+              "1000": 315,
+              "10000": 312,
+              "100000": 125
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:51:38-05:00",
+          "class_id": "C000011953",
+          "denomination": "JPY",
+          "different_issuer_country_on_used_rows": 0,
+          "ec_long_rows": 324,
+          "median_value_usd_per_share": "26.1757",
+          "reference_country": "JP",
+          "row_partition": {
+            "other_issuer_code": 9,
+            "used": 315
+          },
+          "series_id": "S000004249"
+        },
+        "EWQ": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 51,
+              "10000": 5,
+              "100000": 0
+            },
+            "100": {
+              "1000": 72,
+              "10000": 72,
+              "100000": 51
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:50:59-05:00",
+          "class_id": "C000011971",
+          "denomination": "EUR",
+          "different_issuer_country_on_used_rows": 5,
+          "ec_long_rows": 77,
+          "median_value_usd_per_share": "66.4868",
+          "reference_country": "FR",
+          "row_partition": {
+            "other_issuer_code": 5,
+            "used": 72
+          },
+          "series_id": "S000004267"
+        },
+        "EWU": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 21,
+              "10000": 0,
+              "100000": 0
+            },
+            "100": {
+              "1000": 93,
+              "10000": 76,
+              "100000": 21
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:48:15-05:00",
+          "class_id": "C000145378",
+          "denomination": "GBP",
+          "different_issuer_country_on_used_rows": 8,
+          "ec_long_rows": 96,
+          "median_value_usd_per_share": "17.1389",
+          "reference_country": "GB",
+          "row_partition": {
+            "other_issuer_code": 3,
+            "used": 93
+          },
+          "series_id": "S000046586"
+        },
+        "SCJ": {
+          "above_one_thirtieth_by_assumed_unit": {
+            "1": {
+              "1000": 167,
+              "10000": 0,
+              "100000": 0
+            },
+            "100": {
+              "1000": 936,
+              "10000": 914,
+              "100000": 167
+            }
+          },
+          "acceptance_lag_days": 59,
+          "accepted_et": "2020-01-28T16:52:17-05:00",
+          "class_id": "C000052898",
+          "denomination": "JPY",
+          "different_issuer_country_on_used_rows": 0,
+          "ec_long_rows": 978,
+          "median_value_usd_per_share": "18.9846",
+          "reference_country": "JP",
+          "row_partition": {
+            "other_issuer_code": 42,
+            "used": 936
+          },
+          "series_id": "S000019126"
+        }
+      },
+      "period": "2019-11-30",
+      "slots": 30
+    },
     "edgar_2019q1": {
       "by_form": {
         "10-K": {
@@ -1404,6 +1697,12 @@
       "sha256": "ac1ec2877c9104f669d105a229ee61678475e0e27b324a1611bd23db12cab519",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31"
     },
+    "h10_20191125": {
+      "bytes": 82017,
+      "retrieved_utc": "2026-12-30T21:11:35+00:00",
+      "sha256": "bd28451df0e620dec9daffeba90990fba8e9bea85af7c59c9c5aa26a02c8f926",
+      "url": "https://www.federalreserve.gov/releases/h10/20191125/"
+    },
     "h10_20191223": {
       "bytes": 74462,
       "retrieved_utc": "2026-12-30T20:29:15+00:00",
@@ -1415,6 +1714,114 @@
       "retrieved_utc": "2026-12-30T20:15:23+00:00",
       "sha256": "40f334785023158e89a8845415b761a9ad3e3669286f958f3786c357775a7a87",
       "url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_8k.htm"
+    },
+    "intl_eusa": {
+      "bytes": 580203,
+      "retrieved_utc": "2026-12-30T21:12:52+00:00",
+      "sha256": "044f7bd5757428660568a254b08cf24ad076f13235dc1825a14b0b7fb5d10e59",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015386/primary_doc.xml"
+    },
+    "intl_eusa_index": {
+      "bytes": 9309,
+      "retrieved_utc": "2026-12-30T21:12:04+00:00",
+      "sha256": "2c5bc96d617a7e5de5b824c91f659783f4b2ab03246c86e7868d971732d12a08",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015386/0001752724-20-015386-index.html"
+    },
+    "intl_ewa": {
+      "bytes": 72361,
+      "retrieved_utc": "2026-12-30T21:12:46+00:00",
+      "sha256": "e47d3c1b35be49f22f27fd3feb6d4e4046dbb1a3ddd9d71176cf62fe8c3c2b48",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015309/primary_doc.xml"
+    },
+    "intl_ewa_index": {
+      "bytes": 9285,
+      "retrieved_utc": "2026-12-30T21:11:11+00:00",
+      "sha256": "d36cca24f1a63ecdc6c6b5ed89379d5a1eb83cb9a72f855d86114b7a2f6e645e",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015309/0001752724-20-015309-index.html"
+    },
+    "intl_ewc": {
+      "bytes": 93481,
+      "retrieved_utc": "2026-12-30T21:12:45+00:00",
+      "sha256": "abe58516ad43dc725ed3c2aec92211d56a3c5ef3d80d8c57e3898f19a41edaa5",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015279/primary_doc.xml"
+    },
+    "intl_ewc_index": {
+      "bytes": 9273,
+      "retrieved_utc": "2026-12-30T21:11:04+00:00",
+      "sha256": "ed0b0aedb0558f5af00ccddd365454a176cacb48b50101a27cef68c80d2408b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015279/0001752724-20-015279-index.html"
+    },
+    "intl_ewg": {
+      "bytes": 66512,
+      "retrieved_utc": "2026-12-30T21:12:50+00:00",
+      "sha256": "377cc2b80cba1c8408039032647c5f2a39e5081d515c0cfb968f936c7ba54bd5",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015319/primary_doc.xml"
+    },
+    "intl_ewg_index": {
+      "bytes": 9277,
+      "retrieved_utc": "2026-12-30T21:11:18+00:00",
+      "sha256": "31bc41bf9b5e437552b91d96701af9c7193342e965f4b6b7f6ab43bbd3439228",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015319/0001752724-20-015319-index.html"
+    },
+    "intl_ewh": {
+      "bytes": 47693,
+      "retrieved_utc": "2026-12-30T21:12:43+00:00",
+      "sha256": "6c432fe1c9b0dd26945e9e933cada17c83ea9770c6e92105ce555aaec7e0bd02",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015277/primary_doc.xml"
+    },
+    "intl_ewh_index": {
+      "bytes": 9284,
+      "retrieved_utc": "2026-12-30T21:10:49+00:00",
+      "sha256": "249fb652066105ef07224eafc086917975260688e7c7ebea2480a561698a49c5",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015277/0001752724-20-015277-index.html"
+    },
+    "intl_ewj": {
+      "bytes": 309606,
+      "retrieved_utc": "2026-12-30T21:12:54+00:00",
+      "sha256": "4bf3b3788c0c3f64e75b381fc0283ca011ef6938b38465032f26c0ae00c9664c",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015391/primary_doc.xml"
+    },
+    "intl_ewj_index": {
+      "bytes": 9270,
+      "retrieved_utc": "2026-12-30T21:12:07+00:00",
+      "sha256": "7d762d7196616223a16670c799ebc95ad7e8be9b7ca687121943227a493a38d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015391/0001752724-20-015391-index.html"
+    },
+    "intl_ewq": {
+      "bytes": 79210,
+      "retrieved_utc": "2026-12-30T21:12:48+00:00",
+      "sha256": "fb329bc1c8cd0878d26f6d18bcc12c7a522baecc5506820d8b5178059f6dca2b",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015379/primary_doc.xml"
+    },
+    "intl_ewq_index": {
+      "bytes": 9273,
+      "retrieved_utc": "2026-12-30T21:11:55+00:00",
+      "sha256": "dfb05b5d3020bd30affbe5f83bedad530b664bb31f5f71fb4c0b54e7aef8c473",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015379/0001752724-20-015379-index.html"
+    },
+    "intl_ewu": {
+      "bytes": 98480,
+      "retrieved_utc": "2026-12-30T21:14:02+00:00",
+      "sha256": "406d75f349fa10277ee0c43ca6eda04273dc319f8f01685c20dbb1eb78ded92a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420015336/primary_doc.xml"
+    },
+    "intl_ewu_index": {
+      "bytes": 9302,
+      "retrieved_utc": "2026-12-30T21:14:00+00:00",
+      "sha256": "c31c028a46354190a130390df05346d0a9fa809f4c3ca0bb2f0d75067a495de0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420015336/0001752724-20-015336-index.html"
+    },
+    "intl_scj": {
+      "bytes": 904727,
+      "retrieved_utc": "2026-12-30T21:12:56+00:00",
+      "sha256": "7d613d7054bea1f3100096aec3978dfde0de6605058cd15ae2678e5d32c8654e",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015401/primary_doc.xml"
+    },
+    "intl_scj_index": {
+      "bytes": 9304,
+      "retrieved_utc": "2026-12-30T21:12:12+00:00",
+      "sha256": "3a145a316037629f353edb1f6b44edcf684a47d05d5a20c4b89f1a95f220ac2c",
+      "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015401/0001752724-20-015401-index.html"
     },
     "jp_delist": {
       "bytes": 44015,
@@ -1583,6 +1990,12 @@
       "retrieved_utc": "2026-12-30T20:13:28+00:00",
       "sha256": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
       "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv"
+    },
+    "series_2019": {
+      "bytes": 8464523,
+      "retrieved_utc": "2026-12-30T21:13:39+00:00",
+      "sha256": "b675c5e4f027c0afc2cdf86df2275fbc0832a4106eb23c88e78e738572c59b5d",
+      "url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv"
     },
     "spy_distributions": {
       "bytes": 593652,

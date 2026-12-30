@@ -50,6 +50,19 @@ NPORT = {
 }
 NPORT_PERIODS = ("2019-09-30", "2019-12-31")
 
+# CIK, series ID, accession, reference domicile, and local denomination.
+COUNTRY_FUNDS = {
+    "EUSA": (930667, "S000028709", "0001752724-20-015386", "US", "USD"),
+    "EWA": (930667, "S000004246", "0001752724-20-015309", "AU", "AUD"),
+    "EWC": (930667, "S000004265", "0001752724-20-015279", "CA", "CAD"),
+    "EWH": (930667, "S000004247", "0001752724-20-015277", "HK", "HKD"),
+    "EWQ": (930667, "S000004267", "0001752724-20-015379", "FR", "EUR"),
+    "EWU": (1100663, "S000046586", "0001752724-20-015336", "GB", "GBP"),
+    "EWJ": (930667, "S000004249", "0001752724-20-015391", "JP", "JPY"),
+    "EWG": (930667, "S000004269", "0001752724-20-015319", "DE", "EUR"),
+    "SCJ": (930667, "S000019126", "0001752724-20-015401", "JP", "JPY"),
+}
+
 URLS = {
     **{f"cal_{s}": f"{EXCHANGE_FIXTURES}/{s.lower()}.csv" for s in MICS},
     **{f"bars_{s}": f"{LEAN}/daily/{s}.zip" for s in ("spy", "qqq", "aapl")},
@@ -89,6 +102,8 @@ URLS = {
     "form13_jpmorgan_index": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html",
     "form13_jpmorgan_cover": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/primary_doc.xml",
     "form13_jpmorgan_table": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/InformationTable1.xml",
+    "series_2019": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv",
+    "h10_20191125": "https://www.federalreserve.gov/releases/h10/20191125/",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
@@ -101,6 +116,12 @@ URLS = {
     "penney_8k": f"{SEC}/data/1166126/000119312521023867/d123081d8k.htm",
     "hertz_8k": f"{SEC}/data/1657853/000110465921089858/tm2121430d1_8k.htm",
 }
+
+
+for symbol, (registrant, _, acc, _, _) in COUNTRY_FUNDS.items():
+    doc_key = "intl_" + symbol.lower()
+    URLS[doc_key + "_index"] = filing_index(registrant, acc)
+    URLS[doc_key] = f"{SEC}/data/{registrant}/{acc.replace('-', '')}/primary_doc.xml"
 
 
 for label, (issuer, _, q3, q4) in NPORT.items():
