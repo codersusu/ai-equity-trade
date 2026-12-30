@@ -96,7 +96,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 - [更名规则](https://docs.alpaca.markets/docs/market-data-faq)会按查询日标识把旧代码历史标为新名。`asof=-` 关闭映射。文档中的 FB 更名例子里，历史映射在变更次日才出现。`asof` 不是名册的历史发布日期。[资产列表](https://docs.alpaca.markets/us/reference/get-v2-assets-1)没有给出任意历史日完整普通股名册的保证。[公司行为](https://docs.alpaca.markets/reference/corporateactions-1)默认可能漏掉未处理的不完整记录，未承诺首次到达时间。两者都不能独自解决幸存者偏差。
 - **拟验收顺序。** 有合法访问条件时，仅在开发与滚动数据质检区抽取 SPY、QQQ、AAPL 的 2019–2020 月末及下一交易日，另查 2019 年 GCI 换主体、CELG 最后交易和 2020 年 AAPL 拆股。保存原始代码、映射对照、查询上下界、接收时间、缺行原因和竞价标志。先比日线与主场竞价，再对发行人事件、独立来源和现金账。任何不能解释的时钟、主体、币种或价格口径冲突均隔离。通过抽样仍不能把 2016 年前的数据缺口消掉。
 
-**来源排除。** [FINRA 使用条款](https://www.finra.org/terms-of-use)限制自动采集、数据库、软件和 AI 用途。复核后排除该网站的内容和有关的探索性统计，不用作日历、借券、模型或验证证据。此处仅指向许可说明。历史交收时间仍需从许可明确的来源另验。
+**来源排除。** [FINRA 使用条款](https://www.finra.org/terms-of-use)限制自动采集、数据库、软件和 AI 用途。复核后排除该网站的内容和有关的探索性统计，不用作日历、借券、模型或验证证据。此处仅指向许可说明。历史交收时间仍需从许可明确的来源另验。加拿大 CIRO 页面限制采集，删除先前对其交易单位分档的引用和临时缓存。加拿大 1 股和 100 股始终为假设对照，不以此断定历史下单资格。
 
 ### 如何核对论文、市场规则和数据说明
 
@@ -143,7 +143,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 市场与顺序 | 地方规则和证据 | 进入正式研究前需要解决 |
 |---|---|---|
 | 日本，先做独立检验 | [JPX](https://www.jpx.co.jp/english/markets/other-data-services/j-quants-api/index.html)提供历史名册与日线。2018-10-01 起国内股票[统一 100 股](https://www.jpx.co.jp/english/equities/trading/domestic/03.html)，2019-07-16 起[T+2](https://www.jpx.co.jp/english/equities/clearing-settlement/tplus2-settlement-cycle/index.html)。本轮实际核了月末持仓容量和当月退市 | 零股交易渠道、现金股息、跨期证券关联和退市结算。最先检验机制能否迁移，小额实施单独评估 |
-| 加拿大，优先评估落地 | [CDS](https://www.cds.ca/solutions/cds-key-initiatives/t-1)从 2024-05-27 起采用 T+1。[CIRO 交易单位](https://www.ciro.ca/rules-and-enforcement/universal-market-integrity-rules/11-definitions)按价格分档，低于 CAD 0.10 为 1,000，低于 1 且不低于 0.10 为 500，至少 1 为 100。[TSX 零股机制](https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features)另计 | 北美时段相近，需处理交叉上市、重复敞口和 CAD。区分标准交易单位和最低可委托股数。未验全历史本地个股数据 |
+| 加拿大，优先评估落地 | [CDS](https://www.cds.ca/solutions/cds-key-initiatives/t-1)从 2024-05-27 起采用 T+1。按证券、币价和生效日期核验标准交易单位。[TSX 零股机制](https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features)另计 | 北美时段相近，需处理交叉上市、重复敞口和 CAD。区分标准交易单位和最低可委托股数。未验全历史本地个股数据 |
 | 英国、欧洲主要交易所 | 适用的电子购买英国股票通常有 [0.5% 税费](https://www.gov.uk/tax-buy-shares)，豁免须查具体工具。英国[计划](https://www.gov.uk/government/publications/accelerated-settlement-t1)与[欧盟](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it)面向 2027-10-11 的 T+1 转换分别建表 | 先做低换手研究。区分英镑与便士、各国金融交易税、公司注册地、UCITS 可得性、汇率与净分红。不得对所有 ETF 或欧洲股票统一扣英国税 |
 | 澳大利亚 | [ASIC Moneysmart](https://moneysmart.gov.au/shares/how-to-buy-and-sell-shares)说明常规股票结算 T+2。首批美股日线到悉尼开盘最短只有约半小时余量，见[时钟检查](RESULTS.md) | 核对[ASX 定义](https://www.asx.com.au/content/dam/asx/rules-guidance-notes-waivers/asx-operating-rules/rules/asx_or_section_07.pdf)与[500 澳元门槛](https://www.asx.com.au/content/dam/asx/rules-guidance-notes-waivers/asx-operating-rules/rules/asx_or_procedures.pdf)在实际持仓和券商渠道中的适用性。另查公司配售、股息抵税、历史退市和 AUD |
 | 香港 | 普通应税证券[买卖双方各 0.1%，向上取整至港币整数](https://www.hkex.com.hk/Services/Rules-and-Forms-and-Fees/Fees/Securities-%28Hong-Kong%29/Trading/Transaction?sc_lang=en)，豁免和历次调税分段。[整手与碎股](https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en)、[结算](https://www.hkex.com.hk/Services/Settlement-and-Depository/Settlement?sc_lang=en)分开查 | 每股每期手数、除权、配股、停牌、台风交易制度与固定征费。未经核验不外推日线成交 |
