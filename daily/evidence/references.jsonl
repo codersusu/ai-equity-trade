@@ -42,6 +42,7 @@
 {"url": "https://github.com/QuantConnect/Lean/blob/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Common/Orders/Fills/EquityFillModel.cs", "kind": "git_revision", "commit": "ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827"}
 {"url": "https://github.com/QuantConnect/Lean/tree/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa", "kind": "git_revision", "commit": "ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827"}
 {"url": "https://github.com/bkelly-lab/jkp-data/blob/5795c66cb9296da342b1910a8a972808375be196/README.md", "kind": "git_revision", "commit": "5795c66cb9296da342b1910a8a972808375be196"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/002dd339761ae5dfe579333dfb90a861d034abdc", "kind": "git_revision", "commit": "002dd339761ae5dfe579333dfb90a861d034abdc"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc", "kind": "git_revision", "commit": "1fda0cc6fee3d614e9413c67dfa4e4f5985182cc"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/4373b838fa68d63bf2a04bf354c62de500f06293", "kind": "git_revision", "commit": "4373b838fa68d63bf2a04bf354c62de500f06293"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/4d6baf48705cfc57f7220cd6b1f85d4d04cef86f", "kind": "git_revision", "commit": "4d6baf48705cfc57f7220cd6b1f85d4d04cef86f"}
@@ -105,7 +106,20 @@
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html", "kind": "public_document", "bytes": 13131, "sha256": "652627a8c15071100bccfb88ce4f3829ed1a595b41cd952ba2b6bc2bfc8d152b", "retrieved_utc": "2026-12-30T20:01:53+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_developed_mom.html", "kind": "public_document", "bytes": 68156, "sha256": "e8f2ee22bf59a08a2d6e8b499d7c984607c988e2a6d635054e1c7bc055c9de83", "retrieved_utc": "2026-12-30T20:01:54+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html", "kind": "public_document", "bytes": 18977, "sha256": "147ed35c5957128428ecc3942dfab8ba08d8b9823868442084e5cec134a7ff07", "retrieved_utc": "2026-12-30T20:04:31+00:00"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_developed.html", "kind": "public_document", "bytes": 67723, "sha256": "42c72fee83d17a3c364d67523923ec9ca89e2fd97425e2960ad5dd5d3654ec17", "retrieved_utc": "2026-12-30T22:54:24+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html", "kind": "public_document", "bytes": 246586, "sha256": "94625eb857a0615be01c91a9e96e09be748130b0845e3d28a2640335299947c0", "retrieved_utc": "2026-12-30T20:01:52+00:00"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip", "kind": "audit_input", "key": "pub_mom_US_cells"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip", "kind": "audit_input", "key": "pub_mom_Asia_Pacific_ex_Japan_market"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip", "kind": "audit_input", "key": "pub_mom_Asia_Pacific_ex_Japan_cells"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip", "kind": "audit_input", "key": "pub_mom_Asia_Pacific_ex_Japan_mom"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip", "kind": "audit_input", "key": "pub_mom_Europe_market"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_Prior_12_2_CSV.zip", "kind": "audit_input", "key": "pub_mom_Europe_cells"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_Mom_Factor_CSV.zip", "kind": "audit_input", "key": "pub_mom_Europe_mom"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip", "kind": "audit_input", "key": "pub_mom_US_mom"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip", "kind": "audit_input", "key": "pub_mom_US_market"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_CSV.zip", "kind": "audit_input", "key": "pub_mom_Japan_market"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_Prior_12_2_CSV.zip", "kind": "audit_input", "key": "pub_mom_Japan_cells"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_CSV.zip", "kind": "audit_input", "key": "pub_mom_Japan_mom"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip", "kind": "audit_input", "key": "jp_mom"}
 {"url": "https://mebfaber.com/wp-content/uploads/2016/05/SSRN-id962461.pdf", "kind": "public_document", "bytes": 945897, "sha256": "f2dabb6d31b18901cb64a0f57cea86f32f514570dcb5840fbeaa4877f24bdd3f", "retrieved_utc": "2026-12-30T20:03:33+00:00"}
 {"url": "https://moneysmart.gov.au/shares/how-to-buy-and-sell-shares", "kind": "public_document", "bytes": 84778, "sha256": "efee36d9f258383f2862aab5fde8fbce555864fc523c7f258e62facf0e32dac0", "retrieved_utc": "2026-12-30T20:07:03+00:00"}

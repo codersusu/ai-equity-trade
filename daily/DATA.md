@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。302 个输入，297,432,329 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。314 个输入，297,684,147 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -24,6 +24,19 @@
 | 已核验 [交易日历项目](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)、[纽交所 2019 公告](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx)、[内阁府](https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv)、[JPX 月报](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-07.html)和[市场总表](https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf) | 交易日重合、夏令时、半日市、跨国信号时差、日本整手约束 | 项目测试文件的年份覆盖不同，历史运行须换成逐市场核实的完整日历。证券交易时间、外汇与银行结算日历分设 |
 | 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
 | 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
+
+### 公开动量研究组合的 12 个文件
+
+[美国动量定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html)、[国际分组定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_developed.html)与[国际多空定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_developed_mom.html)有不同断点。每个地区依次查当月六个按市值加权组合、动量因子、市场因子及无风险利率。不加载等权表、年度表或每日表。数字以百分数表示，乘 100 转为基点。文件头所列数据库版本均为 202610，美国 CRSP，另三组 Bloomberg。仅截取 2000-01 到 2011-12 的第一个月度数据块，见[登记](spec/factor_audit.json)和[解析器](audit/factor_audit.py)。
+
+| 地区 | 六组 | 因子 | 市场与短票 |
+|---|---|---|---|
+| 美国 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip) | [Mom](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip) |
+| 日本 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_CSV.zip) |
+| 欧洲 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_Mom_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip) |
+| 亚太除日本 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip) |
+
+原文件会更新，保留指纹，禁止用来还原当时可见信号。用欧、日、亚太除日本的美元合计组合时，汇兑与当地收益可能交织。国际规模组按当地市值总额划分，大盘覆盖约 90% 市值。美国使用 NYSE 市值中位数分组。动量断点分别基于地区大股票和 NYSE 股票过去 2–12 个月收益的第 30 和 70 百分位。两者都与拟议 B0 可交易池不同。
 
 ### 公告阅读实验单独留存的 178 个输入
 

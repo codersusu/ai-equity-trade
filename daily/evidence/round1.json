@@ -1714,6 +1714,447 @@
         }
       }
     },
+    "published_momentum": {
+      "regions": {
+        "Asia_Pacific_ex_Japan": {
+          "above_1_5bp": 0,
+          "absolute_max_deviation_bp": 1.5,
+          "april_2009": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 655.0,
+              "BW-BN": -584.0,
+              "BW-M": -539.0,
+              "M-L": -906.0,
+              "SW-SN": -412.0,
+              "W-L": -1417.0,
+              "W-M": -511.0,
+              "posted": -1417.0
+            },
+            "months": 1,
+            "posted_nonpositive_BW_above_M": 0,
+            "posted_positive": 0,
+            "posted_positive_BW_not_above_M": 0
+          },
+          "delete_one_year_mean_range_bp": {
+            "BL-M": [
+              -28.42424,
+              0.91667
+            ],
+            "BW-BN": [
+              -0.93182,
+              31.53788
+            ],
+            "BW-M": [
+              13.55303,
+              36.97727
+            ],
+            "M-L": [
+              26.70833,
+              65.54167
+            ],
+            "SW-SN": [
+              2.34848,
+              42.30303
+            ],
+            "W-L": [
+              47.44318,
+              105.17045
+            ],
+            "W-M": [
+              19.27273,
+              49.76136
+            ],
+            "posted": [
+              47.47727,
+              105.22727
+            ]
+          },
+          "file_stamp": "202610 Bloomberg",
+          "first_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -38.15278,
+              "BW-BN": 2.43056,
+              "BW-M": 36.0,
+              "M-L": 63.82639,
+              "SW-SN": 6.45833,
+              "W-L": 105.55556,
+              "W-M": 41.72917,
+              "posted": 105.65278
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 3,
+            "posted_positive": 49,
+            "posted_positive_BW_not_above_M": 7
+          },
+          "full": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -9.21528,
+              "BW-BN": 6.41667,
+              "BW-M": 23.38194,
+              "M-L": 35.71181,
+              "SW-SN": 14.34028,
+              "W-L": 65.84375,
+              "W-M": 30.13194,
+              "posted": 65.89583
+            },
+            "months": 144,
+            "posted_nonpositive_BW_above_M": 5,
+            "posted_positive": 98,
+            "posted_positive_BW_not_above_M": 19
+          },
+          "mean_se_bartlett_12_bp": {
+            "BW-M": 21.67147,
+            "posted": 49.20752
+          },
+          "second_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 19.72222,
+              "BW-BN": 10.40278,
+              "BW-M": 10.76389,
+              "M-L": 7.59722,
+              "SW-SN": 22.22222,
+              "W-L": 26.13194,
+              "W-M": 18.53472,
+              "posted": 26.13889
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 2,
+            "posted_positive": 49,
+            "posted_positive_BW_not_above_M": 12
+          },
+          "within_rounding": true
+        },
+        "Europe": {
+          "above_1_5bp": 0,
+          "absolute_max_deviation_bp": 1.5,
+          "april_2009": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 1838.0,
+              "BW-BN": -941.0,
+              "BW-M": -962.0,
+              "M-L": -1791.5,
+              "SW-SN": -831.0,
+              "W-L": -2608.5,
+              "W-M": -817.0,
+              "posted": -2609.0
+            },
+            "months": 1,
+            "posted_nonpositive_BW_above_M": 0,
+            "posted_positive": 0,
+            "posted_positive_BW_not_above_M": 0
+          },
+          "delete_one_year_mean_range_bp": {
+            "BL-M": [
+              -51.83333,
+              -14.29545
+            ],
+            "BW-BN": [
+              -23.56818,
+              11.36364
+            ],
+            "BW-M": [
+              -1.39394,
+              26.87879
+            ],
+            "M-L": [
+              21.35985,
+              60.32576
+            ],
+            "SW-SN": [
+              12.40152,
+              43.62879
+            ],
+            "W-L": [
+              47.61364,
+              113.10985
+            ],
+            "W-M": [
+              25.92045,
+              57.2197
+            ],
+            "posted": [
+              47.59091,
+              113.12121
+            ]
+          },
+          "file_stamp": "202610 Bloomberg",
+          "first_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -31.01389,
+              "BW-BN": -26.70833,
+              "BW-M": 0.375,
+              "M-L": 27.03472,
+              "SW-SN": 15.11111,
+              "W-L": 77.36806,
+              "W-M": 50.33333,
+              "posted": 77.36111
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 2,
+            "posted_positive": 45,
+            "posted_positive_BW_not_above_M": 7
+          },
+          "full": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -28.10417,
+              "BW-BN": -13.86111,
+              "BW-M": 9.58333,
+              "M-L": 34.27778,
+              "SW-SN": 23.65972,
+              "W-L": 74.75694,
+              "W-M": 40.47917,
+              "posted": 74.77083
+            },
+            "months": 144,
+            "posted_nonpositive_BW_above_M": 4,
+            "posted_positive": 98,
+            "posted_positive_BW_not_above_M": 21
+          },
+          "mean_se_bartlett_12_bp": {
+            "BW-M": 25.26265,
+            "posted": 48.26574
+          },
+          "second_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -25.19444,
+              "BW-BN": -1.01389,
+              "BW-M": 18.79167,
+              "M-L": 41.52083,
+              "SW-SN": 32.20833,
+              "W-L": 72.14583,
+              "W-M": 30.625,
+              "posted": 72.18056
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 2,
+            "posted_positive": 53,
+            "posted_positive_BW_not_above_M": 14
+          },
+          "within_rounding": true
+        },
+        "Japan": {
+          "above_1_5bp": 0,
+          "absolute_max_deviation_bp": 1.5,
+          "april_2009": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 636.0,
+              "BW-BN": -794.0,
+              "BW-M": -732.0,
+              "M-L": -829.0,
+              "SW-SN": -284.0,
+              "W-L": -1560.0,
+              "W-M": -731.0,
+              "posted": -1560.0
+            },
+            "months": 1,
+            "posted_nonpositive_BW_above_M": 0,
+            "posted_positive": 0,
+            "posted_positive_BW_not_above_M": 0
+          },
+          "delete_one_year_mean_range_bp": {
+            "BL-M": [
+              -8.0303,
+              17.34091
+            ],
+            "BW-BN": [
+              -44.90909,
+              0.09848
+            ],
+            "BW-M": [
+              -31.81818,
+              -6.47727
+            ],
+            "M-L": [
+              -44.65152,
+              -18.00379
+            ],
+            "SW-SN": [
+              -29.65152,
+              -4.25758
+            ],
+            "W-L": [
+              -29.76136,
+              12.4697
+            ],
+            "W-M": [
+              10.03409,
+              31.5947
+            ],
+            "posted": [
+              -29.7197,
+              12.51515
+            ]
+          },
+          "file_stamp": "202610 Bloomberg",
+          "first_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 16.05556,
+              "BW-BN": -34.61111,
+              "BW-M": -21.56944,
+              "M-L": -58.75694,
+              "SW-SN": -20.68056,
+              "W-L": -13.60417,
+              "W-M": 45.15278,
+              "posted": -13.56944
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 3,
+            "posted_positive": 41,
+            "posted_positive_BW_not_above_M": 8
+          },
+          "full": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 7.4375,
+              "BW-BN": -29.24306,
+              "BW-M": -21.75694,
+              "M-L": -33.39236,
+              "SW-SN": -21.24306,
+              "W-L": -14.31597,
+              "W-M": 19.07639,
+              "posted": -14.26389
+            },
+            "months": 144,
+            "posted_nonpositive_BW_above_M": 5,
+            "posted_positive": 81,
+            "posted_positive_BW_not_above_M": 17
+          },
+          "mean_se_bartlett_12_bp": {
+            "BW-M": 20.78176,
+            "posted": 36.48461
+          },
+          "second_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -1.18056,
+              "BW-BN": -23.875,
+              "BW-M": -21.94444,
+              "M-L": -8.02778,
+              "SW-SN": -21.80556,
+              "W-L": -15.02778,
+              "W-M": -7.0,
+              "posted": -14.95833
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 2,
+            "posted_positive": 40,
+            "posted_positive_BW_not_above_M": 9
+          },
+          "within_rounding": true
+        },
+        "US": {
+          "above_1_5bp": 0,
+          "absolute_max_deviation_bp": 1.0,
+          "april_2009": {
+            "avg_monthly_difference_bp": {
+              "BL-M": 2331.0,
+              "BW-BN": -1153.0,
+              "BW-M": -776.0,
+              "M-L": -2982.5,
+              "SW-SN": -1357.0,
+              "W-L": -3436.5,
+              "W-M": -454.0,
+              "posted": -3436.0
+            },
+            "months": 1,
+            "posted_nonpositive_BW_above_M": 0,
+            "posted_positive": 0,
+            "posted_positive_BW_not_above_M": 0
+          },
+          "delete_one_year_mean_range_bp": {
+            "BL-M": [
+              -36.48485,
+              13.22727
+            ],
+            "BW-BN": [
+              -19.87879,
+              5.04545
+            ],
+            "BW-M": [
+              -0.5303,
+              17.12879
+            ],
+            "M-L": [
+              -38.98106,
+              14.65152
+            ],
+            "SW-SN": [
+              -9.35606,
+              17.71212
+            ],
+            "W-L": [
+              -2.59848,
+              67.79924
+            ],
+            "W-M": [
+              31.66667,
+              53.14773
+            ],
+            "posted": [
+              -2.61364,
+              67.7803
+            ]
+          },
+          "file_stamp": "202610 CRSP",
+          "first_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -3.86111,
+              "BW-BN": 3.13889,
+              "BW-M": 15.63889,
+              "M-L": -24.29861,
+              "SW-SN": 22.81944,
+              "W-L": 55.67361,
+              "W-M": 79.97222,
+              "posted": 55.68056
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 5,
+            "posted_positive": 44,
+            "posted_positive_BW_not_above_M": 5
+          },
+          "full": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -8.23611,
+              "BW-BN": -9.26389,
+              "BW-M": 7.54861,
+              "M-L": -22.625,
+              "SW-SN": -3.04861,
+              "W-L": 17.20486,
+              "W-M": 39.82986,
+              "posted": 17.18056
+            },
+            "months": 144,
+            "posted_nonpositive_BW_above_M": 11,
+            "posted_positive": 83,
+            "posted_positive_BW_not_above_M": 11
+          },
+          "mean_se_bartlett_12_bp": {
+            "BW-M": 17.43714,
+            "posted": 52.84516
+          },
+          "second_half": {
+            "avg_monthly_difference_bp": {
+              "BL-M": -12.61111,
+              "BW-BN": -21.66667,
+              "BW-M": -0.54167,
+              "M-L": -20.95139,
+              "SW-SN": -28.91667,
+              "W-L": -21.26389,
+              "W-M": -0.3125,
+              "posted": -21.31944
+            },
+            "months": 72,
+            "posted_nonpositive_BW_above_M": 6,
+            "posted_positive": 39,
+            "posted_positive_BW_not_above_M": 6
+          },
+          "within_rounding": true
+        }
+      },
+      "spec_sha256": "0d65a4a6fea3fc642e58319058186565b03f5eff80c10f4618abf34d063d08ac",
+      "window": [
+        200001,
+        201112
+      ]
+    },
     "quarter_end_valuations": {
       "filers": {
         "blackrock": {
@@ -5193,6 +5634,78 @@
       "retrieved_utc": "2026-12-30T22:17:08+00:00",
       "sha256": "8a7168d7c4e862b894e64dcd03f7d328fd4bf908c698adcb578fc1e1e6e5a3af",
       "url": "https://www.sec.gov/Archives/edgar/data/1572661/000157266120000149/sp20194102principalsustain.htm"
+    },
+    "pub_mom_Asia_Pacific_ex_Japan_cells": {
+      "bytes": 29338,
+      "retrieved_utc": "2026-12-30T22:55:14+00:00",
+      "sha256": "b3b869725dd304f41791f3bcafe35b5149cd1ce04aa14b9804654754a3a7998c",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip"
+    },
+    "pub_mom_Asia_Pacific_ex_Japan_market": {
+      "bytes": 5103,
+      "retrieved_utc": "2026-12-30T22:55:17+00:00",
+      "sha256": "82ca45aa38a741300d34ef4692e774c0f52f9623979219b6ee65b6a0f72d143a",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip"
+    },
+    "pub_mom_Asia_Pacific_ex_Japan_mom": {
+      "bytes": 2280,
+      "retrieved_utc": "2026-12-30T22:55:15+00:00",
+      "sha256": "1552ab4a417dff296cfae3fc5e4cdf775c7989995bf285db70483f8ff713550c",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip"
+    },
+    "pub_mom_Europe_cells": {
+      "bytes": 30121,
+      "retrieved_utc": "2026-12-30T22:55:09+00:00",
+      "sha256": "5894e7b00811990824478ffe2c43de380b5ce98cb21bb540079b8d6226e6f750",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_Prior_12_2_CSV.zip"
+    },
+    "pub_mom_Europe_market": {
+      "bytes": 5000,
+      "retrieved_utc": "2026-12-30T22:55:12+00:00",
+      "sha256": "a8615ddb136af22e47608f1f01249cc369878b2d6f3556427fa63e05d6ca782f",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip"
+    },
+    "pub_mom_Europe_mom": {
+      "bytes": 2257,
+      "retrieved_utc": "2026-12-30T22:55:10+00:00",
+      "sha256": "2006c004b5b8e10d1ae2c1b9d579166682934405d562122ef86351040af68b5d",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_Mom_Factor_CSV.zip"
+    },
+    "pub_mom_Japan_cells": {
+      "bytes": 29520,
+      "retrieved_utc": "2026-12-30T22:55:04+00:00",
+      "sha256": "d62a093478f52d089c53b2f2f90e0dc7e995a557f46c5c5da017f74db118eec8",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_Prior_12_2_CSV.zip"
+    },
+    "pub_mom_Japan_market": {
+      "bytes": 5095,
+      "retrieved_utc": "2026-12-30T22:55:08+00:00",
+      "sha256": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_CSV.zip"
+    },
+    "pub_mom_Japan_mom": {
+      "bytes": 2260,
+      "retrieved_utc": "2026-12-30T22:55:06+00:00",
+      "sha256": "ca8965806929d2429c4eb24f2cc0b903dca03ea779ffd5118f16b6f22e37b0ea",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_CSV.zip"
+    },
+    "pub_mom_US_cells": {
+      "bytes": 122138,
+      "retrieved_utc": "2026-12-30T22:55:00+00:00",
+      "sha256": "32f2acc76ea85f2a9f207e224f528c2650a7609a175de71be6729b9faae01395",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip"
+    },
+    "pub_mom_US_market": {
+      "bytes": 13094,
+      "retrieved_utc": "2026-12-30T22:55:03+00:00",
+      "sha256": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "pub_mom_US_mom": {
+      "bytes": 5612,
+      "retrieved_utc": "2026-12-30T22:55:02+00:00",
+      "sha256": "ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip"
     },
     "qmom_annual_2020": {
       "bytes": 880016,

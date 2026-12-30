@@ -186,6 +186,18 @@ URLS = {
         f"ff_{y}": f"{FF}/Data_Library/Historical_Archives/08%20{y}%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
         for y in (2020, 2021, 2024, 2025)
     },
+    "pub_mom_US_cells": f"{FF}/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip",
+    "pub_mom_US_mom": f"{FF}/ftp/F-F_Momentum_Factor_CSV.zip",
+    "pub_mom_US_market": f"{FF}/ftp/F-F_Research_Data_Factors_CSV.zip",
+    "pub_mom_Japan_cells": f"{FF}/ftp/Japan_6_Portfolios_ME_Prior_12_2_CSV.zip",
+    "pub_mom_Japan_mom": f"{FF}/ftp/Japan_Mom_Factor_CSV.zip",
+    "pub_mom_Japan_market": f"{FF}/ftp/Japan_3_Factors_CSV.zip",
+    "pub_mom_Europe_cells": f"{FF}/ftp/Europe_6_Portfolios_ME_Prior_12_2_CSV.zip",
+    "pub_mom_Europe_mom": f"{FF}/ftp/Europe_Mom_Factor_CSV.zip",
+    "pub_mom_Europe_market": f"{FF}/ftp/Europe_3_Factors_CSV.zip",
+    "pub_mom_Asia_Pacific_ex_Japan_cells": f"{FF}/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip",
+    "pub_mom_Asia_Pacific_ex_Japan_mom": f"{FF}/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip",
+    "pub_mom_Asia_Pacific_ex_Japan_market": f"{FF}/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip",
     "jp_mom": f"{FF}/ftp/Japan_Mom_Factor_Daily_CSV.zip",
     "jp_holidays": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
     "jp_delist": JPX + "archives-07.html",  # resolved by year before each live fetch
