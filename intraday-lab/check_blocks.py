@@ -76,9 +76,60 @@ def run(group):
           f"bounds {err[:2].max():.2g} bp, p {err[2]:.2g}",flush=True)
 
 
+def growth():
+    """Check all growth rate endpoints using counts of individual dates."""
+    expected={(r["rule"],int(r["block"])):r for r in read("precision/bounds")}
+    mc={(r["rule"],int(r["block"])):r for r in read("precision/mc")}
+    data=defaultdict(list)
+    for r in read("daily"):
+        if r["rule"][0] in "AB":
+            data[r["rule"]].append(float(r["ret"]))
+    if len(data)!=13 or len(expected)!=39 or set(mc)!=set(expected):
+        raise ValueError("Growth coverage")
+    worst=0.
+    for prefix,n in (("A",1569),("B",747)):
+        rules=sorted(r for r in data if r.startswith(prefix+"."))
+        x=np.log1p(np.asarray([data[r] for r in rules]))
+        if x.shape!=(len(rules),n):
+            raise ValueError("Dates")
+        for b in (5,20,60):
+            rng=np.random.default_rng([20261230,n,b])
+            sample=np.empty((200000,len(rules)))
+            k=250
+            offsets=np.arange(k)[:,None]*n
+            for i in range(0,len(sample),k):
+                starts=rng.integers(n,size=(k,(n+b-1)//b))
+                index=(starts[:,:,None]+np.arange(b)).reshape(k,-1)[:,:n]%n
+                counts=np.bincount((index+offsets).ravel(),minlength=n*k).reshape(k,n)
+                sample[i:i+k]=np.einsum("ij,kj->ik",counts,x)/n
+            sample.sort(axis=0)
+            average=x.mean(axis=1)
+            lo,hi=np.percentile(sample,[2.5,97.5],axis=0)
+            loc=(len(sample)-1)/680
+            ix=int(loc)
+            fraction=loc-ix
+            left=sample[ix]*(1-fraction)+sample[ix+1]*fraction
+            right=sample[-1-ix]*(1-fraction)+sample[-2-ix]*fraction
+            # Binomial(200000, 1/680) inverse CDF at 2.5%,97.5% is 261,328.
+            actual=np.expm1(252*np.array([lo,hi,right,2*average-left,sample[-329],sample[-261],
+                                        2*average-sample[328],2*average-sample[260]]))*100
+            for j,name in enumerate(rules):
+                z,t=expected[name,b],mc[name,b]
+                values=[float(z[key+"_pct"]) for key in ("low","high","percentile_upper","basic_upper")]
+                values.extend(float(t[key+"_pct"]) for key in
+                              ("percentile_mc_low","percentile_mc_high","basic_mc_low","basic_mc_high"))
+                np.testing.assert_allclose(actual[:,j],values,atol=2e-7,rtol=2e-7,err_msg=f"{name} {b}")
+                worst=max(worst,max(abs(actual[:,j]-values)))
+            print("Growth",prefix,b,"verified",flush=True)
+    print("39 growth checks passed. Maximum discrepancy",f"{worst:.2g} percentage points",flush=True)
+
+
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--transfer",action="store_true",help="also check the pre-2020 panel")
+    cli.add_argument("--growth",action="store_true",help="also check growth bounds at 200,000 resamples")
     args=cli.parse_args()
     for part in ["","linkage","japan","cycle","world_cycle"]+(["transfer"] if args.transfer else []):
         run(part)
+    if args.growth:
+        growth()

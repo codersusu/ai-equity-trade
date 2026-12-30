@@ -44,12 +44,41 @@ def annual(g):
     return math.expm1(252*g)*100
 
 
-def endpoints(x,block,reps=REPLICATIONS):
+def ranks(n,alpha):
+    """Two-sided 95% order-statistic interval for a tail quantile.
+
+    With L <= count strictly below a continuous quantile < U, that quantile
+    lies between X_(L) and X_(U), with one-based ranks. Ties are conservative.
+    """
+    mass=math.exp(n*math.log1p(-alpha))
+    cdf=mass
+    lower=None
+    for k in range(n):
+        if lower is None and cdf>=.025:
+            lower=k
+        if cdf>=.975:
+            if not lower or k+1>n:
+                raise ValueError("Too few replications for bounded tail ranks")
+            return lower,k+1
+        mass*=((n-k)/(k+1))*(alpha/(1-alpha))
+        cdf+=mass
+    raise ValueError("Check count precision")
+
+
+def endpoints(x,block,reps=REPLICATIONS,*,mc=None):
     sample=means(x,block,reps)
     q0,low,high,q1=np.quantile(sample,[ALPHA,.025,.975,1-ALPHA])
     mean=x.mean()
     percentile=annual(q1)
     basic=annual(2*mean-q0)
+    if mc is not None:
+        left,right=ranks(reps,ALPHA)
+        a=np.sort(sample)
+        mc.update(rank_low=left,rank_high=right,
+                  percentile_mc_low_pct=annual(a[-right]),
+                  percentile_mc_high_pct=annual(a[-left]),
+                  basic_mc_low_pct=annual(2*mean-a[right-1]),
+                  basic_mc_high_pct=annual(2*mean-a[left-1]))
     return dict(block=block,days=len(x),replications=reps,alpha=ALPHA,
                 cagr_pct=annual(mean),low_pct=annual(low),high_pct=annual(high),
                 percentile_upper_pct=percentile,basic_upper_pct=basic,
@@ -60,13 +89,18 @@ def run():
     data=pd.read_csv(BASE/"daily.csv",usecols=["rule","date","ret"])
     data=data[data.rule.str.startswith(("A.","B."))]
     tables=[]
+    tails=[]
     output=[]
     for rule,g in data.groupby("rule",sort=True):
         if (len(g)!=(1569 if rule[0]=="A" else 747) or g.date.duplicated().any()
                 or not g.date.is_monotonic_increasing or not (g.ret>-1).all()):
             raise ValueError(rule)
         x=np.log1p(g.ret.to_numpy())
-        bounds=[endpoints(x,b) for b in LENGTHS]
+        bounds=[]
+        for b in LENGTHS:
+            mc=dict(rule=rule,block=b)
+            bounds.append(endpoints(x,b,mc=mc))
+            tails.append(mc)
         tables.extend(dict(rule=rule,**row) for row in bounds)
         main=bounds[1]
         largest=max(z["higher_upper_pct"] for z in bounds)
@@ -77,7 +111,7 @@ def run():
         raise ValueError("Incomplete eligible family")
     root=BASE/"precision"
     root.mkdir(exist_ok=True,parents=True)
-    for name,rows in [("bounds",tables),("summary",output)]:
+    for name,rows in [("bounds",tables),("summary",output),("mc",tails)]:
         pd.DataFrame(rows).to_csv(root/(name+".csv"),index=False,float_format="%.11g")
     print("Descriptive growth bounds calculated. No promotion decisions changed.")
 

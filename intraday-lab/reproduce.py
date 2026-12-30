@@ -95,7 +95,7 @@ def main(args):
     roots=[]
     call("-m","unittest","-q")
     if core:
-        roots.append("")
+        roots.extend(["","precision"])
         groups=["--only","spy","screens","panel","costs"] if us else []
         call("sources.py",*network,*groups)
         call("execution_data.py")
@@ -113,6 +113,7 @@ def main(args):
         call("diagnostics.py")
         call("opportunity.py",*network)
         call("participation.py")
+        call("precision.py")
         if not us:
             call("-I","-S","verify.py")
         if args.raw_audit:
@@ -169,7 +170,7 @@ def main(args):
         call("identity.py",*network,*(["--verified-archive"] if args.scope=="all" else []))
     if args.scope=="all":
         call("-I","-S","verify.py","--all")
-        call("check_blocks.py","--transfer")
+        call("check_blocks.py","--transfer","--growth")
     if args.figures:
         call("figures.py")
     compare(job,roots,us)

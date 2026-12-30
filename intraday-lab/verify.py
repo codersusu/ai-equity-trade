@@ -635,6 +635,38 @@ def stability():
     print("Reconciled three original ledgers and 18 one-at-a-time variations.")
 
 
+def growth():
+    """Separate economic precision from the historical advancement screen."""
+    eligible={r["rule"]:r for r in read("holdout") if r["rule"].startswith(("A.","B."))}
+    summary=indexed(read("precision/summary"),"rule")
+    intervals=indexed(read("precision/bounds"),"rule","block")
+    mc=indexed(read("precision/mc"),"rule","block")
+    check(set(summary)==set(eligible) and len(eligible)==13,"growth family")
+    expected={(name,str(n)) for name in eligible for n in (5,20,60)}
+    check(set(intervals)==set(mc)==expected,"growth coverage")
+    for name,row in summary.items():
+        close(row["cagr_pct"],eligible[name]["cagr_pct"],name)
+        close(row["target_pct"],3,name)
+        tops=[]
+        for n in ("5","20","60"):
+            h,t=intervals[name,n],mc[name,n]
+            check(int(h["replications"])==200000 and h["days"]==eligible[name]["days"],name,n)
+            check(t["rank_low"]=="261" and t["rank_high"]=="329",name,n,"order statistics")
+            close(h["alpha"],.05/34,name)
+            close(h["cagr_pct"],row["cagr_pct"],name)
+            for method in ("basic","percentile"):
+                v=float(h[method+"_upper_pct"])
+                check(float(t[method+"_mc_low_pct"])<=v<=float(t[method+"_mc_high_pct"]),name,n,method)
+                tops.append(v)
+            close(max(tops[-2:]),h["higher_upper_pct"],name,n)
+            if n=="20":
+                close(h["low_pct"],row["low_20_pct"],name)
+                close(h["high_pct"],row["high_20_pct"],name)
+        close(row["largest_upper_pct"],max(tops),name)
+        check(row["all_six_below"]==str(max(tops)<3),name)
+    print("Reconciled the 13 growth estimates and 39 pairs of upper endpoints.")
+
+
 if __name__ == "__main__":
     from argparse import ArgumentParser
     cli=ArgumentParser(description=__doc__)
@@ -650,6 +682,7 @@ if __name__ == "__main__":
         quotes()
         world_cycle()
         stability()
+        growth()
     if opts.all:
         overlap()
         transfer()
