@@ -1,0 +1,5 @@
+stock_names,member_days,names_never_seen,observed_member_days,dense_member_days,fraction_minutes_pct,full_days,trading_days,first5_complete,duplicate_rows,conflict_rows,invalid,month,source_records
+65,1365,0,1365,1242,98.8610876303,21,22,1341,0,0,0,2025-12,30792037
+65,1300,0,1300,1267,99.575739645,20,20,1282,0,0,0,2026-01,30353678
+65,1235,0,1235,1180,99.3949963667,19,19,1208,0,0,0,2026-02,28936963
+65,1430,0,1430,1370,99.3986013986,22,22,1392,0,133,0,2026-03,34379927
