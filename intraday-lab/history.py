@@ -223,9 +223,12 @@ def fund_audit(cal, month, bars, previous):
         if s=="SPY" and previous is not None:
             compare = previous.reindex(cal.dates).to_numpy()
             gap = np.abs(b.close/compare-1)*10000
-            quality.update(minute_overlap=int(np.isfinite(gap).sum()),
-                           minute_median_abs_bp=np.nanmedian(gap),
-                           minute_p99_abs_bp=np.nanpercentile(gap,99))
+            # SPY reference is entirely absent in August 2016. Zero pairs
+            # are different from observing a zero price discrepancy.
+            overlap = int(np.isfinite(gap).sum())
+            quality.update(minute_overlap=overlap,
+                           minute_median_abs_bp=np.nanmedian(gap) if overlap else np.nan,
+                           minute_p99_abs_bp=np.nanpercentile(gap,99) if overlap else np.nan)
         rows.append(quality)
     return rows
 

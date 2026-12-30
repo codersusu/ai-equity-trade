@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from account import BASE, economics, replay
-from history import (Tape, membership, month_bars, past_and_present, tail)
+from history import (Tape, fund_audit, membership, month_bars, past_and_present, tail)
 from market import Calendar, Fill, Intent, FUNDS
 from participation import execute, participate
 from test_lab import fake
@@ -36,6 +36,19 @@ class ArchiveInput(unittest.TestCase):
                 frame.to_csv(path/"sp500-intervals.csv",index=False)
                 with self.assertRaises(ValueError):
                     membership(dates)
+
+    def test_empty_reference_month_is_not_a_zero_difference(self):
+        import warnings
+        book = fake(3, FUNDS)
+        daily = pd.DataFrame(dict(open=100.,close=100.,volume=10000), index=book.cal.dates)
+        reference = pd.DataFrame(np.nan, index=book.cal.dates, columns=range(390))
+        with patch("sources.yahoo", return_value=daily), warnings.catch_warnings():
+            warnings.simplefilter("error", RuntimeWarning)
+            report = fund_audit(book.cal, "2016-08", book.bars, reference)
+        row = next(r for r in report if r["symbol"] == "SPY")
+        self.assertEqual(row["minute_overlap"], 0)
+        self.assertTrue(np.isnan(row["minute_median_abs_bp"]))
+        self.assertTrue(np.isnan(row["minute_p99_abs_bp"]))
 
     def test_mask_and_quarantine(self):
         cal=fake(3).cal
