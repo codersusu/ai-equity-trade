@@ -1707,6 +1707,175 @@
       "2007": "QQQQ",
       "2012": "QQQ"
     },
+    "treasury_bill_auctions": {
+      "13-Week": {
+        "full": {
+          "auction_to_issue_days": {
+            "1": 2,
+            "2": 56,
+            "3": 399,
+            "4": 13
+          },
+          "auctions": 470,
+          "largest_difference_dates": [
+            "2020-03-09"
+          ],
+          "max_abs_quote_difference_bp": "7.000000",
+          "median_abs_quote_difference_bp": "0.5",
+          "noncompetitive_close_et": {
+            "09:30 AM": 4,
+            "11:00 AM": 448,
+            "12:00 PM": 18
+          },
+          "secondary_market_discount_quote_different": 339,
+          "tenor_days": {
+            "90": 13,
+            "91": 444,
+            "92": 13
+          }
+        },
+        "month_ends_2012_2020": {
+          "announcement_dated_by_initial_close": 65,
+          "maturity_minus_next_month_end_days_min_median_max": [
+            63,
+            69.0,
+            72
+          ],
+          "maturity_vs_first_session_after_next_month_end": {
+            "after": 108,
+            "before": 0,
+            "same_day": 0
+          },
+          "observations": 108
+        },
+        "month_ends_2019": {
+          "announcement_dated_by_initial_close": 8,
+          "maturity_minus_next_month_end_days_min_median_max": [
+            64,
+            69.0,
+            70
+          ],
+          "maturity_vs_first_session_after_next_month_end": {
+            "after": 12,
+            "before": 0,
+            "same_day": 0
+          },
+          "observations": 12
+        },
+        "year_2019": {
+          "auction_to_issue_days": {
+            "2": 6,
+            "3": 44,
+            "4": 2
+          },
+          "auctions": 52,
+          "largest_difference_dates": [
+            "2019-10-07"
+          ],
+          "max_abs_quote_difference_bp": "3.000000",
+          "median_abs_quote_difference_bp": "0.5",
+          "noncompetitive_close_et": {
+            "11:00 AM": 49,
+            "12:00 PM": 3
+          },
+          "secondary_market_discount_quote_different": 32,
+          "tenor_days": {
+            "90": 2,
+            "91": 48,
+            "92": 2
+          }
+        }
+      },
+      "4-Week": {
+        "full": {
+          "auction_to_issue_days": {
+            "1": 28,
+            "2": 318,
+            "3": 16,
+            "5": 104,
+            "6": 5
+          },
+          "auctions": 471,
+          "largest_difference_dates": [
+            "2013-10-16"
+          ],
+          "max_abs_quote_difference_bp": "10.000000",
+          "median_abs_quote_difference_bp": "0.5",
+          "noncompetitive_close_et": {
+            "09:30 AM": 7,
+            "10:00 AM": 1,
+            "11:00 AM": 439,
+            "12:00 PM": 24
+          },
+          "secondary_market_discount_quote_different": 354,
+          "tenor_days": {
+            "25": 1,
+            "26": 1,
+            "27": 12,
+            "28": 448,
+            "29": 9
+          }
+        },
+        "month_ends_2012_2020": {
+          "announcement_dated_by_initial_close": 25,
+          "maturity_minus_next_month_end_days_min_median_max": [
+            0,
+            6.0,
+            12
+          ],
+          "maturity_vs_first_session_after_next_month_end": {
+            "after": 87,
+            "before": 8,
+            "same_day": 13
+          },
+          "observations": 108
+        },
+        "month_ends_2019": {
+          "announcement_dated_by_initial_close": 3,
+          "maturity_minus_next_month_end_days_min_median_max": [
+            4,
+            7.0,
+            12
+          ],
+          "maturity_vs_first_session_after_next_month_end": {
+            "after": 11,
+            "before": 0,
+            "same_day": 1
+          },
+          "observations": 12
+        },
+        "year_2019": {
+          "auction_to_issue_days": {
+            "5": 50,
+            "6": 2
+          },
+          "auctions": 52,
+          "largest_difference_dates": [
+            "2019-07-18",
+            "2019-09-19"
+          ],
+          "max_abs_quote_difference_bp": "2.000000",
+          "median_abs_quote_difference_bp": "0.5",
+          "noncompetitive_close_et": {
+            "09:30 AM": 3,
+            "11:00 AM": 49
+          },
+          "secondary_market_discount_quote_different": 34,
+          "tenor_days": {
+            "28": 52
+          }
+        }
+      },
+      "all_bills_2012_2020": 1877,
+      "distinct_security_ids": 592,
+      "extra_bills_jan2021_for_boundary": 33,
+      "same_day_notices": [
+        "2012-10-29",
+        "2015-01-26"
+      ],
+      "selected_4w_and_13w": 941,
+      "verified_announcement_result_pairs": 20
+    },
     "tse_dec_2019": {
       "by_usd": {
         "1000": {
@@ -1986,6 +2155,306 @@
       "retrieved_utc": "2026-12-30T21:32:36+00:00",
       "sha256": "e45398cf008aeca21679fe1ebcc7d051add07f0819ef62723fe472a1ea00377d",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_bill_rates&field_tdr_date_value=2021&page&_format=csv"
+    },
+    "bill_A_20121029_1": {
+      "bytes": 43655,
+      "retrieved_utc": "2026-12-30T21:54:27+00:00",
+      "sha256": "ca487ac5e912d0640768f347a2eedda20cd66d0d912002ba3974b2605caf2513",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2012/A_20121029_1.pdf"
+    },
+    "bill_A_20131015_2": {
+      "bytes": 43654,
+      "retrieved_utc": "2026-12-30T21:54:10+00:00",
+      "sha256": "4c63fe9d5b585792dd58adca0b7698911d53cdcec23d6fe21a35fe9a3e578e2c",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2013/A_20131015_2.pdf"
+    },
+    "bill_A_20150126_1": {
+      "bytes": 56876,
+      "retrieved_utc": "2026-12-30T21:54:29+00:00",
+      "sha256": "c497cf55060f7a7c029c77464dd8bd947b32d421ae8ae352cede6e5acccd4405",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/A_20150126_1.pdf"
+    },
+    "bill_A_20181108_4": {
+      "bytes": 56867,
+      "retrieved_utc": "2026-12-30T21:54:13+00:00",
+      "sha256": "78544d04620694d1d38a6a38f837de7d610d9635e6cfded40b1d3e3a98835c31",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/A_20181108_4.pdf"
+    },
+    "bill_A_20181119_2": {
+      "bytes": 56855,
+      "retrieved_utc": "2026-12-30T21:54:16+00:00",
+      "sha256": "ef0393d81f6fee3b4d54d2d9eca718978ca0803e9657218a35fa3b20bbb67fc2",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/A_20181119_2.pdf"
+    },
+    "bill_A_20181204_1": {
+      "bytes": 56858,
+      "retrieved_utc": "2026-12-30T21:54:18+00:00",
+      "sha256": "0e0c53c0951459bdf3177f722ab25df653a86c49ac7623a717e2b316ed0801be",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/A_20181204_1.pdf"
+    },
+    "bill_A_20181211_2": {
+      "bytes": 56855,
+      "retrieved_utc": "2026-12-30T21:54:21+00:00",
+      "sha256": "83735630f0519b3fc30887c7c26c95f72ae80daba62176b706b7ef5f7f29dd75",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/A_20181211_2.pdf"
+    },
+    "bill_A_20190110_3": {
+      "bytes": 56860,
+      "retrieved_utc": "2026-12-30T21:52:40+00:00",
+      "sha256": "0aa3e69e4ecfff4b10c47b92edbae115c2476e00b0b19b77cffb1aba801f4863",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190110_3.pdf"
+    },
+    "bill_A_20190115_1": {
+      "bytes": 56860,
+      "retrieved_utc": "2026-12-30T21:52:41+00:00",
+      "sha256": "e013943fadb29ff80153c728ab8d6799e91e7263024a33c7df6ec477a21c329e",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190115_1.pdf"
+    },
+    "bill_A_20190124_5": {
+      "bytes": 56871,
+      "retrieved_utc": "2026-12-30T21:52:44+00:00",
+      "sha256": "f03d95da1db574072ae61b3fefeafeea85ec0dd8dccc13f9ecc07e456fc3dbf0",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190124_5.pdf"
+    },
+    "bill_A_20190221_1": {
+      "bytes": 56871,
+      "retrieved_utc": "2026-12-30T21:52:47+00:00",
+      "sha256": "468f461ccb50ffc2e15a1708a8b5cdcc3ebbda3aae156dcf014deaa68b0b3d84",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190221_1.pdf"
+    },
+    "bill_A_20190328_1": {
+      "bytes": 56860,
+      "retrieved_utc": "2026-12-30T21:52:49+00:00",
+      "sha256": "78d6078e716b34fc2b2567b93181291119250f44ba4d9d7bf831d52b465d8888",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190328_1.pdf"
+    },
+    "bill_A_20190416_1": {
+      "bytes": 56863,
+      "retrieved_utc": "2026-12-30T21:52:52+00:00",
+      "sha256": "74d3e6701bd1708d530500a7cd4e6ec5bcf8e3a6bbaca652cbb6295a49778aeb",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190416_1.pdf"
+    },
+    "bill_A_20190523_6": {
+      "bytes": 56865,
+      "retrieved_utc": "2026-12-30T21:52:55+00:00",
+      "sha256": "bb80cc3328a11abbe338f27bffd898edac5ed5eaabb6826216a20eda13ee8c0e",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190523_6.pdf"
+    },
+    "bill_A_20190627_2": {
+      "bytes": 56858,
+      "retrieved_utc": "2026-12-30T21:52:58+00:00",
+      "sha256": "2450f1e4205ac1d233070bc5811d3650aa3d7a4b2524f8a85222ef5a21ee46dc",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190627_2.pdf"
+    },
+    "bill_A_20190702_1": {
+      "bytes": 56856,
+      "retrieved_utc": "2026-12-30T21:53:00+00:00",
+      "sha256": "1c1e6efe6131ee3b8a03c5de50f815834eb103b167959c516beb5f0258a5bfe3",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190702_1.pdf"
+    },
+    "bill_A_20190822_5": {
+      "bytes": 56861,
+      "retrieved_utc": "2026-12-30T21:53:03+00:00",
+      "sha256": "d66bd8f2c128ce582489021489adb96e2805852d787f07d598419b2470cdbfe4",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190822_5.pdf"
+    },
+    "bill_A_20191121_4": {
+      "bytes": 56849,
+      "retrieved_utc": "2026-12-30T21:53:06+00:00",
+      "sha256": "e2ce96948edf274df7d80bfa8a6744d784ea8419dd6e0ce29dc40379e16794ad",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20191121_4.pdf"
+    },
+    "bill_A_20191126_2": {
+      "bytes": 56854,
+      "retrieved_utc": "2026-12-30T21:53:09+00:00",
+      "sha256": "9ff98d624c10a9c83753d5f7a971f420571ae10f2c08a7a6d2c3accd64c8d702",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20191126_2.pdf"
+    },
+    "bill_A_20200305_3": {
+      "bytes": 56867,
+      "retrieved_utc": "2026-12-30T21:54:24+00:00",
+      "sha256": "edb2a8214e36195bbf76e018c23c6c05d580bbe90b536cc62c3f020a37a70e09",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2020/A_20200305_3.pdf"
+    },
+    "bill_R_20121029_1": {
+      "bytes": 43926,
+      "retrieved_utc": "2026-12-30T21:54:30+00:00",
+      "sha256": "c825080e2211af2ece1a7ca864ad03065949aa945bd132357102563630278fd5",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2012/R_20121029_1.pdf"
+    },
+    "bill_R_20131016_1": {
+      "bytes": 43902,
+      "retrieved_utc": "2026-12-30T21:54:11+00:00",
+      "sha256": "f09bdf7faa0491dc0786db3f3e47dbd01d3bfa5e7b88f85b4e2ccc0318d9107c",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2013/R_20131016_1.pdf"
+    },
+    "bill_R_20150126_3": {
+      "bytes": 57088,
+      "retrieved_utc": "2026-12-30T21:54:31+00:00",
+      "sha256": "3ae27575e1be510fd71e686f62a2341517042c65322c7689c609d05c3d4f8b52",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150126_3.pdf"
+    },
+    "bill_R_20181113_3": {
+      "bytes": 57089,
+      "retrieved_utc": "2026-12-30T21:54:14+00:00",
+      "sha256": "636ebdf89ae42c274f8a8fb855f7bff507eb1a398072ca3a665b49405d52f0d7",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/R_20181113_3.pdf"
+    },
+    "bill_R_20181120_1": {
+      "bytes": 57084,
+      "retrieved_utc": "2026-12-30T21:54:17+00:00",
+      "sha256": "b306fb5e60194f36197b44d64bc27035399a23bb087a907a8e769175c1fd8fad",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/R_20181120_1.pdf"
+    },
+    "bill_R_20181206_1": {
+      "bytes": 57082,
+      "retrieved_utc": "2026-12-30T21:54:20+00:00",
+      "sha256": "9863c0df77bd72fabb19dbfb363ae51ec4ed419a3649bd250bc4f8342ed59eb6",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/R_20181206_1.pdf"
+    },
+    "bill_R_20181213_2": {
+      "bytes": 57094,
+      "retrieved_utc": "2026-12-30T21:54:22+00:00",
+      "sha256": "64d628747d990b16622f905151859d28679b556c0662ee78eb321460b99d7c54",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/R_20181213_2.pdf"
+    },
+    "bill_R_20190114_2": {
+      "bytes": 57087,
+      "retrieved_utc": "2026-12-30T21:51:43+00:00",
+      "sha256": "24f557efa04b83ce17e7c03d6e0cb87c7ec315107fb046c40b7852392505a008",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190114_2.pdf"
+    },
+    "bill_R_20190117_1": {
+      "bytes": 57082,
+      "retrieved_utc": "2026-12-30T21:52:42+00:00",
+      "sha256": "de3d7e9bdb2b647b134f5fa165df49389276403435945e29268ad25f274ae0e7",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190117_1.pdf"
+    },
+    "bill_R_20190128_3": {
+      "bytes": 57089,
+      "retrieved_utc": "2026-12-30T21:52:45+00:00",
+      "sha256": "ac195c1dae2936608ff4d24874a1ddc71dc1c0cd9a1cd36f719503635ccf8360",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190128_3.pdf"
+    },
+    "bill_R_20190225_4": {
+      "bytes": 142658,
+      "retrieved_utc": "2026-12-30T21:52:48+00:00",
+      "sha256": "7c6e0d4db6bedfa98835464d023a17c2393732ed8198934b68da4624ba3942cd",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190225_4.pdf"
+    },
+    "bill_R_20190401_2": {
+      "bytes": 57083,
+      "retrieved_utc": "2026-12-30T21:52:51+00:00",
+      "sha256": "d56f9abe062692805c50e5a0cf1f592f0d7215ae0a409e32df760f689ecbae79",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190401_2.pdf"
+    },
+    "bill_R_20190418_2": {
+      "bytes": 57088,
+      "retrieved_utc": "2026-12-30T21:52:53+00:00",
+      "sha256": "7e5174392a112beefa5f2e7a7f0d5e82d4ad7e862af03f6a7bdf2bbfbbacdb0a",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190418_2.pdf"
+    },
+    "bill_R_20190528_3": {
+      "bytes": 57077,
+      "retrieved_utc": "2026-12-30T21:52:56+00:00",
+      "sha256": "32ba3f7107354426f70dd72dbafe593d8e621087bc8b488c7f2f134bdbafd7c7",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190528_3.pdf"
+    },
+    "bill_R_20190701_2": {
+      "bytes": 57058,
+      "retrieved_utc": "2026-12-30T21:52:59+00:00",
+      "sha256": "dc1d1e529cc3e46356c863d0ddfe779c77804ecc24ce8a971dc54f777720a93a",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190701_2.pdf"
+    },
+    "bill_R_20190703_2": {
+      "bytes": 57066,
+      "retrieved_utc": "2026-12-30T21:53:02+00:00",
+      "sha256": "a32055cfaac3d611881288ce4a5f984b9f260f523d0250bd7f5a25f50fb59bd2",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190703_2.pdf"
+    },
+    "bill_R_20190826_1": {
+      "bytes": 57084,
+      "retrieved_utc": "2026-12-30T21:53:05+00:00",
+      "sha256": "dd10f9117b25953965bf1a44b22a36c76d3d2c13481c41a53d11dd5abbd2aff2",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190826_1.pdf"
+    },
+    "bill_R_20191125_2": {
+      "bytes": 57103,
+      "retrieved_utc": "2026-12-30T21:53:07+00:00",
+      "sha256": "4a9197946e0013e6013f5386146acba96f5843bfa5362e7d38a7448fafe94594",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20191125_2.pdf"
+    },
+    "bill_R_20191127_2": {
+      "bytes": 57094,
+      "retrieved_utc": "2026-12-30T21:53:10+00:00",
+      "sha256": "7691349556131af329d3c5df93ca8e22901116e69f310d148173df5a7aef05cf",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20191127_2.pdf"
+    },
+    "bill_R_20200309_2": {
+      "bytes": 57092,
+      "retrieved_utc": "2026-12-30T21:54:25+00:00",
+      "sha256": "e486be2d621155bb4bcfc11582d7ed8825d01054698ee904179a2d9db616c3e3",
+      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2020/R_20200309_2.pdf"
+    },
+    "bill_auctions_2012": {
+      "bytes": 616733,
+      "retrieved_utc": "2026-12-30T21:53:14+00:00",
+      "sha256": "7be2b0f9e7a7d6a29edfcc0cd6d57bd671a3ab6342d76254cd9838723513429d",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2012-01-01,auction_date:lte:2012-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2013": {
+      "bytes": 625381,
+      "retrieved_utc": "2026-12-30T21:53:17+00:00",
+      "sha256": "b05e9c51676aab1669fc619b5eeafdb7ee3073f54a3b726c95f03023e5845537",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2013-01-01,auction_date:lte:2013-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2014": {
+      "bytes": 594986,
+      "retrieved_utc": "2026-12-30T21:53:21+00:00",
+      "sha256": "48130b35f3c2cc38e6010e7dcd59dfb1f1703005f3731b447e3917cedc279e4c",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2014-01-01,auction_date:lte:2014-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2015": {
+      "bytes": 601065,
+      "retrieved_utc": "2026-12-30T21:53:19+00:00",
+      "sha256": "a4a8f90d514f3b321d72f8552af61af8d90ea68a765fc2df45d77481c0ef6490",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2015-01-01,auction_date:lte:2015-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2016": {
+      "bytes": 582331,
+      "retrieved_utc": "2026-12-30T21:53:23+00:00",
+      "sha256": "9e7ca227d08538f838423331dc92d6802c4e54c0bcc998bcaaf8ac8c5d78b7b8",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2016-01-01,auction_date:lte:2016-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2017": {
+      "bytes": 618691,
+      "retrieved_utc": "2026-12-30T21:53:25+00:00",
+      "sha256": "0336c654189c3edaa5ff782336fa01f3d9451642c781dfb15ab75f97aff493a6",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2017-01-01,auction_date:lte:2017-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2018": {
+      "bytes": 642486,
+      "retrieved_utc": "2026-12-30T21:53:27+00:00",
+      "sha256": "7d3ec62bbcc704b8b400cc7dadda9e0d6e90d2ac447146d36935bdb89ffe9ce3",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2018-01-01,auction_date:lte:2018-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2019": {
+      "bytes": 772721,
+      "retrieved_utc": "2026-12-30T21:51:37+00:00",
+      "sha256": "f7cc00f5ad6f43c5e79cb0b43db71ea3113627ac4a8bed484affdb0468f83e93",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2019-01-01,auction_date:lte:2019-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2020": {
+      "bytes": 1350357,
+      "retrieved_utc": "2026-12-30T21:53:30+00:00",
+      "sha256": "f8c6b18d157ea820c3d37525676923095387cce8ec797ea337a5f0e3d26a822b",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2020-01-01,auction_date:lte:2020-12-31&page%5Bsize%5D=1000"
+    },
+    "bill_auctions_2021_jan": {
+      "bytes": 122887,
+      "retrieved_utc": "2026-12-30T21:53:46+00:00",
+      "sha256": "d45054e1f54b6d64c2a30b929974470cfffa5ebbea56a6ce4398f8739016a843",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2021-01-01,auction_date:lte:2021-01-31&page%5Bsize%5D=1000"
     },
     "bmy_cvr_8k": {
       "bytes": 40781,

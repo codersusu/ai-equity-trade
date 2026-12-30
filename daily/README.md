@@ -13,7 +13,7 @@
 | 为什么保留海外 | 在日本，1 万美元按同样方式配置，年末样本约 92% 的股票一手超过单个仓位预算。当地市场机制值得检验，直接复制美国配置风险很大 |
 | AI 先承担哪一环 | 文献对读、数据核验、构造可反驳的假设。后续用固定分配、线性模型和简单规则衡量模型的新增价值 |
 | 目标有多难 | 50% 和 100% 的十年年化复合回报分别意味着资产达到约 57.7 和 1,024 倍。尚无证据将其作为可持续预期 |
-| 进度 | 核验 195 个主输入和 11 份本地成交报告，测算 9 个静态费用情景，另用六种基础及四种不利合成情景检验误报风险。**策略收益配置 0 个，终检 0 次，采购 0，实盘交易 0。** 等待总体方向确认后再启动大规模回测 |
+| 进度 | 核验 245 个主输入和 11 份本地成交报告，测算 9 个静态费用情景，另用六种基础及四种不利合成情景检验误报风险。**策略收益配置 0 个，终检 0 次，采购 0，实盘交易 0。** 等待总体方向确认后再启动大规模回测 |
 
 本轮回答的是“哪些问题值得花钱和时间验证”。示例月、历史截面和费用算术不能用于推算收益。长窗复核发现 QQQ 样本缺 1,588 日，SPY 有一笔付款日早于登记日，两者均阻止相应正式核算。没有推荐仓位或实时信号。项目不读取其他市场的个人研究，不连接经纪商，不自动交易。
 
@@ -48,7 +48,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 
 ### 公开输入
 
-[主清单与检查结果](evidence/round1.json)包含来源、获取时间、字节数和指纹。只在显式传入 `--fetch` 时联网。按网站条款和 [SEC 访问规范](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)使用，建议在本地进程设置符合要求的 `SEC_USER_AGENT` 联系标识，不要提交该值。首次下载约 258 MB，建议留足额外缓存和解压空间。
+[主清单与检查结果](evidence/round1.json)包含来源、获取时间、字节数和指纹。只在显式传入 `--fetch` 时联网。按网站条款和 [SEC 访问规范](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)使用，建议在本地进程设置符合要求的 `SEC_USER_AGENT` 联系标识，不要提交该值。首次下载约 267 MB，建议留足额外缓存和解压空间。
 
 ```bash
 .venv/bin/python -m audit --fetch
@@ -59,9 +59,9 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 - `--fetch` 读取固定名单并缓存到 `.cache/objects/`。若网络中断，再运行同一命令会续接已完成的文件。先确认服务器允许重试，确需另起一次获取才用 `--fetch --restart`。
 - 不带参数时校验上一次完整下载的内容并离线重算。输出为 `.cache/round1.json`，不会覆盖公开清单。源文件指纹变化会提示，即使统计对上也保留差异。统计不符或校验失败时返回非零。
 - `--strict` 将源文件变更也视为失败。`--frozen` 只按仓库公布的指纹读取本地留存的原版。**新克隆没有原文件。** 官网更新过的文件即使同名也未必匹配。找不到旧版时明确标为新版复核，不能伪造一致。不要为消除差异直接改写清单。
-- [时钟](audit/calendars.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[基金财年与分红应收](audit/distributions.py)、[交易和结算日期](audit/settlement.py)、[财报与退市](audit/filings.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[八市场申报比较](audit/international.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
+- [时钟](audit/calendars.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[基金财年与分红应收](audit/distributions.py)、[交易和结算日期](audit/settlement.py)、[短债报价与到期](audit/bills.py)、[财报与退市](audit/filings.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[八市场申报比较](audit/international.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
 
-**独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 130 项。合计 195 项中 193 项逐字节相同。美联储 2019-11-25 与 2019-12-23 两份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
+**独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 180 项。合计 245 项中 243 项逐字节相同。美联储 2019-11-25 与 2019-12-23 两份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
 
 ### 有使用限制的本地成交报告
 

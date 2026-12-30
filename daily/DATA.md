@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。195 个输入，257,609,001 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。245 个输入，266,448,380 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -30,6 +30,14 @@
 - 本轮取 22 个包，仅用于[日历、代码与价格抽查](RESULTS.md)。覆盖 2004 年第四季度、2011 年 3 月、2012 年 1 月下半月与 2 月上半月、2012–2020 各年 11 月上半月，以及休市、交收变化和补充对照窗口。完整清单及每包行数见 [settlement_labels](evidence/round1.json)。这些是基于已知事件挑选的质检窗口。
 - [解析器](audit/settlement.py)校验压缩成员、日期、文件尾记录数和数量校验值。首个半月包对应当月 1–14 日，后半包从 15 日起，限于所查文件。2004 年三个文本里 92 条多出分隔符，只作日期与数量核对。证券标识只在本地比较，不上传原始行。持仓现金不使用这里的价格或日期自动解冻。
 - [财政部 13 周票据](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019)逐年读取 2012 年至 2021 年一季度。报价缺失只说明该档案没有观测。现金利息需要另行验证券商付息安排、报价到达、票据实际买卖和到期日期。
+
+### 短期国库券怎样成为真实的对照
+
+- [财政部 Fiscal Data 拍卖数据](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data)按拍卖日逐年查询 2012–2020 全部国库券，另取 2021 年 1 月处理年末边界。[2019 年查询](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill,auction_date:gte:2019-01-01,auction_date:lte:2019-12-31&page%5Bsize%5D=1000)展示筛选语法。按当期 `security_term` 选择常规四周和十三周票据，核对当期发行日、实际到期日、票面金额单位、高贴现率及每百美元价格。同一证券可在不同拍卖中[增发](https://www.treasurydirect.gov/marketable-securities/buying-a-marketable-security/)，不能按长期标识只留一行。
+- [银行贴现率和等效收益率](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019)口径不同。二级市场年化贴现报价约在下午 3:30 采集，资料的入库时间另记。[面额贴现定价](https://www.treasurydirect.gov/marketable-securities/understanding-pricing/)采用 360 日年。本轮对照拍卖日同期限二级市场报价。比较原始报价差，不把它当作交易成本、实际收益或可套取利差。
+- [国库券条款](https://www.treasurydirect.gov/marketable-securities/treasury-bills/)、[竞价流程](https://www.treasurydirect.gov/auctions/how-auctions-work/)与[投标说明](https://www.treasurydirect.gov/marketable-securities/buying-a-marketable-security/)区分公告、投标、公布、发行付款、到期。现行个人非竞争投标最低面额和增量均为 100 美元，接受拍卖决定的价格。历史限额另查。2019 年 [1 月公告](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190110_3.pdf)最高非竞争金额为 500 万美元，和核查时的 1,000 万美元不同。当前 TreasuryDirect 指南提示拍卖日美东 17 时后可在账户查看，不能当作历史第一笔对外消息的时间。以适用的公告、平台和券商截止中最早者为准。
+- 在 TreasuryDirect，[先持有 45 天的限制](https://www.treasurydirect.gov/marketable-securities/selling-marketable-securities/)使直接买入的四周票据无法在到期前转出出售。其他银行或券商渠道另验，不能将这项限制推广到二级市场。个人[开户条件](https://www.treasurydirect.gov/indiv/help/treasurydirect-help/faq/)包括有效 SSN、美国登记地址和支持 ACH 的美国存款机构账户，不假定用户具备条件。支付来源、银行到账和转入交易账户都存在时差。[再投资](https://www.treasurydirect.gov/marketable-securities/reinvesting-a-marketable-security/)须按指示和规则办理。
+- [本轮计算](audit/bills.py)只问下一次调仓时本金是否到期。20 组原始公告与结果按特殊期限、临时时点、大报价差和常规对照挑选，不能用于估计全体公告错误率。预设持有到期，不假装在拍卖前一刻可获得下午报价。提前出售需历史买卖价、时刻、最小面额、佣金与交割。真正的利息对照须以具体账户及合规准入为准。
 
 ### 可用的免费补充资料
 

@@ -89,7 +89,60 @@ SPY_ANNUALS = {
     "2020": ("0001193125-20-305082", "d72640dn30d.htm"),
 }
 
+BILL_PDFS = (
+    "A_20190110_3",
+    "R_20190114_2",
+    "A_20190115_1",
+    "R_20190117_1",
+    "A_20190124_5",
+    "R_20190128_3",
+    "A_20190221_1",
+    "R_20190225_4",
+    "A_20190328_1",
+    "R_20190401_2",
+    "A_20190416_1",
+    "R_20190418_2",
+    "A_20190523_6",
+    "R_20190528_3",
+    "A_20190627_2",
+    "R_20190701_2",
+    "A_20190702_1",
+    "R_20190703_2",
+    "A_20190822_5",
+    "R_20190826_1",
+    "A_20191121_4",
+    "R_20191125_2",
+    "A_20191126_2",
+    "R_20191127_2",
+    "A_20131015_2",
+    "R_20131016_1",
+    "A_20181108_4",
+    "R_20181113_3",
+    "A_20181119_2",
+    "R_20181120_1",
+    "A_20181204_1",
+    "R_20181206_1",
+    "A_20181211_2",
+    "R_20181213_2",
+    "A_20200305_3",
+    "R_20200309_2",
+    "A_20121029_1",
+    "R_20121029_1",
+    "A_20150126_1",
+    "R_20150126_3",
+)
+BILL_RELEASES = "https://www.treasurydirect.gov/instit/annceresult/press/preanre"
+BILL_QUERY = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=security_type:eq:Bill"
+
+
+def auction_data(year, end="12-31"):
+    return f"{BILL_QUERY},auction_date:gte:{year}-01-01,auction_date:lte:{year}-{end}&page%5Bsize%5D=1000"
+
+
 URLS = {
+    **{f"bill_{name}": f"{BILL_RELEASES}/{name[2:6]}/{name}.pdf" for name in BILL_PDFS},
+    **{f"bill_auctions_{year}": auction_data(year) for year in range(2012, 2021)},
+    "bill_auctions_2021_jan": auction_data(2021, "01-31"),
     **{
         f"spy_annual_{k}": f"{SEC}/data/884394/{a.replace('-', '')}/{f}"
         for k, (a, f) in SPY_ANNUALS.items()
@@ -224,6 +277,8 @@ def read_public(url: str, file, limit: int) -> None:
     if host in {"www.sec.gov", "data.sec.gov"}:
         ua = os.environ.get("SEC_USER_AGENT") or UA
         time.sleep(1.05)  # serialized, also between the two SEC hosts
+    elif host in {"www.treasurydirect.gov", "api.fiscaldata.treasury.gov"}:
+        time.sleep(1.05)
     request = Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
     with urlopen(request, timeout=100) as response:
         require(
