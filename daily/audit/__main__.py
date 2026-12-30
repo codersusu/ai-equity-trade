@@ -9,6 +9,7 @@ from . import (
     affordability,
     calendars,
     costs,
+    disclosures,
     filings,
     history,
     holdings,
@@ -46,6 +47,7 @@ def evaluate(index):
         "sources": index,
         "checks": {
             **filings.audit(files),
+            "microsoft_disclosure_chain": disclosures.audit(files),
             **markets.audit(files),
             "fund_disclosures": holdings.audit(files),
             "tse_dec_2019": jpx,

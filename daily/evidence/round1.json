@@ -896,6 +896,29 @@
       "tokyo_sessions_2019": 241,
       "us_signal_dates_jan_aug_2019": 168
     },
+    "microsoft_disclosure_chain": {
+      "accepted_et_earnings_8k": "2016-07-19T16:06:56-04:00",
+      "accepted_et_restatement_8k": "2017-08-03T16:04:04-04:00",
+      "calendar_days_from_note_to_restatement_8k": 1,
+      "calendar_days_from_release_8k_to_original_10k": 9,
+      "calendar_days_from_restatement_8k_to_next_10k": 365,
+      "fy2016_period_matches_by_filing": [
+        2,
+        5,
+        4
+      ],
+      "fy2017_expected_adjusted_usd": 20539000000,
+      "fy2018_undimensioned_usd": 20539000000,
+      "investor_receipt_times_known": false,
+      "lease_standard_change_usd": 0,
+      "original_usd": 16798000000,
+      "revenue_standard_change_usd": 3741000000,
+      "undimensioned_matches_by_filing": [
+        1,
+        1,
+        1
+      ]
+    },
     "microsoft_fy2016": [
       {
         "accepted_et": "2016-07-28T16:12:18-04:00",
@@ -1876,6 +1899,54 @@
       "retrieved_utc": "2026-12-30T20:53:09+00:00",
       "sha256": "7291906f9993bbb8bc3d2c20b451c32999856c6d6738ef06fdfb644cd31c376b",
       "url": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip"
+    },
+    "ms_2016_8k_ex99": {
+      "bytes": 369071,
+      "retrieved_utc": "2026-12-30T21:20:02+00:00",
+      "sha256": "e54d029e576b2f222fff3f6c580b42b41349082b046230dacb64e6d26cfa5b96",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516651176/d232602dex991.htm"
+    },
+    "ms_2016_8k_index": {
+      "bytes": 7769,
+      "retrieved_utc": "2026-12-30T21:19:46+00:00",
+      "sha256": "21400d67ea249f7bcc0317c9187526cf9397276c252526d62f49ebd93e73299d",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516651176/0001193125-16-651176-index.html"
+    },
+    "ms_2016_xml": {
+      "bytes": 3716923,
+      "retrieved_utc": "2026-12-30T21:19:54+00:00",
+      "sha256": "d0b7a0985d90e430ea48f1d34a5a0773cc72cb769ff2457336df20ce5a9d09de",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/msft-20160630.xml"
+    },
+    "ms_2017_10k_html": {
+      "bytes": 5670324,
+      "retrieved_utc": "2026-12-30T21:20:18+00:00",
+      "sha256": "2f6b6243d0978925fd00c5ba6629a317aabd3737313fa2c08b552bade5c5a2d9",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/msft-10k_20170630.htm"
+    },
+    "ms_2017_8k_ex99": {
+      "bytes": 255215,
+      "retrieved_utc": "2026-12-30T21:20:04+00:00",
+      "sha256": "d79bd598738945ffdad2a751c1a099358e7c1f383d7a9c9afec030d305b9aee9",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312517247395/d410488dex991.htm"
+    },
+    "ms_2017_8k_index": {
+      "bytes": 7743,
+      "retrieved_utc": "2026-12-30T21:19:48+00:00",
+      "sha256": "8e03de30fcc9bad151bec1c3211b12d73ba82a82b1a87e67e9a1da2b8c99845b",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312517247395/0001193125-17-247395-index.html"
+    },
+    "ms_2017_xml": {
+      "bytes": 8924017,
+      "retrieved_utc": "2026-12-30T21:19:59+00:00",
+      "sha256": "8ad519cb071368833b3dabd33c4cb3c92af2cc42b5dd71fab0c7a5a9212a1205",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/msft-20170630.xml"
+    },
+    "ms_2018_xml": {
+      "bytes": 9577506,
+      "retrieved_utc": "2026-12-30T21:20:03+00:00",
+      "sha256": "a6def703863717bcb3c0b95505492dd5dce9b2de0ee5b427522da7e5f23e9635",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/msft-20180630.xml"
     },
     "ms_facts": {
       "bytes": 52096,

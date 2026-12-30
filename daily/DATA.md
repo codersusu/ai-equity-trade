@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。103 个输入，185,713,803 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。111 个输入，214,242,371 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -33,6 +33,16 @@
 - 本次 Nasdaq 历史报价网页接口的 2019 年 SPY 试取返回空行，Stooq 探测返回网页内容。它们没有通过本次可重建性检查。单次试取失败不能证明供应商整体无数据。公开价格只有在交叉核对后才能进入正式样本。
 
 SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)和[开发者资源](https://www.sec.gov/developer)。脚本单进程串行、SEC 请求间至少 1.05 秒，优先使用季度包和内容缓存。机构或个人的合规联系标识可在运行时设置，禁止提交个人邮箱、API 凭据、付费文件和签名下载地址。遇限流停止，遵从服务器要求。公开网页和免费下载都不等同于允许再分发。日本公开行情遵循 [JPX 条款](https://www.jpx.co.jp/english/term-of-use/index.html)。
+
+### 免费账户能否支持收盘后决策
+
+**优先验收 Alpaca Basic 的已有历史区间。** 这是基于公开接口说明的选择。本轮没有登录、申请密钥、改变订阅或取得受限行情。先核对个人研究、程序调用、存储和共享权限，相关[使用条款](https://files.alpaca.markets/disclosures/library/TermsAndConditions.pdf)与[交易所订户协议](https://files.alpaca.markets/disclosures/library/NASDAQ+OMX+Global+Subscriber+Agreement.pdf)不能靠“免费”推定。原始明细不进入公有仓库。
+
+- [方案说明](https://docs.alpaca.markets/docs/about-market-data-api)列出美股和 ETF 数据自 2016 年开始，Basic 免费、历史上限每分钟 200 次，实时股票流仅 IEX。[FAQ](https://docs.alpaca.markets/docs/market-data-faq)明确历史综合行情查询的 `end` 需至少落后当前时钟 15 分钟。收盘后可以等数据，先验证延迟的 `feed=sip`。实时全市场的月费方案没有优先购买理由。不能假设 2016 年初每个标的、每个端点皆有数据。
+- [历史日线](https://docs.alpaca.markets/reference/stockbars)显式传 `adjustment=raw`，按纽约日分桶。时间戳是区间标签。成交条件可能只影响量、不更新价，无合格价格可能缺整根。按 `next_page_token` 取尽所有页，不能凭每页返回不足上限判断结束。综合日线开盘、IEX 第一笔与主上市地开盘竞价应分别存放。
+- [历史竞价](https://docs.alpaca.markets/us/reference/stockauctions-1)只接受 SIP。[公开接口示例和字段约束](https://docs.alpaca.markets/us/reference/stockauctions-1.md)里，同一股票同日开盘数组中有两个交易所、不同价格，单家还可能有多个标志。价格、时戳、交易所、成交条件必填，成交股数并非必填。须用当日主上市地和当时有效的条件字典选记录，保留原始精度。多条冲突、无主场、停牌或改期须人工核对。没有股数不得推算参与率或容量。示例仅说明格式，未计入历史行情样本。
+- [更名规则](https://docs.alpaca.markets/docs/market-data-faq)会按查询日标识把旧代码历史标为新名。`asof=-` 关闭映射。文档中的 FB 更名例子里，历史映射在变更次日才出现。`asof` 不是名册的历史发布日期。[资产列表](https://docs.alpaca.markets/us/reference/get-v2-assets-1)没有给出任意历史日完整普通股名册的保证。[公司行为](https://docs.alpaca.markets/reference/corporateactions-1)默认可能漏掉未处理的不完整记录，未承诺首次到达时间。两者都不能独自解决幸存者偏差。
+- **拟验收顺序。** 有合法访问条件时，仅在开发与滚动数据质检区抽取 SPY、QQQ、AAPL 的 2019–2020 月末及下一交易日，另查 2019 年 GCI 换主体、CELG 最后交易和 2020 年 AAPL 拆股。保存原始代码、映射对照、查询上下界、接收时间、缺行原因和竞价标志。先比日线与主场竞价，再对发行人事件、独立来源和现金账。任何不能解释的时钟、主体、币种或价格口径冲突均隔离。通过抽样仍不能把 2016 年前的数据缺口消掉。
 
 ### 如何核对论文、市场规则和数据说明
 
@@ -108,6 +118,8 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 实验输入 | 提取脚本提交号、供应商版本、文件 SHA-256、交易日历和时区版本、参数、失配样本及排除原因。写入新快照，禁止覆盖旧原件。只在许可期限内保留 |
 
 **时点规则。** 有效时间回答“这条记录描述哪一天”，可用时间回答“那时能否知道”。原始 SEC 文件先从受理时间、实际公开时间和可证实的发布延迟中取保守的可用时点。供应商加工数据还要加入首版交付和运算完成时间。历史重建依赖有证据的公布时钟，不能把今天下载时间当成当年的发布时间。前瞻采集以真实首次取得时间为准。
+
+**首轮已实现的边界。** [披露核查](audit/disclosures.py)对单一公司、期间和概念核对三份原始 XBRL 实例、两次 8-K 附件和准则转换表。另用[合成事件](tests/test_disclosures.py)验证严格的 `as_of` 查询。只有同一个会计含义的记录才可比较版本。以受理、公开、收到、处理完成四个时刻的最大值为门槛，缺时钟不放行，通过后按原始受理先后取版本，避免迟到的旧文档撤销修订。同一受理时刻冲突时停止。该示例不处理撤稿或多证据源合并，不能把受理日赋给所有时钟。SEC [索引说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)还指出部分晚间文件次工作日传播，季度索引可在事后更正。[接口延迟](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)是传播之后的典型处理时长，不是上限。
 
 若只有公告日期，至少按该日当地结束后才可见处理，并附加延迟压力。若连首次公开日期也无法证明，移出主试验。`as_of(cutoff)` 只能访问可用时间不晚于截止时刻的记录，选当时最后版本。加入未来的修订、退市、股价和拆股后，旧时点的信号、持股数量和委托必须保持不变。
 
