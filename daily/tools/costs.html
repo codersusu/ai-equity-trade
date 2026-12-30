@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>检查、交易与费用 · AI 股票量化研究</title>
+<style>
+  :root {
+    color-scheme:light dark;
+    --background:light-dark(#f5f6f1,#112321);
+    --foreground:light-dark(#14392f,#edf6ee);
+    --card:light-dark(#ffffff,#19332f);
+    --border:light-dark(#d0dcd7,#44665d);
+    --muted:light-dark(#e8eeea,#29463f);
+    --muted-foreground:light-dark(#4a655d,#bbd3cb);
+    --viz-series-1:light-dark(#107867,#56cbb8);
+    --viz-series-2:light-dark(#bf652a,#f8ac70);
+    --viz-series-3:light-dark(#6958ac,#b5a9f6);
+  }
+  * { box-sizing:border-box }
+  body { background:var(--background);color:var(--foreground);margin:0;
+    font:16px/1.65 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif }
+  main { max-width:860px;margin:0 auto;padding:clamp(16px,5vw,50px) clamp(12px,4vw,36px) }
+  header { display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;
+    padding-bottom:12px;border-bottom:1px solid var(--border);font-size:13px;font-weight:600 }
+  h1 { font-size:clamp(24px,4.2vw,34px);line-height:1.35;margin:30px 0 8px;letter-spacing:-.02em }
+  h2,h3,p { margin:0 }
+  h2 { font-size:19px;line-height:1.5 }
+  h3 { font-size:16px;margin-bottom:8px }
+  p,li { font-size:14px;color:var(--muted-foreground);line-height:1.8 }
+  ul { padding-left:1.15em;margin-top:8px }
+  li { margin-bottom:5px }
+  article { margin:24px 0;padding:clamp(14px,3vw,26px);
+    background:var(--card);border-radius:16px;border:1px solid var(--border) }
+  .viz-controls { display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .form-label { display:flex;flex-direction:column;gap:5px;min-width:0;font-size:14px }
+  .form-select { width:100%;font:inherit;background:var(--card);color:var(--foreground);
+    border:1px solid var(--border);border-radius:8px;padding:8px;min-height:44px }
+  .text-small { font-size:13px }
+  .text-muted { color:var(--muted-foreground) }
+  .tabular-nums { font-variant-numeric:tabular-nums }
+  .viz-row { display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap }
+  .sr-only { position:absolute;width:1px;height:1px;padding:0;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap }
+  hr { width:100%;border:0;border-top:1px solid var(--border);margin:0 }
+  details > summary { cursor:pointer }
+  footer { margin-top:24px;padding-top:12px;border-top:1px solid var(--border);
+    font-size:12px;color:var(--muted-foreground);overflow-wrap:anywhere }
+  @media(max-width:500px){
+    .viz-controls { grid-template-columns:minmax(0,1fr) }
+    .form-select { font-size:16px }
+  }
+</style>
+</head>
+<body>
+<main>
+<header><span>AI 股票量化研究　/　01</span><span>日频决策 · 跨日持仓</span></header>
+<h1>每天检查要花多少钱？</h1>
+<p>先固定每年换仓次数，只改检查频率。交易费取决于实际买卖。若每次检查都调用收费模型，分析开支会随检查次数变化。</p>
+<article>
+<noscript>需要在浏览器中允许本页脚本才能计算。所有输入和运算均在本地。</noscript>
+<!-- BEGIN INTERACTIVE -->
+<div id="equity-research-costs">
+  <style>
+    #equity-research-costs { display:grid;gap:15px;min-width:0 }
+    #equity-research-costs .eq-title { padding-inline-end:min(90px,18%);min-height:48px;text-wrap:balance }
+    #equity-research-costs .eq-title h2 { margin-bottom:4px }
+    #equity-research-costs .eq-bars { display:grid;gap:14px }
+    #equity-research-costs .eq-line { display:grid;align-items:center;
+      grid-template-columns:5.3em 1fr 6em;gap:6px 12px }
+    #equity-research-costs .eq-rate { text-align:end;font-weight:500 }
+    #equity-research-costs .eq-track { display:flex;height:15px;background:var(--muted);
+      border-radius:3px;overflow:hidden;min-width:0 }
+    #equity-research-costs .eq-line small { grid-column:2/-1;line-height:1.5 }
+    #equity-research-costs .eq-key { display:inline-block;width:10px;height:10px;
+      margin-inline-end:6px;border-radius:2px }
+    #equity-research-costs .eq-trade { background:var(--viz-series-1) }
+    #equity-research-costs .eq-data { background:var(--viz-series-2) }
+    #equity-research-costs .eq-ai { background:var(--viz-series-3) }
+    #equity-research-costs .eq-more { display:grid;gap:12px;margin-top:12px }
+    @media(max-width:460px){
+      #equity-research-costs .eq-line { grid-template-columns:1fr auto }
+      #equity-research-costs .eq-track { grid-column:1/-1;grid-row:2 }
+      #equity-research-costs .eq-line small { grid-column:1/-1 }
+    }
+  </style>
+  <div class="eq-title">
+    <h2>全年费用占本金比例</h2>
+    <div class="text-small text-muted">静态示例 · 每股 $40 · 10 个仓位各占 8% · 每次换 2 只</div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">检查频率
+      <select class="form-select" id="eq-reviews">
+        <option value="252">每日 · 252 次/年</option>
+        <option value="52">每周 · 52 次/年</option>
+        <option value="12">每月 · 12 次/年</option>
+      </select>
+    </label>
+    <label class="form-label">全年实际换仓
+      <select class="form-select" id="eq-changes">
+        <option value="0">0 次</option>
+        <option value="4">4 次</option>
+        <option value="12" selected>12 次</option>
+        <option value="52">52 次</option>
+        <option value="252">252 次</option>
+      </select>
+    </label>
+  </div>
+  <details>
+    <summary class="text-small cursor-interaction">佣金、价差与滑点、数据和 AI 费用</summary>
+    <div class="eq-more">
+      <div class="viz-controls">
+        <label class="form-label">每笔整股佣金
+          <select class="form-select" id="eq-commission">
+            <option value="1">按股收费，设上下限</option>
+            <option value="0">假设免佣金</option>
+          </select>
+        </label>
+        <label class="form-label">每侧其他摩擦
+          <select class="form-select" id="eq-friction">
+            <option value="0">0 基点</option>
+            <option value="5" selected>5 基点</option>
+            <option value="10">10 基点</option>
+            <option value="25">25 基点</option>
+          </select>
+        </label>
+      </div>
+      <div class="viz-controls">
+        <label class="form-label">每个账户承担的年数据费
+          <select class="form-select" id="eq-data">
+            <option value="0">$0</option>
+            <option value="299">$299</option>
+            <option value="499">$499</option>
+          </select>
+        </label>
+        <label class="form-label">每次检查的 AI 开支
+          <select class="form-select" id="eq-ai">
+            <option value="0">$0</option>
+            <option value="1">$0.01</option>
+            <option value="10">$0.10</option>
+            <option value="100">$1.00</option>
+          </select>
+        </label>
+      </div>
+      <div class="text-small text-muted">按股计费示例 · 每股 $0.005 · 每单最低 $1 · 订单金额的 1% 封顶</div>
+    </div>
+  </details>
+  <hr>
+  <div aria-live="polite" aria-atomic="true" class="eq-bars tabular-nums">
+    <div id="eq-total"></div>
+    <div id="eq-options" class="text-small text-muted"></div>
+    <div class="eq-bars" id="eq-bars"></div>
+    <div class="viz-row text-small">
+      <span><i class="eq-key eq-trade"></i>交易费</span>
+      <span><i class="eq-key eq-data"></i>数据费</span>
+      <span><i class="eq-key eq-ai"></i>AI 开支</span>
+    </div>
+    <div class="text-small text-muted" id="eq-long"></div>
+    <div class="text-small" id="eq-alert" hidden></div>
+  </div>
+</div>
+<script id="eq-cost-model">
+// Money is integer microdollars until presentation. One cent × 1 bp is one microdollar.
+function annualCost(balance, {reviews, changes, commission, friction, data, ai}) {
+  const valid = [1000,10000,100000].includes(balance)
+    && [12,52,252].includes(reviews) && [0,4,12,52,252].includes(changes)
+    && changes <= reviews && [0,1].includes(commission)
+    && [0,5,10,25].includes(friction) && [0,299,499].includes(data)
+    && [0,1,10,100].includes(ai);
+  if (!valid) throw new RangeError("Invalid cost scenario");
+  const orders = changes * 4;
+  const notionalCents = balance * 8;
+  const shares = notionalCents / 4000;
+  const oneFee = Math.min(notionalCents * 100, Math.max(1000000, shares * 5000));
+  const fees = orders * commission * oneFee;
+  const other = orders * notionalCents * friction;
+  const parts = [fees + other, data * 1000000, ai * reviews * 10000];
+  const total = parts.reduce((sum, cost) => sum + cost, 0);
+  return {balance, shares, orders, fees, other, parts, total, pct:total / (balance * 10000)};
+}
+</script>
+<script>
+(() => {
+  const root = document.getElementById("equity-research-costs");
+  const get = name => root.querySelector("#eq-" + name);
+  const keys = ["reviews","changes","commission","friction","data","ai"];
+  const defaults = {reviews:252,changes:12,commission:1,friction:5,data:0,ai:0};
+  const money = n => "$" + (n/1000000).toLocaleString("en-US",
+    {minimumFractionDigits:2,maximumFractionDigits:2});
+  const partLabels = ["交易","数据","AI"];
+  const colors = ["trade","data","ai"];
+  function element(tag, style, text) {
+    const node = document.createElement(tag);
+    node.className = style;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function draw(save) {
+    const reviews = Number(get("reviews").value);
+    const changes = get("changes");
+    let adjusted = false;
+    if (Number(changes.value) > reviews) {
+      changes.value = String(reviews);
+      adjusted = true;
+    }
+    for (const opt of changes.options) opt.disabled = Number(opt.value) > reviews;
+    const config = Object.fromEntries(keys.map(k => [k,Number(get(k).value)]));
+    const rows = [1000,10000,100000].map(b => annualCost(b,config));
+    const maximum = Math.max(...rows.map(r => r.pct));
+    const {orders} = rows[0];
+    get("total").textContent = reviews + " 次检查　" + orders + " 笔订单　双边成交额为本金的 "
+      + (orders*0.08).toFixed(2) + " 倍";
+    get("options").textContent = (config.commission ? "按股计费" : "假设免佣金")
+      + " · 每侧 " + config.friction + " 基点 · 数据 $" + config.data + "/年 · AI $"
+      + (config.ai/100).toFixed(2) + "/次";
+    get("bars").replaceChildren();
+    for (const r of rows) {
+      const line = element("div","eq-line");
+      const bar = element("div","eq-track");
+      bar.setAttribute("aria-hidden","true");
+      r.parts.forEach((value,i) => {
+        const segment = element("div","eq-" + colors[i]);
+        const percent = value / (r.balance*10000);
+        segment.style.width = (maximum === 0 ? 0 : 100*percent/maximum) + "%";
+        bar.append(segment);
+      });
+      const rate = r.pct > 0 && r.pct < 0.001 ? "<0.001%" : r.pct.toFixed(3) + "%";
+      const values = r.parts.map((v,i) => partLabels[i] + " " + money(v));
+      const label = element("span","","$" + r.balance.toLocaleString("en-US"));
+      line.append(label,bar,element("span","eq-rate",rate),
+        element("small","text-small text-muted",values.join("  +  ") + "  =  " + money(r.total)));
+      get("bars").append(line);
+    }
+    get("long").textContent = "按期初本金计算 · 预留现金 20% · 不含初始建仓及税费";
+    const notes = [];
+    if (adjusted) notes.push("换仓次数已调至全年检查次数上限。");
+    const over = rows.filter(r => r.pct > 20);
+    if (over.length) notes.push(over.map(r => "$" + r.balance.toLocaleString("en-US")).join("、")
+        + " 的费用超过预留现金，固定持仓假设无法维持。");
+    get("alert").hidden = !notes.length;
+    get("alert").textContent = notes.join(" ");
+    if (save && window.openai?.setWidgetState) {
+      window.openai.setWidgetState({modelContent:config,privateContent:null}).catch(() => {});
+    }
+  }
+  function restore(state) {
+    const saved = state?.modelContent;
+    for (const key of keys) {
+      const field = get(key);
+      const value = saved?.[key];
+      field.value = [...field.options].some(o => Number(o.value) === value)
+        ? String(value) : String(defaults[key]);
+    }
+    draw(false);
+  }
+  keys.forEach(key => get(key).addEventListener("change",() => draw(true)));
+  window.addEventListener("openai:set_globals", event => {
+    const globals = event.detail?.globals;
+    if (globals && "widgetState" in globals) restore(globals.widgetState);
+  });
+  restore(window.openai?.widgetState);
+})();
+</script>
+<!-- END INTERACTIVE -->
+</article>
+<h3>怎样理解这笔开销</h3>
+<ul>
+  <li>十个仓位，每个用期初本金的 8%，每次卖出两只、买入两只。股价恒为 40 美元。三档本金每笔分别为 2 股、20 股和 200 股。三个账户是独立情景，年数据费分别全额计入。</li>
+  <li>示例佣金取每股 0.005 美元和每笔 1 美元中较高者，再以订单金额的 1% 封顶。单侧摩擦以成交额计，1 个基点等于 0.01%。免佣假设也保留非佣金成本。任何参数都不代表券商报价。</li>
+  <li>每次检查最多换仓一次。若检查次数降到当前换仓次数之下，换仓次数同步降至新上限。AI 开支由用户假设，每次检查独立计费。数据订阅是年度固定成本。</li>
+  <li>这是现金流量级的比较。没有起始建仓、清仓、价格变化、税、现金收益、估值、交收或复利。总费用除以期初本金，不可直接从策略年化收益中相减。未验证任何交易结果。</li>
+</ul>
+<footer>研究口径见 github.com/codersusu/ai-equity-trade 的 daily/RESULTS.md 第 5 节及 daily/DATA.md。版本 1 · 本地运行 · 无外部资源</footer>
+</main>
+</body>
+</html>
