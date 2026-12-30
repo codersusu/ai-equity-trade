@@ -76,3 +76,9 @@
 **实施补充，仍在首次计算组合收益之前。** B、M、V、F、X 相对各自原账户做 26 项日收益差，另比较 X.100、X.sec、X.ex 与 X.sp，共 29 项同时校正。证券名次按 L 或 R 排，等权 ETF 组预分资金，未使用份额留在现金。部分成交压力把实际买入量截到入口分钟量 1%，若卖出量超过出口分钟量 1% 再扣 10 bp。P.add 和 P.drop 以决策前最后一根已知收盘价为准。V 的前收取上个交易日 15:59 末价乘以除息因子，短市、缺价和拆分日跳过。股息因子取当日分红对前一日价格的比例，复权缩放在分子分母中抵消。[IWF 在 2026 年 4 月 29 日有 4 比 1 拆分](https://query1.finance.yahoo.com/v8/finance/chart/IWF?period1=1775088000&period2=1797984000&interval=1d&events=div%2Csplits)，仅日线核验恢复标价单位。
 
 追加事后核验 [Rule 605 原字段定义第 VI(a) 节](https://www.govinfo.gov/content/pkg/FR-2001-04-17/pdf/01-9504.pdf)、[SEC 修订前规则概述](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和 [Citadel](https://www.citadelsecurities.com/rule-605-606-statements)、[Virtu](https://www.virtu.com/about/transparency/rule-605-and-606-reporting/) 两处交易中心的市价单月报。留出按实际股数匹配当月与前两月（t−2）的有效价差、报告成交股数及秒级分桶。100 股以下和 10,000 股以上不外推。不用它选股或下单，也不把全月成交比例解释为此策略的成交概率。
+
+## 5　训练后、验证前的审计
+
+[训练选择](results/selection.csv)锁定为 IYT、XLE、XLU、QQQ，含净亏损的 IYT。[逐页对比](results/filing_conflicts.csv)和[年度统计](results/bulk_comparison.csv)显示，203,817 条披露与 SEC 批量文件按 UTC 对齐时有 161 条例外，均已核对原件。文件头口径覆盖其中 157 条隔夜事件，机械按批量时间转换会漏 128 条、多纳入 4 条。[夜间 ZIP](results/sec_meta.json)来自滚动快照且有一条完全相同的强生重复记录。ZIP 只作审计，不驱动规则。185,198 条关联了报表的 8-K 中，185,188 条报表受理晚于公告，全部以独立申报时点约束 EPS。
+
+附加成交审计沿用[第一阶段交易报告口径](../PLAN.md)，对最后切片全期 39 个月的 [FINRA/NYSE 场外报告设施卖空明细](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/monthly-short-sale-volume-files)逐月核对。固定基准往返与其已发生的股数，优先使用同一分钟第一有记录秒的价格中位数，双边各容许 60 秒。另检验两端均前移、后移一分钟和延迟数秒。无配对不补值，不视为能以该价成交。此项与同日 SPY、无事件时钟、覆盖和错价核查均为诊断，不增设交易候选或改变门槛。

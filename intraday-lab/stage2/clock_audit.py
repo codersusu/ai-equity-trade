@@ -69,12 +69,35 @@ def request_detail(row, download):
                 equal=int(when == str(row.local)), item_202=int("Item 2.02" in text), url=url)
 
 
-def bulk_check(data):
+def clock_effect(frame):
+    """What if the SEC ZIP Z-suffixed wall clocks were all treated as UTC?"""
+    from ledger import CAL
+    import numpy as np
+    calendar = CAL.dates
+    cutoff = calendar+pd.Timedelta(hours=9, minutes=15)
+    closes = calendar+pd.Timedelta(hours=16)
+    out = frame.copy()
+    for k, stamp in [
+        ("header", pd.to_datetime(frame.reported_et)),
+        ("zip", pd.to_datetime(frame.sec_zip, utc=True, format="mixed").dt.tz_convert(ZONE).dt.tz_localize(None))]:
+        loc = cutoff.searchsorted(stamp)
+        prev = loc-1
+        found = ((loc > 0) & (loc < len(calendar)) & CAL.full[prev] &
+                 (stamp >= closes[prev]) & CAL.full[np.minimum(loc, len(calendar)-1)])
+        out[k+"_window"] = np.where(found, calendar[np.minimum(loc, len(calendar)-1)]
+                                             .strftime("%Y-%m-%d"), "")
+    return out
+
+
+def bulk_check(data, download=False):
     bulk = pd.read_csv(CACHE/"filings.csv.gz", keep_default_na=False,
                        usecols="cik accessionNumber filingDate acceptanceDateTime items form".split())
     bulk = bulk.loc[(bulk.form == "8-K") &
                     bulk["items"].str.contains(r"(?:^|,)\s*2\.02\s*(?:,|$)")].copy()
     bulk = bulk.rename(columns={"accessionNumber": "accession"})
+    # The 2026-12-30 ZIP repeats the identical Johnson & Johnson accession
+    # 0000200406-18-000049. Conflicting keys still fail the strict join.
+    bulk = bulk.drop_duplicates()
     stmt = pd.read_parquet(RAW/"earnings.parquet",
                            columns=["cik", "accession_number", "statement_accepted_at", "knowledge_date"])
     stmt = stmt.rename(columns={"accession_number": "accession"})
@@ -87,6 +110,16 @@ def bulk_check(data):
     pair["same_utc"] = pair.announced_at.eq(parsed)
     pair["mislabelled_et"] = pair.local.eq(parsed.dt.tz_localize(None))
     pair["other_or_missing"] = ~(pair.same_utc | pair.mislabelled_et)
+    unusual = pair.loc[~pair.same_utc].copy()
+    detail = []
+    for r in unusual.itertuples():
+        row = request_detail(r, download)
+        row["sec_zip"] = r.acceptanceDateTime
+        detail.append(row)
+    if detail:
+        out = clock_effect(pd.DataFrame(detail))
+        out.to_csv(CACHE/"filing_conflicts.csv", index=False)
+        print("Original pages checked", len(out), int(out.equal.sum()), flush=True)
     pair["statement"] = pair.statement_accepted_at.notna()
     pair["later"] = pair.statement_accepted_at > pair.announced_at
     pair["knowledge_equals_header"] = pair.statement & pair.knowledge_date.eq(pair.announced_at)
@@ -112,7 +145,7 @@ def main(download=False, bulk=False):
         pinned = pd.read_csv(HOME/"filing_sample.csv", keep_default_na=False)
         pd.testing.assert_frame_equal(pinned, result)
     if bulk:
-        out = bulk_check(data)
+        out = bulk_check(data, download)
         out.to_csv(CACHE/"bulk_comparison.csv", index=False, float_format="%.4f")
         print(out.sum(numeric_only=True))
 
