@@ -10,11 +10,11 @@
 
 | 研究或案例 | 发现、反证及本轮用途 |
 |---|---|
-| [Barber 等，JFM 2014，全文](https://faculty.haas.berkeley.edu/odean/papers/Day%20Traders/The%20Cross-Section%20of%20Speculator%20Skill.pdf)；[SEBI 2024，第 1–2 页](https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818619980.pdf) | 台湾 1992–2006 年账户中能持续、可预测地实现费后正异常收益的日内交易者不足 1%。印度 2022–23 财年，前十大券商样本中 71% 的现货日内个人交易者净亏。两项统计口径不同，都不能直接外推为某一美股规则的胜率。 |
-| [Gao 等，JFE 2018，摘要](https://ideas.repec.org/a/eee/jfinec/v129y2018i2p394-414.html)；[Rosa，摘要](https://doi.org/10.1002/fut.22375) | 前者使用 1993–2013 年标普 ETF，前收至 10 点的收益预测最后半小时，在高波动、大成交量及重大宏观消息日较强。后者发现隔夜预测尾盘收益在样本外消失，信号强弱可能重要。固定方向检验，不按结果寻找最佳阈值。 |
-| [Baltussen 等，JFE 2021，摘要](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html)；[Ivanov 与 Lenkey，美联储研究，全文](https://www.federalreserve.gov/econresdata/feds/2014/files/2014106pap.pdf) | 60 多种期货的尾盘延续可由负 gamma 对冲需求解释，预测变量为前收到最后半小时开始前。另一项研究表明资金流可大幅抵消杠杆 ETF 机械再平衡。仅见价格延续不足以识别谁在交易。 |
+| [Barber 等，JFM 2014，全文](https://faculty.haas.berkeley.edu/odean/papers/Day%20Traders/The%20Cross-Section%20of%20Speculator%20Skill.pdf) · [SEBI 2024，第 1–2 页](https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818619980.pdf) | 台湾 1992–2006 年账户中能持续、可预测地实现费后正异常收益的日内交易者不足 1%。印度 2022–23 财年，前十大券商样本中 71% 的现货日内个人交易者净亏。两项统计口径不同，都不能直接外推为某一美股规则的胜率。 |
+| [Gao 等，JFE 2018，摘要](https://ideas.repec.org/a/eee/jfinec/v129y2018i2p394-414.html) · [Rosa，摘要](https://doi.org/10.1002/fut.22375) | 前者使用 1993–2013 年标普 ETF，前收至 10 点的收益预测最后半小时，在高波动、大成交量及重大宏观消息日较强。后者发现隔夜预测尾盘收益在样本外消失，信号强弱可能重要。固定方向检验，不按结果寻找最佳阈值。 |
+| [Baltussen 等，JFE 2021，摘要](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html) · [Ivanov 与 Lenkey，美联储研究，全文](https://www.federalreserve.gov/econresdata/feds/2014/files/2014106pap.pdf) | 60 多种期货的尾盘延续可由负 gamma 对冲需求解释，预测变量为前收到最后半小时开始前。另一项研究表明资金流可大幅抵消杠杆 ETF 机械再平衡。仅见价格延续不足以识别谁在交易。 |
 | [Heston、Korajczyk 与 Sadka，JF 2010，摘要](https://ideas.repec.org/a/bla/jfinan/v65y2010i4p1369-1407.html) | 个股相同半小时在不同交易日有延续，持续至少 40 日。短于一小时的反转可能来自暂时流动性失衡与成交价在买卖两侧交替。本轮分别测同一时段的重复需求、急跌修复、异常放量趋势，并检查执行延迟。 |
-| [Lucca 与 Moench，纽约联储，全文](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr512.pdf)；[Kurov 等，FRL 2021，摘要](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3134546) | 早期研究发现例行 FOMC 公告前有较高超额收益，后续研究延伸至 2019 年，发现 2015 年后基本消失。只截取当日公告前的部分，不承担前夜或公告跳空，不能完全复制原论文。 |
+| [Lucca 与 Moench，纽约联储，全文](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr512.pdf) · [Kurov 等，FRL 2021，摘要](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3134546) | 早期研究发现例行 FOMC 公告前有较高超额收益，后续研究延伸至 2019 年，发现 2015 年后基本消失。只截取当日公告前的部分，不承担前夜或公告跳空，不能完全复制原论文。 |
 | [Limkriangkrai 等，PBFJ 2023，摘要](https://ideas.repec.org/a/eee/pacfin/v80y2023ics0927538x2300152x.html) | 亚太首尾动量在日本、中国较突出，韩国较弱，香港、新加坡证据不足。将同一可观察规则移到当地 ETF，控制各自交易时钟与费用。 |
 | [Huang、Jorion、Lee、Schwarz，FEDS 2024，全文](https://www.federalreserve.gov/econres/feds/files/2024080pap.pdf) | 15 万笔真实交易，券商分配给不同做市商的成交成本持续有差异。这支持按实际成交披露校验数量级，也解释了为何不能把跨券商均值当作某个账户的保证。 |
 | [SEC 工作人员复盘，2015-08-24，首页](https://www.sec.gov/marketstructure/research/equity_market_volatility.pdf) | SPY 较前收低开 5.2%，09:35 前跌至 −7.8%，09:40 已收复开盘价。开盘流动性供给和价格发现可制造反转，也可能恰好在最需要时无法成交。拒绝用同一根高低价的有利顺序构造收益。 |
@@ -33,7 +33,7 @@
 | 输入 | 初检与边界 |
 |---|---|
 | [SPY 分钟](https://github.com/prsdro/spy/tree/36c18e584a32cd3b4f119a15ef786e3a023fdcb7) | 与旧项目共用上游，另写解析和回测。2000 年每个正常交易日均有缺条，先从 2007 年取样。2016 年 7 月精确重复 7,800 条，8 月整月缺失。2020 年 3 月四个熔断日各缺 14 条。时间解释为纽约时区的分钟起点。首笔与日线开盘价有时明显不符。 |
-| [Doug Barton-Smith，Kaggle v374](https://www.kaggle.com/datasets/brtnsmth/intraday-market-data/versions/374) | 作者标注 CC0，Thinkorswim 经 Excel RTD 和数据库记录，约 3 秒更新，2020–2026。使用 SPY、QQQ、IWM 同步屏幕值。文件可能倒序、整周缺失、重复、陈旧、无表头或分隔符不同。2020-08-14 与 08-21 两周只保留到分钟，不能用于秒级延迟。记录时间不是交易所时间，既非逐笔成交也非盘口。 |
+| [Doug Barton-Smith，Kaggle v374](https://www.kaggle.com/datasets/brtnsmth/intraday-market-data/versions/374) | 作者标注 CC0，Thinkorswim 经 Excel RTD 和数据库记录，约 3 秒更新，2020–2026。使用 SPY、QQQ、IWM 同步屏幕值。文件可能倒序、整周缺失、重复、陈旧、无表头或分隔符不同。2020-08-14 与 08-21 两周只保留到分钟，不能用于秒级延迟。屏幕记录缺少交易所时间、逐笔成交和盘口。 |
 | [sujalgawas 两个分片](https://huggingface.co/datasets/sujalgawas/trade-1min-stock-5-yrs/tree/d9a6948f2297ca2b1b3ab030f067faa19e3cbb26) | 名称写 5 年，实际 8,649,731 行只跨 2025-03-28 至 2026-09-28。UTC 时间，3 只 ETF 和 [全部 65 只股票](stocks.csv)，只用 OHLCV。大量低成交量和缺条，不假设全市场覆盖。行业为研究员粗分类，缺退市股与当时成分，有事后选样偏差。 |
 | [Yahoo Finance](https://finance.yahoo.com/quote/SPY/history/) | 日线用未作分红调整的 close 和除息日金额，限无近期拆分的三只 ETF。小时线仅用本地同日比值。部分市场首小时量常为零，拒绝用其做流动性筛选。校正时区、严格截断附赠的实时记录。小时历史滚动失效，保存本地快照尤其重要。 |
 | [美联储日历](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)和[历史会议](https://www.federalreserve.gov/monetarypolicy/fomc_historical.htm) | [逐条声明地址](fomc.csv)，从[2013-03 统一 14 点公告](https://www.federalreserve.gov/newsevents/pressreleases/monetary20130313a.htm)起。排除临时会、书面表决与 2020 年 3 月取消的例会。不用声明文本及事后分类。按最终公布的例会日期近似当时日程，未逐次锁定日历修订版本。 |
@@ -44,7 +44,7 @@
 
 [SEC 定义](https://www.law.cornell.edu/cfr/text/17/242.600)下有效价差是相对于基准中点、以交易方向计的价格偏离的两倍。新制 605 合并 ODD 与 ROUND，排除纯碎股。按已执行股数（本地加转出成交）加权字段 35，并用字段 34 除以 32 复核量级。字段 33/32 是报价价差近似值。MXXNN 为市价，LYNNN 为可成交限价，LNNNN 为已进入可成交状态的非市价化限价，LNYNN 为中点或更优限价。第 52 项只统计后两类中有部分或全额成交的订单。第 12、13 项之和与第 10 项的比率是股数口径，不能解释成每笔全成概率，也不要求与撤单比例加总为一。时间桶由到单或可执行时点起算，未计个人端延迟。
 
-2–5 万美元 SPY 市价单在这两个渠道中合计 137,348 单，近似报价价差 0.251 bp，有效价差 0.067 bp；在 5 千至 1 万美元档，65 只股票的上述中位数为 3.88 和 0.45 bp。披露中同档 ETF 与个股的差别明显。选择额外摩擦缓冲，不叠加两种价差，不预支价格改善。没有逐笔 NBBO、队列深度或完整的全美个股清单，不把小盘抢单、做市、空头、ETF 套利列入可用候选。
+2–5 万美元 SPY 市价单在这两个渠道中合计 137,348 单，近似报价价差 0.251 bp，有效价差 0.067 bp。在 5 千至 1 万美元档，65 只股票的上述中位数为 3.88 和 0.45 bp。披露中同档 ETF 与个股的差别明显。选择额外摩擦缓冲，不叠加两种价差，不预支价格改善。没有逐笔 NBBO、队列深度或完整的全美个股清单，不把小盘抢单、做市、空头、ETF 套利列入可用候选。
 
 - 美国[现金账户](https://www.finra.org/investors/insights/frequent-intraday-trading)以已结算现金全额支付，不能卖完循环使用未结算款再当日卖出。主模拟按[现行 T+1](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin)重放。另按 [2017-09-05](https://www.sec.gov/newsroom/press-releases/2017-68-0) 前 T+3、之后 T+2、2024-05-28 起 T+1 做历史重放。近似结算日取交易日再排除[联储假日](https://www.frbservices.org/about/holiday-schedules)中 10 月第二个周一与退伍军人节（周日顺延）。特殊休市可能仍有偏差。
 - 保证金账户要问具体券商是否迁移。[原规则](https://www.finra.org/rules-guidance/notices/21-13)通常以 5 个营业日内至少 4 次日内且占比超过 6% 认定 PDT，亦可据预期认定，最低净值 25,000 美元。[FINRA 26-10](https://www.finra.org/rules-guidance/notices/26-10)于 2026-06-04 生效，过渡可至 2027-10-20。已实施者取消上述两项限制，检查日内保证金缺口。[使用融资](https://www.finra.org/investors/insights/intraday-margin-requirements)通常至少 2,000 美元，可融资股票多头维持比例最低一般 25%，券商可加码。
