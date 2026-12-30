@@ -24,6 +24,18 @@ class DesignTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             describe(d)
 
+    def test_control_cannot_learn_from_validation(self):
+        for field, value in (
+            ("fit_on", "walk_forward"),
+            ("secondary_role", "confirmatory"),
+            ("reestimate_on_evaluation_data", True),
+            ("unresolved_input", "drop"),
+        ):
+            d = read_draft()
+            d["exposure_checks"][field] = value
+            with self.assertRaises(ValueError):
+                describe(d)
+
     def test_required_growth_excludes_fixed_loss_years(self):
         for target in (0.5, 1):
             required = other_years_cagr(target, [-0.3, -0.3], 10)

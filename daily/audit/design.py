@@ -30,6 +30,18 @@ def candidate_cells(plan):
         previous_end = b
     fees = plan["cost_scenarios"]
     capital = plan["capital_usd"]
+    checks = plan["exposure_checks"]
+    require(
+        checks["fit_on"] == "development"
+        and checks["frozen_through_validation"] is True
+        and checks["reestimate_on_evaluation_data"] is False
+        and checks["unresolved_input"] == "block"
+        and checks["for_primary"] == plan["families"]["A"]["primary"]
+        and checks["primary_reference"] == plan["families"]["A"]["control"]
+        and checks["secondary_reference"] != checks["primary_reference"]
+        and checks["secondary_role"] == "diagnostic_only",
+        "exposure control must be fixed without the evaluation sample",
+    )
     require(
         plan["primary_cost"] in fees and len(capital) == len(set(capital)) and min(capital) > 0,
         "bad axes",
@@ -126,6 +138,7 @@ def describe(plan):
         "proposed_signal_variants": len({k[0] for k in cells}),
         "proposed_variant_capital_cost_cells": len(cells),
         "primary_cells": [list(k[:3]) for k in cells if k[-1]],
+        "exposure_checks": plan["exposure_checks"],
         "walk_forward_years": n,
         "known_sd_iid_example_only": [
             planning_precision(

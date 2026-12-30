@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "status": "proposal_only",
   "currency": "USD",
   "max_gross_exposure": 1,
@@ -62,6 +62,20 @@
   "familywise_alpha": 0.05,
   "one_sided": true,
   "multiple_testing": "Holm",
+  "exposure_checks": {
+    "for_primary": "A0",
+    "fit_on": "development",
+    "frozen_through_validation": true,
+    "primary_reference": "SPY_CASH_FIXED_TRAIN_SHARE",
+    "primary_weight": "fraction_of_valid_month_ends_in_risk_on_state",
+    "secondary_reference": "SPY_CASH_FIXED_TRAIN_VOL_RATIO",
+    "secondary_role": "diagnostic_only",
+    "secondary_weight": "min(1,sd_of_monthly_A0_simple_return_minus_cash_return/sd_of_monthly_SPY_simple_return_minus_cash_return)",
+    "rebalancing": "month_end",
+    "denominator_zero": "undefined",
+    "unresolved_input": "block",
+    "reestimate_on_evaluation_data": false
+  },
   "families": {
     "A": {
       "name": "spy_trend",

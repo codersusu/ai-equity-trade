@@ -37,10 +37,11 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover
 .venv/bin/python -m audit --costs
 .venv/bin/python -m audit.design
+.venv/bin/python -m audit.attribution
 .venv/bin/python -m audit.references
 ```
 
-`audit.design` 只检查提案，列出两个主比较、总规格数、资金与费用组合数及独立正态示例下的检验精度。它不运行任何交易规则。
+`audit.design` 只检查提案，列出两个主比较、总规格数、资金与费用组合数及独立正态示例下的检验精度。它不运行任何交易规则。`audit.attribution` 用四期手算和一个两点分布说明[为何相同平均仓位未必同风险](RESULTS.md#平均仓位相同承担的风险也相同吗)。
 
 `audit.references` 离线检查四份核心文档的链接和[出处索引](evidence/references.jsonl)，区分引用、带版本的输入和实际运行。它不访问外部网址，无法保证网站今后仍可访问。
 
