@@ -248,6 +248,7 @@
 {"url": "https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/quantconnect/us-equity-security-master", "kind": "public_document", "bytes": 449282, "sha256": "9638824776355ac2796e13bcaaa627c10baec531773e7775f621e5813dbf9b4e", "retrieved_utc": "2026-12-30T20:03:01+00:00"}
 {"url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/trade-fills/supported-models/equity-model", "kind": "public_document", "bytes": 454270, "sha256": "8c5be946cfe4b5012d2392cc50c6f053e80362660e7e0b4e3dfb67f202ca0c40", "retrieved_utc": "2026-12-30T20:03:05+00:00"}
 {"url": "https://www.quantrocket.com/pricing/", "kind": "public_document", "bytes": 104287, "sha256": "45d6e88774f359757fdbed98fc0f935278882725a9162e5688b4c78ead6df670", "retrieved_utc": "2026-12-30T20:04:41+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/daily-index/2021/QTR3/master.20210702.idx", "kind": "audit_input", "key": "hertz_daily_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312519317490/d827180d497.htm", "kind": "audit_input", "key": "splg_mandate"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm", "kind": "audit_input", "key": "splg_ticker"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420111552/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-03-31"}
@@ -276,9 +277,12 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421217558/primary_doc.xml", "kind": "audit_input", "key": "ncen_mtum_2021"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1143313/000087666119001026/primary_doc.xml", "kind": "audit_input", "key": "american_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1143362/000087666119001171/primary_doc.xml", "kind": "audit_input", "key": "arca_25"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/0001193125-21-023867-index.html", "kind": "audit_input", "key": "exit_penney_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm", "kind": "audit_input", "key": "penney_8k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1209466/000175272419205373/0001752724-19-205373-index.html", "kind": "audit_input", "key": "spvm_2019_other_class"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1271024/000087666116001454/primary_doc.xml", "kind": "audit_input", "key": "linkedin_25"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1271024/000110465916126712/a16-13234_1ex2d1.htm", "kind": "audit_input", "key": "linkedin_contract"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1271024/000110465916161289/0001104659-16-161289-index.html", "kind": "audit_input", "key": "exit_linkedin_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1271024/000110465916161289/a16-22816_18k.htm", "kind": "audit_input", "key": "linkedin_8k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/0001086364-20-000006-index.html", "kind": "audit_input", "key": "form13_blackrock_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312518349918/d673113d497.htm", "kind": "audit_input", "key": "invesco_plan_2018"}
@@ -289,6 +293,9 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1378872/000175272420230482/primary_doc.xml", "kind": "audit_input", "key": "ncen_spmo_2020"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1414040/000135445718000433/primary_doc.xml", "kind": "audit_input", "key": "sw_inactive"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1414040/000139834418013748/fp0035929_497.htm", "kind": "audit_input", "key": "sw_plan"}
+{"url": "https://www.sec.gov/Archives/edgar/data/14272/000001427221000224/bmy-20210930.htm", "kind": "audit_input", "key": "cvr_2021q3"}
+{"url": "https://www.sec.gov/Archives/edgar/data/14272/000114036119021048/ex4_1.htm", "kind": "audit_input", "key": "cvr_contract"}
+{"url": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/0001140361-21-000023-index.html", "kind": "audit_input", "key": "exit_cvr_termination_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm", "kind": "audit_input", "key": "bmy_cvr_8k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1540305/000089418919006969/a497aptusstickerbemotoadme.htm", "kind": "audit_input", "key": "bemo_change"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1547950/000121390020023946/s127084_497k.htm", "kind": "public_document", "bytes": 39690, "sha256": "ac957a43b2b0d8ae758ed8a1e1e781c08df53558662f1764e7b0fcfa1e72eda2", "retrieved_utc": "2026-12-30T22:15:33+00:00"}
@@ -314,8 +321,23 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290021000026/497K_QMOM.htm", "kind": "public_document", "bytes": 59397, "sha256": "bd012b73c15d4a704c706a0722bbfc43b6c207e0aeb87b53555b6c67224290b9", "retrieved_utc": "2026-12-30T22:18:26+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1592900/000182912620000185/alphaarchitect-qmom_497k.htm", "kind": "public_document", "bytes": 36896, "sha256": "b016cec2429f5102a27d281d9939acf33540110a2783e4b2d9526852d41f95e7", "retrieved_utc": "2026-12-30T22:18:25+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1635718/000087666119001159/primary_doc.xml", "kind": "audit_input", "key": "legacy_gci_25"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519213237/d757688dex21.htm", "kind": "audit_input", "key": "gci_contract"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519278065/d791253dex21.htm", "kind": "audit_input", "key": "gci_amendment"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519295996/0001193125-19-295996-index.html", "kind": "audit_input", "key": "exit_legacy_gci_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519295996/d722337d8k.htm", "kind": "audit_input", "key": "legacy_gci_8k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921069414/0001104659-21-069414-index.html", "kind": "audit_input", "key": "exit_hertz_proposed_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921069414/tm2116104d3_ex10-2.htm", "kind": "audit_input", "key": "hertz_rights"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921081986/0001104659-21-081986-index.html", "kind": "audit_input", "key": "exit_hertz_confirmation_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921081986/tm2119738d1_ex2-1.htm", "kind": "audit_input", "key": "hertz_plan"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921081986/tm2119738d1_ex99-1.htm", "kind": "audit_input", "key": "hertz_order"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/0001104659-21-089858-index.html", "kind": "audit_input", "key": "exit_hertz_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_8k.htm", "kind": "audit_input", "key": "hertz_8k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000110465921089858/tm2121430d1_ex10-1.htm", "kind": "audit_input", "key": "hertz_warrants"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000043/wf-form4_162525568290215.xml", "kind": "audit_input", "key": "hertz_form_43"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000049/0001657853-21-000049-index.html", "kind": "audit_input", "key": "exit_hertz_mixed_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000049/wf-form4_162525694036883.xml", "kind": "audit_input", "key": "hertz_form_49"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000055/wf-form4_162525777946113.xml", "kind": "audit_input", "key": "hertz_form_55"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000074/htz-20210630.htm", "kind": "audit_input", "key": "hertz_quarter"}
 {"url": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html", "kind": "audit_input", "key": "form13_jpmorgan_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000010/0000320193-19-000010-index.html", "kind": "audit_input", "key": "apple_q"}
 {"url": "https://www.sec.gov/Archives/edgar/data/36405/000175272419184504/0001752724-19-184504-index.html", "kind": "audit_input", "key": "nport_voo_2019-09-30_index"}
@@ -335,8 +357,10 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/0001564590-18-019062-index.html", "kind": "audit_input", "key": "ms_fy2018"}
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/msft-20180630.xml", "kind": "audit_input", "key": "ms_2018_xml"}
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/0001564590-19-001392-index.html", "kind": "audit_input", "key": "microsoft_q"}
+{"url": "https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/0001104659-19-065939-index.html", "kind": "audit_input", "key": "exit_celgene_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm", "kind": "audit_input", "key": "celgene_8k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm", "kind": "audit_input", "key": "celgene_cvr_25"}
+{"url": "https://www.sec.gov/Archives/edgar/data/816284/000114420419000539/tv510358_ex2-1.htm", "kind": "audit_input", "key": "celgene_contract"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000135445719000613/primary_doc.xml", "kind": "audit_input", "key": "celgene_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt", "kind": "audit_input", "key": "spy_annual_2009"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012310109631/b82994a1nv30d.htm", "kind": "audit_input", "key": "spy_annual_2010"}

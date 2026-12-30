@@ -163,7 +163,56 @@ def auction_data(year, end="12-31"):
     return f"{BILL_QUERY},auction_date:gte:{year}-01-01,auction_date:lte:{year}-{end}&page%5Bsize%5D=1000"
 
 
+# Closing documents and terms of several different types of security exit.
+# The timestamps are those of these particular SEC filings, not trading or credit times.
+EXIT_FILINGS = {
+    "linkedin": (1271024, "0001104659-16-161289"),
+    "celgene": (816284, "0001104659-19-065939"),
+    "legacy_gci": (1635718, "0001193125-19-295996"),
+    "penney": (1166126, "0001193125-21-023867"),
+    "hertz": (1657853, "0001104659-21-089858"),
+    "hertz_proposed": (1657853, "0001104659-21-069414"),
+    "hertz_confirmation": (1657853, "0001104659-21-081986"),
+    "hertz_mixed": (1657853, "0001657853-21-000049"),
+    "cvr_termination": (14272, "0001140361-21-000023"),
+}
+# All Form 4 filings against this issuer on one date in the SEC daily index.
+HERTZ_FORMS = {
+    29: "162525256375089",
+    31: "162525423565777",
+    33: "162525463303862",
+    35: "162525480234607",
+    37: "162525501594565",
+    39: "162525521019818",
+    41: "162525540566854",
+    43: "162525568290215",
+    49: "162525694036883",
+    50: "162525716600970",
+    51: "162525742636209",
+    52: "162525751433950",
+    53: "162525758703765",
+    54: "162525768107987",
+    55: "162525777946113",
+}
+
 URLS = {
+    **{f"exit_{name}_index": filing_index(*r) for name, r in EXIT_FILINGS.items()},
+    **{
+        f"hertz_form_{n}": f"{SEC}/data/1657853/0001657853210000{n}/wf-form4_{stamp}.xml"
+        for n, stamp in HERTZ_FORMS.items()
+    },
+    "linkedin_contract": f"{SEC}/data/1271024/000110465916126712/a16-13234_1ex2d1.htm",
+    "celgene_contract": f"{SEC}/data/816284/000114420419000539/tv510358_ex2-1.htm",
+    "cvr_contract": f"{SEC}/data/14272/000114036119021048/ex4_1.htm",
+    "cvr_2021q3": f"{SEC}/data/14272/000001427221000224/bmy-20210930.htm",
+    "gci_contract": f"{SEC}/data/1635718/000119312519213237/d757688dex21.htm",
+    "gci_amendment": f"{SEC}/data/1635718/000119312519278065/d791253dex21.htm",
+    "hertz_plan": f"{SEC}/data/1657853/000110465921081986/tm2119738d1_ex2-1.htm",
+    "hertz_order": f"{SEC}/data/1657853/000110465921081986/tm2119738d1_ex99-1.htm",
+    "hertz_rights": f"{SEC}/data/1657853/000110465921069414/tm2116104d3_ex10-2.htm",
+    "hertz_quarter": f"{SEC}/data/1657853/000165785321000074/htz-20210630.htm",
+    "hertz_warrants": f"{SEC}/data/1657853/000110465921089858/tm2121430d1_ex10-1.htm",
+    "hertz_daily_index": f"{SEC}/daily-index/2021/QTR3/master.20210702.idx",
     **{f"bill_{name}": f"{BILL_RELEASES}/{name[2:6]}/{name}.pdf" for name in BILL_PDFS},
     **{f"bill_auctions_{year}": auction_data(year) for year in range(2012, 2021)},
     "bill_auctions_2021_jan": auction_data(2021, "01-31"),
