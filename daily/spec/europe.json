@@ -1,0 +1,22 @@
+{
+  "id": "R1-ESMA-2019-11",
+  "scope": "Assess freely available European market structure evidence. No signal, prices, return calculation, forecast or ranking. This is a feasibility study on designated snapshots.",
+  "choice": "Reuse the November 30, 2019 fund QA period. Take all EC/Long rows that passed the earlier local-denomination, positive units, valuation and unrestricted holding filters in EWU, EWQ and EWG. The 221 selected rows have ISINs. They are retrospective test cases, not a contemporaneous universe. The UK was within the EU regime in this sample.",
+  "known": "We saw the prior N-PORT counts, inspected the beginning of a FITRS equity file, the file catalogs, and learned from the ESMA register that Q4 has 105 parent actions (66 suspensions, 39 removals). We did not open the FIRDS equity files or join the records before specifying this scope.",
+  "inputs": {
+    "FIRDS": "Both E parts of the 2019-11-30 and 2019-12-07 full files. Validate date and part coverage. Use only instrument descriptions. Never replace a missing earlier observation with a later one.",
+    "FITRS": "2019-11-30 equity full E file. Compare YEAR 2018 records as historical turnover evidence, inspect other methodologies and duplicates separately. Do not equate reported liquidity with primary auction depth, 60-day turnover or a current fill. Do not fill missing values.",
+    "SARIS": "ESMA public register parent records with effectiveFrom in 2019-Q4 UTC. Count actions, instruments and markets separately and check overlap. Do not assume complete coverage, history-as-seen, or that effective time is publication time.",
+    "SEC": "Frozen EWU/EWQ/EWG security-level N-PORT data from the earlier audit. No identifier list or raw file is republished."
+  },
+  "venues": {"EWU": "XLON", "EWQ": "XPAR", "EWG": "XETR"},
+  "dates": ["2019-11-30","2019-12-07"],
+  "questions": [
+    "How many rows, ISINs, ISIN/venue pairs and issuers appear? Inspect duplicate keys and currency labels. How many test cases match the ISIN, the indicated MIC and the corresponding first trade and termination dates?",
+    "Can a local venue be inferred from security identity or country alone? How often would forms inflate a naive join? Distinguish regulatory fields from trading currency and instrument class.",
+    "What records change between the weekly files? Do added records include dates before the earlier file? Separate retrospective evidence from proof of source delay.",
+    "How often do the designated holdings carry prior-year turnover and a regulatory liquid flag? Do not infer universal coverage from index funds.",
+    "How often are action types, multiple venues and recording times ambiguous? Distinguish the primary instrument from related instruments."
+  ],
+  "limits": "Keep missing and contradictory rows. Review date, timezone and eligibility semantics. An official publication is not independent proof of tradeability or of a permitted individual order. Report the input versions, attribution and transformations. Do not alter A0 or B0 from this study."
+}
