@@ -1,0 +1,2 @@
+rule,days,total_pct,cagr_pct,mean_day_bp,sharpe,max_dd_pct,worst_day_pct,best_day_pct,signals,missed,trades,active,unresolved,gross_bp,net_bp,win_pct,mean_exposure_pct
+fixed65,1258,-30.495965,-7.0280866,-2.7817671,-0.94483669,-33.839584,-4.2665739,2.7063203,1172,0,1172,681,0,1.966355,-9.3542506,44.880546,27.604869

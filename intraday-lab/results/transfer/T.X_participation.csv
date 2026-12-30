@@ -1,0 +1,3 @@
+rule,pricing,requested_orders,trades,zero_buys,partial_buys,buy_share_fill_pct,multislice_sales,unresolved_exits,residual_shares,net_usd,net_bp_vw,days,total_pct,cagr_pct,mean_day_bp,sharpe,max_dd_pct,worst_day_pct,best_day_pct,best_symbol,best_symbol_usd,other_symbols_usd
+T.X,ohlc4,3002,2994,8,633,86.108748,70,0,0,-19001.06,-11.602623,1258,-63.336866,-18.208654,-7.572545,-1.3438379,-68.369548,-5.8155558,4.7069197,VIAB,1132.8297,-20133.89
+T.X,adverse,3002,2982,20,322,89.080184,31,0,0,-29042.023,-30.96396,1258,-96.806744,-49.838426,-26.918002,-4.6597606,-96.831872,-6.3466384,4.3840199,VIAB,595.6347,-29637.658
