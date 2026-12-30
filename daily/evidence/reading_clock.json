@@ -1,0 +1,1628 @@
+{
+  "all_labelled": {
+    "cases": 29,
+    "comparison": {
+      "17:30_daily": {
+        "10q_first": 0,
+        "8k_first": 15,
+        "tie": 14,
+        "unknown": 0
+      },
+      "17:30_month_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 25,
+        "unknown": 0
+      },
+      "17:30_week_end": {
+        "10q_first": 0,
+        "8k_first": 5,
+        "tie": 24,
+        "unknown": 0
+      },
+      "23:30_daily": {
+        "10q_first": 0,
+        "8k_first": 13,
+        "tie": 16,
+        "unknown": 0
+      },
+      "23:30_month_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 25,
+        "unknown": 0
+      },
+      "23:30_week_end": {
+        "10q_first": 0,
+        "8k_first": 5,
+        "tie": 24,
+        "unknown": 0
+      },
+      "received": {
+        "10q_first": 1,
+        "8k_first": 28,
+        "tie": 0,
+        "unknown": 0
+      }
+    },
+    "seconds_to_10q_min_median_max": [
+      -85,
+      30735,
+      1294593
+    ]
+  },
+  "assistant_exact_only": {
+    "cases": 27,
+    "comparison": {
+      "17:30_daily": {
+        "10q_first": 0,
+        "8k_first": 13,
+        "tie": 14,
+        "unknown": 0
+      },
+      "17:30_month_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 23,
+        "unknown": 0
+      },
+      "17:30_week_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 23,
+        "unknown": 0
+      },
+      "23:30_daily": {
+        "10q_first": 0,
+        "8k_first": 11,
+        "tie": 16,
+        "unknown": 0
+      },
+      "23:30_month_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 23,
+        "unknown": 0
+      },
+      "23:30_week_end": {
+        "10q_first": 0,
+        "8k_first": 4,
+        "tie": 23,
+        "unknown": 0
+      },
+      "received": {
+        "10q_first": 1,
+        "8k_first": 26,
+        "tie": 0,
+        "unknown": 0
+      }
+    },
+    "seconds_to_10q_min_median_max": [
+      -85,
+      20577,
+      1294593
+    ]
+  },
+  "calendar_sha256": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+  "cases": {
+    "A01": {
+      "10q_accepted_et": "2019-07-25T11:33:59-04:00",
+      "8k_accepted_et": "2019-07-25T08:21:10-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 11569,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A05": {
+      "10q_accepted_et": "2019-07-25T12:00:04-04:00",
+      "8k_accepted_et": "2019-07-25T06:44:59-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 18905,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A06": {
+      "10q_accepted_et": "2019-08-08T17:13:39-04:00",
+      "8k_accepted_et": "2019-07-25T14:45:08-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 1218511,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "8k_first",
+        "17:30_week_end": "8k_first",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "8k_first",
+        "23:30_week_end": "8k_first",
+        "received": "8k_first"
+      }
+    },
+    "A07": {
+      "10q_accepted_et": "2019-08-09T09:04:50-04:00",
+      "8k_accepted_et": "2019-07-25T09:28:17-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 1294593,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "8k_first",
+        "17:30_week_end": "8k_first",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "8k_first",
+        "23:30_week_end": "8k_first",
+        "received": "8k_first"
+      }
+    },
+    "A08": {
+      "10q_accepted_et": "2019-07-25T21:50:29-04:00",
+      "8k_accepted_et": "2019-07-25T16:07:32-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 20577,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A09": {
+      "10q_accepted_et": "2019-07-26T12:15:07-04:00",
+      "8k_accepted_et": "2019-07-25T16:48:08-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 70019,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A10": {
+      "10q_accepted_et": "2019-07-26T11:21:01-04:00",
+      "8k_accepted_et": "2019-07-25T16:10:28-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 69033,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A12": {
+      "10q_accepted_et": "2019-07-26T12:22:20-04:00",
+      "8k_accepted_et": "2019-07-25T10:29:33-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 93167,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A13": {
+      "10q_accepted_et": "2019-07-26T16:31:57-04:00",
+      "8k_accepted_et": "2019-07-25T16:11:12-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 87645,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A15": {
+      "10q_accepted_et": "2019-08-07T15:27:45-04:00",
+      "8k_accepted_et": "2019-07-25T16:21:56-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-08"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-08"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 1119949,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "8k_first",
+        "17:30_week_end": "8k_first",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "8k_first",
+        "23:30_week_end": "8k_first",
+        "received": "8k_first"
+      }
+    },
+    "A16": {
+      "10q_accepted_et": "2019-07-25T17:04:04-04:00",
+      "8k_accepted_et": "2019-07-25T17:05:29-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": -85,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "10q_first"
+      }
+    },
+    "A22": {
+      "10q_accepted_et": "2019-07-26T17:02:50-04:00",
+      "8k_accepted_et": "2019-07-25T16:18:52-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-29"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 89038,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A23": {
+      "10q_accepted_et": "2019-07-25T15:37:50-04:00",
+      "8k_accepted_et": "2019-07-25T07:05:35-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 30735,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A24": {
+      "10q_accepted_et": "2019-07-25T17:11:30-04:00",
+      "8k_accepted_et": "2019-07-25T07:20:32-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 35458,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "A26": {
+      "10q_accepted_et": "2019-08-02T16:19:35-04:00",
+      "8k_accepted_et": "2019-07-25T16:09:23-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-05"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-05"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-08-05"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-08-05"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 691812,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "8k_first",
+        "17:30_week_end": "8k_first",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "8k_first",
+        "23:30_week_end": "8k_first",
+        "received": "8k_first"
+      }
+    },
+    "A29": {
+      "10q_accepted_et": "2019-07-25T12:23:02-04:00",
+      "8k_accepted_et": "2019-07-25T06:50:46-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-07-26",
+            "2019-07-26"
+          ],
+          "month_end": [
+            "2019-08-01",
+            "2019-08-01"
+          ],
+          "week_end": [
+            "2019-07-29",
+            "2019-07-29"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 19936,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B02": {
+      "10q_accepted_et": "2019-08-08T09:01:28-04:00",
+      "8k_accepted_et": "2019-08-08T06:16:42-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 9886,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B05": {
+      "10q_accepted_et": "2019-08-09T17:29:36-04:00",
+      "8k_accepted_et": "2019-08-08T16:03:55-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 91541,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B10": {
+      "10q_accepted_et": "2019-08-12T16:25:25-04:00",
+      "8k_accepted_et": "2019-08-08T16:21:45-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-13"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-19"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-13"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-19"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 345820,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "8k_first",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "8k_first",
+        "received": "8k_first"
+      }
+    },
+    "B13": {
+      "10q_accepted_et": "2019-08-08T17:25:30-04:00",
+      "8k_accepted_et": "2019-08-08T17:08:27-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 1023,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B16": {
+      "10q_accepted_et": "2019-08-08T17:24:55-04:00",
+      "8k_accepted_et": "2019-08-08T16:01:25-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 5010,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B18": {
+      "10q_accepted_et": "2019-08-08T16:11:07-04:00",
+      "8k_accepted_et": "2019-08-08T16:07:09-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 238,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B20": {
+      "10q_accepted_et": "2019-08-08T16:08:56-04:00",
+      "8k_accepted_et": "2019-08-08T16:05:31-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 205,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B24": {
+      "10q_accepted_et": "2019-08-08T16:11:32-04:00",
+      "8k_accepted_et": "2019-08-08T16:05:22-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 370,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B25": {
+      "10q_accepted_et": "2019-08-08T16:10:29-04:00",
+      "8k_accepted_et": "2019-08-08T16:05:19-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 310,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B26": {
+      "10q_accepted_et": "2019-08-09T16:34:31-04:00",
+      "8k_accepted_et": "2019-08-08T16:16:24-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 87487,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B27": {
+      "10q_accepted_et": "2019-08-09T13:12:05-04:00",
+      "8k_accepted_et": "2019-08-08T09:44:50-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 98835,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "8k_first",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B28": {
+      "10q_accepted_et": "2019-08-07T21:52:20-04:00",
+      "8k_accepted_et": "2019-08-07T21:32:55-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-08",
+            "2019-08-08"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 1165,
+      "timing": {
+        "17:30_daily": "tie",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    },
+    "B31": {
+      "10q_accepted_et": "2019-08-08T17:50:17-04:00",
+      "8k_accepted_et": "2019-08-08T16:24:06-04:00",
+      "next_dates_by_cut_8k_then_10q": {
+        "17:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-12"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        },
+        "23:30": {
+          "daily": [
+            "2019-08-09",
+            "2019-08-09"
+          ],
+          "month_end": [
+            "2019-09-03",
+            "2019-09-03"
+          ],
+          "week_end": [
+            "2019-08-12",
+            "2019-08-12"
+          ]
+        }
+      },
+      "seconds_to_10q_from_8k": 5171,
+      "timing": {
+        "17:30_daily": "8k_first",
+        "17:30_month_end": "tie",
+        "17:30_week_end": "tie",
+        "23:30_daily": "tie",
+        "23:30_month_end": "tie",
+        "23:30_week_end": "tie",
+        "received": "8k_first"
+      }
+    }
+  },
+  "clock_plan_sha256": "7524f38115c45181a693e4ee07f1fa2d60e6669e81e42a377ef2f4d1fc6bafce",
+  "indices": {
+    "A01": {
+      "index": {
+        "bytes": 14137,
+        "retrieved_utc": "2026-12-30T22:45:31+00:00",
+        "sha256": "659f9806e95ec3c2080cc176956e53b18fd5d570f1e62db5654142e34a40560a",
+        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427219000160/0000014272-19-000160-index.html"
+      }
+    },
+    "A05": {
+      "index": {
+        "bytes": 12074,
+        "retrieved_utc": "2026-12-30T22:45:33+00:00",
+        "sha256": "4e1d41b50908756937f9ca26adb9a3c5630e1d9714654962f7070790ce5bbe10",
+        "url": "https://www.sec.gov/Archives/edgar/data/1472787/000156459019026030/0001564590-19-026030-index.html"
+      }
+    },
+    "A06": {
+      "index": {
+        "bytes": 11446,
+        "retrieved_utc": "2026-12-30T22:45:35+00:00",
+        "sha256": "b6af0fe86cd1d12ba966c0805db2664362ccabcf4999c2ccdc468921621d1212",
+        "url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905719000310/0000939057-19-000310-index.html"
+      }
+    },
+    "A07": {
+      "index": {
+        "bytes": 11263,
+        "retrieved_utc": "2026-12-30T22:45:37+00:00",
+        "sha256": "b7ce712371bf862996c7ebb286574a772a50c84fc620ab31b81ee4aad5c7bced",
+        "url": "https://www.sec.gov/Archives/edgar/data/1668224/000155837019007826/0001558370-19-007826-index.html"
+      }
+    },
+    "A08": {
+      "index": {
+        "bytes": 13732,
+        "retrieved_utc": "2026-12-30T22:45:38+00:00",
+        "sha256": "35de12a3fd1417390e218bd17520b867e2b1f50657ece59a8a9d3903d53fe76e",
+        "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039119000033/0001060391-19-000033-index.html"
+      }
+    },
+    "A09": {
+      "index": {
+        "bytes": 11605,
+        "retrieved_utc": "2026-12-30T22:45:40+00:00",
+        "sha256": "2c95c5d65a2884dae29fb74e68373551327f943eb7658c26a0bd065027a33c34",
+        "url": "https://www.sec.gov/Archives/edgar/data/906345/000090634519000033/0000906345-19-000033-index.html"
+      }
+    },
+    "A10": {
+      "index": {
+        "bytes": 12160,
+        "retrieved_utc": "2026-12-30T22:45:41+00:00",
+        "sha256": "601c77a0ee6a67b04157db4792c668b6a6f9499bfb0465b965ec42a9bd748cdd",
+        "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076419000110/0000310764-19-000110-index.html"
+      }
+    },
+    "A12": {
+      "index": {
+        "bytes": 12251,
+        "retrieved_utc": "2026-12-30T22:45:43+00:00",
+        "sha256": "54e64e3bd85bb22a304489dc3582ab70af5c3e9fcbbe254239dfbbfda6734883",
+        "url": "https://www.sec.gov/Archives/edgar/data/27996/000002799619000093/0000027996-19-000093-index.html"
+      }
+    },
+    "A13": {
+      "index": {
+        "bytes": 13944,
+        "retrieved_utc": "2026-12-30T22:45:45+00:00",
+        "sha256": "667de14c365e79cd9d037f83a2dfef501a890e83eb72d56d3a673d80f611f5f3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000109/0001283699-19-000109-index.html"
+      }
+    },
+    "A15": {
+      "failures": [
+        {
+          "error": "502",
+          "url": "https://www.sec.gov/Archives/edgar/data/1043604/000104360419000094/0001043604-19-000094-index.html"
+        }
+      ],
+      "index": {
+        "bytes": 12237,
+        "retrieved_utc": "2026-12-30T22:45:48+00:00",
+        "sha256": "6f2c464103f11f7f70a9c19e9311dd792a0d7ad40e17b6263ae85290732b8f76",
+        "url": "https://www.sec.gov/Archives/edgar/data/1043604/000104360419000094/0001043604-19-000094-index.htm"
+      }
+    },
+    "A16": {
+      "index": {
+        "bytes": 11454,
+        "retrieved_utc": "2026-12-30T22:45:50+00:00",
+        "sha256": "895982c475d3fca6759d6d12cce972b3ccdc9061b7ba137481b969a1d1586e49",
+        "url": "https://www.sec.gov/Archives/edgar/data/1265131/000155837019006351/0001558370-19-006351-index.html"
+      }
+    },
+    "A22": {
+      "index": {
+        "bytes": 12561,
+        "retrieved_utc": "2026-12-30T22:45:51+00:00",
+        "sha256": "783aae4efbf39c03dca65c20a3aeb654d4ce03811bc91d0d5abfa93f122d94c7",
+        "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637419000010/0000866374-19-000010-index.html"
+      }
+    },
+    "A23": {
+      "index": {
+        "bytes": 13579,
+        "retrieved_utc": "2026-12-30T22:45:53+00:00",
+        "sha256": "4922a3babce42f5b5842e87f35a8c57e1b1a89b132b3d036d3bf6bf2a161115d",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669119000015/0001166691-19-000015-index.html"
+      }
+    },
+    "A24": {
+      "index": {
+        "bytes": 12323,
+        "retrieved_utc": "2026-12-30T22:45:54+00:00",
+        "sha256": "1d01c3b3dfc7ed43d61838e8bea48f908badf7fc3752b97f0d0cd9f46e3bb5ce",
+        "url": "https://www.sec.gov/Archives/edgar/data/883980/000088398019000028/0000883980-19-000028-index.html"
+      }
+    },
+    "A26": {
+      "index": {
+        "bytes": 12149,
+        "retrieved_utc": "2026-12-30T22:45:56+00:00",
+        "sha256": "b71c7036b64b37e00b699061b47f2708ade5ee5a5d1cab391c35b4c24b02d9a5",
+        "url": "https://www.sec.gov/Archives/edgar/data/791915/000079191519000028/0000791915-19-000028-index.html"
+      }
+    },
+    "A29": {
+      "index": {
+        "bytes": 12396,
+        "retrieved_utc": "2026-12-30T22:45:58+00:00",
+        "sha256": "dde3d2044b832f7b1320d73c36089bb541f5e386de3fb04f91a58d5a80b40b18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1660734/000166073419000033/0001660734-19-000033-index.html"
+      }
+    },
+    "B02": {
+      "index": {
+        "bytes": 11974,
+        "retrieved_utc": "2026-12-30T22:45:59+00:00",
+        "sha256": "ab98f63b3336a5b63a447c1a08badac13f99b6509364c39a772497c347f6e7bd",
+        "url": "https://www.sec.gov/Archives/edgar/data/1442836/000155837019007600/0001558370-19-007600-index.html"
+      }
+    },
+    "B05": {
+      "index": {
+        "bytes": 12554,
+        "retrieved_utc": "2026-12-30T22:46:01+00:00",
+        "sha256": "a76e94f52336716dc71ae003b7a3a78712d2b1e46a0c1baa40d4d329dbc8b03d",
+        "url": "https://www.sec.gov/Archives/edgar/data/831547/000083154719000047/0000831547-19-000047-index.html"
+      }
+    },
+    "B10": {
+      "index": {
+        "bytes": 12022,
+        "retrieved_utc": "2026-12-30T22:46:03+00:00",
+        "sha256": "74a18692e2d265bda15721187d4854ea4791f7e9150f04891cc550435fa2e065",
+        "url": "https://www.sec.gov/Archives/edgar/data/1746618/000156459019031492/0001564590-19-031492-index.html"
+      }
+    },
+    "B13": {
+      "index": {
+        "bytes": 11870,
+        "retrieved_utc": "2026-12-30T22:46:04+00:00",
+        "sha256": "dd8b184908a692070ceabe302977c4fe06a48707dad1e9da17f7a43006de1ed7",
+        "url": "https://www.sec.gov/Archives/edgar/data/1659122/000162828019010501/0001628280-19-010501-index.html"
+      }
+    },
+    "B16": {
+      "index": {
+        "bytes": 11900,
+        "retrieved_utc": "2026-12-30T22:46:09+00:00",
+        "sha256": "6b93621fd2232eedea7d5fb1b78856f5e22e782c5c17590257fd7c066bb76185",
+        "url": "https://www.sec.gov/Archives/edgar/data/1272842/000156459019030917/0001564590-19-030917-index.html"
+      }
+    },
+    "B18": {
+      "index": {
+        "bytes": 11671,
+        "retrieved_utc": "2026-12-30T22:46:11+00:00",
+        "sha256": "47f54589e8ae28bdf573774b3c78b33d3fae8e1a7d7aef5cadd0684def507e98",
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390019014949/0001213900-19-014949-index.html"
+      }
+    },
+    "B20": {
+      "index": {
+        "bytes": 11711,
+        "retrieved_utc": "2026-12-30T22:46:13+00:00",
+        "sha256": "93dd14a143a4022476f7fb49efdaa41e4b90b022302c5c558647d394b2dc7471",
+        "url": "https://www.sec.gov/Archives/edgar/data/1399520/000155837019007699/0001558370-19-007699-index.html"
+      }
+    },
+    "B24": {
+      "index": {
+        "bytes": 11910,
+        "retrieved_utc": "2026-12-30T22:46:14+00:00",
+        "sha256": "6e7de9dab7e5700fc162a12c21714f59b86f29dd5920b38b62ae2a141c88d9b4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385508/000138550819000084/0001385508-19-000084-index.html"
+      }
+    },
+    "B25": {
+      "index": {
+        "bytes": 13595,
+        "retrieved_utc": "2026-12-30T22:46:16+00:00",
+        "sha256": "9caebaef19b5d06266595f0c63d1a189bd57636961765c74cb6a6e193e1cf3dd",
+        "url": "https://www.sec.gov/Archives/edgar/data/937941/000149315219011901/0001493152-19-011901-index.html"
+      }
+    },
+    "B26": {
+      "index": {
+        "bytes": 11648,
+        "retrieved_utc": "2026-12-30T22:46:18+00:00",
+        "sha256": "357684d36735954e5f1b827ed7a6a90bd9944400117897334085bcca452db605",
+        "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501619000022/0001345016-19-000022-index.html"
+      }
+    },
+    "B27": {
+      "index": {
+        "bytes": 11675,
+        "retrieved_utc": "2026-12-30T22:46:19+00:00",
+        "sha256": "8bcd31ce7cb48132950906c182386133e8901e5f89414a952549fca7a2c356de",
+        "url": "https://www.sec.gov/Archives/edgar/data/867665/000143774919016195/0001437749-19-016195-index.html"
+      }
+    },
+    "B28": {
+      "index": {
+        "bytes": 14849,
+        "retrieved_utc": "2026-12-30T22:46:21+00:00",
+        "sha256": "f39caaf0da673ea6a2ea84b3aaa61e4eeedd9342524cf63bfe0db5a6cd477baa",
+        "url": "https://www.sec.gov/Archives/edgar/data/928054/000092805419000083/0000928054-19-000083-index.html"
+      }
+    },
+    "B31": {
+      "index": {
+        "bytes": 11680,
+        "retrieved_utc": "2026-12-30T22:46:23+00:00",
+        "sha256": "721c5bef0aab3d9ae4b7c593ea589cdab466e506e51aff4268c84e841ee9f154",
+        "url": "https://www.sec.gov/Archives/edgar/data/353569/000035356919000051/0000353569-19-000051-index.html"
+      }
+    }
+  },
+  "reading_results_sha256": "cbfdb676d25e17f41b546ab1f1de1f0c3548fa02fb27662d27624c427925a769",
+  "reading_sample_sha256": "8dd717f6b9145e1116f81f8b6c22f4b7bdd679def0aaa1e1760998f5e37737e6"
+}

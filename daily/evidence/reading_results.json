@@ -1,0 +1,942 @@
+{
+  "by_date": {
+    "2019-07-25": {
+      "assistant": {
+        "abstain": 1,
+        "answered": 15,
+        "correct": 15,
+        "coverage": 0.9375,
+        "exact_over_labelled": 0.9375,
+        "incorrect": 0,
+        "opposite_sign": 0,
+        "precision_given_answer": 1.0,
+        "same_magnitude_wrong_sign": 0
+      },
+      "contextual": {
+        "abstain": 3,
+        "answered": 13,
+        "correct": 8,
+        "coverage": 0.8125,
+        "exact_over_labelled": 0.5,
+        "incorrect": 5,
+        "opposite_sign": 1,
+        "precision_given_answer": 0.615385,
+        "same_magnitude_wrong_sign": 0
+      },
+      "contextual_vs_assistant": {
+        "both": 8,
+        "first_only": 0,
+        "neither": 1,
+        "second_only": 7
+      },
+      "eligible": 17,
+      "labelled": 16,
+      "no_visible_matching_magnitude": 0,
+      "proximity": {
+        "abstain": 0,
+        "answered": 16,
+        "correct": 13,
+        "coverage": 1.0,
+        "exact_over_labelled": 0.8125,
+        "incorrect": 3,
+        "opposite_sign": 0,
+        "precision_given_answer": 0.8125,
+        "same_magnitude_wrong_sign": 0
+      },
+      "proximity_vs_assistant": {
+        "both": 13,
+        "first_only": 0,
+        "neither": 1,
+        "second_only": 2
+      },
+      "proximity_vs_contextual": {
+        "both": 7,
+        "first_only": 6,
+        "neither": 2,
+        "second_only": 1
+      },
+      "reference_status": {
+        "labelled": 16,
+        "missing_diluted_entity_value": 1
+      },
+      "several_visible_matching_magnitudes": 16
+    },
+    "2019-08-08": {
+      "assistant": {
+        "abstain": 1,
+        "answered": 12,
+        "correct": 12,
+        "coverage": 0.923077,
+        "exact_over_labelled": 0.923077,
+        "incorrect": 0,
+        "opposite_sign": 0,
+        "precision_given_answer": 1.0,
+        "same_magnitude_wrong_sign": 0
+      },
+      "contextual": {
+        "abstain": 1,
+        "answered": 12,
+        "correct": 8,
+        "coverage": 0.923077,
+        "exact_over_labelled": 0.615385,
+        "incorrect": 4,
+        "opposite_sign": 2,
+        "precision_given_answer": 0.666667,
+        "same_magnitude_wrong_sign": 0
+      },
+      "contextual_vs_assistant": {
+        "both": 8,
+        "first_only": 0,
+        "neither": 1,
+        "second_only": 4
+      },
+      "eligible": 21,
+      "labelled": 13,
+      "no_visible_matching_magnitude": 1,
+      "proximity": {
+        "abstain": 1,
+        "answered": 12,
+        "correct": 8,
+        "coverage": 0.923077,
+        "exact_over_labelled": 0.615385,
+        "incorrect": 4,
+        "opposite_sign": 3,
+        "precision_given_answer": 0.666667,
+        "same_magnitude_wrong_sign": 1
+      },
+      "proximity_vs_assistant": {
+        "both": 8,
+        "first_only": 0,
+        "neither": 1,
+        "second_only": 4
+      },
+      "proximity_vs_contextual": {
+        "both": 7,
+        "first_only": 1,
+        "neither": 4,
+        "second_only": 1
+      },
+      "reference_status": {
+        "labelled": 13,
+        "missing_diluted_entity_value": 7,
+        "no_matching_10q": 1
+      },
+      "several_visible_matching_magnitudes": 10
+    }
+  },
+  "cases": {
+    "A01": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "outcome": "abstain"
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000014272-19-000160",
+        "eps_usd": "0.8700",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "A05": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 4,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001564590-19-026030",
+        "eps_usd": "1.6400",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "A06": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 4,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000939057-19-000310",
+        "eps_usd": "0.3300",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "A07": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001558370-19-007826",
+        "eps_usd": "0.1500",
+        "filed": "20190809",
+        "status": "labelled"
+      }
+    },
+    "A08": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001060391-19-000033",
+        "eps_usd": "0.7800",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A09": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000906345-19-000033",
+        "eps_usd": "0.4300",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A10": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000310764-19-000110",
+        "eps_usd": "1.2600",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A12": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000027996-19-000093",
+        "eps_usd": "0.7500",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A13": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001283699-19-000109",
+        "eps_usd": "1.0900",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A15": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001043604-19-000094",
+        "eps_usd": "0.1300",
+        "filed": "20190807",
+        "status": "labelled"
+      }
+    },
+    "A16": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001558370-19-006351",
+        "eps_usd": "0.6200",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "A22": {
+      "assistant": {
+        "outcome": "abstain"
+      },
+      "contextual": {
+        "outcome": "abstain"
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000866374-19-000010",
+        "eps_usd": "0.0900",
+        "filed": "20190726",
+        "status": "labelled"
+      }
+    },
+    "A23": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "outcome": "abstain"
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001166691-19-000015",
+        "eps_usd": "0.6800",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "A24": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000883980-19-000028",
+        "eps_usd": "0.2800",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "A26": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000791915-19-000028",
+        "eps_usd": "-0.0300",
+        "filed": "20190802",
+        "status": "labelled"
+      }
+    },
+    "A27": {
+      "reference": {
+        "10q": "0000078749-19-000035",
+        "filed": "20190729",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "A29": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001660734-19-000033",
+        "eps_usd": "1.1200",
+        "filed": "20190725",
+        "status": "labelled"
+      }
+    },
+    "B01": {
+      "reference": {
+        "10q": "0001558370-19-007718",
+        "filed": "20190808",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B02": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001558370-19-007600",
+        "eps_usd": "-0.3600",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B04": {
+      "reference": {
+        "10q": "0001564590-19-031182",
+        "filed": "20190809",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B05": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 5,
+      "proximity": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": true
+      },
+      "reference": {
+        "10q": "0000831547-19-000047",
+        "eps_usd": "-0.2600",
+        "filed": "20190809",
+        "status": "labelled"
+      }
+    },
+    "B09": {
+      "reference": {
+        "10q": "0001628280-19-010478",
+        "filed": "20190808",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B10": {
+      "assistant": {
+        "outcome": "abstain"
+      },
+      "contextual": {
+        "outcome": "abstain"
+      },
+      "mentions_matching_magnitude": 0,
+      "proximity": {
+        "outcome": "abstain"
+      },
+      "reference": {
+        "10q": "0001564590-19-031492",
+        "eps_usd": "-0.5700",
+        "filed": "20190812",
+        "status": "labelled"
+      }
+    },
+    "B12": {
+      "reference": {
+        "10q": "0001502292-19-000031",
+        "filed": "20190807",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B13": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001628280-19-010501",
+        "eps_usd": "0.5400",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B16": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 5,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001564590-19-030917",
+        "eps_usd": "0.0700",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B17": {
+      "reference": {
+        "status": "no_matching_10q"
+      }
+    },
+    "B18": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001213900-19-014949",
+        "eps_usd": "0.0000",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B20": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 10,
+      "proximity": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001558370-19-007699",
+        "eps_usd": "-0.0100",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B22": {
+      "reference": {
+        "10q": "0001437749-19-016049",
+        "filed": "20190808",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B24": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 1,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001385508-19-000084",
+        "eps_usd": "0.3100",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B25": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 3,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001493152-19-011901",
+        "eps_usd": "0.6200",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B26": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 1,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001345016-19-000022",
+        "eps_usd": "0.1600",
+        "filed": "20190809",
+        "status": "labelled"
+      }
+    },
+    "B27": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 5,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0001437749-19-016195",
+        "eps_usd": "0.0700",
+        "filed": "20190809",
+        "status": "labelled"
+      }
+    },
+    "B28": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": true,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000928054-19-000083",
+        "eps_usd": "-0.2500",
+        "filed": "20190808",
+        "status": "labelled"
+      }
+    },
+    "B30": {
+      "reference": {
+        "10q": "0001399529-19-000028",
+        "filed": "20190808",
+        "status": "missing_diluted_entity_value"
+      }
+    },
+    "B31": {
+      "assistant": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "contextual": {
+        "opposite_sign": false,
+        "outcome": "incorrect",
+        "same_magnitude_wrong_sign": false
+      },
+      "mentions_matching_magnitude": 2,
+      "proximity": {
+        "opposite_sign": false,
+        "outcome": "correct",
+        "same_magnitude_wrong_sign": false
+      },
+      "reference": {
+        "10q": "0000353569-19-000051",
+        "eps_usd": "0.0300",
+        "filed": "20190809",
+        "status": "labelled"
+      }
+    },
+    "B32": {
+      "reference": {
+        "10q": "0001144204-19-038590",
+        "filed": "20190808",
+        "status": "missing_diluted_entity_value"
+      }
+    }
+  },
+  "picks_sha256": "97b37de17c6a1d5dd7662c26b589beae45cb129e9a7aebfb446c7f4a4560e666",
+  "pooled": {
+    "assistant": {
+      "abstain": 2,
+      "answered": 27,
+      "correct": 27,
+      "coverage": 0.931034,
+      "exact_over_labelled": 0.931034,
+      "incorrect": 0,
+      "opposite_sign": 0,
+      "precision_given_answer": 1.0,
+      "same_magnitude_wrong_sign": 0
+    },
+    "contextual": {
+      "abstain": 4,
+      "answered": 25,
+      "correct": 16,
+      "coverage": 0.862069,
+      "exact_over_labelled": 0.551724,
+      "incorrect": 9,
+      "opposite_sign": 3,
+      "precision_given_answer": 0.64,
+      "same_magnitude_wrong_sign": 0
+    },
+    "contextual_vs_assistant": {
+      "both": 16,
+      "first_only": 0,
+      "neither": 2,
+      "second_only": 11
+    },
+    "eligible": 38,
+    "labelled": 29,
+    "no_visible_matching_magnitude": 1,
+    "proximity": {
+      "abstain": 1,
+      "answered": 28,
+      "correct": 21,
+      "coverage": 0.965517,
+      "exact_over_labelled": 0.724138,
+      "incorrect": 7,
+      "opposite_sign": 3,
+      "precision_given_answer": 0.75,
+      "same_magnitude_wrong_sign": 1
+    },
+    "proximity_vs_assistant": {
+      "both": 21,
+      "first_only": 0,
+      "neither": 2,
+      "second_only": 6
+    },
+    "proximity_vs_contextual": {
+      "both": 14,
+      "first_only": 7,
+      "neither": 6,
+      "second_only": 2
+    },
+    "reference_status": {
+      "labelled": 29,
+      "missing_diluted_entity_value": 8,
+      "no_matching_10q": 1
+    },
+    "several_visible_matching_magnitudes": 26
+  },
+  "reference_archive": {
+    "bytes": 89829588,
+    "retrieved_utc": "2026-12-30T22:45:20+00:00",
+    "sha256": "4c57e36f04b54a2b9917537e12974cba68353f765affbf168bd506478780e13e",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q3.zip"
+  },
+  "sample_sha256": "8dd717f6b9145e1116f81f8b6c22f4b7bdd679def0aaa1e1760998f5e37737e6"
+}
