@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "purpose": "Synthetic calibration of proposed inference. No prices, strategy returns, parameter selection, or holdout.",
+  "anchor": "Two one-sided comparisons of mean monthly active log growth for a 10-year window. All numbers are planning scenarios.",
+  "master_seed": 20261230,
+  "months": 120,
+  "paired_hypotheses": 2,
+  "familywise_alpha": 0.05,
+  "adjustment": "Holm",
+  "null_annual_log_gaps": [
+    0,
+    0
+  ],
+  "alternative_annual_log_gaps": [
+    0.03,
+    0
+  ],
+  "target_annual_long_run_log_sd": 0.1,
+  "innovation_correlation": 0.5,
+  "initialization_months": 240,
+  "independent_batches": 100,
+  "pairs_per_batch": 200,
+  "stationary_bootstrap_resamples": 10000,
+  "expected_block_months": [
+    3,
+    6,
+    12
+  ],
+  "bootstrap": "Circular stationary bootstrap with geometric block lengths, resampling both columns together. Center under null. Use (exceedances+1)/(resamples+1). Share block index draws only within an independent batch. Batch-level Monte Carlo standard errors.",
+  "newey_west_bartlett_lags": 5,
+  "group_t_contiguous_blocks": [
+    5,
+    10
+  ],
+  "comparisons": [
+    "oracle_gaussian",
+    "iid_z",
+    "nw5_z",
+    "sb3",
+    "sb6",
+    "sb12",
+    "group5_t",
+    "group10_t",
+    "joint_check"
+  ],
+  "joint_check": "For each Holm threshold require all three stationary bootstrap tests, both group t tests and NW5 to pass that threshold, then apply Holm. Exclude oracle and naive IID z.",
+  "null_mechanisms": [
+    {
+      "name": "independent_time",
+      "ar1": 0,
+      "law": "normal"
+    },
+    {
+      "name": "short_reversal",
+      "ar1": -0.2,
+      "law": "normal"
+    },
+    {
+      "name": "mild_persistence",
+      "ar1": 0.3,
+      "law": "normal"
+    },
+    {
+      "name": "strong_persistence",
+      "ar1": 0.6,
+      "law": "normal"
+    },
+    {
+      "name": "symmetric_tails",
+      "ar1": 0.3,
+      "law": "t5_common_scale"
+    },
+    {
+      "name": "rare_losses",
+      "ar1": 0.3,
+      "law": "centered_negative_jump",
+      "probability": 0.025,
+      "variance_share": 0.6
+    }
+  ],
+  "process": "Stationary AR(1) with zero mean shocks. Each shock component blends independent and shared sources for the target cross-correlation. Heavy tails use multivariate t(5). Jumps use standardized centered Bernoulli losses plus normal noise. Scale innovations by (1-phi)*sigma/sqrt(12). Add means after simulation.",
+  "report": [
+    "probability_any_rejection_global_null",
+    "probability_A_rejected_under_partial_null",
+    "probability_B_rejected_under_partial_null",
+    "batch_standard_errors",
+    "known_normal_multiple_looks"
+  ],
+  "warning_rule": "Flag a method as unsafe on its own if the global-null family error point estimate exceeds 6% in any scenario. This diagnostic warning threshold does not replace the nominal 5% or constitute a proof of validity. Do not rank methods by observed power.",
+  "normal_selection_illustration": {
+    "looks": [
+      2,
+      14
+    ],
+    "equal_pair_correlation": [
+      0,
+      0.5,
+      0.9
+    ],
+    "unadjusted_one_sided_cutoff": 0.05
+  }
+}
