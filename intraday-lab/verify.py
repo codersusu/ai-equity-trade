@@ -9,7 +9,7 @@ from csv import DictReader
 from hashlib import sha256
 from math import isclose, prod, sqrt
 from pathlib import Path
-from statistics import fmean, stdev
+from statistics import fmean, median, stdev
 
 DIRECTORY = Path(__file__).resolve().parent / "results"
 PREVIEW = "6ef0b85820e22c24e789dec1fcae3558a29ff1dc73fde6037c0e8a5a9def7ffe"
@@ -174,5 +174,337 @@ def verify():
           "eligible", passed)
 
 
+def series(rows, h, tag, field="ret"):
+    days = [z["date"] for z in rows]
+    check(days == sorted(set(days)), tag, "duplicate or out-of-order date")
+    r = [float(z[field]) for z in rows]
+    for k, value in metrics(r).items():
+        if value is not None:
+            close(h[k], value, tag, k)
+    if "ex_top5_pct" in h:
+        close(h["ex_top5_pct"], total(sorted(r)[:-5]), tag)
+    if "ex_best_year_pct" in h:
+        years = defaultdict(list)
+        for day, y in zip(days,r):
+            years[day[:4]].append(y)
+        best = max(years, key=lambda a: total(years[a]))
+        check(h["best_year"] == best, tag)
+        close(h["ex_best_year_pct"], total(y for year,g in years.items() if year!=best for y in g), tag)
+    return r
+
+
+def holm_family(rows, column, n):
+    check(len(rows)==n, "family size", column)
+    floor=0.
+    for i,z in enumerate(sorted(rows,key=lambda a:float(a["p"]))):
+        floor=max(floor,min(1.,(n-i)*float(z["p"])))
+        close(floor,z[column],column)
+
+
+def capacity(rule,folder=""):
+    data = read(folder+rule+"_participation_daily")
+    summary = indexed(read(folder+rule+"_participation"),"pricing")
+    check(set(summary)=={"ohlc4","adverse"},rule,"participation")
+    for mode,h in summary.items():
+        rows = [z for z in data if z["pricing"]==mode]
+        r = series(rows,h,(rule,mode))
+        equity = 30000.
+        for x,z in zip(r,rows):
+            close(x*equity,z["pnl"],rule,mode,z["date"])
+            equity += float(z["pnl"])
+        close(equity-30000,h["net_usd"],rule,mode)
+        close(sum(int(z["fills"]) for z in rows),h["trades"],rule,mode)
+        close(int(h["trades"])+int(h["zero_buys"]),h["requested_orders"],rule,mode)
+        close(float(h["best_symbol_usd"])+float(h["other_symbols_usd"]),h["net_usd"],rule,mode)
+
+
+def retail():
+    venues=read("execution_605_venues")
+    totals=indexed(read("execution_605"),"Symbol","OrderSize","type")
+    cells=defaultdict(list)
+    for row in venues:
+        cells[row["Symbol"],row["OrderSize"],row["type"]].append(row)
+    check(len(cells)==48,"Rule 605 venue coverage")
+    for k,rows in cells.items():
+        for col in ("orders","shares","executed_shares"):
+            close(sum(float(z[col]) for z in rows),totals[k][col],k,col)
+        for col in ("effective_bp","approx_quoted_bp","approx_effective_bp"):
+            usable=[z for z in rows if z[col] and float(z["executed_shares"])>0]
+            if not usable:
+                check(not totals[k][col],k,col)
+                continue
+            avg=sum(float(z[col])*float(z["executed_shares"]) for z in usable)
+            avg/=sum(float(z["executed_shares"]) for z in usable)
+            check(abs(float(totals[k][col])-avg)<1.1e-6,k,col)
+    t=indexed(read("opportunity"),"scenario","case")
+    h=indexed(read("holdout"),"rule")["B.S"]
+    for (name,case),z in t.items():
+        cap, net=float(z["capital"]), float(z["net_usd"])
+        close(100*net/cap,z["net_pct"],name,case)
+        close(net-99*int(z["months"]),z["less_data_usd"],name,case)
+        close(net-float(z["cash_proxy_usd"]),z["no_interest_vs_cash_usd"],name,case)
+        if case=="all":
+            close(z["net_pct"],h["total_pct" if name=="base" else name+"_pct"],name)
+    capacity("C.X")
+    print("Reconciled ETF execution aggregates, cash comparisons and C.X capacity.")
+
+
+def international():
+    p=DIRECTORY/"linkage"/"periods.csv"
+    header,*body=p.read_text(encoding="utf-8").splitlines()
+    ix=header.split(",").index("stage")
+    preview=[header]+[s for s in body if s.split(",")[ix]!="holdout"]
+    check(len(preview)==21 and sha256(("\n".join(preview)+"\n").encode()).hexdigest()==
+          "d214466d7f5f80840d7a7fe599220d9f2b53cdc3e013aaf8d56fcda8d637697b","spillover preview")
+    days=defaultdict(list)
+    for z in read("linkage/daily"):
+        days[z["rule"]].append(z)
+    summary=indexed(read("linkage/summary"),"rule")
+    holm_family(summary.values(),"holm_10_p",10)
+    check(set(days)==set(summary),"linkage coverage")
+    for symbol in ("1321.T","EXS1.DE","ISF.L","2800.HK","STW.AX"):
+        events = read("linkage/clock_"+symbol)
+        indexed(events,"us_day")
+        local=indexed(events,"local_day")
+        for a in events:
+            check(60<=int(a["lead_minutes"])<=5760 and
+                  1<=int(a["minutes_after_ny_open"])<=384 and a["us_day"]<a["local_day"],
+                  symbol,"invalid timestamp",a)
+        for direction in "UD":
+            key="L."+direction+"."+symbol
+            h,rows=summary[key],days[key]
+            r=series(rows,h,key)
+            ordered={d for d,a in local.items() if a["direction"]==direction}
+            check({z["date"] for z in rows if int(z["orders"])}==ordered,key,"clock")
+            close(len(ordered),h["signals"],key)
+            c=float(h["cost_bp"])/1e4
+            close(total(x+c*int(z["orders"]) for x,z in zip(r,rows)),h["free_pct"],key)
+            close(total(x-c*int(z["orders"]) for x,z in zip(r,rows)),h["stress_pct"],key)
+            close(total(x-.05*int(z["unresolved"]) for x,z in zip(r,rows)),h["outage_5pct_pct"],key)
+            for x,z in zip(r,rows):
+                expected=int(z["date"] in ordered and local[z["date"]]["valid"]=="False")
+                close(z["unresolved"],expected,key,z["date"])
+                if not int(z["orders"]):
+                    check(x==0,key,z["date"])
+                if expected:
+                    close(x,-c,key,z["date"])
+    jp=defaultdict(list)
+    for z in read("japan/daily"):
+        jp[z["symbol"]].append(z)
+    j=indexed([z for z in read("japan/summary") if z["stage"]=="holdout"],"symbol","scenario")
+    cost=indexed(read("japan/costs"),"symbol")
+    months=read("japan/monthly")
+    indexed(months,"ticker","month")
+    check(len(j)==15 and len(jp)==3 and len(months)==93,"Japan coverage")
+    ref=days["L.D.1321.T"]
+    holm_family([j[s,"domestic"] for s in jp],"holm_3_p",3)
+    for s,rows in jp.items():
+        observed=[float(z["roundtrip_10m_bp"]) for z in months if z["ticker"]==s]
+        check(len(observed)==31,s)
+        close(median(observed),cost[s]["median_roundtrip_10m_bp"],s)
+        check([(z["date"],z["active"]) for z in rows]==[(z["date"],z["orders"]) for z in ref],
+              s,"shock date mismatch")
+        for tag,fee in [("gross",0),("domestic",5),("double",10),("offshore",22),
+                        ("jpx_reference",median(observed))]:
+            h=j[s,tag]
+            close(h["cost_bp"],fee,s,tag)
+            zpath=[dict(z,ret=float(z["ret"])+(5-fee)*int(z["active"])/1e4) for z in rows]
+            r=series(zpath,h,(s,tag))
+            if s=="1321.T" and tag=="offshore":
+                for x,y in zip(r,ref):
+                    close(x,y["ret"],s,tag)
+    print("Reconciled 10 clock-aligned paths and all 15 Japanese fee scenarios.")
+
+
+def overlap():
+    paths=defaultdict(list)
+    for z in read("overlap/daily"):
+        paths[z["signal"],z["fill"]].append(z)
+    picks=indexed(read("overlap/selection"),"date")
+    summary=indexed(read("overlap/summary"),"signal","fill")
+    check(set(paths)==set(summary)=={(s,f) for s in "CM" for f in "CM"},"tape matrix")
+    for key,rows in paths.items():
+        h=summary[key]
+        series(rows,h,key)
+        close(sum(int(z["fills"]) for z in rows),h["trades"],key)
+        close(sum(int(z["orders"]) for z in rows),h["signals"],key)
+        close(int(h["signals"])-int(h["trades"]),h["missed"],key)
+        check({z["date"] for z in rows}==set(picks),key,"dates")
+        for z in rows:
+            a=picks[z["date"]]
+            close(z["orders"],a[key[0]+"_n"],key,z["date"])
+            c,m=([x for x in a[k].split("|") if x] for k in "CM")
+            for u,source in ((c,"C"),(m,"M")):
+                check(len(u)==int(a[source+"_n"])==len(set(u))<=3,key,z["date"])
+            close(a["intersection"],len(set(c)&set(m)),key)
+            close(a["union"],len(set(c)|set(m)),key)
+            check((a["identical_set"]=="True")==bool(c and set(c)==set(m)),key)
+            check((a["identical_rank"]=="True")==bool(c and c==m),key)
+    for z in read("overlap/matched"):
+        check(z["symbol"] in picks[z["date"]][z["signal"]].split("|"),z)
+    feed=read("overlap/quality")
+    check(len(indexed(feed,"symbol"))==68,"source comparison coverage")
+    for z in feed:
+        check(0<=int(z["matched"])<=min(int(z["C_minutes"]),int(z["M_minutes"]))
+              <=int(z["expected"]),z)
+    print("Reconciled the four same-quarter signal and execution paths.")
+
+
+def transfer():
+    pool=defaultdict(list)
+    for row in read("transfer/daily"):
+        pool[row["rule"]].append(row)
+    summary=indexed(read("transfer/summary"),"rule")
+    submitted={"T.S","T.X","T.Y","T.Z","T.G.QQQ","T.H.QQQ","T.G.IWM","T.H.IWM"}
+    check(set(pool)==set(summary)==submitted,"early transfer coverage")
+    holm_family(summary.values(),"holm_8_p",8)
+    years=indexed(read("transfer/years"),"rule","year")
+    fees=indexed(read("transfer/costs"),"rule")
+    scenarios=indexed(read("transfer/stress"),"rule","scenario")
+    t=defaultdict(list)
+    for a in read("transfer/orders"):
+        t[a["rule"],a["date"]].append(a)
+    for rule,rows in pool.items():
+        h=summary[rule]
+        r=series(rows,h,rule)
+        check(rows[0]["date"]=="2015-01-02" and rows[-1]["date"]=="2019-12-31",rule)
+        for k in ("stress","stress_late","frictionless","then_settlement","half_size","10k","late"):
+            close(h[k+"_pct"],scenarios[rule,k]["total_pct"],rule,k)
+        close(300*total(r),fees[rule]["net_total_usd"],rule)
+        annual=defaultdict(list)
+        count=unknown=0
+        for z,x in zip(rows,r):
+            d=z["date"]
+            annual[d[:4]].append(x)
+            orders=t.pop((rule,d),[])
+            check(int(z["fills"])==len(orders)==len({a["symbol"] for a in orders}),rule,d)
+            close(x,sum(float(a["contribution"]) for a in orders),rule,d)
+            count+=len(orders)
+            check(0<=len(orders)<=int(z["orders"])<=(3 if rule in {"T.X","T.Y","T.Z"} else 1),rule,d)
+            check(0<=float(z["exposure"])<=1,rule,d)
+            for a in orders:
+                unknown+=int(a["outage"])
+                check(0<60*int(a["decision_min"])<int(a["entry_sec"])<int(a["exit_sec"])<=23400
+                      and int(a["qty"])>0 and float(a["net_bp"])<float(a["gross_bp"]),rule,d)
+        close(h["trades"],count,rule)
+        close(h["unresolved"],unknown,rule)
+        close(h["signals"],sum(int(z["orders"]) for z in rows),rule)
+        for y,vals in annual.items():
+            close(years[rule,y]["total_pct"],total(vals),rule,y)
+    check(not t,"unreconciled transfer orders")
+    capacity("T.X","transfer/")
+    members=indexed(read("transfer/members"),"symbol")
+    months=indexed(read("transfer/coverage"),"month")
+    check(len(members)==660 and len(months)==61,"historical coverage")
+    for label,field in [("member_days","member_days"),("observed_days","observed_member_days")]:
+        close(sum(int(a[label]) for a in members.values()),sum(int(a[field]) for a in months.values()),label)
+    timing=indexed(read("transfer/cycle_summary"),"source")
+    cases=read("transfer/cycle_daily")
+    check(set(timing)=={"SPY","QQQ","IWM","A.SPY"},"early turnover")
+    holm_family([z for k,z in timing.items() if k!="A.SPY"],"holm_3_p",3)
+    for k,h in timing.items():
+        series([z for z in cases if z["source"]==k],h,k)
+    print("Reconciled 8 early transfers, orders, member counts, T.X capacity and calendar checks.")
+
+
+def cycle():
+    p=DIRECTORY/"cycle"/"periods.csv"
+    lines=p.read_text(encoding="utf-8").splitlines()
+    preview=[s for s in lines if s.split(",")[1]!="holdout"]
+    check(len(preview)==17 and sha256(("\n".join(preview)+"\n").encode()).hexdigest()==
+          "eefd7b63f2f8d31e8f3eb9890f63088422b350be489c22a5c7c5b829733a12ab","cycle preview")
+    daily=defaultdict(list)
+    for z in read("cycle/daily"):
+        daily[z["rule"]].append(z)
+    orders=indexed(read("cycle/orders"),"rule","date")
+    summary=indexed(read("cycle/summary"),"rule")
+    holm_family(summary.values(),"holm_4_p",4)
+    for name,h in summary.items():
+        rows=daily[name]
+        r=series(rows,h,name)
+        for z,y in zip(rows,r):
+            if int(z["fills"]):
+                a=orders.pop((name,z["date"]))
+                check(z["scheduled"]==z["full"]=="1",name,z["date"])
+                delay=0 if name.startswith("M.A") else 15
+                check(300+delay<=int(a["entry_sec"])<23100 and 23100+delay<=int(a["exit_sec"])<=23400,
+                      name,z["date"],"cycle timing")
+                close(y,a["contribution"],name,z["date"])
+            else:
+                check(y==0,name,z["date"])
+        close(h["scheduled"],sum(int(z["scheduled"]) for z in rows),name)
+        close(h["trades"],sum(int(z["fills"]) for z in rows),name)
+    check(not orders,"cycle orders")
+    long=indexed(read("cycle/monthly_summary"),"symbol","sample")
+    months=read("cycle/monthly")
+    indexed(months,"symbol","month")
+    for s in ("SPY","QQQ","IWM"):
+        rates=[]
+        for z in months:
+            if z["symbol"]==s:
+                y=float(z["turn_bp"])-float(z["other_bp"])
+                close(y,z["diff_bp"],s,z["month"])
+                rates.append(y)
+        close(len(rates),long[s,"long"]["retained"],s)
+        close(fmean(rates),long[s,"long"]["mean_diff_bp"],s)
+    paths=read("cycle/control_daily")
+    published={z["date"]:z for z in read("daily") if z["rule"]=="B.S"}
+    check(len(paths)==len(published),"B.S controls")
+    for z in paths:
+        close(z["winner"],published[z["date"]]["ret"],z["date"])
+        check(int(z["positive"])<=int(z["eligible"]),"invalid signal set")
+    for h in read("cycle/control_summary"):
+        series(paths,h,h["strategy"],field=h["strategy"])
+        close(h["without_Apr9_pct"],total(float(z[h["strategy"]]) for z in paths
+                                          if z["date"]!="2025-04-09"),h["strategy"])
+    for z in read("cycle/control_pairs"):
+        vals=[float(row[z["first"]])-float(z["scale"])*float(row[z["second"]])
+              if z["case"]=="all" or row["date"]!="2025-04-09" else 0. for row in paths]
+        close(fmean(vals)*1e4,z["mean_day_delta_bp"],z["comparison"],z["case"])
+    print("Reconciled the four calendar paths, 239 paired months and B.S controls.")
+
+
+def quotes():
+    coverage=indexed(read("quotes/coverage"),"symbol")
+    measures=indexed(read("quotes/windows"),"symbol","window")
+    slots=indexed(read("quotes/clock"),"symbol","date","slot")
+    check(set(coverage)=={"IVE","WDC"} and len(measures)==10,"quote sample coverage")
+    for s,h in coverage.items():
+        all_day=measures[s,"all"]
+        close(int(h["all_rows"])-int(h["short_rows"]),all_day["prints"],s)
+        for field in ("prints","usable","crossed","locked","observed_minutes"):
+            close(sum(int(z[field]) for (symbol,window),z in measures.items()
+                      if s==symbol and window!="all"),all_day[field],s,field)
+    pairs=defaultdict(list)
+    for z in read("quotes/paired"):
+        s,d=z["symbol"],z["date"]
+        x,y=slots[s,d,z["first"]],slots[s,d,z["last"]]
+        close(.5*(float(x["spread_bp"])+float(y["spread_bp"])),z["two_half_spreads_bp"],s,d)
+        close(x["wait_s"],z["buy_wait_s"],s,d)
+        close(y["wait_s"],z["sell_wait_s"],s,d)
+        pairs[s,z["first"],z["last"]].append(z)
+    for key,h in indexed(read("quotes/cost"),"symbol","first","last").items():
+        rows=pairs[key]
+        close(h["observed"],len(rows),key)
+        close(h["within12_both"],sum(max(int(z["buy_wait_s"]),int(z["sell_wait_s"]))<=12
+                                     for z in rows),key)
+        close(h["median_half_spreads_bp"],median(float(z["two_half_spreads_bp"]) for z in rows),key)
+    check(len(pairs)==8,"quote slot coverage")
+    print("Reconciled quote timing, coverage, half-spreads and instrument totals.")
+
+
 if __name__ == "__main__":
+    from argparse import ArgumentParser
+    cli=ArgumentParser(description=__doc__)
+    cli.add_argument("--most",action="store_true",help="also check retail, international, calendar and quote paths")
+    cli.add_argument("--all",action="store_true",help="also check retail, international and large archives")
+    opts=cli.parse_args()
     verify()
+    if opts.most or opts.all:
+        retail()
+        international()
+        cycle()
+        quotes()
+    if opts.all:
+        overlap()
+        transfer()

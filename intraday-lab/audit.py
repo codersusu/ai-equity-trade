@@ -38,10 +38,14 @@ def overlap(rows, x, y, a, b):
     compare(rows, "C_SPY_close_vs_A_same", shared, b.close[j], a.close[i])
     compare(rows, "C_SPY_close_vs_A_prev", shared, b.close[j, 1:], a.close[i, :-1])
     compare(rows, "C_SPY_close_vs_A_next", shared, b.close[j, :-1], a.close[i, 1:])
+    amounts=[]
     for yr in shared.year.unique():
         z = shared.year == yr
         f = np.isfinite(b.close[j[z]]) & np.isfinite(a.close[i[z]])
-        print("matched C/A SPY volume ratio", yr, b.volume[j[z]][f].sum()/a.volume[i[z]][f].sum())
+        ratio=b.volume[j[z]][f].sum()/a.volume[i[z]][f].sum()
+        print("matched C/A SPY volume ratio",yr,ratio)
+        amounts.append(dict(year=yr,common_minutes=int(f.sum()),volume_C_over_A_pct=100*ratio))
+    pd.DataFrame(amounts).to_csv(OUT/"volume_crosscheck.csv",index=False,float_format="%.8g")
 
 
 def clock_checks(rows, screen, cal, bars):

@@ -196,7 +196,7 @@ def screen(h):
     return h
 
 
-def run(preview=False):
+def run(preview=False, us_only=False):
     stages = PERIODS[:2] if preview else PERIODS
     folder = CACHE / "preliminary" if preview else OUT
     ledgers = CACHE / ("training_ledgers" if preview else "ledgers")
@@ -205,10 +205,11 @@ def run(preview=False):
     tables = defaultdict(list)
     for group in "ABC":
         us(tables, ledgers, group, stages)
-    international(tables, ledgers, stages)
+    if not us_only:
+        international(tables, ledgers, stages)
     for key, rows in tables.items():
         frame = pd.DataFrame(rows)
-        if key == "holdout":
+        if key == "holdout" and not us_only:
             frame = screen(frame)
         if key == "daily":
             frame = frame[["rule", "date", "ret", "orders", "fills", "exposure"]]
