@@ -155,6 +155,7 @@
 {"url": "https://www.gov.uk/government/publications/accelerated-settlement-t1", "kind": "public_document", "bytes": 83589, "sha256": "7b5561bf74d26fb2d728b1a1eb37909a36271d6f3243a3a1e82a1fb50cd1775d", "retrieved_utc": "2026-12-30T20:37:04+00:00"}
 {"url": "https://www.gov.uk/tax-buy-shares", "kind": "public_document", "bytes": 84040, "sha256": "bd71e5178d499fde96108ed502ff1172608c96bf155a5eec2b67014ef66d723e", "retrieved_utc": "2026-12-30T20:02:07+00:00"}
 {"url": "https://www.govinfo.gov/content/pkg/CFR-2019-title17-vol4/pdf/CFR-2019-title17-vol4-sec242-600.pdf", "kind": "public_document", "bytes": 306441, "sha256": "b66e5b953f4e29bb68e4691b8a44a966fa029f80083cf80318453d50d80b920e", "retrieved_utc": "2026-12-30T20:27:13+00:00"}
+{"url": "https://www.govinfo.gov/content/pkg/CFR-2019-title17-vol4/pdf/CFR-2019-title17-vol4-sec270-2a-4.pdf", "kind": "public_document", "bytes": 288533, "sha256": "dc4fbf304009b4dad3bdfb45b544f827b06dd7336ecbe010ed96274b3f5f2e84", "retrieved_utc": "2026-12-30T21:58:49+00:00"}
 {"url": "https://www.hkex.com.hk/Services/Rules-and-Forms-and-Fees/Fees/Securities-%28Hong-Kong%29/Trading/Transaction?sc_lang=en", "kind": "public_document", "bytes": 380712, "sha256": "79000a8eae2400acfa09f1bda7ed9e5ae91976d1a517e6a312acf34d81700e39", "retrieved_utc": "2026-12-30T20:03:18+00:00"}
 {"url": "https://www.hkex.com.hk/Services/Settlement-and-Depository/Settlement?sc_lang=en", "kind": "public_document", "bytes": 294729, "sha256": "56a4edd3a1226fb38048ad45565e841b279d52bb76a9dc110d25f85b91ccd933", "retrieved_utc": "2026-12-30T20:10:24+00:00"}
 {"url": "https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en", "kind": "public_document", "bytes": 379087, "sha256": "3396b0d27753045b3b1cdedc39c57852ccbfc8bbc122a5643720613bab16a632", "retrieved_utc": "2026-12-30T20:07:06+00:00"}
@@ -246,14 +247,18 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012311100681/b88694a2nv30dza.htm", "kind": "audit_input", "key": "spy_annual_2011A"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013500005227/b37488ssn-30d.txt", "kind": "audit_input", "key": "spy_annual_2000"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000099/b52997nanv30dza.txt", "kind": "audit_input", "key": "spy_annual_2004A"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013506007169/b62738ssnv30d.txt", "kind": "audit_input", "key": "spy_annual_2006"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013606000518/file001.htm", "kind": "audit_input", "key": "spy_prospectus_2006"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312514428689/0001193125-14-428689-index.html", "kind": "audit_input", "key": "spy_annual_index_2014"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312514428689/d813757dn30d.htm", "kind": "audit_input", "key": "spy_annual_2014"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312515390230/d80506dn30d.htm", "kind": "audit_input", "key": "spy_annual_2015"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312519302203/d818891dn30d.htm", "kind": "audit_input", "key": "spy_annual_2019"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312520305082/d72640dn30d.htm", "kind": "audit_input", "key": "spy_annual_2020"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/0001752724-19-166260-index.html", "kind": "audit_input", "key": "nport_spy_2019-09-30_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml", "kind": "audit_input", "key": "nport_spy_2019-09-30"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420042737/0001752724-20-042737-index.html", "kind": "audit_input", "key": "nport_spy_2019-12-31_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420236128/0001752724-20-236128-index.html", "kind": "audit_input", "key": "nport_spy_2020-09-30_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420236128/primary_doc.xml", "kind": "audit_input", "key": "nport_spy_2020-09-30"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015277/0001752724-20-015277-index.html", "kind": "audit_input", "key": "intl_ewh_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015279/0001752724-20-015279-index.html", "kind": "audit_input", "key": "intl_ewc_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015309/0001752724-20-015309-index.html", "kind": "audit_input", "key": "intl_ewa_index"}
@@ -292,9 +297,11 @@
 {"url": "https://www.sec.gov/files/formn-port.pdf", "kind": "public_document", "bytes": 283472, "sha256": "f953af594dee58522fc3e9fe92b9872aedce5e59a2a954281aa4fbb6d3ded2cf", "retrieved_utc": "2026-12-30T20:18:10+00:00"}
 {"url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv", "kind": "audit_input", "key": "series_2019"}
 {"url": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip", "kind": "audit_input", "key": "midas_2019q4"}
+{"url": "https://www.sec.gov/files/rules/final/2016/33-10231.pdf", "kind": "public_document", "bytes": 3741178, "sha256": "9a8b6a9783f670a22b0d8f74a438da97961b30937cc3e3a48b8b6f44a4461c9d", "retrieved_utc": "2026-12-30T21:58:58+00:00"}
 {"url": "https://www.sec.gov/files/rules/final/2024/34-99679.pdf", "kind": "public_document", "bytes": 3458479, "sha256": "d69af30d3c085a2cbb03d8cfff0af65282d0905a5b457a8acd1b7b5f38e3ffff", "retrieved_utc": "2026-12-30T20:31:36+00:00"}
 {"url": "https://www.sec.gov/files/rules/other/34-44177.htm", "kind": "public_document", "bytes": 36133, "sha256": "8a18ff57fb88983941c6881fe2ce782b10e32d7111c08898e8d6940f768a28ab", "retrieved_utc": "2026-12-30T20:27:17+00:00"}
 {"url": "https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf", "kind": "public_document", "bytes": 329765, "sha256": "c845520d7dc1e582756b8dcd13851e3fd99704ffcedfe84d85e86d45d19d3431", "retrieved_utc": "2026-12-30T20:34:19+00:00"}
+{"url": "https://www.sec.gov/investment/investment-company-reporting-modernization-faq", "kind": "public_document", "bytes": 131980, "sha256": "be75c0efe9ed8003cca74ac1d304d9e9597cbcadd5e855b8dc39e5fe208926a5", "retrieved_utc": "2026-12-30T21:59:01+00:00"}
 {"url": "https://www.sec.gov/investor/pubs/regsho.htm", "kind": "public_document", "bytes": 50405, "sha256": "c05188c9f44ce9b657b5f515ed8aaac705bc8ac934139e722cb620ae93b23aef", "retrieved_utc": "2026-12-30T20:22:00+00:00"}
 {"url": "https://www.sec.gov/marketstructure/mar_methodology.html", "kind": "public_document", "bytes": 67384, "sha256": "d14a0710e129aa8bb9931774d4af277d200f34bbad206f8ccee9084a0d16babf", "retrieved_utc": "2026-12-30T20:27:01+00:00"}
 {"url": "https://www.sec.gov/newsroom/press-releases/2017-68-0", "kind": "public_document", "bytes": 64586, "sha256": "cd48fa33e7f20d9c254520be409d8fb5cfb891677a151b40a7e5efb3215a4a6f", "retrieved_utc": "2026-12-30T20:08:36+00:00"}

@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。245 个输入，266,448,380 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。247 个输入，266,910,431 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -22,6 +22,12 @@
 | 已核验 [交易日历项目](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)、[纽交所 2019 公告](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx)、[内阁府](https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv)、[JPX 月报](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-07.html)和[市场总表](https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf) | 交易日重合、夏令时、半日市、跨国信号时差、日本整手约束 | 项目测试文件的年份覆盖不同，历史运行须换成逐市场核实的完整日历。证券交易时间、外汇与银行结算日历分设 |
 | 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
 | 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
+
+### 同一报告日的两个口径
+
+[Form N-PORT 要求的原始说明，第 32–34 页和注 76](https://www.sec.gov/files/rules/final/2016/33-10231.pdf)明确区分日常净值和财务报告。表内证券组合采用基金算期末净值的口径，常见为成交后第一个营业日反映变动。[2019 年有效的 17 CFR 270.2a-4(a)(2)–(3)](https://www.govinfo.gov/content/pkg/CFR-2019-title17-vol4/pdf/CFR-2019-title17-vol4-sec270-2a-4.pdf)明确了最迟反映时点。[SEC 工作人员问答](https://www.sec.gov/investment/investment-company-reporting-modernization-faq)还讨论持仓与风险指标能否采用不同时间。[SPY 2019 年报注 2](https://www.sec.gov/Archives/edgar/data/884394/000119312519302203/d818891dn30d.htm)写明投资交易在财务报表中以交易日记账。此处的记账日与证券交收周期是两个概念。
+
+新增 `valuation_basis`、`position_as_of`、`price_as_of`、`quantity_unit`、`currency`、`filing_accepted_at`、`filing_date`、`public_at` 和 `received_at`。同一报告日的数量与估值先在源内对总额，再跨源比。不同口径不可拼接股数和总金额求股价。重复行即使字面相同，也需总额、文档结构和外部记录三方支持，保留原始行。下一期净值只能用于事后对账，不能提前生成基金份额流量信号。
 
 ### 公开交割记录怎样用于对账
 
@@ -164,7 +170,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 验收对象 | 通过条件 | 当前状态 |
 |---|---|---|
 | ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 22 个财年金额对上年报，94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
-| 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 十五份基金申报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
+| 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 十六份 N-PORT、21 期 SPY 历史年报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
 | 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
 | 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 已证实股票、票据和结算标签存在差异。核了费用、整股预算、隔夜跳空与订单限制。尚缺获准使用的完整交收日历和实际到账时钟，未建立成交引擎 |
 | 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |

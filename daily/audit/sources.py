@@ -234,6 +234,8 @@ URLS = {
     "qqq_485_2011": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911003685/a10-18718_1485bpos.htm",
     "qqq_485_2012": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912005092/a11-30095_1485bpos.htm",
     "qqq_485_2013": "https://www.sec.gov/Archives/edgar/data/1067839/000110465913006545/a12-28280_1485bpos.htm",
+    "nport_spy_2020-09-30": "https://www.sec.gov/Archives/edgar/data/884394/000175272420236128/primary_doc.xml",
+    "nport_spy_2020-09-30_index": "https://www.sec.gov/Archives/edgar/data/884394/000175272420236128/0001752724-20-236128-index.html",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
