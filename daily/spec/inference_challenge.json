@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "target": "Challenge the provisional joint check after seeing inference.json. Not a new screening method. No market data or strategy returns.",
+  "inherits": "spec/inference_audit.json",
+  "baseline_revision": "fa09e1ea0e421e4bbed7d365db65c44a2f74f82c",
+  "overrides": {
+    "master_seed": 493276774,
+    "initialization_months": 600,
+    "null_mechanisms": [
+      {"name": "half_life_7m", "ar1": 0.9, "law": "normal"},
+      {"name": "half_life_23m", "ar1": 0.97, "law": "normal"},
+      {"name": "missing_tail_60", "ar1": 0, "law": "centered_negative_jump", "probability": 0.004166666666666667, "variance_share": 0.6},
+      {"name": "missing_tail_90", "ar1": 0, "law": "centered_negative_jump", "probability": 0.004166666666666667, "variance_share": 0.9}
+    ]
+  },
+  "why": "Slowly fading monthly differences, or rare components with one expected loss per series in 120 months, can leave a zero-mean process looking profitable. These are deliberately adverse thought experiments, not estimates of plausibility.",
+  "primary_question": "How often does the existing six-way conjunction followed by Holm make any rejection when both true means are zero?",
+  "rule": "Keep the original warning if the point estimate exceeds 6% in any scenario. No method shopping or threshold changes. Failure means the check cannot alone establish evidence of positive expected log growth.",
+  "report": "Reuse both sets of means, all nine diagnostics, all three rates and Monte Carlo standard errors from the baseline. For jump cases also report analytical conditional means, rare component size, no-shock probabilities and exact marginal size of the known-standard-error one-sided Gaussian first gate using a binomial-normal mixture."
+}
