@@ -26,6 +26,7 @@ from . import (
     momentum_holdings,
     nav_boundary,
     nav_check,
+    overseas,
     settlement,
     valuation,
 )
@@ -67,6 +68,7 @@ def evaluate(index):
             "momentum_fund_holdings": momentum_holdings.audit(files),
             "tse_dec_2019": jpx,
             "market_clocks": timing,
+            "overseas_review_clock": overseas.audit(files),
             "review_clock": cadence.audit(files),
             "history": history.audit(files),
             "spy_nav_reconciliation": nav_result,

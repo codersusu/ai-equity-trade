@@ -20,12 +20,18 @@ EARLY = {date.fromisoformat(s) for s in ("2019-07-03", "2019-11-29", "2019-12-24
 
 
 def sessions(path):
+    events = read_sessions(path, date(2019, 1, 1), date(2020, 1, 1))
+    require(min(events).month == 1 and max(events).month >= 9, "no common window plus buffer")
+    return events
+
+
+def read_sessions(path, first, stop):
     events = {}
     with path.open(encoding="utf-8-sig", newline="") as f:
         rows = csv.reader(f)
         require(next(rows) == ["", "open", "close", "break_start", "break_end"], "calendar header")
         for r in rows:
-            if not r[0].startswith("2019-"):
+            if not first.isoformat() <= r[0][:10] < stop.isoformat():
                 continue
             stamp, start, end = [datetime.fromisoformat(s) for s in r[:3]]
             day = stamp.date()
@@ -38,9 +44,7 @@ def sessions(path):
                 a, b = (datetime.fromisoformat(s) for s in r[3:])
                 require(start < a < b < end, "session break")
             events[day] = (start, end)
-    require(
-        events and min(events).month == 1 and max(events).month >= 9, "no common window plus buffer"
-    )
+    require(events and list(events) == sorted(events), "empty or non-chronological calendar")
     return events
 
 

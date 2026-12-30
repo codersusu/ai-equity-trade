@@ -7,6 +7,7 @@ from statistics import median
 
 from pypdf import PdfReader
 
+from . import odd_lots
 from .costs import BALANCES
 from .holdings import SLOTS
 from .markets import table
@@ -173,4 +174,9 @@ def affordability(prices, rate):
 
 def audit(paths):
     details, prices = extract(paths)
-    return {**details, **affordability(prices, parse_jpy(paths["h10_20191223"]))}
+    rate = parse_jpy(paths["h10_20191223"])
+    return {
+        **details,
+        **affordability(prices, rate),
+        "current_odd_lot_sensitivity": odd_lots.audit(prices, rate, paths),
+    }

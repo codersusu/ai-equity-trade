@@ -1423,6 +1423,1225 @@
         "rounded_net_assets_match": true
       }
     },
+    "overseas_review_clock": {
+      "markets": {
+        "XASX": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4850,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4515,
+              "max_extra_hours_if_deferred": 121.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 1388,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 3922,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3885,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 913,
+                "Thu": 967,
+                "Tue": 1001,
+                "Wed": 1004
+              },
+              "longest_example": {
+                "delayed_open_utc": "2000-04-26T00:00:00+00:00",
+                "first_open_utc": "2000-04-20T00:00:00+00:00",
+                "us_close_date": "2000-04-19"
+              }
+            },
+            "natural_distinct_opens": 4850,
+            "period_guard": {
+              "distinct_feasible_opens": 3922,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3885,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 72.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 41,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 121.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 122,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 28,
+                "Thu": 32,
+                "Tue": 30,
+                "Wed": 32
+              },
+              "longest_example": {
+                "delayed_open_utc": "2010-04-06T00:00:00+00:00",
+                "first_open_utc": "2010-03-31T23:00:00+00:00",
+                "us_close_date": "2010-03-31"
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 121.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 152,
+              "miss_more_than_one": 2
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 120.0,
+              "median_extra_hours_if_deferred": 120.0,
+              "miss_first": 2,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 120.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 1,
+                "Thu": 8,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "longest_example": {
+                "delayed_open_utc": "2004-12-28T23:00:00+00:00",
+                "first_open_utc": "2004-12-23T23:00:00+00:00",
+                "us_close_date": "2004-12-23"
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XETR": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4867,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4867,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 4867,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 4867,
+            "period_guard": {
+              "distinct_feasible_opens": 4867,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 24.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 2,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 7,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XHKG": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4726,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4726,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 3839,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3777,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 883,
+                "Thu": 940,
+                "Tue": 974,
+                "Wed": 980
+              },
+              "longest_example": {
+                "delayed_open_utc": "2001-01-29T02:00:00+00:00",
+                "first_open_utc": "2001-01-23T02:00:00+00:00",
+                "us_close_date": "2001-01-22"
+              }
+            },
+            "natural_distinct_opens": 4726,
+            "period_guard": {
+              "distinct_feasible_opens": 3839,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3777,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 91,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 19,
+                "Thu": 25,
+                "Tue": 22,
+                "Wed": 25
+              },
+              "longest_example": {
+                "delayed_open_utc": "2010-04-07T02:00:00+00:00",
+                "first_open_utc": "2010-04-01T02:00:00+00:00",
+                "us_close_date": "2010-03-31"
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 111,
+              "miss_more_than_one": 2
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 96.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 1,
+                "Thu": 8,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "longest_example": {
+                "delayed_open_utc": "2004-12-28T02:00:00+00:00",
+                "first_open_utc": "2004-12-24T02:00:00+00:00",
+                "us_close_date": "2004-12-23"
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XLON": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4861,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4861,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 4861,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 4861,
+            "period_guard": {
+              "distinct_feasible_opens": 4861,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XNYS": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4947,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4947,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 4947,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 4947,
+            "period_guard": {
+              "distinct_feasible_opens": 4947,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XPAR": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4896,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4896,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 4896,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 4896,
+            "period_guard": {
+              "distinct_feasible_opens": 4896,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 24.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 2,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XTKS": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4668,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4668,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 3851,
+              "max_extra_hours_if_deferred": 264.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3807,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 893,
+                "Thu": 961,
+                "Tue": 977,
+                "Wed": 976
+              },
+              "longest_example": {
+                "delayed_open_utc": "2019-05-07T00:00:00+00:00",
+                "first_open_utc": "2019-04-26T00:00:00+00:00",
+                "us_close_date": "2019-04-25"
+              }
+            },
+            "natural_distinct_opens": 4668,
+            "period_guard": {
+              "distinct_feasible_opens": 3851,
+              "max_extra_hours_if_deferred": 264.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 3807,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 124,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 28,
+                "Thu": 35,
+                "Tue": 29,
+                "Wed": 32
+              },
+              "longest_example": {
+                "delayed_open_utc": "2009-05-07T00:00:00+00:00",
+                "first_open_utc": "2009-05-01T00:00:00+00:00",
+                "us_close_date": "2009-04-30"
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 154,
+              "miss_more_than_one": 4
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1025,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1025,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1025,
+              "max_extra_hours_if_deferred": 72.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 31,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 1,
+                "Thu": 30,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "longest_example": {
+                "delayed_open_utc": "2000-04-24T00:00:00+00:00",
+                "first_open_utc": "2000-04-21T00:00:00+00:00",
+                "us_close_date": "2000-04-20"
+              }
+            },
+            "natural_distinct_opens": 1025,
+            "period_guard": {
+              "distinct_feasible_opens": 1025,
+              "max_extra_hours_if_deferred": 144.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 31,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        },
+        "XTSE": {
+          "daily": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 4847,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 4847,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 4847,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 929,
+                "Thu": 997,
+                "Tue": 1012,
+                "Wed": 1016
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 4847,
+            "period_guard": {
+              "distinct_feasible_opens": 4847,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 4947
+          },
+          "month_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 100,
+                "Mon": 32,
+                "Thu": 37,
+                "Tue": 32,
+                "Wed": 35
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 236,
+            "period_guard": {
+              "distinct_feasible_opens": 236,
+              "max_extra_hours_if_deferred": 24.0,
+              "median_extra_hours_if_deferred": 24.0,
+              "miss_first": 2,
+              "miss_more_than_one": 0
+            },
+            "us_reviews": 236
+          },
+          "week_end": {
+            "17:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "17:30_plus_60m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "23:30_plus_30m": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": null,
+              "median_extra_hours_if_deferred": null,
+              "miss_first": 0,
+              "miss_more_than_one": 0
+            },
+            "late_clock_context": {
+              "all_by_us_weekday": {
+                "Fri": 993,
+                "Mon": 1,
+                "Thu": 32,
+                "Tue": 0,
+                "Wed": 0
+              },
+              "deferred_by_us_weekday": {
+                "Fri": 0,
+                "Mon": 0,
+                "Thu": 0,
+                "Tue": 0,
+                "Wed": 0
+              }
+            },
+            "natural_distinct_opens": 1026,
+            "period_guard": {
+              "distinct_feasible_opens": 1026,
+              "max_extra_hours_if_deferred": 120.0,
+              "median_extra_hours_if_deferred": 72.0,
+              "miss_first": 9,
+              "miss_more_than_one": 1
+            },
+            "us_reviews": 1026
+          }
+        }
+      },
+      "us_close_first": "2000-01-03",
+      "us_close_last": "2019-08-30"
+    },
     "paired_nav_unit_checks": {
       "identity": {
         "class_id": "C000019036",
@@ -4864,6 +6083,91 @@
           "lot_over_equal_slot": 448,
           "lot_over_slot_if_one_share_allowed": 0
         }
+      },
+      "current_odd_lot_sensitivity": {
+        "by_usd": {
+          "1000": {
+            "above_55bp_on_positive": 2987,
+            "fee_reaches_sale_value": 0,
+            "lost_to_reservation": 202,
+            "median_reference_slot_pct_including_zero": "66.496",
+            "median_sell_charge_bp_positive": "202.729",
+            "one_share_at_reference_too_large": 448,
+            "one_share_with_reservation_too_large": 650,
+            "positive_single_order_examples": 2987,
+            "would_need_whole_lot_route": 0
+          },
+          "10000": {
+            "above_55bp_on_positive": 44,
+            "fee_reaches_sale_value": 0,
+            "lost_to_reservation": 0,
+            "median_reference_slot_pct_including_zero": "79.795",
+            "median_sell_charge_bp_positive": "55.000",
+            "one_share_at_reference_too_large": 5,
+            "one_share_with_reservation_too_large": 5,
+            "positive_single_order_examples": 3632,
+            "would_need_whole_lot_route": 216
+          },
+          "100000": {
+            "above_55bp_on_positive": 44,
+            "fee_reaches_sale_value": 0,
+            "lost_to_reservation": 0,
+            "median_reference_slot_pct_including_zero": "38.885",
+            "median_sell_charge_bp_positive": "55.000",
+            "one_share_at_reference_too_large": 0,
+            "one_share_with_reservation_too_large": 0,
+            "positive_single_order_examples": 3637,
+            "would_need_whole_lot_route": 2987
+          }
+        },
+        "clock": {
+          "daily": {
+            "distinct_target_sessions": 156,
+            "et_update": {
+              "17:30": {
+                "min_minutes_to_cutoff": 240,
+                "miss_with_30m_lead": 0
+              },
+              "23:30": {
+                "min_minutes_to_cutoff": -120,
+                "miss_with_30m_lead": 128
+              }
+            },
+            "us_reviews": 168
+          },
+          "month": {
+            "distinct_target_sessions": 8,
+            "et_update": {
+              "17:30": {
+                "min_minutes_to_cutoff": 240,
+                "miss_with_30m_lead": 0
+              },
+              "23:30": {
+                "min_minutes_to_cutoff": -120,
+                "miss_with_30m_lead": 3
+              }
+            },
+            "us_reviews": 8
+          },
+          "week": {
+            "distinct_target_sessions": 34,
+            "et_update": {
+              "17:30": {
+                "min_minutes_to_cutoff": 300,
+                "miss_with_30m_lead": 0
+              },
+              "23:30": {
+                "min_minutes_to_cutoff": -60,
+                "miss_with_30m_lead": 1
+              }
+            },
+            "us_reviews": 35
+          }
+        },
+        "maximum_shares_one_odd_order": 99,
+        "price_count": 3637,
+        "scope": "current-rule sensitivity on December 2019 TSE prices, not historical eligibility",
+        "slot_count": 30
       },
       "december_removals_reconciled": 2,
       "distinct_issue_codes": 3711,

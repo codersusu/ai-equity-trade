@@ -160,6 +160,15 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 
 在获得足够信息前，先给出扣交易及必要运行成本、未扣个人所得税的共同口径，另列情景。未来只需法域、身份类别、账户类型、经纪商和产品资格等最少资料。研究仓库不存身份证件、税号、表格原件或账户明细。
 
+### 日本按一股交易的例子
+
+只作条件分析，不假定能以用户的居住地、税务身份或账户开通，也不把现有产品倒推到 2019 年。日本单元未满股为小于一个交易单位的整数股，与可买 0.1 股的服务有别。未登录、未申请服务、未查询个人资格。
+
+- Monex [ワン株交易规则](https://info.monex.co.jp/wankabu/rule.html)允许 1 股起、单笔少于一手。若已累积到整手，整手部分要转回普通股票渠道卖出。原本就以一股为交易单位的品种、ETF、REIT、外国股、优先股、整理股和专业市场等不适用。[可交易范围](https://info.monex.co.jp/wankabu/meigara.html)和[柜台成交说明](https://info.monex.co.jp/wankabu-otc/about.html)区分券商作对手方和转交执行，两者由券商按证券指定。一般资料见[使用条款](https://info.monex.co.jp/policy/sitepolicy.html)。上次东京截面没有历史产品资格，不能据规则倒推出实际可买股票数。
+- [普通账户网上费率示例](https://info.monex.co.jp/wankabu/tesuryou.html)的买入费为零，卖出 0.55%，最低 52 日元，佣金不超过卖出金额。NISA 条件另列，不能默认适用。买单仅市价，按涨停价做资金检查。触及[交易所基准价和涨跌幅上限](https://www.jpx.co.jp/english/equities/trading/domestic/06.html)的特殊报价、公司行为和扩大限制等需逐日查，不能固定用昨收加 2%。示例只对普通档位按日元计算，不作实际委托。
+- [服务时段](https://info.monex.co.jp/wankabu/index.html)与[交易规则](https://info.monex.co.jp/wankabu/rule.html)给出日本时间当日 11:30 截止，约 17:30 后收下一交易日的委托。通常按[午后开盘](https://www.jpx.co.jp/english/equities/trading/domestic/01.html)成交，可能无价格或量不足而失败。一般约 16:10 后反映结果。改量须撤单重报，只有当日有效。以交易日算第一营业日，第三营业日交收。另核订单类别、撤单状态和身份切换。
+- [J-Quants V2](https://jpx-jquants.com/en/spec/eq-bars-daily)当日未复权午后开盘字段 `AO` 只在 Premium 的分时段字段中，其他方案直接省略键。缺键、空值、停牌和未成交分开。不能按普通日线首笔、午后最低价或收盘价成交。即便有 `AO`，它也不是经纪商的成交回报。开盘时刻、合格资产与实际资金预留比每笔买入费是否为零更先决定能否实施。
+
 ### 日本数据的关键陷阱
 
 1. [J-Quants V2](https://jpx-jquants.com/en/spec/) 需要[注册和访问凭据](https://jpx-jquants.com/en/spec/quickstart)。[方案表](https://jpx-jquants.com/en/spec/data-spec)列出 Free 两年且延迟 12 周、Light 五年、Standard 十年、Premium 二十年。名册和 OHLC 的数据起点为 2008-05-07，各字段可用年限还受数据起点限制。
