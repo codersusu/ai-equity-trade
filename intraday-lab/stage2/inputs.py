@@ -4,7 +4,6 @@ import csv
 import hashlib
 from http.client import IncompleteRead
 import io
-from pathlib import Path
 import sys
 import time
 from urllib.request import Request, urlopen
@@ -13,7 +12,7 @@ from acquire_sec import CACHE, HOME, UA
 
 PARENT = HOME.parent
 sys.path.insert(0, str(PARENT))
-import sources  # noqa: E402
+import sources as sources  # noqa: E402
 
 OLD = PARENT/".cache"/"raw"
 RAW = CACHE/"raw"
