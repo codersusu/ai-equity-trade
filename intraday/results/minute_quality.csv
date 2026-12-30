@@ -1,0 +1,27 @@
+ticker,interval,sessions,full,regular_rows_before_calendar,exact_duplicates,off_grid,invalid_on_grid,unexpected_session,short_or_closed,entirely_missing,incomplete_incl_missing,missing_bars,status
+SPY,1,4337,4301,1688123,7800,0,0,0,12016,23,29,9083,included
+QQQ,1,2516,2496,979206,0,0,0,0,5876,0,7,110,included
+AAPL,5,545,541,42366,0,0,0,0,168,0,0,0,included
+ADBE,5,545,541,42368,0,2,1,0,168,0,1,1,included
+AMD,5,545,541,42366,0,0,0,0,168,0,0,0,included
+AMGN,5,545,541,42368,0,2,3,0,168,0,3,3,quarantined: 2023-12-08 15:55 zero volume
+AMZN,5,545,541,42367,0,1,1,0,168,0,1,1,included
+AVGO,5,545,541,42366,0,0,1,0,168,0,1,1,included
+BKNG,5,545,541,39200,0,1,9,0,154,0,442,3162,included
+CHTR,5,545,541,42359,0,1,0,0,168,0,7,8,included
+CMCSA,5,545,541,42367,0,1,4,0,168,0,4,4,included
+COST,5,545,541,42365,0,1,2,0,168,0,4,4,included
+GILD,5,545,541,42366,0,0,0,0,168,0,0,0,included
+GOOGL,5,545,541,42367,0,1,0,0,168,0,0,0,included
+INTU,5,545,541,42367,0,7,2,0,168,0,7,8,included
+MELI,5,545,541,41072,0,1,4,0,164,0,336,1295,included
+META,5,545,541,42366,0,0,0,0,168,0,0,0,included
+MRNA,5,545,541,42366,0,0,1,0,168,0,1,1,included
+MSFT,5,545,541,42366,0,0,0,0,168,0,0,0,included
+NFLX,5,545,541,42368,0,2,1,0,168,0,1,1,included
+NVDA,5,545,541,42366,0,0,0,0,168,0,0,0,included
+PEP,5,545,541,42377,0,11,3,0,168,0,3,3,included
+QCOM,5,545,541,42366,0,0,0,0,168,0,0,0,included
+SBUX,5,545,541,42366,0,0,1,0,168,0,1,1,included
+TSLA,5,545,541,42366,0,0,1,0,168,0,1,1,included
+TXN,5,545,541,42364,0,1,2,0,168,0,3,5,included
