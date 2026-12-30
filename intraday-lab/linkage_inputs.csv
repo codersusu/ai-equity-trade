@@ -1,0 +1,6 @@
+file,used_for,scope,sha256,reference_bytes,retrieved_utc,url
+ISF.L_1d.json,linkage,local_ohlcv_events,570a18fe6517e4283939667e1ea65a581bad5ea1742822dbac7edd793d402e7f,449830,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/ISF.L?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
+1321.T_1d.json,linkage,local_ohlcv_events,ea5322f524cc1c1b87404e3490e08153ce084b3d67de728b1c9b20e1c984f1ea,443230,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/1321.T?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
+EXS1.DE_1d.json,linkage,local_ohlcv_events,b19a51dbae4dead1bb61b0873f397f85f7ec292495e0a7151c706239b3802866,512413,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/EXS1.DE?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
+STW.AX_1d.json,linkage,local_ohlcv_events,a3600bd2b598e0fe84d9e27beac0b63802e87d4ec8d139d1e5d77c89bbd64ad9,510425,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/STW.AX?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
+2800.HK_1d.json,linkage,local_ohlcv_events,f70d133b61a18ba2d2c8099c716dbc3328b1b4eae072dd449ed68445ac50cad7,499874,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/2800.HK?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
