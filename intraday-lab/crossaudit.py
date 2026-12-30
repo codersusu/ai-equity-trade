@@ -1,4 +1,4 @@
-"""Reconstruct B.S from the original CSVs, without pandas or the backtester.
+"""Reconstruct B.S and optionally M.B.QQQ from CSVs, without pandas or the backtester.
 
 Run from intraday-lab after verifying the source snapshot. Uses only Python's
 standard library. Floating point is used only to compare against published
@@ -7,7 +7,7 @@ rounded outputs. Short-session and bank settlement dates are enumerated.
 from collections import defaultdict
 import csv
 import re
-from datetime import datetime
+from datetime import date as Date, datetime, timedelta
 from decimal import Decimal as D, ROUND_CEILING
 from math import isclose, prod
 from pathlib import Path
@@ -16,7 +16,7 @@ import zipfile
 TICKERS = ["SPY", "QQQ", "IWM"]
 SHORT = set("2024-07-03 2024-11-29 2024-12-24 2025-07-03 2025-11-28 2025-12-24 2026-11-27 2026-12-24".split())
 NON_SETTLING = set("2024-10-14 2024-11-11 2025-10-13 2025-11-11 2026-10-12 2026-11-11".split())
-WINDOWS = re.compile(rb" (?:0?9:30|10:29|10:30|15:55):")
+WINDOWS = re.compile(rb" (?:0?9:3[045]|10:29|10:30|15:55):")
 
 
 def require(ok, *message):
@@ -25,7 +25,7 @@ def require(ok, *message):
 
 
 def recording():
-    # Keep only the four one-minute slices required. Deduplicate after
+    # Keep only the six one-minute slices required. Deduplicate after
     # reading ALL versions of a time key. No normalized parquet is used.
     records = defaultdict(set)
     with zipfile.ZipFile(".cache/raw/tos.zip") as archive:
@@ -96,15 +96,37 @@ def side(amount, q, sell):
     return amount+commission+charge_cat
 
 
-def rows(name):
-    with Path("results", name+".csv").open(encoding="utf-8") as file:
-        return {r["date"]: r for r in csv.DictReader(file) if r["rule"]=="B.S"}
+CLOSED=set(("""
+2024-01-01 2024-01-15 2024-02-19 2024-03-29 2024-05-27 2024-06-19 2024-07-04 2024-09-02 2024-11-28 2024-12-25
+2025-01-01 2025-01-09 2025-01-20 2025-02-17 2025-04-18 2025-05-26 2025-06-19 2025-07-04 2025-09-01 2025-11-27 2025-12-25
+2026-01-01 2026-01-19 2026-02-16 2026-04-03 2026-05-25 2026-06-19 2026-07-03 2026-09-07 2026-11-26 2026-12-25
+""").split())
 
 
-def audit():
-    daily, fills = rows("daily"), rows("orders")
-    require(len(daily)==747 and max(daily)=="2026-12-22", "session coverage")
-    raw = recording()
+def calendar():
+    months=defaultdict(list)
+    d=Date(2024,1,1)
+    while d<=Date(2026,12,31):
+        if d.weekday()<5 and d.isoformat() not in CLOSED:
+            months[d.strftime("%Y-%m")].append(d.isoformat())
+        d+=timedelta(days=1)
+    all_days={t for g in months.values() for t in g if t<="2026-12-22"}
+    turns={t for g in months.values() for t in (g[:3]+g[-1:])}
+    return all_days,turns
+
+
+def rows(name,rule):
+    root=Path("results") if rule=="B.S" else Path("results/cycle")
+    with (root/(name+".csv")).open(encoding="utf-8") as file:
+        return {r["date"]: r for r in csv.DictReader(file) if r["rule"]==rule}
+
+
+def reconstruct(raw,rule):
+    daily, fills = rows("daily",rule), rows("orders",rule)
+    days,turns=calendar()
+    require(len(daily)==747 and set(daily)==days,rule,"session coverage")
+    setting=rule=="M.B.QQQ"
+    entry_minute,entry_start=("09:35",300) if setting else ("10:30",3600)
     capital = available = D(30000)
     receivable = D(0)
     count = 0
@@ -112,19 +134,24 @@ def audit():
         if date not in NON_SETTLING:
             available += receivable
             receivable = D(0)
-        choice = signal(raw[date]) if date not in SHORT else None
+        if setting:
+            require(int(published["scheduled"])==(date in turns),rule,date,"monthly date")
+            value=observe(raw[date]["QQQ"]["09:34"])
+            choice=("QQQ",value) if date in turns and date not in SHORT and value else None
+        else:
+            choice=signal(raw[date]) if date not in SHORT else None
         require(int(published["orders"])==bool(choice), date, "signal")
         if not choice:
             require(date not in fills and float(published["ret"])==0, date, "inactive")
             continue
         name, prior = choice
         q = int(available * D(".9") / prior)
-        entry = next((v for v in raw[date][name]["10:30"] if 15 <= v[0] <= 27), None)
+        entry = next((v for v in raw[date][name][entry_minute] if 15 <= v[0] <= 27), None)
         exit_ = next((v for v in raw[date][name]["15:55"] if v[0] >= 15), None)
         require(entry and exit_ and date in fills, date, name, "missing fill")
         order = fills.pop(date)
-        require((name, q, entry[0]+3600, exit_[0]+23100) ==
-                (order["symbol"], int(order["qty"]), int(order["entry_sec"]),
+        require((name, q, entry[0]+entry_start, exit_[0]+23100) ==
+                (order.get("symbol","QQQ"), int(order["qty"]), int(order["entry_sec"]),
                  int(order["exit_sec"])), date, name, q, entry[0], exit_[0])
         debit = side(q * entry[1] * D("1.0001"), q, False)
         credit = side(q * exit_[1] * D(".9999"), q, True)
@@ -139,13 +166,20 @@ def audit():
         capital += pnl
         require(capital==available+receivable, date, "balance")
         count += 1
-    require(not fills and count==222, count, "unreconciled fills")
+    require(not fills and count==(134 if setting else 222), count, "unreconciled fills")
     terminal = 30000*prod(1+float(v["ret"]) for v in daily.values())
     require(abs(terminal-float(capital))<1e-6, terminal, capital)
-    print("B.S raw CSV check:", len(daily), "sessions,", count,
+    print(rule,"raw CSV check:", len(daily), "sessions,", count,
           "round trips, all decisions, shares, seconds and costs match.")
     print("Terminal equity USD", round(capital, 6))
 
 
 if __name__ == "__main__":
-    audit()
+    from argparse import ArgumentParser
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument("--cycle",action="store_true",help="also read results/cycle")
+    args=parser.parse_args()
+    tape=recording()
+    reconstruct(tape,"B.S")
+    if args.cycle:
+        reconstruct(tape,"M.B.QQQ")

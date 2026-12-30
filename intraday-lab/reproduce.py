@@ -114,7 +114,9 @@ def main(args):
         if not us:
             call("-I","-S","verify.py")
         if args.raw_audit:
-            call("-I","-S","crossaudit.py")
+            call("audit_panel.py")
+            if args.scope!="all":
+                call("-I","-S","crossaudit.py")
         if args.figures:
             call("figures.py")
     if intl:
@@ -133,6 +135,8 @@ def main(args):
         call("cycle.py","--verified")
         call("controls.py","--verified")
         call("cycle_history.py")
+        if args.raw_audit:
+            call("-I","-S","crossaudit.py","--cycle")
     if args.scope in ("world_cycle","all"):
         roots.append("world_cycle")
         call("world_cycle.py",*network)
@@ -168,7 +172,7 @@ if __name__=="__main__":
     cli.add_argument("--scope",choices=["us","core","international","cycle","world_cycle","stability","quotes","overlap","transfer","all"],
                      default="core",help="core = original 34 tests, US excludes the 18 hourly tests")
     cli.add_argument("--download",action="store_true",help="retrieve missing public files")
-    cli.add_argument("--raw-audit",action="store_true",help="also parse retail CSVs with Decimal")
+    cli.add_argument("--raw-audit",action="store_true",help="also independently audit raw panel and retail records with Decimal")
     cli.add_argument("--figures",action="store_true",help="also redraw PNGs, requires Noto CJK")
     cli.add_argument("--workers",type=int,choices=[1,2,3,4],default=2)
     args=cli.parse_args()
