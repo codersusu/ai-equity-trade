@@ -1,0 +1,18 @@
+{
+  "id": "R1-published-momentum",
+  "status": "Fixed before requesting these twelve monthly files. Published data arithmetic only.",
+  "purpose": "Does a positive published winners-minus-losers spread imply the large-stock winner cell beats its regional market? This matters to a retail investor who cannot collect a frictionless short leg. No recommendations, signal construction, trades, parameter search or strategy-performance backtest.",
+  "library": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/",
+  "files": {
+    "US": ["6_Portfolios_ME_Prior_12_2", "F-F_Momentum_Factor", "F-F_Research_Data_Factors"],
+    "Japan": ["Japan_6_Portfolios_ME_Prior_12_2", "Japan_Mom_Factor", "Japan_3_Factors"],
+    "Europe": ["Europe_6_Portfolios_ME_Prior_12_2", "Europe_Mom_Factor", "Europe_3_Factors"],
+    "Asia_Pacific_ex_Japan": ["Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2", "Asia_Pacific_ex_Japan_MOM_Factor", "Asia_Pacific_ex_Japan_3_Factors"]
+  },
+  "suffix": "_CSV.zip",
+  "period": [200001, 201112],
+  "window": "144 consecutive months. Stay inside the development period. Archive versions now available are not historical vintages. Process only dated records in the first monthly block for this period. Reject missing cells, duplicates or schema mismatches, never extend the window to improve results.",
+  "checks": "Read the monthly value-weighted 2 by 3 cells in order SL, SN, SW, BL, BN, BW. Confirm headings first. Compare posted Mom or WML with (SW+BW-SL-BL)/2. Report counts over 1.5 bp of monthly rounding tolerance and maximum absolute discrepancy. With larger differences retain diagnostics, identify the discrepancy and withhold the claim of equivalence.",
+  "metrics": "All quantities in bp of arithmetic monthly return differences. M is the regional market factor plus RF, W=(SW+BW)/2 and L=(SL+BL)/2. Show means for reported Mom, W-M, M-L, their sum, BW-M, BW-BN, SW-SN, and BL-M. Report the positive published Mom months, within them BW-M <= 0 counts, and the reverse mismatch. Include full window, two fixed six-year halves and April 2009 (post-crash reversal example from the literature). For the full period only, show annual-block omission ranges of means and a descriptive 12-lag Bartlett HAC standard error of monthly mean differences for posted Mom and BW-M. No hypothesis selection or strategy selection.",
+  "scope": "The benchmark mixes momentum groups and has a different size distribution. M-L is a short-side comparison with the market, not borrowable profit or causal attribution. These are aggregate research cells and not B0, local country returns within regional data, or feasible prices. No mean multiplied into an annual return, no parameter change or new winner based on this check. Historical strategy holdouts remain sealed."
+}
