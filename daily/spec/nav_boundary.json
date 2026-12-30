@@ -1,0 +1,11 @@
+{
+  "id": "R1-SPY-NAV-boundaries",
+  "status": "Post hoc challenge written after observing the initial 2005-2011 fiscal discrepancies in commit 2ded069c3e7e7f5ab9edb5582aa331e88cd93b4b. Keep those results. No strategy analysis.",
+  "question": "Can opening and closing distribution conventions explain the discrepancies? Check two competing explanations only. One may require look-ahead and is inadmissible for live accounting even if it matches.",
+  "tests": [
+    "Independently replay dated rights and payments on fractional fund units. At the same date accrue entitlement before reinvestment. Verify the original disjoint product calculation and both 2006 alternative-date counts. Use the same two endpoint sources as before.",
+    "Opening carry: include the previous September right at par in both opening wealth and initial pending claims. Reinvest that cash when paid during this fiscal year. Other assumptions unchanged. This represents a continuous holder, not a new investor.",
+    "Hindsight: use the actual following October payment NAV for the last September dividend and credit units already at September month end. This is deliberately unusable look-ahead. For this retrospective diagnostic only, include the next October NAV, through October 2011 at the latest. No market data or trading outside the previous calendar range."
+  ],
+  "stop": "Report all years and both bases in the record. Do not select or mix conventions across years. Use point differences relative to printed bp. No further fitting. If this leaves a residual, label it unresolved. The observed data do not establish which conventions or unrounded figures the issuer used."
+}
