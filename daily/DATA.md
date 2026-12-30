@@ -6,7 +6,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。350 个输入，310,851,592 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。353 个输入，310,944,503 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -149,6 +149,13 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | 香港 | 普通应税证券[买卖双方各 0.1%，向上取整至港币整数](https://www.hkex.com.hk/Services/Rules-and-Forms-and-Fees/Fees/Securities-%28Hong-Kong%29/Trading/Transaction?sc_lang=en)，豁免和历次调税分段。[整手与碎股](https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en)、[结算](https://www.hkex.com.hk/Services/Settlement-and-Depository/Settlement?sc_lang=en)分开查 | 每股每期手数、除权、配股、停牌、台风交易制度与固定征费。未经核验不外推日线成交 |
 
 这是数据和执行的优先顺序，地区收益尚未排名。各地做了样例日历、规则和基金申报估值核查。海外基金不是交易所名册。除另行列出的东证月报外，尚未导入当地逐股交易所价格。券商、税收居住地、可交易产品未指定，不假定任何地区一定可开户、可买美国 ETF 或适用某个税率。
+
+### 汇率的来源与时钟
+
+- [欧洲央行 API](https://data.ecb.europa.eu/help/api/data)取得[六种货币对欧元日值](https://data-api.ecb.europa.eu/service/data/EXR/D.AUD+CAD+GBP+HKD+JPY+USD.EUR.SP00.A?startPeriod=2019-11-25&endPeriod=2019-12-03&format=csvdata)。2019-11-25 至 12-03 共七个观测日，42 个数。取同日每欧元相应币种数除以每欧元美元数，欧元自身分子为 1。[公布说明](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)通常约中欧 16 时更新。不能把参考时刻当发布时间。按[版权说明](https://www.ecb.europa.eu/services/disclaimer/html/index.en.html)注明，交叉汇率、基点差和购买力变化均为本研究重新计算。
+- [加拿大央行](https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/)的[同窗日均汇率](https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2019-11-25&end_date=2019-12-03)单位是每美元加元数。[计算说明](https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/)中通常取美东 8 时至 16 时的分钟中间报价截尾平均，假期前另有规定。发布可延迟。[使用说明](https://www.bankofcanada.ca/terms/)限定统计分析用途。本研究用来做估值敏感性分析，结果为自行换算。
+- [美联储 H.10 说明](https://www.federalreserve.gov/releases/h10/about.htm)给出纽约中午参考值，部分币种以相反方向报价。[发布安排](https://www.federalreserve.gov/releases/h10/)通常是下一周周一 16:15，联邦假期顺延。以具体历史发布页核对日期。以上三种参考都不能代表可成交的买卖价，不能假定基金按同一时点换算。
+- [核查代码](audit/currency.py)利用每份申报只有一个所选货币汇率的特点，与同日后发的 H.10 对方向和量级进行交叉核对。估值与交易汇率分表，禁止把换汇费与已经含加价的成交汇率重复相加。美股上市的海外 ETF 投资者直接以美元交易，其基金层面的汇兑与个人直接投资当地股票不同。
 
 ### 个人账户要按身份与产品逐层核实
 

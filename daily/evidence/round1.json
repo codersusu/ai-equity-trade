@@ -297,6 +297,248 @@
       "period": "2019-11-30",
       "slots": 30
     },
+    "currency_valuation": {
+      "boc_dates": 7,
+      "ecb_dates": 7,
+      "holdings": {
+        "EWA": {
+          "currency": "AUD",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "4.901"
+          },
+          "eligible_rows": 62,
+          "fund_local_per_usd": "1.47841500",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "29.567"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-2.958"
+          }
+        },
+        "EWC": {
+          "boc_daily_average": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-4.891"
+          },
+          "currency": "CAD",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-18.584"
+          },
+          "eligible_rows": 86,
+          "fund_local_per_usd": "1.32825000",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-7.899"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-6.395"
+          },
+          "order_scenarios": {
+            "1000": {
+              "at_least_100": 0,
+              "median_commission_bp_when_positive": "50.00",
+              "none": 45,
+              "one_to_99": 41,
+              "positive_with_remainder_mod_100": 41
+            },
+            "10000": {
+              "at_least_100": 2,
+              "median_commission_bp_when_positive": "23.57",
+              "none": 3,
+              "one_to_99": 81,
+              "positive_with_remainder_mod_100": 83
+            },
+            "100000": {
+              "at_least_100": 41,
+              "median_commission_bp_when_positive": "2.33",
+              "none": 0,
+              "one_to_99": 45,
+              "positive_with_remainder_mod_100": 86
+            }
+          }
+        },
+        "EWG": {
+          "currency": "EUR",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-39.908"
+          },
+          "eligible_rows": 56,
+          "fund_local_per_usd": "0.90694700",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "2.718"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-6.351"
+          }
+        },
+        "EWH": {
+          "currency": "HKD",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "1.204"
+          },
+          "eligible_rows": 36,
+          "fund_local_per_usd": "7.82775000",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "4.537"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "1.342"
+          }
+        },
+        "EWJ": {
+          "currency": "JPY",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-13.794"
+          },
+          "eligible_rows": 315,
+          "fund_local_per_usd": "109.51000000",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "77.298"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "3.654"
+          }
+        },
+        "EWQ": {
+          "currency": "EUR",
+          "ecb_cross": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-39.908"
+          },
+          "eligible_rows": 72,
+          "fund_local_per_usd": "0.90694700",
+          "h10_previous_week": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "2.718"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-6.351"
+          }
+        },
+        "EWU": {
+          "currency": "GBP",
+          "ecb_cross": {
+            "1000": 1,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-37.970"
+          },
+          "eligible_rows": 93,
+          "fund_local_per_usd": "0.77309600",
+          "h10_previous_week": {
+            "1000": 1,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-81.951"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "3.089"
+          }
+        },
+        "SCJ": {
+          "currency": "JPY",
+          "ecb_cross": {
+            "1000": 3,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "-13.794"
+          },
+          "eligible_rows": 936,
+          "fund_local_per_usd": "109.51000000",
+          "h10_previous_week": {
+            "1000": 6,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "77.298"
+          },
+          "h10_subsequent_release": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0,
+            "usd_value_change_bp": "3.654"
+          }
+        }
+      },
+      "minutes_after_early_close_under_published_schedules": {
+        "boc_by": 210,
+        "ecb_approx": -180,
+        "h10_next": 4515
+      },
+      "separate_one_way_fx_illustration": {
+        "1000": {
+          "automatic_equivalent_usd": "0.30",
+          "one_manual_usd": "2.00",
+          "thirty_separate_manual_usd": "60.00"
+        },
+        "10000": {
+          "automatic_equivalent_usd": "3.00",
+          "one_manual_usd": "2.00",
+          "thirty_separate_manual_usd": "60.00"
+        },
+        "100000": {
+          "automatic_equivalent_usd": "30.00",
+          "one_manual_usd": "2.00",
+          "thirty_separate_manual_usd": "60.00"
+        }
+      },
+      "us_equity_close_utc": "2019-11-29T18:00:00+00:00"
+    },
     "edgar_2019q1": {
       "archive_time_fields": {
         "ddate": "nearest_month_end",
@@ -6930,6 +7172,12 @@
       "sha256": "eba57059b9c9a6d88f87cd129167cf8520cc43155ff320170a11a3587b9e5995",
       "url": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm"
     },
+    "boc_cad_week": {
+      "bytes": 1427,
+      "retrieved_utc": "2026-12-30T23:22:27+00:00",
+      "sha256": "d6cd9c8626f7e70dbed878013d5a18c3722d6cd9959b4ac1a4977a43719a0a97",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2019-11-25&end_date=2019-12-03"
+    },
     "cal_XASX": {
       "bytes": 577884,
       "retrieved_utc": "2026-12-30T20:34:31+00:00",
@@ -7152,6 +7400,12 @@
       "sha256": "8e8e34a0becf20f030ad0d8f9a5f88790590974b334742859e9b9d53855e16df",
       "url": "https://www.sec.gov/Archives/edgar/data/1378872/000135445719000099/primary_doc.xml"
     },
+    "ecb_eur_week": {
+      "bytes": 9467,
+      "retrieved_utc": "2026-12-30T23:22:30+00:00",
+      "sha256": "4134c1088e7cb4d1a40be314c4eaa98bc46efcd10c6e0d5d0d938cb204340ac5",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.AUD+CAD+GBP+HKD+JPY+USD.EUR.SP00.A?startPeriod=2019-11-25&endPeriod=2019-12-03&format=csvdata"
+    },
     "edgar_2019q4": {
       "bytes": 2635174,
       "retrieved_utc": "2026-12-30T20:18:13+00:00",
@@ -7343,6 +7597,12 @@
       "retrieved_utc": "2026-12-30T21:11:35+00:00",
       "sha256": "bd28451df0e620dec9daffeba90990fba8e9bea85af7c59c9c5aa26a02c8f926",
       "url": "https://www.federalreserve.gov/releases/h10/20191125/"
+    },
+    "h10_20191202": {
+      "bytes": 82017,
+      "retrieved_utc": "2026-12-30T23:22:31+00:00",
+      "sha256": "f9d36dc71ad5f62440e209df23c9399f1dced1fe14b684749e893df524fbeacc",
+      "url": "https://www.federalreserve.gov/releases/h10/20191202/"
     },
     "h10_20191223": {
       "bytes": 74462,
