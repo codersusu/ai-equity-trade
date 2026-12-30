@@ -45,7 +45,7 @@ python3 -m venv .venv
 - `--fetch` 读取固定名单并缓存到 `.cache/objects/`。若网络中断，再运行同一命令会续接已完成的文件。先确认服务器允许重试，确需另起一次获取才用 `--fetch --restart`。
 - 不带参数时校验上一次完整下载的内容并离线重算。输出为 `.cache/round1.json`，不会覆盖公开清单。源文件指纹变化会提示，即使统计对上也保留差异。统计不符或校验失败时返回非零。
 - `--strict` 将源文件变更也视为失败。`--frozen` 只按仓库公布的指纹读取本地留存的原版。**新克隆没有原文件。** 官网更新过的文件即使同名也未必匹配。找不到旧版时明确标为新版复核，不能伪造一致。不要为消除差异直接改写清单。
-- [时钟](audit/calendars.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[财报与退市](audit/filings.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
+- [时钟](audit/calendars.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[财报与退市](audit/filings.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[美国整股与跳空](audit/affordability.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
 
 **独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 9 项。合计 74 项中 73 项逐字节相同。美联储 2019-12-23 H.10 网页的一处样式引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
 

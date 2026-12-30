@@ -112,6 +112,13 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 - **利息与外汇。** [IBKR 利息](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)示例中，美元首 10,000 不计息，净资产低于 100,000 还会按比例影响适用利率。当前规则不回填过去。基线闲置现金按零，另比真实分层计息与可购买的短债。后者需要最小面额、买入、到期、结算和再投资。[SOFR](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates)和 DTB3 只能作为参照。[示例外汇费表](https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php)的低档手动换汇有最低费用，自动换汇通常含约 0.03% 调整，二者分开建模。
 - **借券与杠杆推迟。** [Reg SHO](https://www.sec.gov/investor/pubs/regsho.htm)的 locate、逐日借券可用量、[借费和抵押金](https://www.interactivebrokers.com/en/pricing/short-sale-cost.php)、召回、强制回补、股息补偿、保证金变化及隔夜缺口须独立验证。[卖空量](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files)、[空头余额](https://www.finra.org/finra-data/browse-catalog/equity-short-interest/data)和[交割失败](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)都不能代替当时的可借库存。[每日重置杠杆基金](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec)也不能用现货累计收益乘倍数代替。
 
+### 为什么碎股和竞价需要两套成交假设
+
+- 在[现行 Nasdaq Equity 4 第 4702 条](https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/Nasdaq%20Equity%204)中，开盘市价单通常要在美东 9:28 前进入，9:25 起不得撤改。较晚进入的开盘限价单直到 9:29:30 有额外条件，可能拒单或限价调整。不能由通常 9:30 开盘反推可以在 9:29:59 再决定。[Arca](https://www.nyse.com/trade/auctions)另分早段和常规竞价，常规 MOO / LOO 的撤单与新单冻结时间为 9:29 和 9:29:55。规则按历史生效日重建。
+- [IBKR 订单说明](https://www.interactivebrokers.com/en/trading/ordertypes.php)指出，LOO 结合限价与 OPG 有效期。智能路由以主上市市场开盘为目标，官方开盘价可能不同于 9:30:00 的第一笔，甚至可能延后。[LEAN 模型文档](https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/trade-fills/supported-models/equity-model)对逐笔与日线数据也有不同处理。核查原始竞价标志、主市场和时间之前，日线开盘只作代理。
+- [Alpaca 的碎股说明](https://docs.alpaca.markets/docs/fractional-trading)和[订单类型矩阵](https://docs.alpaca.markets/docs/orders-at-alpaca)中，美元碎股允许 DAY，OPG 对市价和限价均不支持。整股 OPG 有单独的接收时窗。不能把允许按金额下单推断为能以官方开盘价买入碎股。[Fidelity](https://www.fidelity.com/trading/fractional-shares)的碎股与按金额委托列出市价、限价、当日有效及正常交易时段执行，仍需确认渠道与实际成交方式。
+- 后续若允许碎股，单设常规时段延后成交的情景，用同时间的整股策略作对照，再区分成交时点与取整的影响。不能把现有经纪商的产品、支持名单和费表回填至整个历史。当前没有选定券商、开通账号或提交订单。
+
 ## 6. 进入正式回测的条件
 
 | 验收对象 | 通过条件 | 当前状态 |
@@ -119,7 +126,7 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 | ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
 | 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 六份基金申报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
 | 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
-| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 只做静态成本和数据核查，尚无成交引擎 |
+| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 核了费用、整股预算、原始隔夜跳空和订单类型限制，尚无成交引擎 |
 | 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |
 
 验收失败时先缩小可辩护的结论，不能改用今日股票名单、假定零成本或凭最后报价把退出抹平。若关键缺失无法修补，保留失败记录并停止对应分支。

@@ -5,7 +5,17 @@ import json
 import sys
 from pathlib import Path
 
-from . import calendars, costs, filings, history, holdings, identity, japan, markets
+from . import (
+    affordability,
+    calendars,
+    costs,
+    filings,
+    history,
+    holdings,
+    identity,
+    japan,
+    markets,
+)
 from .sources import CACHE, REFERENCE, URLS, fetch, inputs, require, save_json
 
 
@@ -40,6 +50,7 @@ def evaluate(index):
             "market_clocks": timing,
             "history": history.audit(files),
             "security_keys_2019q4": identity.audit(files),
+            "spy_unit_checks_2019_2020": affordability.audit(files),
         },
         "illustrative_costs": costs.audit(),
     }

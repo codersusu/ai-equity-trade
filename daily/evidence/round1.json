@@ -700,6 +700,127 @@
         ]
       }
     },
+    "spy_unit_checks_2019_2020": {
+      "cap_bp_above_prior_close": 200,
+      "one_share_pct_of_1000_min_median_max": [
+        "25.7750",
+        "30.0380",
+        "37.3880"
+      ],
+      "other_bp_reserved": 5,
+      "raw_close_to_next_raw_open_by_open_year": {
+        "2019": {
+          "above_limit": 0,
+          "at_least_two_pct_lower": 0,
+          "at_limit": 0,
+          "pairs": 252
+        },
+        "2020": {
+          "above_limit": 13,
+          "at_least_two_pct_lower": 14,
+          "at_limit": 0,
+          "pairs": 253
+        }
+      },
+      "raw_month_end_close_to_next_raw_open_by_close_window": {
+        "above_limit": 0,
+        "at_least_two_pct_lower": 1,
+        "at_limit": 0,
+        "pairs": 24
+      },
+      "whole_share_grids": {
+        "1000": {
+          "100": {
+            "fewer_shares_than_simple_floor": 2,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "65.3040",
+              "87.4395",
+              "96.5580"
+            ],
+            "shares_min_max": [
+              2,
+              3
+            ],
+            "target_pct": 100,
+            "zero_shares": 0
+          },
+          "50": {
+            "fewer_shares_than_simple_floor": 0,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "25.7750",
+              "30.0380",
+              "37.3880"
+            ],
+            "shares_min_max": [
+              1,
+              1
+            ],
+            "target_pct": 50,
+            "zero_shares": 0
+          }
+        },
+        "10000": {
+          "100": {
+            "fewer_shares_than_simple_floor": 11,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "95.1776",
+              "97.1464",
+              "97.9620"
+            ],
+            "shares_min_max": [
+              26,
+              38
+            ],
+            "target_pct": 100,
+            "zero_shares": 0
+          },
+          "50": {
+            "fewer_shares_than_simple_floor": 6,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "46.2540",
+              "47.5360",
+              "48.9810"
+            ],
+            "shares_min_max": [
+              13,
+              19
+            ],
+            "target_pct": 50,
+            "zero_shares": 0
+          }
+        },
+        "100000": {
+          "100": {
+            "fewer_shares_than_simple_floor": 24,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "97.6867",
+              "97.8500",
+              "97.9846"
+            ],
+            "shares_min_max": [
+              262,
+              380
+            ],
+            "target_pct": 100,
+            "zero_shares": 0
+          },
+          "50": {
+            "fewer_shares_than_simple_floor": 24,
+            "reference_notional_pct_of_capital_min_median_max": [
+              "48.6912",
+              "48.8736",
+              "48.9810"
+            ],
+            "shares_min_max": [
+              131,
+              190
+            ],
+            "target_pct": 50,
+            "zero_shares": 0
+          }
+        }
+      }
+    },
     "ticker_map_qqq": {
       "2003": "QQQ",
       "2007": "QQQQ",
