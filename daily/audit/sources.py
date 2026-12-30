@@ -87,6 +87,21 @@ MOMENTUM_REPORTS = {
     "spmo_2019-11-30": "0001752724-20-015634",
 }
 
+SPY_PROSPECTUSES = {
+    "2005": ("0000950136-05-000453", "file001.htm"),
+    "2006": ("0000950136-06-000518", "file001.htm"),
+    "2007": ("0000950136-07-000432", "file1.htm"),
+    "2008": ("0000950136-08-000351", "file1.htm"),
+    "2009": ("0000950123-09-001337", "y00878ae485bpos.htm"),
+    "2009b": ("0000950123-09-003326", "y01192be485bpos.htm"),
+    "2010": ("0000950123-10-005702", "y02740e485bpos.htm"),
+    "2011": ("0000950123-11-005630", "y04369e485bpos.htm"),
+    "2012": ("0000950123-12-001295", "y93840be485bpos.htm"),
+    "2017": ("0001193125-17-013300", "d296550d485bpos.htm"),
+    "2018": ("0001193125-18-013487", "d469152d485bpos.htm"),
+    "2021": ("0001193125-21-008848", "d100787d485bpos.htm"),
+}
+
 QQQ_ANNUALS = {
     2004: ("0000930413-05-003631", "c36210.txt"),
     2005: ("0001047469-06-005571", "a2167148zn-30b_2.txt"),
@@ -243,7 +258,14 @@ URLS = {
     "qqq_map": f"{LEAN}/map_files/qqq.csv",
     "spy_distributions": f"{SSGA}/spdr-etf-historical-distributions.xlsx",
     "spy_nav": f"{SSGA}/navhist-us-en-spy.xlsx",
-    "spy_prospectus_2006": f"{SEC}/data/884394/000095013606000518/file001.htm",
+    **{
+        f"spy_prospectus_{k}": f"{SEC}/data/884394/{a.replace('-', '')}/{f}"
+        for k, (a, f) in SPY_PROSPECTUSES.items()
+    },
+    **{
+        f"spy_prospectus_index_{k}": filing_index(884394, a)
+        for k, (a, _) in SPY_PROSPECTUSES.items()
+    },
     "apple_actions": "https://investor.apple.com/dividend-history/default.aspx",
     "bill": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv",
     "fred_bill": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31",
