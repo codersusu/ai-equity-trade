@@ -7,6 +7,7 @@ import pandas as pd
 from account import ALL, EXTRA, BASE, replay
 from archive_io import acquire
 from history import aggregate
+from cycle_history import archived as cycle_check
 from market import (CACHE, OUT, FUNDS, Intent, MinuteBook, prior_and_close,
                     spy_history)
 from participation import report as capacity
@@ -174,6 +175,7 @@ def run():
     for frame,stem in ((strength(etfs,fund_pool["T.S"]),"strength"),
                         (spy_high_range(),"spy_regime"),(member_attribution(targets),"membership")):
         frame.to_csv(FOLDER/f"{stem}.csv",index=False,float_format="%.8g")
+    cycle_check(etfs,FOLDER)
     print("Transfer diagnostics saved to", FOLDER)
 
 
