@@ -164,6 +164,69 @@ def intervals():
     plt.close(fig)
 
 
+def markets():
+    """Three non-overlapping periods and latest trade economics for the same dates."""
+    from matplotlib.patches import Rectangle
+
+    data = pd.read_csv(RESULTS / "world_cycle" / "periods.csv").set_index(["symbol", "stage"])
+    universe = [("美国", "SPY"), ("美国", "QQQ"), ("美国", "IWM"), ("加拿大", "XIU.TO"),
+                ("德国", "EXS1.DE"), ("英国", "ISF.L"), ("日本", "1321.T"),
+                ("香港", "2800.HK"), ("澳洲", "STW.AX")]
+    stages = ("development", "validation", "holdout")
+    assert set(data.index) == {(s, k) for _, s in universe for k in stages}
+    fig = new((13.2, 7.6))
+    label(fig,.037,.94,"换月日买开卖收，九只 ETF 的费后回报",20,INK,True)
+    label(fig,.037,.877,"前两段没有一只实现正收益。2020 年以来，只有三只美国 ETF 的平均日内涨幅超过当地往返成本。",11.7,MUTED)
+    for x,txt in ((.037,"市场"),(.108,"标的")):
+        label(fig,x,.756,txt,11,INK,True)
+    label(fig,.377,.808,"年化净收益",11.5,INK,True,"center")
+    cx = [.262,.377,.492]
+    for x,txt in zip(cx, ("2010–14","2015–19","2020–26.03"), strict=True):
+        label(fig,x,.756,txt,10,MUTED,False,"center")
+    label(fig,.77,.808,"2020 年至 2026 年 3 月，每笔基点",11.5,INK,True,"center")
+    label(fig,.723,.755,"平均毛收益",10,MUTED,False,"center")
+    label(fig,.862,.755,"往返成本",10,MUTED,False,"center")
+    for x,marker,color in ((.668,"D",SECOND),(.817,"|",INK)):
+        fig.add_artist(plt.Line2D([x],[.755],marker=marker,color=color,markersize=7 if marker=="D" else 12,
+                                  markeredgewidth=1.6,linestyle="None",transform=fig.transFigure))
+    ax = fig.add_axes([.59,.188,.37,.53])
+    ax.set_xlim(-13,29)
+    ax.set_ylim(-.5,8.5)
+    ax.set_yticks([])
+    ax.set_xticks([-8,0,8,16,24])
+    ax.tick_params(pad=7,labelsize=10)
+    ax.grid(axis="x",color=GRID,lw=.7)
+    ax.axvline(0,color="#7d919a",lw=1.1,zorder=1)
+    for i,(market, symbol) in enumerate(universe):
+        y = 8-i
+        fy = .188+.53*(y+.5)/9
+        label(fig,.037,fy,market,11,INK)
+        label(fig,.108,fy,symbol,11,INK,True)
+        for x,key in zip(cx,stages,strict=True):
+            value = data.loc[(symbol,key),"cagr_pct"]
+            c = OBS if value>0 else MINUS
+            cell = Rectangle((x-.055,fy-.026),.11,.052,edgecolor="none",facecolor=c,
+                             transform=fig.transFigure,alpha=.045+min(.175,.013*abs(value)))
+            fig.add_artist(cell)
+            label(fig,x,fy,percent(value),11,c,True,"center")
+        r = data.loc[(symbol,"holdout")]
+        a,b = r.gross_bp,r.cost_bp
+        ok = a>b
+        ax.plot([a,b],[y,y],color=OBS if ok else "#bb8b7b",lw=2,zorder=2)
+        ax.plot([a],[y],marker="D",color=SECOND,ms=6.5,zorder=4)
+        ax.plot([b],[y],marker="|",color=INK,ms=12,mew=1.7,zorder=3)
+        for price,isleft,col in [(a,not ok,SECOND),(b,ok,INK)]:
+            txt = (f"{price:+.1f}" if col==SECOND else f"{price:.0f}").replace("-","−")
+            ax.annotate(txt,(price,y),xytext=(-8 if isleft else 8,0),textcoords="offset points",
+                        ha="right" if isleft else "left",va="center",color=col,fontsize=9.7)
+    label(fig,.037,.082,"当地每月最后一个交易日和月初前三个交易日，短市只计数。按 252 个交易日复利，使用本币单位头寸，未计换汇与税。",10,MUTED)
+    label(fig,.037,.042,"日线开收价仅为估算。近期英国及德国各缺两次有效定价，净值暂按零毛收益并扣成本，右侧毛均值仅含可配对日。",10,MUTED)
+    fig.savefig(RESULTS/"markets.png",dpi=135)
+    plt.close(fig)
+
+
 if __name__=="__main__":
     strength()
     intervals()
+    if (RESULTS/"world_cycle"/"periods.csv").exists():
+        markets()

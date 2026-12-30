@@ -120,8 +120,6 @@ def main(args):
             call("audit_panel.py")
             if args.scope!="all":
                 call("-I","-S","crossaudit.py","--all")
-        if args.figures:
-            call("figures.py")
     if intl:
         roots.extend(["linkage","japan"])
         call("linkage.py","--preliminary",*network)
@@ -169,6 +167,8 @@ def main(args):
     if args.scope=="all":
         call("-I","-S","verify.py","--all")
         call("check_blocks.py","--transfer")
+    if args.figures:
+        call("figures.py")
     compare(job,roots,us)
     print("Isolated outputs:",job/"results",flush=True)
 
