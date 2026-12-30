@@ -47,6 +47,7 @@
 {"url": "https://github.com/QuantConnect/Lean/tree/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa", "kind": "git_revision", "commit": "ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827"}
 {"url": "https://github.com/bkelly-lab/jkp-data/blob/5795c66cb9296da342b1910a8a972808375be196/README.md", "kind": "git_revision", "commit": "5795c66cb9296da342b1910a8a972808375be196"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/002dd339761ae5dfe579333dfb90a861d034abdc", "kind": "git_revision", "commit": "002dd339761ae5dfe579333dfb90a861d034abdc"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/03b0663cbf8b7b594d05d91e06b74f38773a2178", "kind": "git_revision", "commit": "03b0663cbf8b7b594d05d91e06b74f38773a2178"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc", "kind": "git_revision", "commit": "1fda0cc6fee3d614e9413c67dfa4e4f5985182cc"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/2ded069c3e7e7f5ab9edb5582aa331e88cd93b4b", "kind": "git_revision", "commit": "2ded069c3e7e7f5ab9edb5582aa331e88cd93b4b"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/4373b838fa68d63bf2a04bf354c62de500f06293", "kind": "git_revision", "commit": "4373b838fa68d63bf2a04bf354c62de500f06293"}
@@ -275,13 +276,21 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420251343/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-09-30"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421043826/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-12-31"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421119066/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2021-03-31"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000093041305003631/0000930413-05-003631-index.html", "kind": "audit_input", "key": "qqq_annual_index_2004"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000093041305003631/c36210.txt", "kind": "audit_input", "key": "qqq_annual_2004"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000104746906005571/a2167148zn-30b_2.txt", "kind": "audit_input", "key": "qqq_annual_2005"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465908012645/a08-3893_3n30b2.htm", "kind": "audit_input", "key": "qqq_annual_2007"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911003685/a10-18718_1485bpos.htm", "kind": "audit_input", "key": "qqq_485_2011"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/0001104659-11-015699-index.html", "kind": "audit_input", "key": "qqq_change_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465911015699/a11-3083_6497.htm", "kind": "audit_input", "key": "qqq_change_2011"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912003105/0001104659-12-003105-index.html", "kind": "audit_input", "key": "qqq_annual_index_2011"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912003105/a11-28102_1n30b2.htm", "kind": "audit_input", "key": "qqq_annual_2011"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912005092/a11-30095_1485bpos.htm", "kind": "audit_input", "key": "qqq_485_2012"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465913006545/a12-28280_1485bpos.htm", "kind": "audit_input", "key": "qqq_485_2013"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677404000023/d13831.txt", "kind": "audit_input", "key": "qqq_485_2004"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677405000077/d16120_s-6.txt", "kind": "audit_input", "key": "qqq_485_2005"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677408000229/powershares_485bpos.htm", "kind": "public_document", "bytes": 678926, "sha256": "90d06f208b671f35f58ea78f7b22794f1a583e491054bb9ec739c351dc141f52", "retrieved_utc": "2026-12-30T23:34:15+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677409000129/powershares_485bpos.htm", "kind": "public_document", "bytes": 759088, "sha256": "9bef395d7358954332d8a35d1e7884f187cccd12dfa45cafe64fab403ff384f8", "retrieved_utc": "2026-12-30T23:34:17+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312519303417/d750664d497k.htm", "kind": "public_document", "bytes": 72878, "sha256": "628b336489a6bb858d8349960f5ec3453ceb9bff82c4086ffd45638a172dd859", "retrieved_utc": "2026-12-30T22:14:39+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312520249191/d46734d497.htm", "kind": "public_document", "bytes": 13275, "sha256": "cc854504e11bc07a37ad86970d0388eb0f70beeb4d438a854ac2c1e6b0424b6d", "retrieved_utc": "2026-12-30T22:14:33+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312520307237/d78255d497k.htm", "kind": "public_document", "bytes": 81328, "sha256": "e29a5ca13350be21e6c08e8fe4c0554acea3c5586be1b1be8ad2615aa7e3362b", "retrieved_utc": "2026-12-30T22:14:41+00:00"}
@@ -386,6 +395,11 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012311100622/b88694a1nv30d.htm", "kind": "audit_input", "key": "spy_annual_2011"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012311100681/b88694a2nv30dza.htm", "kind": "audit_input", "key": "spy_annual_2011A"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013500005227/b37488ssn-30d.txt", "kind": "audit_input", "key": "spy_annual_2000"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013501503664/b41052ssn-30d.txt", "kind": "audit_input", "key": "spy_annual_2001"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013502005195/b44645stnv30d.txt", "kind": "audit_input", "key": "spy_annual_2002"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000037/0000950135-05-000037-index.html", "kind": "audit_input", "key": "spy_annual_index_2004"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000037/b52997scnv30d.txt", "kind": "audit_input", "key": "spy_annual_2004"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000099/0000950135-05-000099-index.html", "kind": "audit_input", "key": "spy_annual_index_2004A"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000099/b52997nanv30dza.txt", "kind": "audit_input", "key": "spy_annual_2004A"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013506007169/b62738ssnv30d.txt", "kind": "audit_input", "key": "spy_annual_2006"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013507007280/b67147a1nv30d.txt", "kind": "audit_input", "key": "spy_annual_2007"}

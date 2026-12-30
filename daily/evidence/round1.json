@@ -3362,6 +3362,454 @@
         }
       }
     },
+    "published_benchmarks": {
+      "QQQ": {
+        "amendments_report_year_old_new_bp": [],
+        "annual_financial_highlights_bp": {
+          "2001": -6732,
+          "2002": -2889,
+          "2003": 5657,
+          "2004": 843,
+          "2005": 1352,
+          "2006": 340,
+          "2007": 2687,
+          "2008": -2350,
+          "2009": 844,
+          "2010": 1680,
+          "2011": 778
+        },
+        "columns_including_superseded": 39,
+        "comparison_tables": {
+          "2006-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 340,
+            "reported_total_bp": 340
+          },
+          "2006-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.383672,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 722,
+            "reported_total_bp": 4170
+          },
+          "2007-1y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": 9.0,
+            "cumulative_overlap": false,
+            "gap_bp": 8.0,
+            "joint_overlap": false,
+            "reported_annualized_bp": 2678,
+            "reported_total_bp": 2678
+          },
+          "2007-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": -9.090614,
+            "cumulative_overlap": false,
+            "gap_bp": 3.284542,
+            "joint_overlap": false,
+            "reported_annualized_bp": 2039,
+            "reported_total_bp": 15291
+          },
+          "2008-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": -2350,
+            "reported_total_bp": -2350
+          },
+          "2008-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -7.275544,
+            "cumulative_overlap": false,
+            "gap_bp": 3.770039,
+            "joint_overlap": false,
+            "reported_annualized_bp": 433,
+            "reported_total_bp": 2360
+          },
+          "2009-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 844,
+            "reported_total_bp": 844
+          },
+          "2009-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -7.136309,
+            "cumulative_overlap": false,
+            "gap_bp": 3.630579,
+            "joint_overlap": false,
+            "reported_annualized_bp": 433,
+            "reported_total_bp": 2361
+          },
+          "2010-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 1680,
+            "reported_total_bp": 1680
+          },
+          "2010-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": -6.188874,
+            "cumulative_overlap": false,
+            "gap_bp": 2.612022,
+            "joint_overlap": false,
+            "reported_annualized_bp": 492,
+            "reported_total_bp": 2717
+          },
+          "2011-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 778,
+            "reported_total_bp": 778
+          },
+          "2011-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 1.238135,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 579,
+            "reported_total_bp": 3248
+          }
+        },
+        "first_two_years_only": {
+          "cagr_pct_lower_mid_upper": [
+            -51.798798,
+            -51.7934154,
+            -51.7880329
+          ],
+          "endpoint_drawdown_pct": -76.761252,
+          "min_max_bp": [
+            -6732,
+            -2889
+          ],
+          "negative_years": 2,
+          "peak_trough_recovery": [
+            2000,
+            2002,
+            null
+          ],
+          "total_pct_lower_mid_upper": [
+            -76.7664412,
+            -76.761252,
+            -76.7560622
+          ],
+          "years_ge_100_pct": 0,
+          "years_ge_50_pct": 0
+        },
+        "post_amendment_occurrences": {
+          "2001": 2,
+          "2002": 3,
+          "2003": 4,
+          "2004": 5,
+          "2005": 5,
+          "2006": 5,
+          "2007": 5,
+          "2008": 4,
+          "2009": 3,
+          "2010": 2,
+          "2011": 1
+        },
+        "replacement_ratio_lower_mid_upper": [
+          3.29738412,
+          3.29804162,
+          3.29869931
+        ],
+        "windows": {
+          "2001-2010": {
+            "withheld_due_to": [
+              "2007-1y",
+              "2007-5y",
+              "2008-5y",
+              "2009-5y",
+              "2010-5y"
+            ]
+          },
+          "2001-2011": {
+            "withheld_due_to": [
+              "2007-1y",
+              "2007-5y",
+              "2008-5y",
+              "2009-5y",
+              "2010-5y"
+            ]
+          },
+          "2002-2011": {
+            "withheld_due_to": [
+              "2007-1y",
+              "2007-5y",
+              "2008-5y",
+              "2009-5y",
+              "2010-5y"
+            ]
+          }
+        }
+      },
+      "SPY": {
+        "amendments_report_year_old_new_bp": [
+          [
+            "2004A",
+            2001,
+            2660,
+            -2660
+          ]
+        ],
+        "annual_financial_highlights_bp": {
+          "2001": -2660,
+          "2002": -2046,
+          "2003": 2413,
+          "2004": 1362,
+          "2005": 1211,
+          "2006": 1064,
+          "2007": 1631,
+          "2008": -2184,
+          "2009": -690,
+          "2010": 1008,
+          "2011": 101
+        },
+        "columns_including_superseded": 54,
+        "comparison_tables": {
+          "2005-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 1211,
+            "reported_total_bp": 1211
+          },
+          "2005-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -9.813197,
+            "cumulative_overlap": false,
+            "gap_bp": 6.914069,
+            "joint_overlap": false,
+            "reported_annualized_bp": -157,
+            "reported_total_bp": -759
+          },
+          "2006-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 1064,
+            "reported_total_bp": 1064
+          },
+          "2006-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -13.306432,
+            "cumulative_overlap": false,
+            "gap_bp": 9.509191,
+            "joint_overlap": false,
+            "reported_annualized_bp": 685,
+            "reported_total_bp": 3928
+          },
+          "2007-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 1631,
+            "reported_total_bp": 1631
+          },
+          "2007-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -20.778365,
+            "cumulative_overlap": false,
+            "gap_bp": 15.861293,
+            "joint_overlap": false,
+            "reported_annualized_bp": 1529,
+            "reported_total_bp": 10368
+          },
+          "2008-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": -2184,
+            "reported_total_bp": -2184
+          },
+          "2008-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": -12.118561,
+            "cumulative_overlap": false,
+            "gap_bp": 8.533717,
+            "joint_overlap": false,
+            "reported_annualized_bp": 510,
+            "reported_total_bp": 2824
+          },
+          "2009-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": -690,
+            "reported_total_bp": -690
+          },
+          "2009-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": -0.970058,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 98,
+            "reported_total_bp": 499
+          },
+          "2010-10y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": -5.548174,
+            "cumulative_overlap": false,
+            "gap_bp": 0.183277,
+            "joint_overlap": false,
+            "reported_annualized_bp": -49,
+            "reported_total_bp": -479
+          },
+          "2010-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 1008,
+            "reported_total_bp": 1008
+          },
+          "2010-5y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 4.939844,
+            "cumulative_overlap": false,
+            "gap_bp": 1.849937,
+            "joint_overlap": false,
+            "reported_annualized_bp": 60,
+            "reported_total_bp": 303
+          },
+          "2011-10y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": -4.234483,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 274,
+            "reported_total_bp": 3099
+          },
+          "2011-1y": {
+            "annualized_overlap": true,
+            "cumulative_minus_display_bp": 0.0,
+            "cumulative_overlap": true,
+            "gap_bp": 0.0,
+            "joint_overlap": true,
+            "reported_annualized_bp": 101,
+            "reported_total_bp": 101
+          },
+          "2011-5y": {
+            "annualized_overlap": false,
+            "cumulative_minus_display_bp": 6.746599,
+            "cumulative_overlap": false,
+            "gap_bp": 3.841577,
+            "joint_overlap": false,
+            "reported_annualized_bp": -122,
+            "reported_total_bp": -596
+          }
+        },
+        "first_two_years_only": {
+          "cagr_pct_lower_mid_upper": [
+            -23.5966537,
+            -23.5916497,
+            -23.5866456
+          ],
+          "endpoint_drawdown_pct": -41.61764,
+          "min_max_bp": [
+            -2660,
+            -2046
+          ],
+          "negative_years": 2,
+          "peak_trough_recovery": [
+            2000,
+            2002,
+            null
+          ],
+          "total_pct_lower_mid_upper": [
+            -41.6252868,
+            -41.61764,
+            -41.6099928
+          ],
+          "years_ge_100_pct": 0,
+          "years_ge_50_pct": 0
+        },
+        "post_amendment_occurrences": {
+          "2001": 5,
+          "2002": 5,
+          "2003": 5,
+          "2004": 5,
+          "2005": 5,
+          "2006": 5,
+          "2007": 5,
+          "2008": 4,
+          "2009": 3,
+          "2010": 2,
+          "2011": 1
+        },
+        "replacement_ratio_lower_mid_upper": [
+          1.37599619,
+          1.37615804,
+          1.37631991
+        ],
+        "windows": {
+          "2001-2010": {
+            "withheld_due_to": [
+              "2005-5y",
+              "2006-5y",
+              "2007-5y",
+              "2008-5y",
+              "2010-10y",
+              "2010-5y"
+            ]
+          },
+          "2001-2011": {
+            "withheld_due_to": [
+              "2005-5y",
+              "2006-5y",
+              "2007-5y",
+              "2008-5y",
+              "2010-10y",
+              "2010-5y",
+              "2011-5y"
+            ]
+          },
+          "2002-2011": {
+            "withheld_due_to": [
+              "2006-5y",
+              "2007-5y",
+              "2008-5y",
+              "2010-5y",
+              "2011-5y"
+            ]
+          }
+        }
+      },
+      "plan_sha256": "2ad500eba3386b40fa5df5845304518f11945e61e575259f5b876da5b7b6ac5b",
+      "scope": "September fiscal-year tables only. No market prices or account returns."
+    },
     "published_momentum": {
       "regions": {
         "Asia_Pacific_ex_Japan": {
@@ -8431,6 +8879,102 @@
       "retrieved_utc": "2026-12-30T21:26:21+00:00",
       "sha256": "d5a61de0b0d6e3b084b220caa8ca9c00da68976b11e82b6e73a96abdf1abc46b",
       "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465913006545/a12-28280_1485bpos.htm"
+    },
+    "qqq_annual_2004": {
+      "bytes": 46659,
+      "retrieved_utc": "2026-12-30T23:31:16+00:00",
+      "sha256": "571fb1b7eada1042eb424cafdb7b5e1c62e6fba5120a103190167b063b58b25e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000093041305003631/c36210.txt"
+    },
+    "qqq_annual_2005": {
+      "bytes": 46812,
+      "retrieved_utc": "2026-12-30T23:31:17+00:00",
+      "sha256": "91280e70a38cfcd4a815e2e6d4cfcd63e1f5f54ab94ee32c02ef38150ab097fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000104746906005571/a2167148zn-30b_2.txt"
+    },
+    "qqq_annual_2006": {
+      "bytes": 491411,
+      "retrieved_utc": "2026-12-30T23:31:18+00:00",
+      "sha256": "772202e4f33bb9b71c27bbb8a4dcaade778a3b719f19772965ebb64a68cd8768",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465907003177/a06-24326_3n30b2.htm"
+    },
+    "qqq_annual_2007": {
+      "bytes": 263689,
+      "retrieved_utc": "2026-12-30T23:31:20+00:00",
+      "sha256": "c1fdde5b431709c573695c5d9ccfa4fc0966e8a84ce339d9eeb0a9085f8c7c24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465908012645/a08-3893_3n30b2.htm"
+    },
+    "qqq_annual_2008": {
+      "bytes": 288098,
+      "retrieved_utc": "2026-12-30T23:31:21+00:00",
+      "sha256": "ddd772ae5d42a0df7d6d8b098e970340b7d75fb5e73893e2d19b48c94083440c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465909005352/a08-28674_2n30b2.htm"
+    },
+    "qqq_annual_2009": {
+      "bytes": 296718,
+      "retrieved_utc": "2026-12-30T23:31:23+00:00",
+      "sha256": "69483a9c912dada99dc9e26a92dd2ccd5ef294975614f5c8dfc24c921bbad0cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465910001821/a09-31668_2n30b2.htm"
+    },
+    "qqq_annual_2010": {
+      "bytes": 293865,
+      "retrieved_utc": "2026-12-30T23:31:25+00:00",
+      "sha256": "3ccf7474b9cc5d7614bc9e520e0b0ab870e59334d8a76e43ba119ab5002e148b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465910064790/a10-18275_1n30b2.htm"
+    },
+    "qqq_annual_2011": {
+      "bytes": 368891,
+      "retrieved_utc": "2026-12-30T23:31:26+00:00",
+      "sha256": "8b7075ed703e6068f0710134f4edbae3b1ed969be76fb7f0c5efa7f7b4604f16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912003105/a11-28102_1n30b2.htm"
+    },
+    "qqq_annual_index_2004": {
+      "bytes": 7065,
+      "retrieved_utc": "2026-12-30T23:31:28+00:00",
+      "sha256": "8e86be663c3d095ca25378c69e1fc1ae82992e40a9b67ffbc5e58ea4167fb168",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000093041305003631/0000930413-05-003631-index.html"
+    },
+    "qqq_annual_index_2005": {
+      "bytes": 7092,
+      "retrieved_utc": "2026-12-30T23:31:29+00:00",
+      "sha256": "645de0e96977f1f5d7eac8453c433904c898c7edccc6dbef93c7326218ec7825",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000104746906005571/0001047469-06-005571-index.html"
+    },
+    "qqq_annual_index_2006": {
+      "bytes": 7157,
+      "retrieved_utc": "2026-12-30T23:31:31+00:00",
+      "sha256": "a16200bd97e27515d912e4f79206b049a953551025590e67c0dd69b86aaeb490",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465907003177/0001104659-07-003177-index.html"
+    },
+    "qqq_annual_index_2007": {
+      "bytes": 7092,
+      "retrieved_utc": "2026-12-30T23:31:33+00:00",
+      "sha256": "0d689dfa7b06fd66b7065b572b23cb87b443147552ce3c9b14628b363333cdcb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465908012645/0001104659-08-012645-index.html"
+    },
+    "qqq_annual_index_2008": {
+      "bytes": 7231,
+      "retrieved_utc": "2026-12-30T23:31:34+00:00",
+      "sha256": "73c31b108e58f9811a167d3910f927043fdde67f69dffb40593a195ef4a981b6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465909005352/0001104659-09-005352-index.html"
+    },
+    "qqq_annual_index_2009": {
+      "bytes": 7296,
+      "retrieved_utc": "2026-12-30T23:31:41+00:00",
+      "sha256": "27dc367797b3554771684ac7576f7445459c81b378017227b876a167814dc0f4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465910001821/0001104659-10-001821-index.html"
+    },
+    "qqq_annual_index_2010": {
+      "bytes": 7234,
+      "retrieved_utc": "2026-12-30T23:31:42+00:00",
+      "sha256": "2952acf8e4b163a17777d3ea6462b74de7a7234d042186cf3b95a37b647906ac",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465910064790/0001104659-10-064790-index.html"
+    },
+    "qqq_annual_index_2011": {
+      "bytes": 7233,
+      "retrieved_utc": "2026-12-30T23:31:44+00:00",
+      "sha256": "12b163a13eaa28fa8551b51d4a94b2b4fbbd541b0664556cf183bf579a520c4e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465912003105/0001104659-12-003105-index.html"
     },
     "qqq_change_2011": {
       "bytes": 1417,

@@ -7,6 +7,7 @@ from pathlib import Path
 
 from . import (
     affordability,
+    benchmark_reports,
     bills,
     cadence,
     calendars,
@@ -65,6 +66,7 @@ def evaluate(index):
             **markets.audit(files),
             "fund_disclosures": holdings.audit(files),
             "spy_annual_accounting": fund_accounts.audit(files),
+            "published_benchmarks": benchmark_reports.audit(files),
             "paired_nav_unit_checks": fund_units.audit(files),
             "momentum_fund_directory": fund_benchmarks.audit(files),
             "momentum_fund_holdings": momentum_holdings.audit(files),
