@@ -1,0 +1,2 @@
+file,used_for,scope,sha256,reference_bytes,retrieved_utc,url
+XIU.TO_1d.json,global,local_ohlcv_events,1248ec09e5c0f0dcabaa4ffaea0aeb1d909f710a8c3a105cb902e112a5ab7681,744386,2026-12-30,https://query1.finance.yahoo.com/v8/finance/chart/XIU.TO?period1=944006400&period2=1797984000&interval=1d&events=div%2Csplits
