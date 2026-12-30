@@ -25,12 +25,13 @@ SPLIT = {
 PERIODS = ["development", "validation", "holdout"]
 
 
-def stats_by_group(tables, rule, ledger):
+def stats_by_group(tables, rule, ledger, labels=None):
     t = ledger.trades
     d = ledger.daily
     if t.empty:
         return
-    labels = pd.read_csv("stocks.csv").set_index("symbol").group.to_dict()
+    if labels is None:
+        labels = pd.read_csv("stocks.csv").set_index("symbol").group.to_dict()
     t = t.assign(group=t.symbol.map(labels).fillna("ETF"))
     for col in ("symbol", "group"):
         for key, g in t.groupby(col):
@@ -57,7 +58,7 @@ def stats_by_group(tables, rule, ledger):
     tables["costs"].append(dict(rule=rule, **costs))
 
 
-def holdout_checks(tables, rule, ledger, runs, validation):
+def holdout_checks(tables, rule, ledger, runs, validation, labels=None):
     d = ledger.daily
     result = summarize(ledger)
     result.update(concentration(ledger))
@@ -72,7 +73,8 @@ def holdout_checks(tables, rule, ledger, runs, validation):
         if name != "base":
             assert run.daily.index.equals(d.index)
             result[name+"_pct"] = diag["total_pct"]
-    result["validation_pct"] = validation
+    if validation is not None:
+        result["validation_pct"] = validation
     tables["holdout"].append(dict(rule=rule, **result))
     active = d[d.fills>0]
     for k, subset in [("best", active.nlargest(5, "ret")), ("worst", active.nsmallest(5, "ret"))]:
@@ -83,7 +85,7 @@ def holdout_checks(tables, rule, ledger, runs, validation):
     daily = d[["ret", "orders", "fills", "exposure"]].reset_index()
     tables["daily"].extend(daily.assign(rule=rule).to_dict("records"))
     if rule[0] != "D":
-        stats_by_group(tables, rule, ledger)
+        stats_by_group(tables, rule, ledger, labels)
         if not ledger.trades.empty:
             cols = ["date", "symbol", "qty", "decision_min", "entry_sec", "exit_sec",
                     "outage", "gross_bp", "net_bp", "contribution"]
