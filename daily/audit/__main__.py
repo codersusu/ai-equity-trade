@@ -8,6 +8,7 @@ from pathlib import Path
 from . import (
     affordability,
     bills,
+    cadence,
     calendars,
     costs,
     disclosures,
@@ -62,6 +63,7 @@ def evaluate(index):
             "momentum_fund_holdings": momentum_holdings.audit(files),
             "tse_dec_2019": jpx,
             "market_clocks": timing,
+            "review_clock": cadence.audit(files),
             "history": history.audit(files),
             "settlement_labels": settlement.audit(files),
             "treasury_bill_auctions": bills.audit(files),

@@ -123,6 +123,17 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 
 这是数据和执行的优先顺序，地区收益尚未排名。各地做了样例日历、规则和基金申报估值核查。海外基金不是交易所名册。除另行列出的东证月报外，尚未导入当地逐股交易所价格。券商、税收居住地、可交易产品未指定，不假定任何地区一定可开户、可买美国 ETF 或适用某个税率。
 
+### 个人账户要按身份与产品逐层核实
+
+以下为条件分支，使用查阅时版本说明要保存的资料。未确认居住地、身份、账户性质与税务年度之前，不给个人套用税率，也不用同一条规则倒推整段历史。基准与策略给相同账户条件。
+
+- **可买性。** 区分交易所挂牌、产品法律结构和注册地、经纪商签约主体、客户地区与零售或专业身份。[欧委会 PRIIPs 说明](https://finance.ec.europa.eu/consumer-finance-and-payments/retail-financial-services/key-information-documents-packaged-retail-and-insurance-based-investment-products-priips_en)列出有关投资产品的关键信息文件要求。须逐个核实投资者能否买入、增持或仅可平仓。不能假设美国挂牌产品能在任何渠道开户交易。若改用 UCITS 产品，保留各自成立时间、计价与资产货币、基金内扣税、实际分派或累积、交易时段和跟踪误差。
+- **股息到手金额。** 对符合条件的非美国税务居民个人，美国来源且与在美经营无实际联系的普通股息通常按毛额适用 30% 预扣，符合协定才可能降低。[IRS 一般规则](https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens)、[预扣时间](https://www.irs.gov/individuals/international-taxpayers/withholding-on-specific-income)、[Publication 515](https://www.irs.gov/publications/p515)、[协定表](https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables)、[W-8BEN 说明](https://www.irs.gov/forms-pubs/about-form-w-8-ben)。须核实受益人、凭证有效期和收入类别。基金资本利得分配、利息类或其他分配可能另有处理。分列来源地预扣、税收抵免、当地应纳与实际退税日，不将同一层税二次扣减，也不把股息税率套在价格涨幅上。
+- **同一证券的短期回补。** 对适用的美国应税个人账户，[IRS Publication 550](https://www.irs.gov/publications/p550)说明亏损卖出前后各 30 天购入实质相同证券等情形，亏损抵扣可能递延，通常需要调整替代批次成本和持有期。[Rev. Rul. 2008-5](https://www.irs.gov/pub/irs-drop/rr-08-05.pdf)中的 IRA 或 Roth IRA 回补例外不可照搬一般处理。还需按除息日附近符合条件的持有天数核验合格股息。加拿大 [CRA T4037](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html)的表面亏损还检查交易后第 30 天本人或关联人是否仍拥有或有权买入替代财产。英国 [HMRC CG51560](https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg51560)的同日和随后 30 天匹配有同类、身份和居住条件，影响成本识别。三套规则分开建模。不能简单将跨月当作超过 30 天，或把每次快速回补都记成永久损失。
+- **大账户的非交易风险。** [Form 706-NA 说明](https://www.irs.gov/instructions/i706na)对去世时无美国住所且非美国公民的人适用专门定义，该住所判断可能不同于所得税居民身份。按美国法律设立的公司股票一般属于美国境内财产。死亡时美国境内财产价值连同规定的赠与税特定豁免和调整后应税赠与额合计超过 60,000 美元，通常触及执行人的申报义务。该数额是申报门槛，不能据此计算应纳税额或设定单个券商账户上限。10 万美元方案需按全部资产、产品结构和[遗产税协定](https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international)核实，不能由上市地直接判断。此类风险单独记录，不从历史日收益中任意减一笔。
+
+在获得足够信息前，先给出扣交易及必要运行成本、未扣个人所得税的共同口径，另列情景。未来只需法域、身份类别、账户类型、经纪商和产品资格等最少资料。研究仓库不存身份证件、税号、表格原件或账户明细。
+
 ### 日本数据的关键陷阱
 
 1. [J-Quants V2](https://jpx-jquants.com/en/spec/) 需要[注册和访问凭据](https://jpx-jquants.com/en/spec/quickstart)。[方案表](https://jpx-jquants.com/en/spec/data-spec)列出 Free 两年且延迟 12 周、Light 五年、Standard 十年、Premium 二十年。名册和 OHLC 的数据起点为 2008-05-07，各字段可用年限还受数据起点限制。

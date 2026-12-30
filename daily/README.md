@@ -19,6 +19,8 @@
 
 ### 检查频率与成本
 
+按下一交易时段落在 2000–2021 年计，日、周、月分别有 5,536、1,148、264 次复核机会。固定 231 日形成期时，相邻两日的窗口共享 230 个涨跌区间，不能当成独立机会。周末和月末日历并不嵌套。比较频率时固定信号口径，再看成交、延误、实际持有期和净增益。见[日历核查](RESULTS.md)。
+
 下载仓库后，直接在浏览器打开 [tools/costs.html](tools/costs.html)。无需联网、行情或账户。可以分别变动检查次数、实际换仓次数、交易费、年数据费和每次分析的开销。佣金按美元计算，分母为期初本金。对应[结果第 5 节](RESULTS.md)。若安装 Node.js，可在 `daily` 下运行 `node tests/calculator.mjs`，对照九行 Python 结果并检查所有输入组合。无需 Node.js 即可做下方的 Python 核查。
 
 ## 本地复核
@@ -63,7 +65,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 - `--fetch` 读取固定名单并缓存到 `.cache/objects/`。若网络中断，再运行同一命令会续接已完成的文件。先确认服务器允许重试，确需另起一次获取才用 `--fetch --restart`。
 - 不带参数时校验上一次完整下载的内容并离线重算。输出为 `.cache/round1.json`，不会覆盖公开清单。源文件指纹变化会提示，即使统计对上也保留差异。统计不符或校验失败时返回非零。
 - `--strict` 将源文件变更也视为失败。`--frozen` 只按仓库公布的指纹读取本地留存的原版。**新克隆没有原文件。** 官网更新过的文件即使同名也未必匹配。找不到旧版时明确标为新版复核，不能伪造一致。不要为消除差异直接改写清单。
-- [时钟](audit/calendars.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[基金财年与分红应收](audit/distributions.py)、[交易和结算日期](audit/settlement.py)、[短债报价与到期](audit/bills.py)、[财报与退市](audit/filings.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[年报、份额及同日估值](audit/fund_accounts.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[两只同指数 ETF 的单位对照](audit/fund_units.py)、[动量基金历史与佣金](audit/fund_benchmarks.py)、[动量与 AI 基金持仓](audit/momentum_holdings.py)、[八市场申报比较](audit/international.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
+- [市场时钟](audit/calendars.py)、[复核频率](audit/cadence.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[基金财年与分红应收](audit/distributions.py)、[交易和结算日期](audit/settlement.py)、[短债报价与到期](audit/bills.py)、[财报与退市](audit/filings.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[基金持仓](audit/holdings.py)、[年报、份额及同日估值](audit/fund_accounts.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[两只同指数 ETF 的单位对照](audit/fund_units.py)、[动量基金历史与佣金](audit/fund_benchmarks.py)、[动量与 AI 基金持仓](audit/momentum_holdings.py)、[八市场申报比较](audit/international.py)、[日本整手](audit/japan.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
 
 **独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 237 项。合计 302 项中 300 项逐字节相同。美联储 2019-11-25 与 2019-12-23 两份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
 
