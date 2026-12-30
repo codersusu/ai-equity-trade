@@ -13,6 +13,7 @@ from statistics import median
 
 from lxml import html
 
+from . import distributions
 from .markets import bar_window, factor_rows, parse_date, sheet, table
 from .sources import require
 
@@ -131,6 +132,7 @@ def spy_history(paths, days, cash):
     check_prospectus(paths["spy_prospectus_2006"])
     issuer = {}
     lags = []
+    dated = {}
     quarantined = []
     special = False
     with sheet(paths["spy_distributions"]) as tab:
@@ -150,6 +152,7 @@ def spy_history(paths, days, cash):
             if d == date(2004, 11, 15):
                 special = register == date(2004, 11, 17) and pay == date(2004, 12, 2)
             lags.append((pay - d).days)
+            dated[d] = pay
     require(special and lags, "check 2004 extraordinary distribution")
     nav = set()
     with sheet(paths["spy_nav"]) as tab:
@@ -163,6 +166,8 @@ def spy_history(paths, days, cash):
     require(nav, "SPY NAV missing")
     return {
         "distributions": differences(cash, issuer),
+        "distribution_fiscal_review": distributions.audit(paths, days, cash, issuer),
+        "pending_at_review": distributions.pending_at_checks(days, dated),
         "special_payment_2004_confirmed_against_filing": special,
         "payment_dates_to_investigate": quarantined,
         "chronological_payment_rows": len(lags),

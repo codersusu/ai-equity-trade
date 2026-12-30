@@ -240,7 +240,14 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000110465919065939/tm1923405d1_8k.htm", "kind": "audit_input", "key": "celgene_8k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm", "kind": "audit_input", "key": "celgene_cvr_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000135445719000613/primary_doc.xml", "kind": "audit_input", "key": "celgene_25"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012311100681/b88694a2nv30dza.htm", "kind": "audit_input", "key": "spy_annual_2011A"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013500005227/b37488ssn-30d.txt", "kind": "audit_input", "key": "spy_annual_2000"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013505000099/b52997nanv30dza.txt", "kind": "audit_input", "key": "spy_annual_2004A"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095013606000518/file001.htm", "kind": "audit_input", "key": "spy_prospectus_2006"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312514428689/0001193125-14-428689-index.html", "kind": "audit_input", "key": "spy_annual_index_2014"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312514428689/d813757dn30d.htm", "kind": "audit_input", "key": "spy_annual_2014"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312515390230/d80506dn30d.htm", "kind": "audit_input", "key": "spy_annual_2015"}
+{"url": "https://www.sec.gov/Archives/edgar/data/884394/000119312520305082/d72640dn30d.htm", "kind": "audit_input", "key": "spy_annual_2020"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/0001752724-19-166260-index.html", "kind": "audit_input", "key": "nport_spy_2019-09-30_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml", "kind": "audit_input", "key": "nport_spy_2019-09-30"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000175272420042737/0001752724-20-042737-index.html", "kind": "audit_input", "key": "nport_spy_2019-12-31_index"}
