@@ -101,6 +101,19 @@ def planning_precision(years, sigma, gap, power, alpha, comparisons):
     }
 
 
+def other_years_cagr(target, fixed_returns, years):
+    """Compound rate needed over the other years for one target terminal multiple."""
+    returns = tuple(fixed_returns)
+    require(
+        target > -1 and 0 <= len(returns) < years and all(x > -1 for x in returns),
+        "nonpositive wealth or no remaining years",
+    )
+    remaining = (1 + target) ** years
+    for fixed in returns:
+        remaining /= 1 + fixed
+    return remaining ** (1 / (years - len(returns))) - 1
+
+
 def describe(plan):
     cells = list(candidate_cells(plan))
     start, end = plan["calendar_years"]["walk_forward"]
@@ -127,6 +140,9 @@ def describe(plan):
         ],
         "ten_year_multiple_if_constant_cagr": {
             str(g): round((1 + g) ** 10, 4) for g in args["challenge_cagrs"]
+        },
+        "other_eight_years_cagr_if_two_of_ten_years_lose_30pct": {
+            str(g): round(other_years_cagr(g, (-0.3, -0.3), 10), 6) for g in args["challenge_cagrs"]
         },
         "gain_needed_to_recover": {str(d): round(d / (1 - d), 4) for d in args["drawdown_depths"]},
     }

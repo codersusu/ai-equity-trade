@@ -33,6 +33,12 @@
 
 SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)和[开发者资源](https://www.sec.gov/developer)。脚本单进程串行、SEC 请求间至少 1.05 秒，优先使用季度包和内容缓存。机构或个人的合规联系标识可在运行时设置，禁止提交个人邮箱、API 凭据、付费文件和签名下载地址。遇限流停止，遵从服务器要求。公开网页和免费下载都不等同于允许再分发。日本公开行情遵循 [JPX 条款](https://www.jpx.co.jp/english/term-of-use/index.html)。
 
+### 如何核对论文、市场规则和数据说明
+
+[文档出处索引](evidence/references.jsonl)每个地址一行。`audit_input` 转到计算清单，`git_revision` 指向固定提交，`doi_metadata` 保留对应 Crossref 元数据的指纹，`public_document` 记录所查公开文件或网页的指纹与下载时间。DOI 的指纹不代表全文。原件可能随时间变化，动态网页指纹也不代表其加载的所有外部内容。网页数不等于论文数、实测数据数或独立证据数。文献所用版本与阅读程度以 [RESEARCH.md](RESEARCH.md) 为准。
+
+使用 `python -m audit.references` 检查新增引用是否入表。对公开页面记录所取文件的 SHA-256、字节数和 UTC 下载时间。不得把页面内的临时链接、签名参数或含凭据的地址存入索引。更新同一路径的版本时用 Git 历史保留旧记录，并重审受影响的论断。表格只存来源，不提供整页转载或自动获取受限数据的功能。
+
 ## 2. 美股数据采购的实际取舍
 
 优先对比「能否用得到的历史信息重建下一笔交易」。下表为文档核验，商业数据库尚未做覆盖验收。

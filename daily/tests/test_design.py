@@ -1,6 +1,6 @@
 import unittest
 
-from audit.design import describe, planning_precision, read_draft
+from audit.design import describe, other_years_cagr, planning_precision, read_draft
 
 
 class DesignTests(unittest.TestCase):
@@ -23,6 +23,16 @@ class DesignTests(unittest.TestCase):
         a["A7"] = a["A0"].copy()
         with self.assertRaises(ValueError):
             describe(d)
+
+    def test_required_growth_excludes_fixed_loss_years(self):
+        for target in (0.5, 1):
+            required = other_years_cagr(target, [-0.3, -0.3], 10)
+            self.assertAlmostEqual((1 + required) ** 8 * 0.7**2, (1 + target) ** 10)
+            self.assertGreater(required, target)
+            self.assertAlmostEqual(other_years_cagr(target, [], 10), target)
+        for losses in ([-1], [0, 0]):
+            with self.assertRaises(ValueError):
+                other_years_cagr(0.5, losses, 2)
 
     def test_power_arithmetic(self):
         stats = planning_precision(10, 0.10, 0.03, 0.8, 0.05, 2)
