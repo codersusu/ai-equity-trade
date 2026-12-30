@@ -116,6 +116,7 @@ def main(args):
         if not us:
             call("-I","-S","verify.py")
         if args.raw_audit:
+            call("-I","-S","audit_execution.py")
             call("-S","audit_spy.py")
             call("audit_panel.py")
             if args.scope!="all":
