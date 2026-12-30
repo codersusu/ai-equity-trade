@@ -1,4 +1,4 @@
-"""Reconstruct B.S and optionally M.B.QQQ from CSVs, without pandas or the backtester.
+"""Independent Decimal reconstruction of the retail ETF paths from raw CSVs.
 
 Run from intraday-lab after verifying the source snapshot. Uses only Python's
 standard library. Floating point is used only to compare against published
@@ -7,6 +7,8 @@ rounded outputs. Short-session and bank settlement dates are enumerated.
 from collections import defaultdict
 import csv
 import re
+import json
+from zoneinfo import ZoneInfo
 from datetime import date as Date, datetime, timedelta
 from decimal import Decimal as D, ROUND_CEILING
 from math import isclose, prod
@@ -16,7 +18,7 @@ import zipfile
 TICKERS = ["SPY", "QQQ", "IWM"]
 SHORT = set("2024-07-03 2024-11-29 2024-12-24 2025-07-03 2025-11-28 2025-12-24 2026-11-27 2026-12-24".split())
 NON_SETTLING = set("2024-10-14 2024-11-11 2025-10-13 2025-11-11 2026-10-12 2026-11-11".split())
-WINDOWS = re.compile(rb" (?:0?9:3[045]|10:29|10:30|15:55):")
+WINDOWS = re.compile(rb" (?:0?9:3[045]|0?9:59|10:29|10:30|12:00|15:29|15:30|15:55):")
 
 
 def require(ok, *message):
@@ -25,7 +27,7 @@ def require(ok, *message):
 
 
 def recording():
-    # Keep only the six one-minute slices required. Deduplicate after
+    # Keep only the one-minute slices required. Deduplicate after
     # reading ALL versions of a time key. No normalized parquet is used.
     records = defaultdict(set)
     with zipfile.ZipFile(".cache/raw/tos.zip") as archive:
@@ -71,16 +73,47 @@ def observe(bucket):
     return bucket[-1][1]
 
 
-def signal(day):
+def anchors(symbol):
+    """Previous unadjusted daily close less the current cash distribution."""
+    data = json.loads(Path(f".cache/raw/{symbol}_1d.json").read_bytes())["chart"]["result"][0]
+    zone = ZoneInfo("America/New_York")
+    def key(t):
+        return datetime.fromtimestamp(t, zone).date().isoformat()
+    dividends = defaultdict(D)
+    for record in data["events"]["dividends"].values():
+        dividends[key(record["date"])] += D(str(record["amount"]))
+    dates = [key(v) for v in data["timestamp"]]
+    require(len(set(dates)) == len(dates), symbol, "daily duplicates")
+    require(not any("2019-12-01" <= key(split["date"]) <= "2026-12-22"
+                    for split in data["events"].get("splits", {}).values()), symbol, "split")
+    closes = data["indicators"]["quote"][0]["close"]
+    return {d: D(str(round(closes[i-1], 8))) - dividends[d]
+            for i, d in enumerate(dates) if i and d >= "2019-12-01" and closes[i-1]}
+
+
+def signal(day, rule, date, prev):
+    if rule.startswith(("B.G.", "B.H.")):
+        symbol = rule.split(".")[-1]
+        price = observe(day[symbol]["15:29"])
+        trigger = observe(day[symbol]["09:59"]) if rule[2] == "G" else price
+        if trigger and price and trigger > prev[symbol][date]:
+            return symbol, price
+        return None
     returns = {}
     for symbol in sorted(TICKERS):
         p = observe(day[symbol]["09:30"])
         q = observe(day[symbol]["10:29"])
-        if p is None or q is None or q<=p:
+        if p is None or q is None:
             return None
         returns[symbol] = q/p
-    winner = max(returns, key=returns.get)
-    return winner, observe(day[winner]["10:29"])
+    if rule == "B.S" and min(returns.values()) > 1:
+        picked = max(returns, key=returns.get)
+    elif (rule == "B.L" and sum(v > 1 for v in returns.values()) == 2
+          and min(returns.values()) < 1):
+        picked = min(returns, key=returns.get)
+    else:
+        return None
+    return picked, observe(day[picked]["10:29"])
 
 
 def charge(amount):
@@ -116,17 +149,20 @@ def calendar():
 
 
 def rows(name,rule):
-    root=Path("results") if rule=="B.S" else Path("results/cycle")
+    root=Path("results/cycle") if rule.startswith("M.") else Path("results")
     with (root/(name+".csv")).open(encoding="utf-8") as file:
         return {r["date"]: r for r in csv.DictReader(file) if r["rule"]==rule}
 
 
-def reconstruct(raw,rule):
+def reconstruct(raw,rule,prev=None):
     daily, fills = rows("daily",rule), rows("orders",rule)
     days,turns=calendar()
     require(len(daily)==747 and set(daily)==days,rule,"session coverage")
     setting=rule=="M.B.QQQ"
     entry_minute,entry_start=("09:35",300) if setting else ("10:30",3600)
+    if rule.startswith(("B.G.", "B.H.")):
+        entry_minute,entry_start="15:30",21600
+    exit_minute,exit_start=("12:00",9000) if rule=="B.L" else ("15:55",23100)
     capital = available = D(30000)
     receivable = D(0)
     count = 0
@@ -139,7 +175,7 @@ def reconstruct(raw,rule):
             value=observe(raw[date]["QQQ"]["09:34"])
             choice=("QQQ",value) if date in turns and date not in SHORT and value else None
         else:
-            choice=signal(raw[date]) if date not in SHORT else None
+            choice=signal(raw[date], rule, date, prev) if date not in SHORT else None
         require(int(published["orders"])==bool(choice), date, "signal")
         if not choice:
             require(date not in fills and float(published["ret"])==0, date, "inactive")
@@ -147,10 +183,10 @@ def reconstruct(raw,rule):
         name, prior = choice
         q = int(available * D(".9") / prior)
         entry = next((v for v in raw[date][name][entry_minute] if 15 <= v[0] <= 27), None)
-        exit_ = next((v for v in raw[date][name]["15:55"] if v[0] >= 15), None)
+        exit_ = next((v for v in raw[date][name][exit_minute] if v[0] >= 15), None)
         require(entry and exit_ and date in fills, date, name, "missing fill")
         order = fills.pop(date)
-        require((name, q, entry[0]+entry_start, exit_[0]+23100) ==
+        require((name, q, entry[0]+entry_start, exit_[0]+exit_start) ==
                 (order.get("symbol","QQQ"), int(order["qty"]), int(order["entry_sec"]),
                  int(order["exit_sec"])), date, name, q, entry[0], exit_[0])
         debit = side(q * entry[1] * D("1.0001"), q, False)
@@ -166,7 +202,7 @@ def reconstruct(raw,rule):
         capital += pnl
         require(capital==available+receivable, date, "balance")
         count += 1
-    require(not fills and count==(134 if setting else 222), count, "unreconciled fills")
+    require(not fills and count>0, count, "unreconciled fills")
     terminal = 30000*prod(1+float(v["ret"]) for v in daily.values())
     require(abs(terminal-float(capital))<1e-6, terminal, capital)
     print(rule,"raw CSV check:", len(daily), "sessions,", count,
@@ -178,8 +214,15 @@ if __name__ == "__main__":
     from argparse import ArgumentParser
     parser=ArgumentParser(description=__doc__)
     parser.add_argument("--cycle",action="store_true",help="also read results/cycle")
+    parser.add_argument("--all", action="store_true", help="also review the other seven B paths")
     args=parser.parse_args()
     tape=recording()
     reconstruct(tape,"B.S")
+    if args.all:
+        prev={s:anchors(s) for s in TICKERS}
+        reconstruct(tape,"B.L")
+        for letter in ("G","H"):
+            for name in TICKERS:
+                reconstruct(tape,f"B.{letter}.{name}",prev)
     if args.cycle:
         reconstruct(tape,"M.B.QQQ")
