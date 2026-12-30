@@ -162,6 +162,8 @@ def main(args):
                  "if r['file'].endswith('_1d.json') or r['file']=='spy.csv.gz']")
         call("archive_io.py","--workers",str(args.workers),*network)
         call("transfer.py","--verified")
+        if args.raw_audit:
+            call("audit_archive.py")
     if args.scope in ("identity", "all"):
         roots.append("identity")
         call("identity.py",*network,*(["--verified-archive"] if args.scope=="all" else []))
@@ -183,6 +185,8 @@ if __name__=="__main__":
     cli.add_argument("--figures",action="store_true",help="also redraw PNGs, requires Noto CJK")
     cli.add_argument("--workers",type=int,choices=[1,2,3,4],default=2)
     args=cli.parse_args()
-    if (args.raw_audit or args.figures) and args.scope not in ("us","core","all"):
-        cli.error("--raw-audit and --figures require us, core or all")
+    if args.raw_audit and args.scope not in ("us","core","transfer","all"):
+        cli.error("--raw-audit requires us, core, transfer or all")
+    if args.figures and args.scope not in ("us","core","all"):
+        cli.error("--figures requires us, core or all")
     main(args)
