@@ -7,6 +7,7 @@ from unittest import TestCase
 
 from audit import nav_check as n
 from audit import sources
+from audit.nav_boundary import hindsight_gap, replay
 
 
 class NavChecks(TestCase):
@@ -81,3 +82,38 @@ class NavChecks(TestCase):
                     self.assertFalse(fields["wrong_order_diagnostic"]["within_enlarged_bounds"])
                 if k in {"2008", "2009", "2011"}:
                     self.assertFalse(fields[n.METHODS[0]]["within_enlarged_bounds"])
+
+    def test_receivable_is_not_future_reinvestment(self):
+        nav = {date(2005, 4, 29): D(100)}
+        pair = (D(100), D(92))
+        v, opening, pending = replay(self.open, self.end, pair, nav, self.events)
+        self.assertEqual(opening, D(100))
+        self.assertEqual(v, D(105))
+        self.assertEqual(pending, {date(2005, 9, 20): D("8.40")})
+        nav[date(2005, 10, 31)] = D(200)
+        self.assertEqual((v, opening, pending), replay(self.open, self.end, pair, nav, self.events))
+        gap = hindsight_gap(v, opening, pending, self.events, nav, pair[-1], 500)
+        self.assertNotEqual(gap, 0)
+
+    def test_prior_receivable_enters_initial_capital(self):
+        nav = {date(2005, 4, 29): D(100), date(2004, 10, 29): D(50)}
+        v, c, pending = replay(self.open, self.end, (D(100), D(92)), nav, self.events, carry=True)
+        self.assertEqual(c, D(110))
+        self.assertEqual(pending, {date(2005, 9, 20): D("10.08")})
+        self.assertEqual(v, D(126))
+
+    def test_no_reinvestment_when_price_missing(self):
+        pair = (D(100), D(92))
+        with self.assertRaisesRegex(ValueError, "NAV missing"):
+            replay(self.open, self.end, pair, {}, self.events)
+        self.events[date(2005, 3, 16)] = (date(2005, 3, 15), D(5))
+        with self.assertRaisesRegex(ValueError, "chronology"):
+            replay(self.open, self.end, pair, {}, self.events)
+
+    def test_parallel_cash_rights_on_the_same_date(self):
+        self.events[date(2005, 3, 16)] = (date(2005, 9, 20), D(5))
+        nav = {date(2005, 9, 20): D(50)}
+        v, c, pending = replay(self.open, self.end, (D(100), D(100)), nav, self.events)
+        self.assertEqual(pending, {date(2005, 9, 20): D(8)})
+        self.assertEqual(v, D(118))
+        self.assertEqual(c, D(100))

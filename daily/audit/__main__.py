@@ -24,6 +24,7 @@ from . import (
     japan,
     markets,
     momentum_holdings,
+    nav_boundary,
     nav_check,
     settlement,
     valuation,
@@ -48,6 +49,7 @@ def get_index(cache: Path, refresh=False):
 
 def evaluate(index):
     files = inputs(index, CACHE)
+    nav_result = nav_check.audit(files)
     timing = calendars.audit(files)
     jpx = japan.audit(files)
     require(timing["tokyo_sessions_2019"] == jpx["sessions_in_2019"], "JPX session counts differ")
@@ -67,7 +69,8 @@ def evaluate(index):
             "market_clocks": timing,
             "review_clock": cadence.audit(files),
             "history": history.audit(files),
-            "spy_nav_reconciliation": nav_check.audit(files),
+            "spy_nav_reconciliation": nav_result,
+            "spy_nav_boundary_challenge": nav_boundary.audit(files, nav_result),
             "published_momentum": factor_audit.audit(files),
             "settlement_labels": settlement.audit(files),
             "treasury_bill_auctions": bills.audit(files),

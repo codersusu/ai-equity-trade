@@ -51,6 +51,12 @@
 
 新增 `valuation_basis`、`position_as_of`、`price_as_of`、`quantity_unit`、`currency`、`filing_accepted_at`、`filing_date`、`public_at` 和 `received_at`。同一报告日的数量与估值先在源内对总额，再跨源比。不同口径不可拼接股数和总金额求股价。重复行即使字面相同，也需总额、文档结构和外部记录三方支持，保留原始行。下一期净值只能用于事后对账，不能提前生成基金份额流量信号。
 
+### 基金口径和投资者口径
+
+[2007 报表](https://www.sec.gov/Archives/edgar/data/884394/000095013507007280/b67147a1nv30d.txt)财务摘要注 5 和 [2010 年报](https://www.sec.gov/Archives/edgar/data/884394/000095012310109631/b82994a1nv30d.htm)第 2 条写明按付款日净值再投资，未扣个人佣金。比较列包括 2005 和 2006 财年，早期当年文件同一处未找到这句假设。期末应收、跨期权利和四舍五入的全部细节未说明。选有完整日表的 2005 至 2011 财年，保留 [2011 原件](https://www.sec.gov/Archives/edgar/data/884394/000095012311100622/b88694a1nv30d.htm)与[更正](https://www.sec.gov/Archives/edgar/data/884394/000095012311100681/b88694a2nv30dza.htm)。财年净值与日表以不同分支处理。投资者在二级市场无法直接假定按基金净值再投资，须单独验证到账和下单。
+
+溢折价表在截至 9 月 30 日的年报中按年份列数。2005–2006 年列头写 closing price，表题与注释指向 bid/ask。[2008 年报](https://www.sec.gov/Archives/edgar/data/884394/000095013508007648/b72623a1nv30d.txt)注称当时依据 NYSE Alternext 16 时最优买卖价。[2009](https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt)和 2010 年称净值计算时的综合买卖中间价，并列出历史市场变更，2011 年写 NYSE Arca。没有据此假定每年所有取价方法相同。表没有逐日明细或每行起始日，只把对应年份与截至 9 月的日线计数并列排查。**不把两个口径之差当作错价率。**
+
 ### 公开交割记录怎样用于对账
 
 [SEC 交割失败文件说明](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)列明这是 NSCC 连续净额交收系统中未交割的余额。2008 年 9 月 16 日以前还有 10,000 股的披露下限。2009 年 7 月起改为半月包，通常上半月数据在当月末可见，下半月约在次月 15 日可见。没有准时承诺。余额不是每日新增，不能跨日相加当成新事件。失败可能来自多种原因，不能解释成卖空或可借库存。

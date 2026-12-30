@@ -3830,6 +3830,98 @@
         2005
       ]
     },
+    "spy_nav_boundary_challenge": {
+      "classification": "post hoc checks, next-period NAV prohibited for account decisions",
+      "fiscal": {
+        "2005": {
+          "highlights": {
+            "event_account_gap_bp": 0.63,
+            "invalid_hindsight_gap_bp": 1.44,
+            "opening_carry_gap_bp": -0.06
+          },
+          "sponsor": {
+            "event_account_gap_bp": 0.63,
+            "invalid_hindsight_gap_bp": 1.44,
+            "opening_carry_gap_bp": -0.06
+          }
+        },
+        "2006": {
+          "highlights": {
+            "event_account_gap_bp": 1.18,
+            "invalid_hindsight_gap_bp": -0.32,
+            "opening_carry_gap_bp": 1.97,
+            "rechecked_candidate_dates": 71
+          },
+          "sponsor": {
+            "event_account_gap_bp": 0.41,
+            "invalid_hindsight_gap_bp": -1.1,
+            "opening_carry_gap_bp": 1.2,
+            "rechecked_candidate_dates": 71
+          }
+        },
+        "2007": {
+          "highlights": {
+            "event_account_gap_bp": 0.3,
+            "invalid_hindsight_gap_bp": -0.54,
+            "opening_carry_gap_bp": -1.28
+          },
+          "sponsor": {
+            "event_account_gap_bp": 1.1,
+            "invalid_hindsight_gap_bp": 0.26,
+            "opening_carry_gap_bp": -0.48
+          }
+        },
+        "2008": {
+          "highlights": {
+            "event_account_gap_bp": -8.96,
+            "invalid_hindsight_gap_bp": 0.32,
+            "opening_carry_gap_bp": -9.53
+          },
+          "sponsor": {
+            "event_account_gap_bp": -8.9,
+            "invalid_hindsight_gap_bp": 0.38,
+            "opening_carry_gap_bp": -9.47
+          }
+        },
+        "2009": {
+          "highlights": {
+            "event_account_gap_bp": -5.48,
+            "invalid_hindsight_gap_bp": -4.64,
+            "opening_carry_gap_bp": 5.58
+          },
+          "sponsor": {
+            "event_account_gap_bp": -5.35,
+            "invalid_hindsight_gap_bp": -4.51,
+            "opening_carry_gap_bp": 5.71
+          }
+        },
+        "2010": {
+          "highlights": {
+            "event_account_gap_bp": -0.14,
+            "invalid_hindsight_gap_bp": -2.26,
+            "opening_carry_gap_bp": 0.85
+          },
+          "sponsor": {
+            "event_account_gap_bp": -0.03,
+            "invalid_hindsight_gap_bp": -2.14,
+            "opening_carry_gap_bp": 0.97
+          }
+        },
+        "2011": {
+          "highlights": {
+            "event_account_gap_bp": 5.24,
+            "invalid_hindsight_gap_bp": -0.21,
+            "opening_carry_gap_bp": 3.3
+          },
+          "sponsor": {
+            "event_account_gap_bp": 5.35,
+            "invalid_hindsight_gap_bp": -0.1,
+            "opening_carry_gap_bp": 3.42
+          }
+        }
+      },
+      "plan_sha256": "9944786166b13c4fb44617557a4c440f71287b12f9578054f0e9f84c31127d8b"
+    },
     "spy_nav_reconciliation": {
       "fiscal": {
         "2005": {
