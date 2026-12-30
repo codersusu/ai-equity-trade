@@ -18,5 +18,18 @@
     "How often do the designated holdings carry prior-year turnover and a regulatory liquid flag? Do not infer universal coverage from index funds.",
     "How often are action types, multiple venues and recording times ambiguous? Distinguish the primary instrument from related instruments."
   ],
-  "limits": "Keep missing and contradictory rows. Review date, timezone and eligibility semantics. An official publication is not independent proof of tradeability or of a permitted individual order. Report the input versions, attribution and transformations. Do not alter A0 or B0 from this study."
+  "limits": "Keep missing and contradictory rows. Review date, timezone and eligibility semantics. An official publication is not independent proof of tradeability or of a permitted individual order. Report the input versions, attribution and transformations. Do not alter A0 or B0 from this study.",
+  "after_first_read": {
+    "original_scope_commit": "d243d839581e5a7e75304621f561c9709ab5027d",
+    "german_diagnosis": "Original XETR lookup gave zero. Count XETA and XETU separately, each matched all 56. This is post hoc. Consult the current ISO MIC list as a cross-check only. Do not equate on- and off-book routes.",
+    "question": "Fit for turnover checking? In the November 30 file 212 of the 221 already-selected observations match full 2018 YEAR statistics. The largest UK figure is more than EUR 200 billion in a day. Across all 212 names, did those published statistics ever change with the file vintage?",
+    "vintages": [
+      "2019-03-02",
+      "2019-03-30",
+      "2019-11-30",
+      "2019-12-07",
+      "2020-03-28"
+    ],
+    "limits": "The two March 2019 files bracket the first and last Saturdays in that March. March 2020 is the last Saturday before April. Report unavailable dates without replacement. Compare the earlier cohort of 221 N-PORT matches, missing data and fields frozen to YEAR Jan-Dec 2018. Compare turnover, liquid indicator, relevant MIC and type, without imputation. Give summary ranks or ratios only as diagnostics. Do not infer errors from different calculation scopes, assume identical membership in the past, or use these numbers in B0."
+  }
 }
