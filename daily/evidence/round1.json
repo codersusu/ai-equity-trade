@@ -1010,6 +1010,404 @@
         "net_income_usd": 20539000000
       }
     ],
+    "momentum_fund_directory": {
+      "follow_coded_2019_records": {
+        "2020": {
+          "absent_but_label_elsewhere": 0,
+          "absent_original_classes": 1,
+          "same_class": 47,
+          "same_class_ticker_changed": {
+            "BEMO": "ADME"
+          }
+        },
+        "2021": {
+          "absent_but_label_elsewhere": 5,
+          "absent_original_classes": 8,
+          "same_class": 40,
+          "same_class_ticker_changed": {
+            "BEMO": "ADME"
+          }
+        }
+      },
+      "name_screen": {
+        "2019": {
+          "class_records": 53,
+          "distinct_ticker_strings": 47,
+          "ticker_strings_on_multiple_records": [
+            "SPVM"
+          ],
+          "with_ticker": 48
+        },
+        "2020": {
+          "class_records": 53,
+          "distinct_ticker_strings": 46,
+          "ticker_strings_on_multiple_records": [
+            "SPVM",
+            "UEVM",
+            "UIVM",
+            "ULVM",
+            "USVM"
+          ],
+          "with_ticker": 51
+        },
+        "2021": {
+          "class_records": 50,
+          "distinct_ticker_strings": 47,
+          "ticker_strings_on_multiple_records": [],
+          "with_ticker": 47
+        }
+      },
+      "ncen_costs_by_reporting_end": {
+        "amom_2020-04-30": {
+          "commission_bp_of_average_net_assets": "5.0899",
+          "monthly_average_net_assets_usd": "3096354.00",
+          "named_brokers": 1,
+          "reported_commission_usd": "1576.00",
+          "reported_minus_named_usd": "-0.43"
+        },
+        "amom_2021-04-30": {
+          "commission_bp_of_average_net_assets": "4.5621",
+          "monthly_average_net_assets_usd": "5881075.00",
+          "named_brokers": 2,
+          "reported_commission_usd": "2683.00",
+          "reported_minus_named_usd": "-0.45"
+        },
+        "mtum_2020-07-31": {
+          "commission_bp_of_average_net_assets": "2.6247",
+          "monthly_average_net_assets_usd": "9648230806.80",
+          "named_brokers": 10,
+          "reported_commission_usd": "2532357.29",
+          "reported_minus_named_usd": "1762.84"
+        },
+        "mtum_2021-07-31": {
+          "commission_bp_of_average_net_assets": "1.2911",
+          "monthly_average_net_assets_usd": "13415692543.29",
+          "named_brokers": 10,
+          "reported_commission_usd": "1732044.13",
+          "reported_minus_named_usd": "52476.65"
+        },
+        "pmom_2020-06-30": {
+          "commission_bp_of_average_net_assets": "5.0256",
+          "monthly_average_net_assets_usd": "5234391.00",
+          "named_brokers": 8,
+          "reported_commission_usd": "2630.61",
+          "reported_minus_named_usd": "0.00"
+        },
+        "qmom_2020-09-30": {
+          "commission_bp_of_average_net_assets": "4.5602",
+          "monthly_average_net_assets_usd": "62288904.54",
+          "named_brokers": 2,
+          "reported_commission_usd": "28405.19",
+          "reported_minus_named_usd": "0.00"
+        },
+        "spmo_2020-08-31": {
+          "commission_bp_of_average_net_assets": "1.5292",
+          "monthly_average_net_assets_usd": "59938433.60",
+          "named_brokers": 9,
+          "reported_commission_usd": "9165.92",
+          "reported_minus_named_usd": "0.00"
+        }
+      },
+      "review_of_exceptions": {
+        "bemo_to_adme_mandate_change": "2019-11-08",
+        "exchange_notice_signature_date_not_last_trade": {
+          "DWLV": "2019-02-28",
+          "PMOM": "2020-08-19",
+          "SPVM": "2019-03-01",
+          "SWIN": "2018-10-26"
+        },
+        "other_spvm_class_identified": true,
+        "usaa_share_reorganizations": 4
+      }
+    },
+    "momentum_fund_holdings": {
+      "amendments": {
+        "amom_2020-04-30A": {
+          "days_after_original": 201,
+          "equity_rows_unchanged": 48,
+          "fields_rescaled_by_100": 3
+        },
+        "amom_2020-07-31A": {
+          "days_after_original": 108,
+          "equity_rows_unchanged": 51,
+          "fields_rescaled_by_100": 3
+        }
+      },
+      "filings": {
+        "amom_2020-04-30": {
+          "accepted_et": "2020-06-24T09:46:04-04:00",
+          "effective_number_of_securities": "27.6739",
+          "equity_rows": 48,
+          "lag_calendar_days": 55,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "97.495754",
+          "reported_pct_sum": "97.495754",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 1,
+          "top_pct_of_equity_values": {
+            "1": "8.7084",
+            "10": "46.3096",
+            "30": "77.8658",
+            "5": "34.2655"
+          }
+        },
+        "amom_2020-04-30A": {
+          "accepted_et": "2021-01-11T13:24:08-05:00",
+          "effective_number_of_securities": "27.6739",
+          "equity_rows": 48,
+          "lag_calendar_days": 256,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "97.495754",
+          "reported_pct_sum": "97.495754",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 1,
+          "top_pct_of_equity_values": {
+            "1": "8.7084",
+            "10": "46.3096",
+            "30": "77.8658",
+            "5": "34.2655"
+          }
+        },
+        "amom_2020-07-31": {
+          "accepted_et": "2020-09-25T14:51:52-04:00",
+          "effective_number_of_securities": "32.9349",
+          "equity_rows": 51,
+          "lag_calendar_days": 56,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.817275",
+          "reported_pct_sum": "99.817275",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 4,
+          "top_pct_of_equity_values": {
+            "1": "9.3196",
+            "10": "40.3535",
+            "30": "74.9942",
+            "5": "27.4938"
+          }
+        },
+        "amom_2020-07-31A": {
+          "accepted_et": "2021-01-11T18:46:39-05:00",
+          "effective_number_of_securities": "32.9349",
+          "equity_rows": 51,
+          "lag_calendar_days": 164,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.817275",
+          "reported_pct_sum": "99.817275",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 4,
+          "top_pct_of_equity_values": {
+            "1": "9.3196",
+            "10": "40.3535",
+            "30": "74.9942",
+            "5": "27.4938"
+          }
+        },
+        "amom_2020-10-30": {
+          "accepted_et": "2020-12-23T16:23:54-05:00",
+          "effective_number_of_securities": "32.3643",
+          "equity_rows": 50,
+          "lag_calendar_days": 54,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.937059",
+          "reported_pct_sum": "99.937059",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 4,
+          "top_pct_of_equity_values": {
+            "1": "7.9975",
+            "10": "41.6076",
+            "30": "73.8890",
+            "5": "29.3554"
+          }
+        },
+        "amom_2021-01-29": {
+          "accepted_et": "2021-03-19T15:10:48-04:00",
+          "effective_number_of_securities": "31.1474",
+          "equity_rows": 50,
+          "lag_calendar_days": 49,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.939193",
+          "reported_pct_sum": "99.939193",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 3,
+          "top_pct_of_equity_values": {
+            "1": "7.9755",
+            "10": "43.2391",
+            "30": "74.8478",
+            "5": "31.1312"
+          }
+        },
+        "mtum_2020-04-30": {
+          "accepted_et": "2020-06-29T18:10:09-04:00",
+          "effective_number_of_securities": "42.4292",
+          "equity_rows": 124,
+          "lag_calendar_days": 60,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.647886",
+          "reported_pct_sum": "99.647886",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 7,
+          "top_pct_of_equity_values": {
+            "1": "5.5201",
+            "10": "41.1119",
+            "30": "69.3863",
+            "5": "24.3718"
+          }
+        },
+        "mtum_2020-07-31": {
+          "accepted_et": "2020-09-28T11:01:53-04:00",
+          "effective_number_of_securities": "42.3953",
+          "equity_rows": 125,
+          "lag_calendar_days": 59,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.860201",
+          "reported_pct_sum": "99.860201",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 1,
+          "top_pct_of_equity_values": {
+            "1": "5.9419",
+            "10": "40.4155",
+            "30": "69.5826",
+            "5": "25.0578"
+          }
+        },
+        "mtum_2020-10-31": {
+          "accepted_et": "2020-12-28T14:33:13-05:00",
+          "effective_number_of_securities": "39.6749",
+          "equity_rows": 125,
+          "lag_calendar_days": 58,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.864333",
+          "reported_pct_sum": "99.864333",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 1,
+          "top_pct_of_equity_values": {
+            "1": "6.1246",
+            "10": "42.2375",
+            "30": "70.6525",
+            "5": "27.0435"
+          }
+        },
+        "mtum_2021-01-31": {
+          "accepted_et": "2021-03-31T09:11:58-04:00",
+          "effective_number_of_securities": "40.3833",
+          "equity_rows": 125,
+          "lag_calendar_days": 59,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.860531",
+          "reported_pct_sum": "99.860531",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 6,
+          "top_pct_of_equity_values": {
+            "1": "7.3873",
+            "10": "41.0284",
+            "30": "69.9389",
+            "5": "26.4886"
+          }
+        },
+        "pmom_2019-09-30": {
+          "accepted_et": "2019-11-19T14:29:25-05:00",
+          "effective_number_of_securities": "124.1818",
+          "equity_rows": 136,
+          "lag_calendar_days": 50,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.595713",
+          "reported_pct_sum": "99.595713",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 5,
+          "top_pct_of_equity_values": {
+            "1": "1.4614",
+            "10": "11.1921",
+            "30": "30.0466",
+            "5": "6.1240"
+          }
+        },
+        "qmom_2020-09-30": {
+          "accepted_et": "2020-11-18T14:51:10-05:00",
+          "effective_number_of_securities": "48.9340",
+          "equity_rows": 50,
+          "lag_calendar_days": 49,
+          "local_key": "SEDOL",
+          "max_percentage_point_gap": "0.026110492",
+          "pct_of_net_by_value": "99.639377",
+          "reported_pct_sum": "100.480000",
+          "rows_over_half_a_hundredth_pp": 50,
+          "rows_without_usable_cusip": 50,
+          "top_pct_of_equity_values": {
+            "1": "2.9746",
+            "10": "24.6807",
+            "30": "64.7327",
+            "5": "13.5038"
+          }
+        },
+        "spmo_2019-11-30": {
+          "accepted_et": "2020-01-29T08:04:45-05:00",
+          "effective_number_of_securities": "33.3743",
+          "equity_rows": 100,
+          "lag_calendar_days": 60,
+          "local_key": "ISIN",
+          "max_percentage_point_gap": "0E-9",
+          "pct_of_net_by_value": "99.904772",
+          "reported_pct_sum": "99.904772",
+          "rows_over_half_a_hundredth_pp": 0,
+          "rows_without_usable_cusip": 0,
+          "top_pct_of_equity_values": {
+            "1": "9.8492",
+            "10": "44.2301",
+            "30": "70.6292",
+            "5": "29.2837"
+          }
+        }
+      },
+      "paired_original_disclosures": [
+        {
+          "amom_date": "2020-04-30",
+          "common_weight_pct": "17.5870",
+          "identical_implied_unit_prices": 12,
+          "mtum_date": "2020-04-30",
+          "shared_isins": 12
+        },
+        {
+          "amom_date": "2020-07-31",
+          "common_weight_pct": "13.6012",
+          "identical_implied_unit_prices": 21,
+          "mtum_date": "2020-07-31",
+          "shared_isins": 21
+        },
+        {
+          "amom_date": "2020-10-30",
+          "common_weight_pct": "26.9307",
+          "identical_implied_unit_prices": 21,
+          "mtum_date": "2020-10-31",
+          "shared_isins": 21
+        },
+        {
+          "amom_date": "2021-01-29",
+          "common_weight_pct": "34.8196",
+          "identical_implied_unit_prices": 33,
+          "mtum_date": "2021-01-31",
+          "shared_isins": 33
+        }
+      ],
+      "qmom_2020_annual": {
+        "absolute_value_gap_over_half_dollar": 4,
+        "equity_pct_matching_annual": "99.6",
+        "largest_gap_usd": "0.56",
+        "quantity_pairs": 50,
+        "rounded_equity_value_match": true,
+        "rounded_net_assets_match": true
+      }
+    },
     "paired_nav_unit_checks": {
       "identity": {
         "class_id": "C000019036",
@@ -2823,6 +3221,12 @@
       "sha256": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
       "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/spy.zip"
     },
+    "bemo_change": {
+      "bytes": 60444,
+      "retrieved_utc": "2026-12-30T22:18:50+00:00",
+      "sha256": "d053510f254fdd83811d7ca6c48495596996effa667070892c86319d672109c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540305/000089418919006969/a497aptusstickerbemotoadme.htm"
+    },
     "bill": {
       "bytes": 15520,
       "retrieved_utc": "2026-12-30T20:13:32+00:00",
@@ -3387,6 +3791,12 @@
       "sha256": "44531d3f8f89182ea519eba8b9f19be56527175bdb4ab51349bcd1a1479e1c31",
       "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202102a.zip"
     },
+    "dwlv_inactive": {
+      "bytes": 1213,
+      "retrieved_utc": "2026-12-30T22:19:17+00:00",
+      "sha256": "8e8e34a0becf20f030ad0d8f9a5f88790590974b334742859e9b9d53855e16df",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000135445719000099/primary_doc.xml"
+    },
     "edgar_2019q4": {
       "bytes": 2635174,
       "retrieved_utc": "2026-12-30T20:18:13+00:00",
@@ -3633,6 +4043,12 @@
       "sha256": "3a145a316037629f353edb1f6b44edcf684a47d05d5a20c4b89f1a95f220ac2c",
       "url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015401/0001752724-20-015401-index.html"
     },
+    "invesco_plan_2018": {
+      "bytes": 25944,
+      "retrieved_utc": "2026-12-30T22:19:44+00:00",
+      "sha256": "589b60464dd3542bb698927d3233c743d5660e68beb9d7b74ad6e95e9aa22deb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312518349918/d673113d497.htm"
+    },
     "jp_delist": {
       "bytes": 44015,
       "retrieved_utc": "2026-12-30T20:13:45+00:00",
@@ -3686,6 +4102,162 @@
       "retrieved_utc": "2026-12-30T20:53:09+00:00",
       "sha256": "7291906f9993bbb8bc3d2c20b451c32999856c6d6738ef06fdfb644cd31c376b",
       "url": "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip"
+    },
+    "momentum_amom_2020-04-30": {
+      "bytes": 63477,
+      "retrieved_utc": "2026-12-30T22:16:28+00:00",
+      "sha256": "00b993256e9770001f396c880464a0ffbd178e247f641e6443655a4101d3d3a7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420125800/primary_doc.xml"
+    },
+    "momentum_amom_2020-04-30A": {
+      "bytes": 63768,
+      "retrieved_utc": "2026-12-30T22:16:35+00:00",
+      "sha256": "8106f24e3223964bd02003682ada8da5ae3fa4e65a4d8dc72cc3b581c529b4ac",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421001206/primary_doc.xml"
+    },
+    "momentum_amom_2020-04-30A_index": {
+      "bytes": 9133,
+      "retrieved_utc": "2026-12-30T22:16:37+00:00",
+      "sha256": "c3b3065bc9cc5c0027e7c6d25411ef6bb8b8d39b1e018fd94db2ae6af280518d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421001206/0001752724-21-001206-index.html"
+    },
+    "momentum_amom_2020-04-30_index": {
+      "bytes": 9109,
+      "retrieved_utc": "2026-12-30T22:16:30+00:00",
+      "sha256": "9b684a04a785c54d80e418b8be9b1efa85a2b0d4607ad86374b85c21ec29620a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420125800/0001752724-20-125800-index.html"
+    },
+    "momentum_amom_2020-07-31": {
+      "bytes": 66119,
+      "retrieved_utc": "2026-12-30T22:16:32+00:00",
+      "sha256": "c1db38467413449f7139f5c8571c969158648c1f4dfe12d457248221a598ebbc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420194547/primary_doc.xml"
+    },
+    "momentum_amom_2020-07-31A": {
+      "bytes": 66410,
+      "retrieved_utc": "2026-12-30T22:16:39+00:00",
+      "sha256": "fbe8f89fd8f358ee512fddc5376e0a615fd3fa1e6feed310c5f2418c81893cf7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421001438/primary_doc.xml"
+    },
+    "momentum_amom_2020-07-31A_index": {
+      "bytes": 9472,
+      "retrieved_utc": "2026-12-30T22:16:41+00:00",
+      "sha256": "8077c8491de939c13ccbd7c54809a81f23ed31373c38b5fb772e045702c81807",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421001438/0001752724-21-001438-index.html"
+    },
+    "momentum_amom_2020-07-31_index": {
+      "bytes": 9449,
+      "retrieved_utc": "2026-12-30T22:16:34+00:00",
+      "sha256": "99bbf6cdbe4775c4cc71aedaf5e6f24fcc3c82db59c22918b24cbac941496efd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420194547/0001752724-20-194547-index.html"
+    },
+    "momentum_amom_2020-10-30": {
+      "bytes": 65311,
+      "retrieved_utc": "2026-12-30T22:16:25+00:00",
+      "sha256": "a38559f9e46b5beaa95ff44ce3735a45264e878a37b5e98dc23c45a52485105d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420270339/primary_doc.xml"
+    },
+    "momentum_amom_2020-10-30_index": {
+      "bytes": 9110,
+      "retrieved_utc": "2026-12-30T22:16:26+00:00",
+      "sha256": "cf88f6314f2c51ed28ead72a188073770fde80dc28cb3436a7a4c9d09170dfe5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420270339/0001752724-20-270339-index.html"
+    },
+    "momentum_amom_2021-01-29": {
+      "bytes": 65233,
+      "retrieved_utc": "2026-12-30T22:16:11+00:00",
+      "sha256": "a26f0bf596b0bcb4e764da2c962591a5db37c3e5982c0106fd3811fbb53bf683",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421058271/primary_doc.xml"
+    },
+    "momentum_amom_2021-01-29_index": {
+      "bytes": 9442,
+      "retrieved_utc": "2026-12-30T22:18:14+00:00",
+      "sha256": "fe42d6080ac42d0ef0003045bd283a85da956876236a29a7e51325e611051a3b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421058271/0001752724-21-058271-index.htm"
+    },
+    "momentum_mtum_2020-04-30": {
+      "bytes": 121205,
+      "retrieved_utc": "2026-12-30T22:16:07+00:00",
+      "sha256": "44261f804c0703c370400a073d28fa1863f8101920127e8be7ea6c349ca9cbc2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420131204/primary_doc.xml"
+    },
+    "momentum_mtum_2020-04-30_index": {
+      "bytes": 9314,
+      "retrieved_utc": "2026-12-30T22:16:09+00:00",
+      "sha256": "8e55e49c5268adc65aa3523c19e4e1b0a0b4fd2314b157f792d28f5d581cdf95",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420131204/0001752724-20-131204-index.html"
+    },
+    "momentum_mtum_2020-07-31": {
+      "bytes": 120329,
+      "retrieved_utc": "2026-12-30T22:16:04+00:00",
+      "sha256": "89ee61ae90e7bc5ffa327f0a2fad00685f0cdb8e9dae831de025d93b504ec91d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420196397/primary_doc.xml"
+    },
+    "momentum_mtum_2020-07-31_index": {
+      "bytes": 8976,
+      "retrieved_utc": "2026-12-30T22:16:00+00:00",
+      "sha256": "a0f1432ac26f1c28d1a0ee479f7e9db5310a6b2465463ea57df9f3d21dfafc25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420196397/0001752724-20-196397-index.html"
+    },
+    "momentum_mtum_2020-10-31": {
+      "bytes": 121586,
+      "retrieved_utc": "2026-12-30T22:15:57+00:00",
+      "sha256": "3d426f13e74424118a33b41613173e8a15d04c54ae6b4fb499d170404ac1620d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420272872/primary_doc.xml"
+    },
+    "momentum_mtum_2020-10-31_index": {
+      "bytes": 9305,
+      "retrieved_utc": "2026-12-30T22:15:58+00:00",
+      "sha256": "c6d40c7d2f6196e223ba84e66f43988b6b6eafd782215aa5c203040262744c7b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420272872/0001752724-20-272872-index.html"
+    },
+    "momentum_mtum_2021-01-31": {
+      "bytes": 120619,
+      "retrieved_utc": "2026-12-30T22:16:02+00:00",
+      "sha256": "7b10951acc7043610a676f17bd885a272a8c9124ebd977cc3b11bf4aecae09b8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421068093/primary_doc.xml"
+    },
+    "momentum_mtum_2021-01-31_index": {
+      "bytes": 8975,
+      "retrieved_utc": "2026-12-30T22:16:06+00:00",
+      "sha256": "a476cf1227f2db1853e015edad3b71a8d2161fc2e46e5d8be2dc0faf7e8a383e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421068093/0001752724-21-068093-index.html"
+    },
+    "momentum_pmom_2019-09-30": {
+      "bytes": 124998,
+      "retrieved_utc": "2026-12-30T22:16:50+00:00",
+      "sha256": "739b87afdb99cf170db1214d0f85ad6996bdebdac387ee0687555bab37ecf7fc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572661/000175272419168446/primary_doc.xml"
+    },
+    "momentum_pmom_2019-09-30_index": {
+      "bytes": 9322,
+      "retrieved_utc": "2026-12-30T22:16:52+00:00",
+      "sha256": "2bb40d7b6b6acd11bf17d28041693ebb06f4df216ffc537a4d94174d354d0bd6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572661/000175272419168446/0001752724-19-168446-index.html"
+    },
+    "momentum_qmom_2020-09-30": {
+      "bytes": 48961,
+      "retrieved_utc": "2026-12-30T22:16:46+00:00",
+      "sha256": "6933ab11df6675976133cdbaa930955bdcb9db4d9f3ca914535aa9bbb3bb8e19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290020000145/primary_doc.xml"
+    },
+    "momentum_qmom_2020-09-30_index": {
+      "bytes": 8996,
+      "retrieved_utc": "2026-12-30T22:16:48+00:00",
+      "sha256": "3960d2ed3bffd6cd9cd9dc0de4fd1ce3c07a2822023f3833170272e568cdfe4b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290020000145/0001592900-20-000145-index.html"
+    },
+    "momentum_spmo_2019-11-30": {
+      "bytes": 107837,
+      "retrieved_utc": "2026-12-30T22:16:43+00:00",
+      "sha256": "4ee84f11d7063bbcc61930d65cf5f10e02f97339fe7f986c3fb9f45e66852a2b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000175272420015634/primary_doc.xml"
+    },
+    "momentum_spmo_2019-11-30_index": {
+      "bytes": 9363,
+      "retrieved_utc": "2026-12-30T22:16:44+00:00",
+      "sha256": "e24121b77ca06b17d7fc42a7204b5c401d4f4c349cf28493f235487605211a73",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000175272420015634/0001752724-20-015634-index.html"
     },
     "ms_2016_8k_ex99": {
       "bytes": 369071,
@@ -3758,6 +4330,48 @@
       "retrieved_utc": "2026-12-30T20:15:11+00:00",
       "sha256": "362a85fa2861738a0214023c6f62b309cedfbde0445c4fdb00ef861b1de5ea04",
       "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/0001564590-18-019062-index.html"
+    },
+    "ncen_amom_2020": {
+      "bytes": 80205,
+      "retrieved_utc": "2026-12-30T22:20:33+00:00",
+      "sha256": "9b44c8ed21af11e523f984e836242effaa6a134b935345fea8ef8f84223a2b0a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420134552/primary_doc.xml"
+    },
+    "ncen_amom_2021": {
+      "bytes": 151903,
+      "retrieved_utc": "2026-12-30T22:20:13+00:00",
+      "sha256": "e63692fb66f8015785f93f1eafeb55521783871b7510040c81a629fe6befea97",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421145707/primary_doc.xml"
+    },
+    "ncen_mtum_2020": {
+      "bytes": 2388948,
+      "retrieved_utc": "2026-12-30T22:20:11+00:00",
+      "sha256": "8c0faf26ad986ec0720dc7b705afbd9598eefa8910cabc094c232c2e2121b5b0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420206192/primary_doc.xml"
+    },
+    "ncen_mtum_2021": {
+      "bytes": 2508935,
+      "retrieved_utc": "2026-12-30T22:20:31+00:00",
+      "sha256": "b71dd6c67aa27ad88cf7d6624298b0eebd8b82f6d5e41019f5d2e6cbfdee6a6f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421217558/primary_doc.xml"
+    },
+    "ncen_pmom_2020": {
+      "bytes": 396693,
+      "retrieved_utc": "2026-12-30T22:18:21+00:00",
+      "sha256": "dd2adddc0bda25804aaabeaed17acb28ac57ef9c1c1861bf085c2b21097310a5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572661/000175272420181851/primary_doc.xml"
+    },
+    "ncen_qmom_2020": {
+      "bytes": 92359,
+      "retrieved_utc": "2026-12-30T22:19:53+00:00",
+      "sha256": "85adf7f1258061507a5d372b965bde20a407683fe1bda5a4555dcb1ff03a9c5b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1592900/000114554920074294/primary_doc.xml"
+    },
+    "ncen_spmo_2020": {
+      "bytes": 3380584,
+      "retrieved_utc": "2026-12-30T22:19:23+00:00",
+      "sha256": "79e79a2eeac889edba99f5cbb22415c2c7e0f0aec4c86086190005d5ccdca210",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000175272420230482/primary_doc.xml"
     },
     "newm_merger": {
       "bytes": 15545,
@@ -3885,6 +4499,24 @@
       "sha256": "9672a321be6a16421dcbab8405542f463978f4184f9f0c13be3df864aec6bb71",
       "url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/d123081d8k.htm"
     },
+    "pmom_inactive": {
+      "bytes": 1147,
+      "retrieved_utc": "2026-12-30T22:18:16+00:00",
+      "sha256": "d91d6af16036a180279fdee75bc55ada55b24a2db608d2244ef0ad498a341069",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572661/000135445720000423/primary_doc.xml"
+    },
+    "pmom_plan": {
+      "bytes": 45809,
+      "retrieved_utc": "2026-12-30T22:17:08+00:00",
+      "sha256": "8a7168d7c4e862b894e64dcd03f7d328fd4bf908c698adcb578fc1e1e6e5a3af",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572661/000157266120000149/sp20194102principalsustain.htm"
+    },
+    "qmom_annual_2020": {
+      "bytes": 880016,
+      "retrieved_utc": "2026-12-30T22:18:23+00:00",
+      "sha256": "74bad067e8678e97d621fd4480ea02b69b1443c4644bcbe4e969254931a5455a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1592900/000121390020040207/s128529_ncsr.htm"
+    },
     "qqq_485_2004": {
       "bytes": 310552,
       "retrieved_utc": "2026-12-30T21:26:30+00:00",
@@ -3945,6 +4577,12 @@
       "sha256": "69d5c01312086c3f118c121738d97344c697daf057156b4a7956bce2754f7844",
       "url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv"
     },
+    "series_2021": {
+      "bytes": 8000080,
+      "retrieved_utc": "2026-12-30T22:15:19+00:00",
+      "sha256": "19e92dde3de3a37b40d904e7f22eed5b22f60d7498c3494d329c4562881b3437",
+      "url": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2021.csv"
+    },
     "splg_mandate": {
       "bytes": 48355,
       "retrieved_utc": "2026-12-30T22:04:27+00:00",
@@ -3962,6 +4600,18 @@
       "retrieved_utc": "2026-12-30T22:03:59+00:00",
       "sha256": "f8b329e811197b36aabebe801041e5b5ad33a85b724b64c9b510e7775b833a92",
       "url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm"
+    },
+    "spvm_2019_other_class": {
+      "bytes": 9107,
+      "retrieved_utc": "2026-12-30T22:20:53+00:00",
+      "sha256": "015aaa2464449185f31006a7bd2a1aee1d4e624eb980bfa40a24e8d67e17f7bf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1209466/000175272419205373/0001752724-19-205373-index.html"
+    },
+    "spvm_inactive": {
+      "bytes": 1156,
+      "retrieved_utc": "2026-12-30T22:19:12+00:00",
+      "sha256": "f656fe66709d1d2accb29625189b5aff976fc374f17c4bf629ed968e406c99bd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378872/000141783519000009/primary_doc.xml"
     },
     "spy_annual_2000": {
       "bytes": 73512,
@@ -4263,6 +4913,18 @@
       "sha256": "65007f4a269085db5c1a6c3cfdc867195a8ec9bf222d015eb41d799abdf4ae79",
       "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spym.xlsx"
     },
+    "sw_inactive": {
+      "bytes": 1095,
+      "retrieved_utc": "2026-12-30T22:19:10+00:00",
+      "sha256": "4f32a5ff59e09fa2a10b2a1784d78b5b66da94f87394a66fb05083cd025d8b17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1414040/000135445718000433/primary_doc.xml"
+    },
+    "sw_plan": {
+      "bytes": 3896,
+      "retrieved_utc": "2026-12-30T22:19:42+00:00",
+      "sha256": "8f5103ee5814bffd7bf6a8e0be3b544446119f6cc71c540f34195283b5fefa8a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1414040/000139834418013748/fp0035929_497.htm"
+    },
     "tse_dec_1": {
       "bytes": 219544,
       "retrieved_utc": "2026-12-30T20:28:59+00:00",
@@ -4322,6 +4984,12 @@
       "retrieved_utc": "2026-12-30T20:30:07+00:00",
       "sha256": "e4f824ea202625b78cd7863fed13380a8369cb532d44a0799c31bec823bc34b2",
       "url": "https://www.jpx.co.jp/english/markets/statistics-equities/monthly/b5b4pj0000039dz7-att/01_sokatu1912.pdf"
+    },
+    "usaa_reorg": {
+      "bytes": 39333,
+      "retrieved_utc": "2026-12-30T22:18:19+00:00",
+      "sha256": "8c428dada267f3e3d61541cafcf9ffb8b4e7a3db9c3d2d3007b4066a72e14842",
+      "url": "https://www.sec.gov/Archives/edgar/data/1573099/000168386319003316/f2270d1.htm"
     }
   }
 }

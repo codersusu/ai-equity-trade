@@ -63,6 +63,30 @@ COUNTRY_FUNDS = {
     "SCJ": (930667, "S000019126", "0001752724-20-015401", "JP", "JPY"),
 }
 
+# Use the SEC series and share class, not ticker strings, to verify these snapshots.
+MOMENTUM_ETFS = {
+    "amom": (1547950, "S000065358", "C000211433"),
+    "mtum": (1100663, "S000040316", "C000125223"),
+    "pmom": (1572661, "S000059182", "C000193920"),
+    "qmom": (1592900, "S000046018", "C000143788"),
+    "spmo": (1378872, "S000050154", "C000158243"),
+}
+MOMENTUM_REPORTS = {
+    "amom_2020-04-30": "0001752724-20-125800",
+    "amom_2020-04-30A": "0001752724-21-001206",
+    "amom_2020-07-31": "0001752724-20-194547",
+    "amom_2020-07-31A": "0001752724-21-001438",
+    "amom_2020-10-30": "0001752724-20-270339",
+    "amom_2021-01-29": "0001752724-21-058271",
+    "mtum_2020-04-30": "0001752724-20-131204",
+    "mtum_2020-07-31": "0001752724-20-196397",
+    "mtum_2020-10-31": "0001752724-20-272872",
+    "mtum_2021-01-31": "0001752724-21-068093",
+    "pmom_2019-09-30": "0001752724-19-168446",
+    "qmom_2020-09-30": "0001592900-20-000145",
+    "spmo_2019-11-30": "0001752724-20-015634",
+}
+
 SPY_ANNUALS = {
     "2000": ("0000950135-00-005227", "b37488ssn-30d.txt"),
     "2001": ("0000950135-01-503664", "b41052ssn-30d.txt"),
@@ -246,6 +270,25 @@ URLS = {
     "nport_splg_2020-09-30": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420251343/primary_doc.xml",
     "nport_splg_2020-12-31": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421043826/primary_doc.xml",
     "nport_splg_2021-03-31": "https://www.sec.gov/Archives/edgar/data/1064642/000175272421119066/primary_doc.xml",
+    "series_2021": "https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2021.csv",
+    "qmom_annual_2020": "https://www.sec.gov/Archives/edgar/data/1592900/000121390020040207/s128529_ncsr.htm",
+    "sw_inactive": "https://www.sec.gov/Archives/edgar/data/1414040/000135445718000433/primary_doc.xml",
+    "dwlv_inactive": "https://www.sec.gov/Archives/edgar/data/1378872/000135445719000099/primary_doc.xml",
+    "spvm_inactive": "https://www.sec.gov/Archives/edgar/data/1378872/000141783519000009/primary_doc.xml",
+    "pmom_inactive": "https://www.sec.gov/Archives/edgar/data/1572661/000135445720000423/primary_doc.xml",
+    "usaa_reorg": "https://www.sec.gov/Archives/edgar/data/1573099/000168386319003316/f2270d1.htm",
+    "bemo_change": "https://www.sec.gov/Archives/edgar/data/1540305/000089418919006969/a497aptusstickerbemotoadme.htm",
+    "pmom_plan": "https://www.sec.gov/Archives/edgar/data/1572661/000157266120000149/sp20194102principalsustain.htm",
+    "sw_plan": "https://www.sec.gov/Archives/edgar/data/1414040/000139834418013748/fp0035929_497.htm",
+    "invesco_plan_2018": "https://www.sec.gov/Archives/edgar/data/1378872/000119312518349918/d673113d497.htm",
+    "ncen_amom_2020": "https://www.sec.gov/Archives/edgar/data/1547950/000175272420134552/primary_doc.xml",
+    "ncen_amom_2021": "https://www.sec.gov/Archives/edgar/data/1547950/000175272421145707/primary_doc.xml",
+    "ncen_mtum_2020": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420206192/primary_doc.xml",
+    "ncen_mtum_2021": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421217558/primary_doc.xml",
+    "ncen_qmom_2020": "https://www.sec.gov/Archives/edgar/data/1592900/000114554920074294/primary_doc.xml",
+    "ncen_spmo_2020": "https://www.sec.gov/Archives/edgar/data/1378872/000175272420230482/primary_doc.xml",
+    "ncen_pmom_2020": "https://www.sec.gov/Archives/edgar/data/1572661/000175272420181851/primary_doc.xml",
+    "spvm_2019_other_class": "https://www.sec.gov/Archives/edgar/data/1209466/000175272419205373/0001752724-19-205373-index.html",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
@@ -258,6 +301,16 @@ URLS = {
     "penney_8k": f"{SEC}/data/1166126/000119312521023867/d123081d8k.htm",
     "hertz_8k": f"{SEC}/data/1657853/000110465921089858/tm2121430d1_8k.htm",
 }
+
+
+for label, acc in MOMENTUM_REPORTS.items():
+    registrant = MOMENTUM_ETFS[label.split("_")[0]][0]
+    doc_key = "momentum_" + label
+    index_url = filing_index(registrant, acc)
+    if label == "amom_2021-01-29":
+        index_url = index_url.removesuffix("l")  # legacy .htm index
+    URLS[doc_key + "_index"] = index_url
+    URLS[doc_key] = f"{SEC}/data/{registrant}/{acc.replace('-', '')}/primary_doc.xml"
 
 
 for symbol, (registrant, _, acc, _, _) in COUNTRY_FUNDS.items():

@@ -140,6 +140,38 @@
 - 两期 SPY 的全零 CUSIP 分别有 28、31 行，VTI 分别有 20、19 行没有可用 ISIN。这六份申报的普通股多头行均无 ticker 元素。不能用空标识关联，也不能把同一发行人的不同股类合并计价。
 - 两期 VOO 对应组合都包含 SPY 的 505 个 ISIN，另有 6 个、4 个，额外权重合计仅约 5.25、4.95 bp。按两边都有正美元股价筛选，分别有 505、504 对可比，同日估值差达到半美分的均为 0。**微小权重差在等权重构时会被放大。**
 
+### 名册里的动量 ETF 当时真的在交易吗
+
+[SEC 说明](https://www.sec.gov/data-research/sec-markets-data/investment-company-series-class-information)提示登记资料可能含尚未销售或已停止运营的份额。机械搜索 `Series Name` 同时含 `momentum` 和 `ETF` 的记录，忽略大小写。它会漏掉不含关键词的基金，也会纳入行业、国际及多因子产品。这里检验身份和时间，不能用作策略可投资范围或死亡率统计。
+
+| SEC 所列 CSV 更新日 | 名称命中份额数 | 有代码 | 不同代码 | 出现在多个份额的代码数 |
+|---|---:|---:|---:|---:|
+| [2019-07-09](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv) | 53 | 48 | 47 | 1 |
+| [2020-07-13](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv) | 53 | 51 | 46 | 5 |
+| [2021-07-12](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2021.csv) | 50 | 47 | 47 | 0 |
+
+沿 2019 年有代码的 48 个类别 ID 到 2021 年**完整名册**，40 个仍在，8 个不见，其中 5 个代码在别的类别下出现。仅靠总数看不出构成变化。
+
+- 三份旧记录在 2019 名册更新前就有终止依据。[SWIN 计划](https://www.sec.gov/Archives/edgar/data/1414040/000139834418013748/fp0035929_497.htm)载明最后交易日为 2018-10-19，[Form 25](https://www.sec.gov/Archives/edgar/data/1414040/000135445718000433/primary_doc.xml)在 10 月 26 日签署。[Invesco 计划](https://www.sec.gov/Archives/edgar/data/1378872/000119312518349918/d673113d497.htm)列出 DWLV 与一个 SPVM 份额的最后交易日为 2019-02-20，[DWLV](https://www.sec.gov/Archives/edgar/data/1378872/000135445719000099/primary_doc.xml)、[原 SPVM](https://www.sec.gov/Archives/edgar/data/1378872/000141783519000009/primary_doc.xml)的移除通知分别于 2 月 28 日和 3 月 1 日签署。两个 SPVM 类别在名册并存，另一个注册主体有[独立申报](https://www.sec.gov/Archives/edgar/data/1209466/000175272419205373/0001752724-19-205373-index.html)。不能从代码拼回连续价格。
+- [USAA 申报第 16、26 项](https://www.sec.gov/Archives/edgar/data/1573099/000168386319003316/f2270d1.htm)载明 2019-07-01 已向 Victory 继承系列转移各组资产和负债，投资者按比例取得新份额。四个符合名称条件的旧类别在 2020 名册仍与新类别共用四个代码。旧 ID 消失不意味着本金消失。
+- [PMOM 计划](https://www.sec.gov/Archives/edgar/data/1572661/000157266120000149/sp20194102principalsustain.htm)列出约 2020-08-14 最后交易、约 8 月 19 日清算。[Form 25](https://www.sec.gov/Archives/edgar/data/1572661/000135445720000423/primary_doc.xml)签署日为 8 月 19 日。计划日期、停牌、退市、现金到账应分别取证。40 个持续存在的类别中，[BEMO 在 2019-11-08 改为 ADME](https://www.sec.gov/Archives/edgar/data/1540305/000089418919006969/a497aptusstickerbemotoadme.htm)，目标从跟踪动量指数变为主动寻求资本增长及下行保护。保留 ID 也不能保证策略定义不变。
+
+### 一只 AI 动量基金与一只指数动量基金
+
+[核对 5 只基金](audit/momentum_holdings.py)，共 11 份原始 N-PORT 的 **984 条**普通股多头及另两份更正。原件受理距报告日 49–60 天，不提前交易。下列比较覆盖 AMOM 和 MTUM 报告月的同一最后美股交易日，即使一方以周末标注月末。原始披露分开保存。按各自普通股多头美元估值归一化，不包括基金现金、短期工具和衍生品。按 ISIN 对齐相同证券，不穿透同一公司的不同股类。
+
+| AMOM / MTUM 报告日 | 股类数 | 等效等权股数 | 共同股类 | 重合权重 |
+|---|---:|---:|---:|---:|
+| [2020-04-30](https://www.sec.gov/Archives/edgar/data/1547950/000175272420125800/primary_doc.xml) / [04-30](https://www.sec.gov/Archives/edgar/data/1100663/000175272420131204/primary_doc.xml) | 48 / 124 | 27.67 / 42.43 | 12 | 17.59% |
+| [2020-07-31](https://www.sec.gov/Archives/edgar/data/1547950/000175272420194547/primary_doc.xml) / [07-31](https://www.sec.gov/Archives/edgar/data/1100663/000175272420196397/primary_doc.xml) | 51 / 125 | 32.93 / 42.40 | 21 | 13.60% |
+| [2020-10-30](https://www.sec.gov/Archives/edgar/data/1547950/000175272420270339/primary_doc.xml) / [10-31](https://www.sec.gov/Archives/edgar/data/1100663/000175272420272872/primary_doc.xml) | 50 / 125 | 32.36 / 39.67 | 21 | 26.93% |
+| [2021-01-29](https://www.sec.gov/Archives/edgar/data/1547950/000175272421058271/primary_doc.xml) / [01-31](https://www.sec.gov/Archives/edgar/data/1100663/000175272421068093/primary_doc.xml) | 50 / 125 | 31.15 / 40.38 | 33 | 34.82% |
+
+1. **重合权重**为每个相同股类两边较小权重之和。87 个跨表配对的每股隐含估值全部相同。持仓重合低不能推出收益低相关，行业和共同风险仍可相同。四个时点无法归因于 AI、指数变动或行情。
+2. **等效等权股数**为 `1 / Σw²`，只度量权重集中度，不计相关性。在各自不同日期，[SPMO](https://www.sec.gov/Archives/edgar/data/1378872/000175272420015634/primary_doc.xml) 的 100 行折合 33.37 只，[QMOM](https://www.sec.gov/Archives/edgar/data/1592900/000159290020000145/primary_doc.xml) 的 50 行折合 48.93 只，[PMOM](https://www.sec.gov/Archives/edgar/data/1572661/000175272419168446/primary_doc.xml) 的 136 行折合 124.18 只。不能凭股票数判定分散度。后续同时报告前十大权重、行业与实际收益贡献。
+3. **单位错误。** AMOM 2020 年 [4 月更正](https://www.sec.gov/Archives/edgar/data/1547950/000175272421001206/primary_doc.xml)和[7 月更正](https://www.sec.gov/Archives/edgar/data/1547950/000175272421001438/primary_doc.xml)分别晚于原受理 201 和 108 天。注释说明 B.5.a 把小数填进百分数字段。两份文件共 6 个月度字段均恰好乘 100，同期普通股数量、估值、表内比例和总净资产未变。只检查单位，不使用该字段作绩效比较。
+4. **权重偏差待查。** QMOM 2020-09-30 的 50 行股票权重合为 100.48%，用股票估值 73,043,275.19 美元除以净资产 73,307,639.65 美元得 99.6394%。50 行偏差都超过两位小数正常四舍五入的 0.005 个百分点。[年报投资表第 15–16 页](https://www.sec.gov/Archives/edgar/data/1592900/000121390020040207/s128529_ncsr.htm)的整美元总额与 99.6% 股权占比支持重算结果。逐行按唯一股数复核，四行估值差超过半美元，最大 0.56 美元，不臆测原因。该表缺可用 CUSIP 和 ISIN，仅用其 SEDOL 区分表内行，未按代码跨基金配对。隔离原权重，不能对全库自动改单位。
+
 ### 同一天的基金持仓，为何相差数亿美元
 
 **先查文件内部。** [SPY 2019 年报投资明细](https://www.sec.gov/Archives/edgar/data/884394/000119312519302203/d818891dn30d.htm)中 United Rentals、United Technologies 和 UnitedHealth Group 三行原样连续出现两次。照表读取 508 行会比原表合计多出 3,619,448,116 美元。仅去掉一组完全重复行，505 行估值恰好合到 274,267,350,525 美元，同期[另一份申报](https://www.sec.gov/Archives/edgar/data/884394/000175272419166260/primary_doc.xml)也是 505 行。只允许在该文件、三条完整重复且总额对上的情况下处理。不能对其他年份或多股类盲目去重。
@@ -383,6 +415,23 @@
 另验 11 月明细中 SPY、QQQ、AAPL 的 `MXXNN / ODD / 250` 档，即 250 至不足 1,000 美元的零股市价单。美国 odd lot 指小于标准整手，包含按整数股下单的情形，区别于不足一股。金额档均值无法转移到其他股票、其他路由或全年。[新规](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)仍排除指定开盘价或收盘价成交的订单。上述核查没有使用任何策略收益，也不据此调整下表的 5 bp 假设。
 
 [来源与指纹](evidence/execution_sources.json) · [本地核验程序](audit/spreads.py) · [使用条款](https://www.ice.com/terms-of-use)。单独核验 11 份文件，限本地有权使用的副本。公开仓库不提供原表、逐证券数值副本或交易所站点自动抓取功能。
+
+### 动量基金实际申报的经纪佣金
+
+[Form N-CEN C.16(b)、C.19(a)](https://www.sec.gov/files/formn-cen.pdf)按基金系列分别披露当期总经纪佣金和月均净资产。下表计算当期佣金除以月均净资产再乘 10,000。报告期不同，不做优劣排序。[计算代码](audit/fund_benchmarks.py)同时比较表内最多十家主要经纪商的明细。MTUM 两期明细均小于总计，AMOM 的总计为整美元，低于明细合计 0.43、0.45 美元。保留原总计及差额。
+
+| 基金 | 报告期末 | 申报经纪佣金，美元 | 月均净资产，美元 | 当期佣金，bp |
+|---|---|---:|---:|---:|
+| AMOM | [2020-04-30](https://www.sec.gov/Archives/edgar/data/1547950/000175272420134552/primary_doc.xml) | 1,576.00 | 3,096,354.00 | 5.09 |
+| AMOM | [2021-04-30](https://www.sec.gov/Archives/edgar/data/1547950/000175272421145707/primary_doc.xml) | 2,683.00 | 5,881,075.00 | 4.56 |
+| MTUM | [2020-07-31](https://www.sec.gov/Archives/edgar/data/1100663/000175272420206192/primary_doc.xml) | 2,532,357.29 | 9,648,230,806.80 | 2.62 |
+| MTUM | [2021-07-31](https://www.sec.gov/Archives/edgar/data/1100663/000175272421217558/primary_doc.xml) | 1,732,044.13 | 13,415,692,543.29 | 1.29 |
+| PMOM | [2020-06-30](https://www.sec.gov/Archives/edgar/data/1572661/000175272420181851/primary_doc.xml) | 2,630.61 | 5,234,391.00 | 5.03 |
+| QMOM | [2020-09-30](https://www.sec.gov/Archives/edgar/data/1592900/000114554920074294/primary_doc.xml) | 28,405.19 | 62,288,904.54 | 4.56 |
+| SPMO | [2020-08-31](https://www.sec.gov/Archives/edgar/data/1378872/000175272420230482/primary_doc.xml) | 9,165.92 | 59,938,433.60 | 1.53 |
+
+- [AMOM](https://www.sec.gov/Archives/edgar/data/1547950/000121390021046125/s133298_497k.htm)截至 2021 年 4 月的财年换手率为 346%，披露明确不含实物申赎。其[前一期](https://www.sec.gov/Archives/edgar/data/1547950/000121390020023946/s127084_497k.htm)从 2019-05-20 开始，不能按完整年度解释。[MTUM](https://www.sec.gov/Archives/edgar/data/1100663/000119312521345268/d224119d497k.htm)2021 年版列出最近财年 107%，[QMOM](https://www.sec.gov/Archives/edgar/data/1592900/000159290021000026/497K_QMOM.htm)披露截至 2020 年 9 月为 84%。基金的[换手口径](https://www.sec.gov/files/form-n-1a.pdf)以买卖较小一侧和规定的月度平均持仓价值为基础，另有短期限资产等排除项，不能直接比较本项目的双边订单金额。
+- 这些佣金没有包含所有买卖价差、冲击或管理费用。也没有提供每笔个人订单的成本。持有一份 ETF 的投资者要付自己的买卖成本，不能把基金内部佣金占比重复扣在已扣费净值上。对 B0，应比较实际净回报与可买产品，而非把披露的换手率套进个人账户公式。
 
 ### 交易频率的费用敏感性
 
