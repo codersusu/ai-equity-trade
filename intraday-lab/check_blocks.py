@@ -24,6 +24,9 @@ def cases(group):
         for z in read(root+"summary"):
             for block,suffix in [(5,"_5"),(20,""),(60,"_60")]:
                 yield z["rule"],block,[float(z[k+suffix]) for k in ("low_bp","high_bp","p")]
+    elif group=="world_cycle":
+        for z in read(root+"summary"):
+            yield z["symbol"],20,[float(z[k]) for k in ("low_bp","high_bp","p")]
     elif group=="cycle":
         for z in read(root+"summary"):
             yield z["rule"],20,[float(z[k]) for k in ("low_bp","high_bp","p")]
@@ -66,8 +69,8 @@ def run(group):
         err=np.maximum(err,diff)
         np.testing.assert_allclose(observed,expected,rtol=2e-7,atol=2e-7,
                                    err_msg=f"{key}, block {block}")
-    count={"":34,"transfer":8,"linkage":10,"japan":3,"cycle":4}[group]
-    if len(paths)!=count or len(seen)!=count*(1 if group in ("japan","cycle") else 3):
+    count={"":34,"transfer":8,"linkage":10,"japan":3,"cycle":4,"world_cycle":9}[group]
+    if len(paths)!=count or len(seen)!=count*(1 if group in ("japan","cycle","world_cycle") else 3):
         raise ValueError(f"Incomplete group {group}")
     print(group or "primary",len(seen),"resampling checks passed. Maximum absolute discrepancies",
           f"bounds {err[:2].max():.2g} bp, p {err[2]:.2g}",flush=True)
@@ -77,5 +80,5 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--transfer",action="store_true",help="also check the pre-2020 panel")
     args=cli.parse_args()
-    for part in ["","linkage","japan","cycle"]+(["transfer"] if args.transfer else []):
+    for part in ["","linkage","japan","cycle","world_cycle"]+(["transfer"] if args.transfer else []):
         run(part)

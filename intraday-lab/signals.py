@@ -97,7 +97,8 @@ def screens(book):
     return signals
 
 
-def panel(book):
+def panel(book, *, breakout_ratio=2., breakout_slots=3):
+    """Defaults are frozen. Only the diagnostic stability run varies X."""
     cal = book.cal
     market = book.bars["SPY"]
     rm = market.close[:, 29] / market.open[:, 0] - 1
@@ -112,7 +113,7 @@ def panel(book):
         dv[~eligible] = np.nan
         rel = dv / rolling(dv, cal.full, 20, "median", 16)
         breakout = ((b.close[:, 4] > opened) &
-                    (b.close[:, 14] > np.max(b.high[:, :5], axis=1)) & (rel >= 2))
+                    (b.close[:, 14] > np.max(b.high[:, :5], axis=1)) & (rel >= breakout_ratio))
         lag = rm - (b.close[:, 29] / opened - 1)
         shock = (lag >= .01) & (present.sum(1) >= 24)
         slot = rolling(b.close[:, 389]/b.open[:, 360]-1, cal.full, 20, "mean", 16)
@@ -126,5 +127,6 @@ def panel(book):
                 pool[tag][i].append(Intent(i, name, minute, minute+1, end,
                                            ref[i], int(cap[i]), score[i]))
     return {tag: [o for i in sorted(days)
-                  for o in sorted(days[i], key=lambda x: (-x.score, x.symbol))[:3]]
+                  for o in sorted(days[i], key=lambda x: (-x.score, x.symbol))
+                  [:(breakout_slots if tag=="C.X" else 3)]]
             for tag, days in pool.items()}

@@ -133,6 +133,15 @@ def main(args):
         call("cycle.py","--verified")
         call("controls.py","--verified")
         call("cycle_history.py")
+    if args.scope in ("world_cycle","all"):
+        roots.append("world_cycle")
+        call("world_cycle.py",*network)
+    if args.scope in ("stability","all"):
+        roots.append("stability")
+        if not core:
+            call("sources.py",*network,"--only","panel","screens")
+            call("snapshot_io.py")
+        call("stability.py","--verified")
     if args.scope in ("quotes","all"):
         roots.append("quotes")
         call("quotes.py",*network,*(["--verified"] if core else []))
@@ -156,7 +165,7 @@ def main(args):
 
 if __name__=="__main__":
     cli=ArgumentParser(description=__doc__)
-    cli.add_argument("--scope",choices=["us","core","international","cycle","quotes","overlap","transfer","all"],
+    cli.add_argument("--scope",choices=["us","core","international","cycle","world_cycle","stability","quotes","overlap","transfer","all"],
                      default="core",help="core = original 34 tests, US excludes the 18 hourly tests")
     cli.add_argument("--download",action="store_true",help="retrieve missing public files")
     cli.add_argument("--raw-audit",action="store_true",help="also parse retail CSVs with Decimal")

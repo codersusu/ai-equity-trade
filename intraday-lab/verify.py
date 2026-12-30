@@ -493,6 +493,62 @@ def quotes():
     print("Reconciled quote timing, coverage, half-spreads and instrument totals.")
 
 
+def world_cycle():
+    days=defaultdict(list)
+    for z in read("world_cycle/daily"):
+        days[z["symbol"]].append(z)
+    summary=indexed(read("world_cycle/summary"),"symbol")
+    check(set(days)==set(summary),"cross-market coverage")
+    holm_family(summary.values(),"holm_9_p",9)
+    us=indexed([z for z in read("cycle/long_history") if z["sample"]=="recent"
+                and z["window"]=="turn"],"symbol")
+    for s,h in summary.items():
+        rows=days[s]
+        r=series(rows,h,s)
+        cost=float(h["cost_bp"])/1e4
+        close(sum(int(z["order"]) for z in rows),h["orders"],s)
+        close(sum(int(z["unknown"]) for z in rows),h["unresolved"],s)
+        for label,fee in (("low_fee_pct",.0005),("gross_pct",0.),("stress_pct",2*cost)):
+            close(total(x+(cost-fee)*int(z["order"]) for x,z in zip(r,rows)),h[label],s,label)
+        close(total(x-.05*int(z["unknown"]) for x,z in zip(r,rows)),h["outage_5pct_pct"],s)
+        for z in rows:
+            if z["unknown"]=="1":
+                close(z["ret"],-cost,s,z["date"])
+            if z["order"]=="0":
+                close(z["ret"],0,s,z["date"])
+        if s in us:
+            close(h["total_pct"],us[s]["proxy_3bp_total_pct"],s)
+    print("Reconciled nine local turn-of-the-month paths, costs and missing auctions.")
+
+
+def stability():
+    daily=defaultdict(list)
+    for z in read("stability/daily"):
+        daily[z["rule"],z["variant"]].append(z)
+    summary=indexed(read("stability/summary"),"rule","variant")
+    check(set(daily)==set(summary),"perturbation coverage")
+    check(Counter(a for a,b in summary)=={"B.S":9,"C.X":7,"M.B.QQQ":5},"fixed counts")
+    baselines=defaultdict(list)
+    for z in read("daily")+read("cycle/daily"):
+        if z["rule"] in ("B.S","C.X","M.B.QQQ"):
+            baselines[z["rule"]].append(z)
+    for k,h in summary.items():
+        rows=daily[k]
+        series(rows,h,k)
+        close(total(float(z["stress"]) for z in rows),h["stress_pct"],k)
+        close(total(float(z["accident"]) for z in rows),h["outage_5pct_pct"],k)
+        close(100*int(h["intersection"])/int(h["union"]),h["same_pct"],k)
+        close(sum(int(z["orders"]) for z in rows),h["signals"],k)
+        close(sum(int(z["fills"]) for z in rows),h["trades"],k)
+        if k[1]=="original":
+            ref=baselines[k[0]]
+            check([z["date"] for z in rows]==[z["date"] for z in ref],k)
+            for x,y in zip(rows,ref):
+                close(x["ret"],y["ret"],k,x["date"])
+                check(x["orders"]==y["orders"] and x["fills"]==y["fills"],k,x["date"])
+    print("Reconciled three original ledgers and 18 one-at-a-time variations.")
+
+
 if __name__ == "__main__":
     from argparse import ArgumentParser
     cli=ArgumentParser(description=__doc__)
@@ -505,6 +561,8 @@ if __name__ == "__main__":
         international()
         cycle()
         quotes()
+        world_cycle()
+        stability()
     if opts.all:
         overlap()
         transfer()
