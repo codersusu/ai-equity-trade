@@ -15,6 +15,7 @@ from . import (
     identity,
     japan,
     markets,
+    valuation,
 )
 from .sources import CACHE, REFERENCE, URLS, fetch, inputs, require, save_json
 
@@ -50,6 +51,7 @@ def evaluate(index):
             "market_clocks": timing,
             "history": history.audit(files),
             "security_keys_2019q4": identity.audit(files),
+            "quarter_end_valuations": valuation.audit(files),
             "spy_unit_checks_2019_2020": affordability.audit(files),
         },
         "illustrative_costs": costs.audit(),

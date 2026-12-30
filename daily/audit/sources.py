@@ -80,6 +80,15 @@ URLS = {
     "arca_25": "https://www.sec.gov/Archives/edgar/data/1143362/000087666119001171/primary_doc.xml",
     "celgene_cvr_25": "https://www.sec.gov/Archives/edgar/data/816284/000114036119021751/form25.htm",
     "bmy_cvr_8k": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm",
+    "form13_state_street_index": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/0000093751-20-000012-index.html",
+    "form13_state_street_cover": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/primary_doc.xml",
+    "form13_state_street_table": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/lasr_reportsInfoTable_100_v1.xml",
+    "form13_blackrock_index": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/0001086364-20-000006-index.html",
+    "form13_blackrock_cover": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/primary_doc.xml",
+    "form13_blackrock_table": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/form13fInfoTable.xml",
+    "form13_jpmorgan_index": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html",
+    "form13_jpmorgan_cover": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/primary_doc.xml",
+    "form13_jpmorgan_table": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/InformationTable1.xml",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
@@ -155,9 +164,12 @@ def fetch(key: str, cache: Path) -> dict:
     with tempfile.TemporaryDirectory(dir=cache) as d:
         path = Path(d) / "download"
         with path.open("wb") as f:
-            read_public(
-                url, f, (128 if key == "edgar_fsd" else 24 if key == "midas_2019q4" else 12) * MB
-            )
+            limit_mb = 12
+            if key == "edgar_fsd":
+                limit_mb = 128
+            elif key == "midas_2019q4" or key.endswith("_table"):
+                limit_mb = 24
+            read_public(url, f, limit_mb * MB)
         sha = digest(path)
         size = path.stat().st_size
         os.replace(path, objects / sha)

@@ -74,6 +74,24 @@
 - 两期 SPY 的全零 CUSIP 分别有 28、31 行，VTI 分别有 20、19 行没有可用 ISIN。这六份申报的普通股多头行均无 ticker 元素。不能用空标识关联，也不能把同一发行人的不同股类合并计价。
 - 两期 VOO 对应组合都包含 SPY 的 505 个 ISIN，另有 6 个、4 个，额外权重合计仅约 5.25、4.95 bp。按两边都有正美元股价筛选，分别有 505、504 对可比，同日估值差达到半美分的均为 0。**微小权重差在等权重构时会被放大。**
 
+### 13F 每股估值能否用来复核历史价格
+
+用 [State Street Corp](https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/0000093751-20-000012-index.html)、[BlackRock](https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/0001086364-20-000006-index.html)、[JPMorgan Chase](https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html) 三份 2019 年末 13F-HR 原件，核对当日基金持仓和日线。分别在次年 2 月 6、13、11 日由 SEC 受理。合计 67,950 行，逐份核对封面、明细行数及申报总值。保留股数为正、按股计量且无 Put/Call 标记的行，保留舍入后为零的金额。按同期股类标识聚合，基金端排除空值、占位、非唯一标识和无有效估价的行。匹配用于同日检查，不能将两端的标识当作长久不变。
+
+按 [SEC 关于新旧表单的说明](https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/frequently-asked-questions-about-form-13f)，旧申报金额以千美元计。若合计股数为 `Q`，有 `n` 行、原表合计金额为 `V`，以同期 N-PORT 推算价格 `p` 为对照，计算 `max(0, |1,000V − pQ| − 500n) / Q`。即使各行舍入方向一致，也先给足每行 500 美元容差。这里只检验“13F 金额取整能否单独解释差别”。没有假定任何一方是精确成交价。
+
+| 2019-12-31 对照 | 13F 中 SPY 本身的隐含单价（美元） | SPY 持仓中差额仍超 1 美分 / 可匹配数 | SPY 持仓取整半径超过 1 美分 / 可匹配数 | VTI 持仓中差额仍超 1 美分 / 可匹配数 |
+|---|---:|---:|---:|---:|
+| State Street Corp | 323.238715 | 96 / 474 | 0 / 474 | 384 / 2,995 |
+| BlackRock | 321.859875 | 0 / 474 | 1 / 474 | 7 / 3,422 |
+| JPMorgan Chase | 321.860001 | 1 / 474 | 99 / 474 | 1 / 3,009 |
+
+- 表中第 2 列核验 ETF 单位，第 3、4 列核验 ETF 内的股票。第 4 列分母为全部匹配项，半径是 `500n/Q`。精度不足会降低发现问题的能力，不能按冲突率给机构排名。价格保留六位便于查算，不代表有六位交易精度。
+- 日线样本中 SPY 收盘为 321.86 美元，前一家申报无法仅靠舍入对上，后两家聚合后都在范围内。但 JPMorgan 的 9 行中仍有 1 行单独核算时超出取整范围。三家 AAPL 及后两家 QQQ 的汇总估值与样本收盘也能在误差内核对。
+- State Street 与 SPY 组合比对时，96 项差异全部向上，其中 15 项扣完舍入容差后仍超过对照估价的 1%。查[当前申报索引](https://data.sec.gov/submissions/CIK0000093751.json)、[历史段 1](https://data.sec.gov/submissions/CIK0000093751-submissions-001.json)和[历史段 2](https://data.sec.gov/submissions/CIK0000093751-submissions-002.json)，截至索引可见的 2026-12-18，按表单与报告期未检出该季 13F-HR/A。无法确认是估值、股数、申报口径还是其他原因。**保留冲突，不平均，不改价。** 三家机构可能共享上游行情，不构成三个独立交易所价格源。结果仅限单一历史截面。
+
+[复验代码](audit/valuation.py)仅输出汇总及三个预先关注标的的核查结果，不发布原始持仓行和代码表。
+
 ### 同一个股票代码可以连续 64 天，却跨越两家发行人
 
 [SEC 按证券的季度数据](https://www.sec.gov/data-research/sec-markets-data/marketstructuredata-security)可以用来找历史异常。[方法](https://www.sec.gov/marketstructure/mar_methodology.html)采用 CRSP 分类，名册按月更新，有约 3–4 周滞后，订单样本从 9:35 开始。文件只有部分分组排名和交易统计，缺永久证券 ID 和开盘成交价。以 [2019 年第四季度](https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip)和纽约交易日历对照，64 个交易日完整。以下统计单位是**代码**。

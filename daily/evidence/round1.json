@@ -620,6 +620,166 @@
         "net_income_usd": 20539000000
       }
     ],
+    "quarter_end_valuations": {
+      "filers": {
+        "blackrock": {
+          "accepted_et": "2020-02-13T14:47:04-05:00",
+          "all_rows_including_excluded": 43159,
+          "anchors": {
+            "aapl": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "293.650000",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 22
+            },
+            "qqq": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "212.609648",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 5
+            },
+            "spy": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "321.859875",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 10
+            }
+          },
+          "distinct_keys_after_filter": 4823,
+          "positive_qty_non_option_share_rows": 42746,
+          "versus_nport": {
+            "spy": {
+              "difference_beyond_rounding_over_one_cent": 0,
+              "difference_beyond_rounding_over_one_pct": 0,
+              "matched": 474,
+              "nport_unique_valued_rows": 474,
+              "of_those_13f_higher": 0,
+              "rounding_radius_above_one_cent": 1
+            },
+            "voo": {
+              "difference_beyond_rounding_over_one_cent": 0,
+              "difference_beyond_rounding_over_one_pct": 0,
+              "matched": 486,
+              "nport_unique_valued_rows": 486,
+              "of_those_13f_higher": 0,
+              "rounding_radius_above_one_cent": 2
+            },
+            "vti": {
+              "difference_beyond_rounding_over_one_cent": 7,
+              "difference_beyond_rounding_over_one_pct": 5,
+              "matched": 3422,
+              "nport_unique_valued_rows": 3492,
+              "of_those_13f_higher": 4,
+              "rounding_radius_above_one_cent": 393
+            }
+          }
+        },
+        "jpmorgan": {
+          "accepted_et": "2020-02-11T10:56:06-05:00",
+          "all_rows_including_excluded": 20985,
+          "anchors": {
+            "aapl": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "293.649956",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 18
+            },
+            "qqq": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "212.609555",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 7
+            },
+            "spy": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "321.860001",
+              "lines_outside_rounding_of_sample_close": 1,
+              "share_rows": 9
+            }
+          },
+          "distinct_keys_after_filter": 4538,
+          "positive_qty_non_option_share_rows": 19468,
+          "versus_nport": {
+            "spy": {
+              "difference_beyond_rounding_over_one_cent": 1,
+              "difference_beyond_rounding_over_one_pct": 1,
+              "matched": 474,
+              "nport_unique_valued_rows": 474,
+              "of_those_13f_higher": 0,
+              "rounding_radius_above_one_cent": 99
+            },
+            "voo": {
+              "difference_beyond_rounding_over_one_cent": 1,
+              "difference_beyond_rounding_over_one_pct": 1,
+              "matched": 486,
+              "nport_unique_valued_rows": 486,
+              "of_those_13f_higher": 0,
+              "rounding_radius_above_one_cent": 104
+            },
+            "vti": {
+              "difference_beyond_rounding_over_one_cent": 1,
+              "difference_beyond_rounding_over_one_pct": 1,
+              "matched": 3009,
+              "nport_unique_valued_rows": 3492,
+              "of_those_13f_higher": 0,
+              "rounding_radius_above_one_cent": 1595
+            }
+          }
+        },
+        "state_street": {
+          "accepted_et": "2020-02-06T10:11:15-05:00",
+          "all_rows_including_excluded": 3806,
+          "anchors": {
+            "aapl": {
+              "aggregate_within_rounding_of_sample_close": true,
+              "implied_price_usd": "293.649998",
+              "lines_outside_rounding_of_sample_close": 0,
+              "share_rows": 1
+            },
+            "spy": {
+              "aggregate_within_rounding_of_sample_close": false,
+              "implied_price_usd": "323.238715",
+              "lines_outside_rounding_of_sample_close": 1,
+              "share_rows": 1
+            }
+          },
+          "distinct_keys_after_filter": 3806,
+          "positive_qty_non_option_share_rows": 3806,
+          "versus_nport": {
+            "spy": {
+              "difference_beyond_rounding_over_one_cent": 96,
+              "difference_beyond_rounding_over_one_pct": 15,
+              "matched": 474,
+              "nport_unique_valued_rows": 474,
+              "of_those_13f_higher": 96,
+              "rounding_radius_above_one_cent": 0
+            },
+            "voo": {
+              "difference_beyond_rounding_over_one_cent": 99,
+              "difference_beyond_rounding_over_one_pct": 16,
+              "matched": 486,
+              "nport_unique_valued_rows": 486,
+              "of_those_13f_higher": 99,
+              "rounding_radius_above_one_cent": 1
+            },
+            "vti": {
+              "difference_beyond_rounding_over_one_cent": 384,
+              "difference_beyond_rounding_over_one_pct": 102,
+              "matched": 2995,
+              "nport_unique_valued_rows": 3492,
+              "of_those_13f_higher": 384,
+              "rounding_radius_above_one_cent": 155
+            }
+          }
+        }
+      },
+      "period": "2019-12-31",
+      "sample_close_usd": {
+        "aapl": "293.65",
+        "qqq": "212.61",
+        "spy": "321.86"
+      }
+    },
     "security_keys_2019q4": {
       "notices": {
         "accession_prefix_differs_from_exchange_cik": [
@@ -1183,6 +1343,60 @@
       "retrieved_utc": "2026-12-30T20:13:36+00:00",
       "sha256": "b70e34975273b2bb267236fc59679a3252cbae3dc4c8bec8d44ea14a3d9ce17e",
       "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "form13_blackrock_cover": {
+      "bytes": 9080,
+      "retrieved_utc": "2026-12-30T21:02:57+00:00",
+      "sha256": "bdc3c4d529ec9151e20a22581df312190161fe6b23e6f53f2e6227681842a1d2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/primary_doc.xml"
+    },
+    "form13_blackrock_index": {
+      "bytes": 8461,
+      "retrieved_utc": "2026-12-30T21:00:44+00:00",
+      "sha256": "0044f0fcb3eb2abc98745728ff258420483d8f1c25b841f04b05f7fb1ecd0d7a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/0001086364-20-000006-index.html"
+    },
+    "form13_blackrock_table": {
+      "bytes": 19697832,
+      "retrieved_utc": "2026-12-30T21:01:45+00:00",
+      "sha256": "7c9f36e158a7de8b342f160db96acd10e17e4653c4a7c8f0c2d0a1695bd1b60c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1364742/000108636420000006/form13fInfoTable.xml"
+    },
+    "form13_jpmorgan_cover": {
+      "bytes": 7562,
+      "retrieved_utc": "2026-12-30T21:02:55+00:00",
+      "sha256": "408ec6c5f0764619ec6f829938689c47e4fb8d4eb0a157d75525b2ec0cf5d13e",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/primary_doc.xml"
+    },
+    "form13_jpmorgan_index": {
+      "bytes": 8365,
+      "retrieved_utc": "2026-12-30T21:00:46+00:00",
+      "sha256": "f8b8a3ab8bd11899e214023a0f447ef4c7ef9cbe490a14b01dab7bf18ead68ac",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html"
+    },
+    "form13_jpmorgan_table": {
+      "bytes": 11949004,
+      "retrieved_utc": "2026-12-30T21:01:37+00:00",
+      "sha256": "a27db93c49135c8a96bb072487f8db1dd6b08fd9d6ce185e161b454b91355f24",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/InformationTable1.xml"
+    },
+    "form13_state_street_cover": {
+      "bytes": 5291,
+      "retrieved_utc": "2026-12-30T21:02:54+00:00",
+      "sha256": "5d1d42365a05f409f5fb2ed13e692174f0bfc6e790a54fb28667b45ac16d8eef",
+      "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/primary_doc.xml"
+    },
+    "form13_state_street_index": {
+      "bytes": 8396,
+      "retrieved_utc": "2026-12-30T21:00:47+00:00",
+      "sha256": "a3abe49ac8e6dadf18655bd8548cd76061d24d3fd2b1f0adbe2178473da9b12f",
+      "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/0000093751-20-000012-index.html"
+    },
+    "form13_state_street_table": {
+      "bytes": 2228643,
+      "retrieved_utc": "2026-12-30T21:01:32+00:00",
+      "sha256": "1f9480c0fa375cb0ac5b6693b603b72b32a635b5eb9ec172035fcd1b1fdaa312",
+      "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375120000012/lasr_reportsInfoTable_100_v1.xml"
     },
     "fred_bill": {
       "bytes": 4142,
