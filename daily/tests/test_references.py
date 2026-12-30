@@ -7,6 +7,12 @@ class ReferenceTests(TestCase):
     def test_core_docs_are_indexed(self):
         status = references.review()
         self.assertGreater(status["distinct_citations"], 0)
+        self.assertGreater(status["links_to_sections"], 0)
+
+    def test_chinese_heading_with_number_and_punctuation(self):
+        counts = references.heading_ids("## 2. 数据、时间与 AI\n### 复核\n### 复核\n")
+        self.assertEqual(counts["2-数据时间与-ai"], 1)
+        self.assertEqual(counts["复核"], 2)
 
     def test_block_common_credential_patterns(self):
         for url in (

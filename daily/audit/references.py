@@ -69,6 +69,12 @@ def record_check(item, inputs):
         )
 
 
+def heading_ids(raw):
+    """Local links use plain, unique ATX headings containing Chinese or ASCII text."""
+    titles = re.findall(r"^#{1,6} (.+)$", raw, re.MULTILINE)
+    return Counter(re.sub(r"[^\w -]", "", t.lower()).replace(" ", "-") for t in titles)
+
+
 def review():
     entries = [json.loads(line) for line in REGISTRY.read_text(encoding="utf-8").splitlines()]
     source_index = json.loads(REFERENCE.read_bytes())["sources"]
@@ -78,6 +84,10 @@ def review():
         require(entry["url"] not in urls, "duplicate reference")
         urls.add(entry["url"])
     needed = set()
+    headers = {
+        (ROOT / n).resolve(): heading_ids((ROOT / n).read_text(encoding="utf-8")) for n in DOCS
+    }
+    anchored_links = 0
     for name in DOCS:
         # Project style: explicit inline Markdown links, encode parentheses in destinations.
         raw = (ROOT / name).read_text(encoding="utf-8")
@@ -85,13 +95,21 @@ def review():
             if link.startswith("https://"):
                 needed.add(link)
             else:
-                target = (ROOT / link.split("#", 1)[0]).resolve()
+                relative, separator, fragment = link.partition("#")
+                target = (ROOT / (relative or name)).resolve()
                 require(
                     target.is_relative_to(ROOT) and target.is_file(), f"missing local target {link}"
                 )
+                if separator:
+                    require(
+                        target in headers and headers[target][fragment] == 1,
+                        f"missing or ambiguous heading {link}",
+                    )
+                    anchored_links += 1
     require(needed <= urls, "missing references: " + ", ".join(sorted(needed - urls)))
     return {
         "distinct_citations": len(needed),
+        "links_to_sections": anchored_links,
         "archived_not_cited": len(urls - needed),
         "registry": dict(Counter(r["kind"] for r in entries)),
     }
