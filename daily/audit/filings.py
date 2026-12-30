@@ -91,6 +91,29 @@ def parse_master(lines, forms=FORMS):
     return master, total
 
 
+def rounded_period_note(path):
+    """FSD labels are coarse. Confirm the specification included in this archive."""
+    raw = "".join(read_member(path, "readme.htm", 2 * MB))
+    page = html.fromstring(raw, parser=html.HTMLParser(no_network=True))
+    text = " ".join(page.text_content().split())
+    for clause in (
+        "period Balance Sheet Date, rounded to nearest month-end.",
+        "ddate The end date for the data value, rounded to the nearest month end.",
+        "qtrs The count of the number of quarters represented by the data value, rounded to the nearest whole number.",
+    ):
+        require(clause in text, "unexpected FSD temporal precision")
+    return {"period": "nearest_month_end", "ddate": "nearest_month_end", "qtrs": "nearest_integer"}
+
+
+def index_date(path: Path, accession: str, label: str) -> date:
+    require(label in {"Filing Date", "Period of Report"}, "unexpected index label")
+    doc = html.fromstring(path.read_bytes(), parser=html.HTMLParser(no_network=True))
+    require(accession in doc.text_content(), "unexpected EDGAR accession")
+    dates = doc.xpath("//*[normalize-space(text())=$key]/following-sibling::*[1]/text()", key=label)
+    require(len(dates) == 1, "missing or ambiguous EDGAR date")
+    return date.fromisoformat(dates[0].strip())
+
+
 def coverage(master, sub):
     """Denominator is filings, not listed stocks. Keep the two sets separate."""
     coverage_by_form = {}
@@ -122,9 +145,9 @@ def coverage(master, sub):
             "master_only": len(members.keys() - accs),
             "fsd_only": len(accs - members.keys()),
             **times,
-            "periods_with_lag": len(lags),
-            "filing_lag_median_days": median(lags) if lags else None,
-            "filing_lag_p90_days": lags[ceil(0.9 * len(lags)) - 1] if lags else None,
+            "rounded_periods": len(lags),
+            "rounded_period_to_filed_median_days": median(lags) if lags else None,
+            "rounded_period_to_filed_p90_days": lags[ceil(0.9 * len(lags)) - 1] if lags else None,
         }
     return coverage_by_form
 
@@ -144,7 +167,16 @@ def quarter(paths):
         # FSD supplies a naive clock field. Compare wall times, not instants.
         fsd = datetime.fromisoformat(row["accepted"])
         delta = fsd - ts.replace(tzinfo=None)
+        end = index_date(paths[f"{name}_q"], accession, "Period of Report")
+        filed = index_date(paths[f"{name}_q"], accession, "Filing Date")
+        require(date.fromisoformat(row["filed"]) == filed, "filing date conflict")
+        rounded = date.fromisoformat(row["period"])
         probes[name] = {
+            "fsd_period_rounded": rounded.isoformat(),
+            "period_of_report": end.isoformat(),
+            "filing_date": filed.isoformat(),
+            "actual_days_to_filed": (filed - end).days,
+            "rounded_period_to_filed_days": (filed - rounded).days,
             "accession": accession,
             "accepted_et": ts.isoformat(),
             "fsd_clock": fsd.isoformat(),
@@ -152,6 +184,7 @@ def quarter(paths):
         }
     return {
         "master_rows": total,
+        "archive_time_fields": rounded_period_note(paths["edgar_fsd"]),
         "fsd_rows": len(sub),
         "fsd_whole_minute_rows": sum(
             datetime.fromisoformat(r["accepted"]).time().isoformat().endswith(":00") for r in sub

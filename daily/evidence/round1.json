@@ -298,12 +298,15 @@
       "slots": 30
     },
     "edgar_2019q1": {
+      "archive_time_fields": {
+        "ddate": "nearest_month_end",
+        "period": "nearest_month_end",
+        "qtrs": "nearest_integer"
+      },
       "by_form": {
         "10-K": {
           "accepted_at_or_after_1600": 2484,
           "filed_date_not_acceptance_day": 448,
-          "filing_lag_median_days": 60,
-          "filing_lag_p90_days": 86,
           "fsd": 3883,
           "fsd_only": 0,
           "master_filings": 4621,
@@ -311,13 +314,13 @@
           "master_only": 738,
           "master_rows": 4870,
           "matched": 3883,
-          "periods_with_lag": 3883
+          "rounded_period_to_filed_median_days": 60,
+          "rounded_period_to_filed_p90_days": 86,
+          "rounded_periods": 3883
         },
         "10-K/A": {
           "accepted_at_or_after_1600": 35,
           "filed_date_not_acceptance_day": 8,
-          "filing_lag_median_days": 80.5,
-          "filing_lag_p90_days": 562,
           "fsd": 48,
           "fsd_only": 0,
           "master_filings": 151,
@@ -325,13 +328,13 @@
           "master_only": 103,
           "master_rows": 154,
           "matched": 48,
-          "periods_with_lag": 48
+          "rounded_period_to_filed_median_days": 80.5,
+          "rounded_period_to_filed_p90_days": 562,
+          "rounded_periods": 48
         },
         "10-Q": {
           "accepted_at_or_after_1600": 665,
           "filed_date_not_acceptance_day": 93,
-          "filing_lag_median_days": 42.0,
-          "filing_lag_p90_days": 91,
           "fsd": 1204,
           "fsd_only": 0,
           "master_filings": 1263,
@@ -339,13 +342,13 @@
           "master_only": 59,
           "master_rows": 1269,
           "matched": 1204,
-          "periods_with_lag": 1204
+          "rounded_period_to_filed_median_days": 42.0,
+          "rounded_period_to_filed_p90_days": 91,
+          "rounded_periods": 1204
         },
         "10-Q/A": {
           "accepted_at_or_after_1600": 36,
           "filed_date_not_acceptance_day": 13,
-          "filing_lag_median_days": 159.0,
-          "filing_lag_p90_days": 874,
           "fsd": 62,
           "fsd_only": 0,
           "master_filings": 95,
@@ -353,7 +356,9 @@
           "master_only": 33,
           "master_rows": 95,
           "matched": 62,
-          "periods_with_lag": 62
+          "rounded_period_to_filed_median_days": 159.0,
+          "rounded_period_to_filed_p90_days": 874,
+          "rounded_periods": 62
         }
       },
       "fsd_rows": 5708,
@@ -363,14 +368,24 @@
         "apple": {
           "accepted_et": "2019-01-30T16:31:37-05:00",
           "accession": "0000320193-19-000010",
+          "actual_days_to_filed": 32,
           "difference_seconds": 23,
-          "fsd_clock": "2019-01-30T16:32:00"
+          "filing_date": "2019-01-30",
+          "fsd_clock": "2019-01-30T16:32:00",
+          "fsd_period_rounded": "2018-12-31",
+          "period_of_report": "2018-12-29",
+          "rounded_period_to_filed_days": 30
         },
         "microsoft": {
           "accepted_et": "2019-01-30T16:09:56-05:00",
           "accession": "0001564590-19-001392",
+          "actual_days_to_filed": 30,
           "difference_seconds": 4,
-          "fsd_clock": "2019-01-30T16:10:00"
+          "filing_date": "2019-01-30",
+          "fsd_clock": "2019-01-30T16:10:00",
+          "fsd_period_rounded": "2018-12-31",
+          "period_of_report": "2018-12-31",
+          "rounded_period_to_filed_days": 30
         }
       }
     },

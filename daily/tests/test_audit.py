@@ -62,8 +62,32 @@ class FilingTests(unittest.TestCase):
         self.assertEqual(r["master_filings"], 1)
         self.assertEqual(r["matched"], 1)
         self.assertEqual(r["filed_date_not_acceptance_day"], 1)
-        self.assertEqual(r["filing_lag_median_days"], 70)
+        self.assertEqual(r["rounded_period_to_filed_median_days"], 70)
         self.assertEqual(r["accepted_at_or_after_1600"], 1)
+
+    def test_fsd_rounding_disclosure(self):
+        view = json.loads(sources.REFERENCE.read_bytes())["checks"]["edgar_2019q1"]
+        self.assertEqual(view["archive_time_fields"]["period"], "nearest_month_end")
+        self.assertEqual(view["time_probes"]["apple"]["actual_days_to_filed"], 32)
+        self.assertEqual(view["time_probes"]["apple"]["rounded_period_to_filed_days"], 30)
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "example.zip"
+            with ZipFile(p, "w") as z:
+                z.writestr("readme.htm", "<div>period has changed</div>")
+            with self.assertRaisesRegex(ValueError, "precision"):
+                filings.rounded_period_note(p)
+
+    def test_index_date_rejects_multiple_dates(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "index"
+            block = "<b>Period of Report</b><div>2018-12-29</div>"
+            p.write_text(f"<div>{self.acc}</div>" + block)
+            self.assertEqual(
+                filings.index_date(p, self.acc, "Period of Report"), date(2018, 12, 29)
+            )
+            p.write_text(f"<div>{self.acc}</div>" + block * 2)
+            with self.assertRaisesRegex(ValueError, "ambiguous"):
+                filings.index_date(p, self.acc, "Period of Report")
 
     def test_same_cik_or_different_dates_fail(self):
         for row in (self.first, self.other.replace("03-11", "03-12")):

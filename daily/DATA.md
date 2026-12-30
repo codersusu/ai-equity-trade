@@ -25,6 +25,13 @@
 | 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
 | 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
 
+### 公告阅读实验单独留存的 178 个输入
+
+- [框架与原文指纹](evidence/reading_sample.json)共 103 项。2019 年第三季度 EDGAR 主索引 1 份，64 份原始 8-K 的索引页和 38 份业绩附件。案件号由登记顺序确定，缺附件或不符合要求都不递补。按 `8-K 原始 filed` 日期分组，不把申报日当成新闻首发日。正文只做离线 HTML 可见文字近似，去脚本，应用固定窗口。保留公司、部分日期和单位线索，候选金额换成编号。没有匿名化保证。
+- [首次评分](evidence/reading_results.json)含 1 份 [SEC 财报数据集](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) 2019Q3 压缩包指纹。它与一季度包的 `readme.htm` 都注明 `period` 和 `ddate` 会就近取月末，`qtrs` 会取整。季包的 `USD` 用在 EPS 上省略了每股这一层，不能据此比较其他概念。季包是事后整理资料，绝不能作为当日输入。基准按预登记只认单一 `EarningsPerShareDiluted`，不合并修订、股类或多主体事实。
+- [时钟](evidence/reading_clock.json)含 29 份有标签的季报索引。另在[事后核对](evidence/reading_crosscheck.json)中存 8 份其他季报索引和 37 份 SEC 申报所列 XBRL 实例。联合申报可能在共同申报人的目录，按索引共同主体、申报号、XML 主 CIK、表单及期末核对。只接受单位为美元除以股、原始期限为含首尾 80–100 天、截止于该报告期末的当期值。该期限只用于这批原件诊断。分维度、全年累计和自定义口径不并入实体值。相同重复事实去重，不同值冲突则停止。联合字段只查漏样，不替换标签。
+- 以上 178 个不同对象合计 215,010,025 字节，统一见 [复算命令](README.md)。保留原始 URL、UTC 采集时间、字节数、SHA-256、遮挡后文本指纹与[所选位置](evidence/reading_picks.json)。原文不上传。已有 [2019 年交易日历](https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xnys.csv)不重复计入。两份文件可源自同一发行人，不能当作两个独立事实来源。首轮选取位置用当前会话，没有第二位独立复核者。
+
 ### 同一报告日的两个口径
 
 [Form N-PORT 要求的原始说明，第 32–34 页和注 76](https://www.sec.gov/files/rules/final/2016/33-10231.pdf)明确区分日常净值和财务报告。表内证券组合采用基金算期末净值的口径，常见为成交后第一个营业日反映变动。[2019 年有效的 17 CFR 270.2a-4(a)(2)–(3)](https://www.govinfo.gov/content/pkg/CFR-2019-title17-vol4/pdf/CFR-2019-title17-vol4-sec270-2a-4.pdf)明确了最迟反映时点。[SEC 工作人员问答](https://www.sec.gov/investment/investment-company-reporting-modernization-faq)还讨论持仓与风险指标能否采用不同时间。[SPY 2019 年报注 2](https://www.sec.gov/Archives/edgar/data/884394/000119312519302203/d818891dn30d.htm)写明投资交易在财务报表中以交易日记账。此处的记账日与证券交收周期是两个概念。
