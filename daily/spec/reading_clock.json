@@ -1,0 +1,11 @@
+{
+  "id": "R1-EPS-clock",
+  "parent": "R1-EPS",
+  "when": "Separate operational diagnostic proposed during masked reading, before downloading the reference financial statements. It does not change the main extraction test.",
+  "question": "How often could a correct 8-K citation advance a decision relative to waiting for the matching structured quarterly filing? Check all labelable pairs, then the subset with an exact AI citation.",
+  "inputs": "Original SEC accession index receipt times for the two filings. A missing or ambiguous clock is not imputed. Use the already pinned 2019 XNYS calendar, November and December included only to identify later eligible sessions.",
+  "hypotheses": "The advantage in seconds can disappear when both documents are available at the same scheduled review. A 10-Q containing a label may precede the exhibit.",
+  "cuts_et": ["17:30", "23:30"],
+  "rule": "At each daily, final ISO-week or final-month session cutoff in New York local time, include filings with receipt <= cutoff. Compare the next potential trading dates. Count 8-K earlier, tied, 10-Q earlier, and unavailable separately. Compare the two actual timestamps as well. This retrospective clock requires zero dissemination and processing time and a known calendar. It does not establish access to either the press wire or the commercial data feed.",
+  "stop": "No replacement issuer, forecast, price history or profit. Keep original scores if a filing discrepancy is discovered, explain the issue and re-evaluate the evidence separately."
+}
