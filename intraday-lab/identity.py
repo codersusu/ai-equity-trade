@@ -1,8 +1,8 @@
 """Audit dated membership and price levels against SPY's annual reports.
 
 Fund holdings are published after September 30 and used ONLY to measure data
-quality. They are never used to repair, filter or choose a trade. No security
-identifier, price or position from the source reports is republished here.
+quality. They are never used to repair, filter or choose a trade. Only the
+mapped symbols and derived discrepancies are published, not the holdings.
 """
 import argparse
 import csv
@@ -123,3 +123,77 @@ def match(year):
             raise ValueError(year, label, ticker, "non-unique assignment")
         matched[ticker or "@" + label] = (line, how, value/qty)
     return matched, sorted(set(names)-set(matched)), duplicates
+
+
+def close_marks(year):
+    # Restrict the reader to the filing-date regular session. This calculation
+    # never uses a price to determine a ticker, or looks at trading outcomes.
+    import pyarrow.parquet as pq
+
+    start = pd.Timestamp(close_date(year) + " 09:30", tz="America/New_York").tz_convert("UTC")
+    end = start + pd.Timedelta(minutes=390)
+    df = pq.read_table(RAW/f"finn-{year}-09.parquet",
+                       columns=["ticker","timestamp","open","high","low","close","volume"],
+                       filters=[("timestamp",">=",start.to_pydatetime()),
+                                ("timestamp","<",end.to_pydatetime())]).to_pandas()
+    # Quarantine time keys with conflicting records. Exact repetitions count once.
+    df = df.drop_duplicates()
+    clean = ~df.duplicated(["ticker","timestamp"], keep=False)
+    valid = (np.isfinite(df[["open","high","low","close","volume"]]).all(axis=1)
+             & (df.low > 0) & (df.volume > 0) & df.open.between(df.low, df.high)
+             & df.close.between(df.low, df.high))
+    last = df.loc[clean & valid].sort_values("timestamp").drop_duplicates("ticker", keep="last")
+    slots = (last.timestamp - start).dt.total_seconds() / 60
+    if not slots.between(0,389).all() or slots.mod(1).ne(0).any():
+        raise ValueError("Unexpected timestamp")
+    return dict(zip(last.ticker, zip(slots.astype(int), last.close, strict=True), strict=True))
+
+
+def audit(year):
+    matched, missing, duplicates = match(year)
+    quotes = close_marks(year)
+    rows = []
+    for key, (line, how, implied) in matched.items():
+        name = key if not key.startswith("@") else ""
+        seen = name in quotes
+        slot, delta = (quotes[name][0], 1e4 * (quotes[name][1]/implied - 1)) if seen else ("", np.nan)
+        rows.append(dict(date=close_date(year), line=line, method=how, symbol=name, observed=int(seen),
+                         last_minute=slot, difference_bp=delta))
+    for name in missing:
+        rows.append(dict(date=close_date(year), line="", method="index_only", symbol=name,
+                         observed="", last_minute="", difference_bp=np.nan))
+    frame = pd.DataFrame(rows)
+    gap = frame.difference_bp.dropna().abs()
+    if not len(gap):
+        raise ValueError(year, "No common coverage")
+    summary = dict(date=close_date(year), stated_value_reconciled=True, duplicates=duplicates,
+                   holdings=len(matched), members=len(universe(year)), manual=frame.method.eq("manual").sum(),
+                   filing_only=frame.method.eq("filing_only").sum(), index_only=len(missing),
+                   pairs=len(universe(year))-len(missing), observed=len(gap),
+                   at_1559=frame.last_minute.eq(389).sum(), median_abs_bp=gap.median(),
+                   p95_abs_bp=gap.quantile(.95), above_1pct=gap.gt(100).sum(), max_abs_bp=gap.max())
+    return summary, rows
+
+
+def run(offline=True, verified_archive=False):
+    for source in ["identity_inputs.csv"] + ([] if verified_archive else ["archive_inputs.csv"]):
+        with open(source, encoding="utf-8") as file:
+            for rec in csv.DictReader(file):
+                if rec["used_for"] in ("identity","membership") or rec["file"].endswith("-09.parquet"):
+                    fetch(rec, offline)
+    summary, details = [], []
+    for year in YEARS:
+        record, rows = audit(year)
+        summary.append(record)
+        details.extend(rows)
+    DEST.mkdir(parents=True, exist_ok=True)
+    for name, records in (("summary",summary), ("issues",details)):
+        pd.DataFrame(records).to_csv(DEST/f"{name}.csv", index=False, float_format="%.10g")
+    print("Reconciled the SPY annual-report totals and recorded five independent data checks.")
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--offline", action="store_true")
+    cli.add_argument("--verified-archive", action="store_true", help="skip already verified archive files")
+    run(**vars(cli.parse_args()))

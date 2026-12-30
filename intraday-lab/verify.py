@@ -404,6 +404,38 @@ def overlap():
     print("Reconciled the four same-quarter signal and execution paths.")
 
 
+def identity():
+    stats = indexed(read("identity/summary"), "date")
+    rows = read("identity/issues")
+    check(sorted(stats) == ["2015-09-30","2016-09-30","2017-09-29","2018-09-28","2019-09-30"],
+          "reporting dates")
+    check({z["date"] for z in rows} == set(stats), "identity coverage")
+    for d, h in stats.items():
+        items = [z for z in rows if z["date"] == d]
+        members = indexed([x for x in items if x["symbol"]], "symbol")
+        holdings = indexed([x for x in items if x["line"]], "line")
+        groups = Counter(z["method"] for z in items)
+        check(h["stated_value_reconciled"] == "True", d, "statement")
+        check(sorted(int(k) for k in holdings) == list(range(1, len(holdings)+1)), d, "lines")
+        close(len(members), h["members"], d)
+        close(len(holdings), h["holdings"], d)
+        for status in ("manual", "filing_only", "index_only"):
+            close(groups[status], h[status], d, status)
+        common = [z for z in items if z["line"] and z["symbol"]]
+        close(len(common), h["pairs"], d)
+        seen = [x for x in common if x["observed"] == "1"]
+        close(len(seen), h["observed"], d)
+        close(sum(int(z["last_minute"]) == 389 for z in seen), h["at_1559"], d)
+        diffs = sorted(abs(float(x["difference_bp"])) for x in seen)
+        close(median(diffs), h["median_abs_bp"], d)
+        index = (len(diffs)-1)*.95
+        lo = int(index)
+        close(diffs[lo]+(index-lo)*(diffs[lo+1]-diffs[lo]), h["p95_abs_bp"], d)
+        close(max(diffs), h["max_abs_bp"], d)
+        close(sum(x > 100 for x in diffs), h["above_1pct"], d)
+    print("Reconciled the five annual holdings and historical price comparison tables.")
+
+
 def transfer():
     pool=defaultdict(list)
     for row in read("transfer/daily"):
@@ -621,3 +653,4 @@ if __name__ == "__main__":
     if opts.all:
         overlap()
         transfer()
+        identity()

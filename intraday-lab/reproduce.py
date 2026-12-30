@@ -163,6 +163,9 @@ def main(args):
                  "if r['file'].endswith('_1d.json') or r['file']=='spy.csv.gz']")
         call("archive_io.py","--workers",str(args.workers),*network)
         call("transfer.py","--verified")
+    if args.scope in ("identity", "all"):
+        roots.append("identity")
+        call("identity.py",*network,*(["--verified-archive"] if args.scope=="all" else []))
     if args.scope=="all":
         call("-I","-S","verify.py","--all")
         call("check_blocks.py","--transfer")
@@ -172,7 +175,7 @@ def main(args):
 
 if __name__=="__main__":
     cli=ArgumentParser(description=__doc__)
-    cli.add_argument("--scope",choices=["us","core","international","cycle","world_cycle","stability","quotes","overlap","transfer","all"],
+    cli.add_argument("--scope",choices=["us","core","international","cycle","world_cycle","stability","quotes","overlap","transfer","identity","all"],
                      default="core",help="core = original 34 tests, US excludes the 18 hourly tests")
     cli.add_argument("--download",action="store_true",help="retrieve missing public files")
     cli.add_argument("--raw-audit",action="store_true",help="also reconstruct the individual US trades independently with Decimal")
