@@ -184,16 +184,23 @@ def supplements(root, download, workers, reuse_prints):
     execute("dollar_cross.py", "--out", root)
     execute("joint_pressure.py", "--out", root)
     execute("resolution.py", "--out", root)
+    if (HOME/"grid_attribution.py").is_file():
+        execute("grid_attribution.py", "--out", root)
     execute("material.py", "--out", root)
     execute("episodes.py", "--out", root)
     execute("nbbo_events.py", "--out", root)
     execute("morning_check.py", "--out", root)
     execute("taq_check.py", "--out", root)
+    depth = (HOME/"depth_inputs.csv").is_file()
     execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season", "--also-turnover",
+            *(["--also-depth"] if depth else []),
             *(["--resume"] if reuse_prints else []), *extra)
     execute("venue_check.py", "--out", root)
     execute("season_io.py", "--out", root, "--workers", min(workers, 2), "--resume", *extra)
     execute("season_tape.py", "--out", root)
+    if depth:
+        execute("depth_io.py", "--workers", min(workers, 2), "--resume", *extra)
+        execute("depth_check.py", "--out", root)
     # Recompute comparisons from the recorded SEC details. Re-fetching all
     # EDGAR pages is a separate, optional source audit.
     for window in ("primary", "later", "summer"):
@@ -237,6 +244,10 @@ def supplements(root, download, workers, reuse_prints):
     if (HOME/"filing_exceptions.csv").exists():
         execute("filing_exceptions.py", "--out", root, "--verify")
     execute("verify_resolution.py", "--out", root)
+    if (HOME/"grid_attribution.py").is_file():
+        execute("verify_grid.py", "--out", root)
+    if depth:
+        execute("verify_depth.py", "--out", root)
     execute("verify_material.py", "--out", root)
     execute("verify_ndx.py", "--out", root)
     execute("verify_turnover.py", "--out", root)
@@ -345,6 +356,10 @@ def main():
         if (HOME/"filing_exceptions.csv").exists():
             execute("filing_exceptions.py", "--verify")
         execute("verify_resolution.py")
+        if (HOME/"grid_attribution.py").is_file():
+            execute("verify_grid.py")
+        if (HOME/"depth_inputs.csv").is_file():
+            execute("verify_depth.py")
         execute("verify_material.py")
         execute("verify_ndx.py")
         execute("verify_turnover.py")

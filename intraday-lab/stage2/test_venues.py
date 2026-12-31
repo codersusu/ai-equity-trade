@@ -63,7 +63,7 @@ class FacilityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             source.extract(packet(text, 0), "N", self.target)
 
-    def test_share_one_zip_between_two_independent_reductions(self):
+    def test_share_one_zip_between_three_independent_reductions(self):
         body = packet(["Q|SPY|20260401|10:31:01|S|3|92||",
                        "Q|SPY|20260401|10:32:00|E|50|100||"])
         later = self.target.assign(minute=62, key="SPY|20260401|10:32")
@@ -71,14 +71,16 @@ class FacilityTests(unittest.TestCase):
             path = Path(tmp)
             ref = SimpleNamespace(file="check.zip", month="2026-04", url="example", center="Q",
                                   bytes=len(body.getbuffer()))
-            locations = [path/"first", path/"second"]
-            for grid, target in zip([self.target, later], locations):
+            locations = [path/"first", path/"second", path/"combined"]
+            both = pd.concat([self.target, later], ignore_index=True)
+            for grid, target in zip([self.target, later, both], locations, strict=True):
                 target.mkdir()
                 with redirect_stdout(StringIO()):
                     source.write_panel(ref, grid, body, "a"*64, target, path/"unused", 0)
                 result = pd.read_parquet(target/"check.zip.parquet")
                 self.assertEqual(list(result.minute), list(grid.minute))
             self.assertEqual(pd.read_parquet(locations[1]/"check.zip.parquet").volume.iat[0], 50.)
+            self.assertEqual(pd.read_parquet(locations[2]/"check.zip.parquet").volume.tolist(), [3., 50.])
 
     def test_clock_comparison_does_not_impute_missing_pairs(self):
         days = pd.to_datetime(["2026-08-03", "2026-08-12"])

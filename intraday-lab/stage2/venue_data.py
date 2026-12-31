@@ -149,7 +149,7 @@ def locations(file, folder=FOLDER):
 
 
 def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN,
-                original_source=PARENT/"print_inputs.csv", second=None):
+                original_source=PARENT/"print_inputs.csv", second=None, depth=None):
     target, mark = locations(r.file, folder)
     panel = sha256("\n".join(selected.key).encode()).hexdigest()
     if resume and target.exists() and mark.exists():
@@ -177,8 +177,10 @@ def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN,
         assert original.at[r.file, "sha256"] == digest
     print("verified bytes", r.file, round(time.monotonic()-start, 1), flush=True)
     try:
-        if second is not None:
-            more, other_folder, other_pin = second
+        for extra in (second, depth):
+            if extra is None:
+                continue
+            more, other_folder, other_pin = extra
             write_panel(r, more, raw, digest, other_folder, other_pin, start)
         return write_panel(r, selected, raw, digest, folder, pin, start)
     finally:
@@ -201,7 +203,8 @@ def write_panel(r, selected, raw, digest, folder, pin, start):
     return info
 
 
-def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_season=False, also_turnover=False):
+def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_season=False,
+          also_turnover=False, also_depth=False):
     FOLDER.mkdir(parents=True, exist_ok=True)
     registry = sources()
     months = (MONTHS[3:] if phase == "extension" else
@@ -218,10 +221,16 @@ def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_s
         earlier = turnover_io.additional(root, months)
         assert not extras.keys() & earlier.keys()
         extras.update(earlier)
+    depth = {}
+    if also_depth:
+        import depth_io
+        if depth_io.MONTH in months:
+            depth_io.FOLDER.mkdir(parents=True, exist_ok=True)
+            depth[depth_io.MONTH] = (depth_io.targets(), depth_io.FOLDER, depth_io.PIN)
     jobs = [r for m in months for r in registry[registry.month.eq(m)].itertuples()]
     with ThreadPoolExecutor(workers) as pool:
         futures = [pool.submit(reduce_file, r, selected[r.month], download, resume,
-                               second=extras.get((r.month, r.center))) for r in jobs]
+                               second=extras.get((r.month, r.center)), depth=depth.get(r.month)) for r in jobs]
         rows = [f.result() for f in futures]
     table = pd.concat(rows, ignore_index=True).sort_values("file").reset_index(drop=True)
     if PIN.exists():
@@ -241,4 +250,5 @@ if __name__ == "__main__":
     cli.add_argument("--phase", choices=["all", "extension", "reference"], default="all")
     cli.add_argument("--also-season", action="store_true", help="reuse fresh reads for later filing clocks")
     cli.add_argument("--also-turnover", action="store_true", help="reuse fresh NYSE reads for stock pool checks")
+    cli.add_argument("--also-depth", action="store_true", help="reuse fresh July reads for order size checks")
     build(**vars(cli.parse_args()))
