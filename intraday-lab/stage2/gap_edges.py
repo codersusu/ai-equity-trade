@@ -53,13 +53,13 @@ def pick(sample, change):
     return ordered.groupby("date", sort=False).head(3).index
 
 
-def long_history(old):
+def long_history(old, gate=envelope):
     data, execution = [], []
     for cal, month, grid, marks in pools.grids(old):
-        g = grid.loc[grid.accession.notna()].copy()
+        g = grid.loc[grid.rich].copy()
         g["sec"] = g.rich & g.liquidity.ge(20e6) & g.cik.gt(0) & g.sic.gt(0)
         g["early"] = g.c14/g.o0-1
-        e = envelope(g, cal.dates)
+        e = gate(g, cal.dates)
         data.append(e)
         execution.append(marks.loc[e.index])
         if month.endswith("-12"):
@@ -77,7 +77,7 @@ def long_history(old):
         yield window, days, orders, prices, cash
 
 
-def short_history():
+def short_history(gate=envelope):
     news = headers()
     for window in ("summer", "later"):
         data, execution = [], []
@@ -98,7 +98,7 @@ def short_history():
             prices = raw.rename(columns={"day": "i"})[summer.MARKS].set_index(["i", "symbol"])
             for quarter, block in ids:
                 grid, _ = later.identities(block, quarter, messages, f, cal)
-                e = envelope(grid, cal.dates)
+                e = gate(grid, cal.dates)
                 data.append(e)
                 execution.append(prices.loc[pd.MultiIndex.from_frame(e[["i", "symbol"]])].reset_index(drop=True))
         days = summer.CLOCK.dates if window == "summer" else later.DAYS[later.OBS]
