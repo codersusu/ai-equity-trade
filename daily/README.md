@@ -2,7 +2,7 @@
 
 **第一轮 · 2026-12-31 · 方向讨论稿**　研究个人投资者如何在真实交易约束下提高长期复合收益。常规决策每天至多一次，允许每周、月末或条件触发才换仓。持有期由信号决定。初始资金按 1,000、10,000、100,000 美元分开建模。
 
-[候选规则](RESEARCH.md#3-两条首选路线的可执行草案) · [研究论文](RESEARCH.md#2-文献如何改变方案) · [核查结果](RESULTS.md) · [数据与许可](DATA.md) · [拟议参数](spec/round2.json) · [新数据验收](#新数据的最小验收样本) · [本地复核](#本地复核)
+[候选规则](RESEARCH.md#3-两条首选路线的可执行草案) · [研究论文](RESEARCH.md#2-文献如何改变方案) · [核查结果](RESULTS.md) · [数据与许可](DATA.md) · [拟议参数](spec/round2.json) · [数据验收](DATA.md#6-进入正式回测的条件) · [快速自检](#本地复核) · [批量复核](#一次复核多项研究)
 
 ## 现在的判断
 
@@ -83,6 +83,26 @@ python3 -m venv .venv
 `audit.references` 离线检查四份核心文档的链接和[出处索引](evidence/references.jsonl)，区分引用、带版本的输入和实际运行。它不访问外部网址，无法保证网站今后仍可访问。
 
 如需核对频率研究，按[出处与使用条件](RESEARCH.md#每天和月末检查同一个信号有多大差别)自行取得指定录用稿，保存在 `.cache/clare.pdf`，运行 `.venv/bin/python -m audit.paper_frequency .cache/clare.pdf`。仅解析本地原版表格并比较公开差值。
+
+### 一次复核多项研究
+
+进入 `daily` 并按上面安装依赖后，推荐从第一个命令开始。整个入口离线运行，没有授权数据的电脑也能检查设计与手算。
+
+```bash
+.venv/bin/python -m audit.replay
+.venv/bin/python -m audit.replay --list
+.venv/bin/python -m audit.replay --only basket_budget --only risk_refresh
+.venv/bin/python -m audit.replay --public --simulations --json > .cache/replay.json
+```
+
+- 无参数检查单元测试、费用、方案、方案记录、归因、利息、虚构现金账和文档出处。`--list` 仅列命令。`--only` 可重复，`basket_budget` 还会核对调拨余款与碎股，`risk_refresh` 包含延迟诊断。只运行一次同名组。
+- `--public` 在基础检查之外，按[清单](audit/inventory.py)复算所有 29 组有固定输入的 Python 检查。`--simulations` 另外启动两项耗时较长的合成实验。同时启用两项时共 44 条命令。首次下载须按各节的来源、许可和版本要求另行完成。既有文件保存在 `.cache/objects`，中间结果也在 `.cache`。最后一个示例要求已有该目录。
+- [复核入口](audit/replay.py)先按内容指纹去重验收。输入缺失或同名内容被改，记为 `blocked` 并跳过该组。单项出错或超时，停止同组后续命令，继续其他组。默认每条最多 1,800 秒，可用 `--timeout` 调整。只有所选组全部成功才返回 0。`--json` 输出状态、进度、时长、分组和去重计数，不包含原始行情。
+- 纸面研究、另取的论文、目录快照、本地成交报告与 JavaScript 计算器各有独立来源或运行环境，不在这 44 条命令中。程序复核通过只说明在规定输入上重现结果。
+
+### 区分研究记录和交易试验
+
+`.venv/bin/python -m audit.protocols` 检查[研究方案索引](evidence/protocols.jsonl)、每个文件的内容指纹、对应结果和复核入口。项目压缩包也可运行。完整克隆另加 `--history`，对照本地 Git 中每份方案的全部提交。`--pending` 可列出拟议的 210 个账户和执行组合，每行均标为 `proposal_only`。它不会读行情或运行策略。
 
 ### 统计方法能否分辨运气
 
