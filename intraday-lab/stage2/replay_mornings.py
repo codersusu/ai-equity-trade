@@ -1,4 +1,4 @@
-"""Share one monthly feature read across four independent replays.
+"""Share one monthly feature read across five independent replays.
 
 Individual scripts still work without this runner. Only filtered rows and
 the corresponding prices (kept separately) survive the monthly loop. No
@@ -13,6 +13,7 @@ import availability
 import gap_edges
 import news_pools
 import opening_capacity
+import pool_components
 from scoring import OUT
 
 
@@ -23,7 +24,7 @@ class Panels:
 
     def visit(self, old, cal, grid, marks):
         self.calendar[old] = cal
-        for gate in (gap_edges.envelope, opening_capacity.broad):
+        for gate in (gap_edges.envelope, opening_capacity.broad, pool_components.disclosed):
             sample = gap_edges.sample_month(cal, grid, marks, gate)
             self.samples[gate, old].append(sample)
 
@@ -41,9 +42,10 @@ def run(root=OUT):
     news_pools.run(root, on_grid=panels.visit)
     gap_edges.run(root, panels.streams(gap_edges.envelope))
     streams = panels.streams(opening_capacity.broad)
-    assert not panels.samples
     opening_capacity.run(root, streams)
     availability.run(root, streams)
+    pool_components.run(root, panels.streams(pool_components.disclosed))
+    assert not panels.samples
 
 
 if __name__ == "__main__":

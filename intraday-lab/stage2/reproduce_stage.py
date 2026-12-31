@@ -241,6 +241,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
+    execute("verify_components.py", "--out", root)
     if (HOME/"filing_days.csv.gz").exists():
         execute("verify_availability.py", "--out", root)
     if (HOME/"filing_exceptions.csv").exists():
@@ -354,6 +355,7 @@ def main():
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
+        execute("verify_components.py")
         if (HOME/"filing_days.csv.gz").exists():
             execute("verify_availability.py")
         if (HOME/"filing_exceptions.csv").exists():
