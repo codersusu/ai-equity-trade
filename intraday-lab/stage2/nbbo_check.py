@@ -16,6 +16,7 @@ from nbbo_io import CLOCKS, CUTS, DAYS, DELAYS, FOLDER
 from pools import EQUITY, GROUPS
 from scoring import OUT, publish
 from stock_rules import STOCKS
+from taq_io import convert
 
 CLOCK = {"B": (1031, 1556), "M": (935, 1555), "X": (946, 1555)}
 NANO = 10**9
@@ -167,7 +168,7 @@ def run(root=OUT):
     names = sorted({s for _, _, _, codes, _ in definitions for s in codes})
     source = []
     for day in DAYS:
-        table = pd.read_parquet(FOLDER/f"{day}.parquet")
+        table = convert(day, pd.read_parquet(FOLDER/f"{day}.parquet"))
         source.append(build_grid(table, names, day))
     grid = pd.concat(source, ignore_index=True)
     assert len(grid) == len(DAYS)*len(CUTS)*len(names)

@@ -18,6 +18,7 @@ from scoring import OUT, publish
 from stock_rules import choose
 from summer import window
 import summer_io as src
+from taq_io import convert
 
 FLAGS = ["eligible", "filing", "shock", "N.up", "N.down", "N.break", "X.sec", "X.top3"]
 
@@ -52,7 +53,7 @@ def states():
 
 
 def snapshots(tags, day):
-    data = pd.read_parquet(FOLDER/f"{day}.parquet")
+    data = convert(day, pd.read_parquet(FOLDER/f"{day}.parquet"))
     one = tags[tags.day.eq(day)].set_index(INDEX).sort_index()
     names = one.index.get_level_values("symbol")
     grid = build_grid(data, names, day)

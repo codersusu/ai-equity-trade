@@ -665,6 +665,72 @@ def check_conditional_quotes(root):
     print("Conditional quote screens and signal denominators verified")
 
 
+def check_trade_refs(root):
+    refs = read(HOME/"taq_trade_inputs.csv")
+    assert len(refs) == refs.file.nunique() == 4
+    names = refs[refs.file.str.contains("REF_MASTER")]
+    trades = refs[refs.file.str.contains("TRADE")]
+    assert trades.bytes.sum() == 4447875673+4499722373 and len(trades) == 2
+    assert trades.rows.ge(trades.selected_minutes).all() and trades.selected_minutes.ge(trades.regular).all()
+    assert trades.regular.gt(trades.retained).all() and trades.retained.gt(0).all()
+    assert refs.sha256.str.fullmatch("[a-f0-9]{64}").all()
+    compare = read(HOME/"nbbo_inputs.csv").set_index("file")
+    for r in names.itertuples():
+        assert compare.at[r.file, "sha256"] == r.sha256 and compare.at[r.file, "rows"] == r.rows
+    folder = root/"test"
+    common = ["universe", "clock", "cohort", "allocation"]
+    keys = common+["when"]
+    alias = read(folder/"taq_aliases.csv")
+    t = read(folder/"taq_quote_trades.csv")
+    x = read(folder/"taq_marks.csv")
+    reg = read(folder/"nbbo_costs.csv")
+    reg = reg[reg.seconds.eq(0)].assign(universe="fixed")
+    marked = read(folder/"nbbo_events.csv")
+    marked = marked[marked.seconds.eq(0)].rename(columns={"pool": "universe", "signal": "cohort"})
+    benchmark = pd.concat([reg, marked.assign(clock="X", allocation="plan")],
+                          ignore_index=True).set_index(keys)
+    assert len(t) == len(benchmark)*4 and not t.duplicated(keys+["sample", "first_second"]).any()
+    assert set(t["sample"]) == {"regular", "ex_I"} and set(t.first_second) == {0, 1}
+    assert t.loc[t["sample"].eq("ex_I"), "touches_odd"].eq(0).all()
+    rows = benchmark.loc[pd.MultiIndex.from_frame(t[keys])]
+    agree(t.pairs, rows.pairs)
+    agree(t.quotes, rows.sized)
+    agree(t.visible, rows.both_ok)
+    alias["when"] = alias.day.astype(str)
+    assert not alias.duplicated(keys).any() and len(alias)*3 == len(benchmark)*2
+    agree(alias.pairs, benchmark.loc[pd.MultiIndex.from_frame(alias[keys]), "pairs"])
+    agree(alias.direct+alias.recovered-alias.lost, alias.sip)
+    assert alias.sip.le(alias.pairs).all() and alias.direct.le(alias.pairs).all()
+    assert t.matched.le(t.two_trades).all() and t.two_trades.le(t.pairs).all()
+    assert t.matched.le(t.quotes).all() and t.enough.le(t.visible).all()
+    assert t.above_stress.le(t.above_base).all() and (t.above_base+t.negative).le(t.matched).all()
+    assert t.enough.le(t.matched).all() and t.touches_odd.le(t.matched).all()
+    assert t.delta_p50.isna().eq(t.matched.eq(0)).all()
+    good = t[t.matched.gt(0)]
+    assert good.delta_p50.between(good.delta_p10, good.delta_p90).all()
+    assert good.quoted_p50.gt(0).all()
+    speeds = t.pivot(index=keys+["sample"], columns="first_second", values="matched")
+    assert speeds[1].le(speeds[0]).all()
+    batches = ["pool", "signal", "hhmm", "sample"]
+    assert len(x) == 2*8*2*2*3 and not x.duplicated(batches+["when"]).any()
+    assert set(x.hhmm) == {950, 1555}
+    assert (x.matched.le(x.bars) & x.matched.le(x.prints) & x.under_1s.le(x.matched)).all()
+    assert (x.above_10bp.le(x.above_bp) & x.above_bp.le(x.matched)).all()
+    assert x.median_abs_bp.notna().eq(x.matched.gt(0)).all()
+    assert x.loc[x.matched.gt(0), "median_abs_bp"].le(x.loc[x.matched.gt(0), "p90_abs_bp"]).all()
+    ids = ["universe", "cohort", "when"]
+    z = x.rename(columns={"pool": "universe", "signal": "cohort"})
+    agree(z.pairs, marked.set_index(ids).loc[pd.MultiIndex.from_frame(z[ids]), "pairs"])
+    for frame, fields, counts in [
+            (x, batches, ["pairs", "bars", "prints", "matched", "under_1s", "above_bp", "above_10bp"]),
+            (t, common+["sample", "first_second"], ["pairs", "quotes", "visible", "two_trades", "matched",
+                 "enough", "touches_odd", "negative", "above_base", "above_stress"])]:
+        by = frame[frame.when.ne("both")].groupby(fields)[counts].sum()
+        totals = frame[frame.when.eq("both")].set_index(fields)[counts].sort_index()
+        pd.testing.assert_frame_equal(by, totals)
+    print("SIP aliases, aggregated prices and quote-vs-trade denominators verified")
+
+
 def check_inventory(root):
     f = root/"test"
     keys = ["source_row", "side", "symbol"]
@@ -774,6 +840,7 @@ def verify(root):
     check_venues(root)
     check_direct_quotes(root)
     check_conditional_quotes(root)
+    check_trade_refs(root)
     check_inventory(root)
     check_managers(root)
 

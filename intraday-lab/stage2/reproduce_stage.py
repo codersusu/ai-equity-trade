@@ -132,6 +132,7 @@ def supplements(root, download, workers, reuse_prints):
             *(["--resume"] if reuse_prints else []), *extra)
     execute("exit_risk.py", "--out", root, *(["--resume"] if reuse_prints else []), *extra)
     execute("nbbo_io.py", *(["--resume"] if reuse_prints else []), *extra)
+    execute("taq_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("nbbo_check.py", "--out", root)
     execute("earlier_io.py", "--workers", min(workers, 2), *extra)
     execute("earlier.py", "--out", root)
@@ -141,6 +142,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("summer.py", "--out", root)
     execute("nbbo_events.py", "--out", root)
+    execute("taq_check.py", "--out", root)
     execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season",
             *(["--resume"] if reuse_prints else []), *extra)
     execute("venue_check.py", "--out", root)
@@ -208,6 +210,7 @@ def budget():
                                         if r["file"][6:12] in extension),
         "four facilities in 2026": amount("venue_sources.csv"),
         "two Daily TAQ samples": 435781+9576765664+436154+12744648538,
+        "consolidated prints & symbology": 435781+436154+4447875673+4499722373,
         "earlier minute and SEC archives": amount("earlier_minutes.csv")+amount("earlier_sec.csv"),
         "later five-minute and SEC archives": amount("later_inputs.csv"),
         "three earlier five-minute vintages": amount("summer_inputs.csv"),
