@@ -209,6 +209,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2), "--also-turnover",
             *(["--resume"] if reuse_prints else []), *extra)
     execute("holdout_tape.py", "--out", root)
+    execute("fill_bounds.py", "--out", root)
     execute("turnover_io.py", "--out", root, "--resume", *extra)
     execute("turnover_probe.py", "--out", root)
     execute("turn_cases_io.py", "--out", root, "--resume", *extra)
@@ -226,6 +227,7 @@ def supplements(root, download, workers, reuse_prints):
     # Require both directions of equality for staged generated outputs.
     compare_files(OUT/"test", root/"test")
     compare_files(OUT/"validate", root/"validate")
+    execute("fill_bounds.py", "--out", root, "--verify")
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
     execute("verify_dynamic.py", "--out", root)
@@ -332,6 +334,7 @@ def main():
         if args.download or args.out:
             cli.error("Verify reads only the checked-in outputs")
         execute("verify_stage.py")
+        execute("fill_bounds.py", "--verify")
         execute("verify_extra.py")
         execute("verify_windows.py")
         execute("verify_dynamic.py")
