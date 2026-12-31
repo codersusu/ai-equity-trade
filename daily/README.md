@@ -112,12 +112,16 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 
 ### 退市通知与实际检查日
 
-可选。需先在主清单缓存美国日历、2019Q4 EDGAR 索引和 MIDAS。补充[申报与历史代码核对](DATA.md#退市文件的类别与时钟)的两份清单共 404 项，约 62 MB，自动跳过已取得的相同文件。先读完整申报清单，再按固定样本对照上一份定期报告、邻近 8-K 和原股票代码的成交计数。已完成全部输入的本地离线复核。第二处缓存有 295 / 305 份第一批文件时，SEC 返回 HTTP 403，停止请求。此时尚未完成全部独立下载，不能保证新克隆可立刻重现。
+可选。需先在主清单缓存美国日历、2019Q4 EDGAR 索引和 MIDAS。补充[申报与历史代码核对](DATA.md#退市文件的类别与时钟)的两份清单共 404 项，约 62 MB，自动跳过已取得的相同文件。先读完整申报清单，再按固定样本对照上一份定期报告、邻近 8-K 和原股票代码的成交计数。初次复取在第一批文件已取得 295 / 305 份时遇到 SEC HTTP 403，即时停止。暂停超过十分钟后把串行请求间隔加长到 2.05 秒，断点续取。第二处缓存中的 404 项最终均与首次指纹一致，逐案离线核对通过。遇限流应停止请求，不能保证新克隆一次取齐。
 
 ```bash
 .venv/bin/python -m audit.removal --fetch
 .venv/bin/python -m audit.removal
 ```
+
+### 公开产品目录
+
+本地可选。FirstRate Data 两份[原网页地址及指纹](spec/catalogue.json)单列。获准保存网页后，按股票、ETF 的顺序传入 HTML。`.venv/bin/python -m audit.catalogue .cache/stocks.html .cache/etfs.html` 仅读这两份本地说明，输出[查找标记](evidence/catalogue.json)。网页更新后 `frozen_inputs` 为假，此时是新观察，不能充当对旧结果的原样复算。测试使用合成文本，仓库不存原目录。
 
 ### 公告阅读实验
 

@@ -1,0 +1,408 @@
+{
+  "attribution_for_original_snapshot": "FirstRate Data. Public US stocks and ETFs product descriptions, retrieved 2026-12-31 UTC. No market data downloaded or redistributed.",
+  "controls": {
+    "etfs": {
+      "QQQ": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "QQQQ": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "SPLG": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "SPY": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "SPYM": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      }
+    },
+    "stocks": {
+      "AAPL": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "CELG": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      },
+      "GCI": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      }
+    }
+  },
+  "counts": {
+    "etfs": {
+      "base_codes_repeated": 0,
+      "distinct_base_codes": 5226,
+      "parsed": 5226,
+      "tagged_rows": 0,
+      "unparsed": 0
+    },
+    "stocks": {
+      "base_codes_repeated": 513,
+      "distinct_base_codes": 15766,
+      "parsed": 16339,
+      "tagged_rows": 9139,
+      "unparsed": 0
+    }
+  },
+  "directory_sha256": {
+    "etfs": "9aac17eaee306a3c48501e997f4cd596959ff97c2db60ee43409aa9c8838d8ae",
+    "stocks": "4c801a882f2a2dc6d5c9c82023056e38d77ff6b2cd47914dd39a4bd001494fb3"
+  },
+  "frozen_inputs": true,
+  "prior_case_flags": {
+    "01": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "02": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "05": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "06": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "07": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "10": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "11": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "12": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "13": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "15": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "16": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 2,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 1
+      }
+    },
+    "17": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "18": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "19": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "20": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "23": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    },
+    "24": {
+      "etfs": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "stocks": {
+        "matches": 1,
+        "not_excluded_by_start": 1,
+        "tagged": 1,
+        "tagged_not_excluded_by_start": 1,
+        "too_late": 0
+      }
+    }
+  },
+  "spec_sha256": "533597f7a45b3fa7ad8c8cef3692c7a3b0c9a37b2e3335ce39fde9bc845b79b4",
+  "summary": {
+    "etfs": {
+      "cases": 17,
+      "count_of_rows": {
+        "matches": 0,
+        "not_excluded_by_start": 0,
+        "tagged": 0,
+        "tagged_not_excluded_by_start": 0,
+        "too_late": 0
+      },
+      "every_start_too_late_if_present": 0,
+      "no_matching_row": 17,
+      "one_matching_row": 0,
+      "several_matching_rows": 0,
+      "some_not_excluded": 0,
+      "some_start_too_late": 0,
+      "some_tagged": 0,
+      "some_tagged_not_excluded": 0
+    },
+    "stocks": {
+      "cases": 17,
+      "count_of_rows": {
+        "matches": 18,
+        "not_excluded_by_start": 17,
+        "tagged": 17,
+        "tagged_not_excluded_by_start": 17,
+        "too_late": 1
+      },
+      "every_start_too_late_if_present": 0,
+      "no_matching_row": 0,
+      "one_matching_row": 16,
+      "several_matching_rows": 1,
+      "some_not_excluded": 17,
+      "some_start_too_late": 1,
+      "some_tagged": 17,
+      "some_tagged_not_excluded": 17
+    }
+  },
+  "unresolved": [
+    "03",
+    "04",
+    "08",
+    "09",
+    "14",
+    "21",
+    "22"
+  ]
+}

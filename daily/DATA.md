@@ -219,6 +219,16 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 
 **经济性。** 即便只算 299 美元年费，单个账户要把成本摊到资金的 1% 以下，期初资金也须超过 29,900 美元。研究预算可由多个实验共享。长期实盘必需的数据、推理与基础设施应按实际支付日扣除，和交易摩擦分列。尚未授权任何购买。
 
+### 代码目录、分钟线和开盘成交
+
+[FirstRate Data](https://firstratedata.com/b/22/stock-complete-historical-intraday) 的[公开目录抽查](RESULTS.md#退市代码在商业目录里能否查到)把 17 个旧代码和 8 个诊断代码与两张产品说明对照，保留重复项和找不到的名称。目录来自 2026 年 12 月 31 日的网页，仅用于判断能否找到历史样本。没有用这些公司构造股票池。
+
+- [SPY](https://firstratedata.com/i/etf/SPY) 和 [QQQ](https://firstratedata.com/i/etf/QQQ) 个别页面列出的起点均为 2000-01-03，不能独自覆盖 1998–1999 预热。[字段说明](https://firstratedata.com/llms.txt)列明交易时段覆盖盘前盘后，原始口径仅 1 分钟与日线可选。示意字段只有时间、OHLCV，无法核对成交场所及竞价条件。必须另取开盘资料，验证 QQQQ 映射、缺失交易日和独立现金分派。样本起点和持续更新费不代表购买总价。
+- [标普成分字段](https://firstratedata.com/fundamental-data/sp500-index-components/)区分公告日与生效日，历史标称从 2000 年 1 月起。演示限近 365 天。若采用，须另核消息的盘前或盘后时刻、生效边界和历史退出。它不能定义全市场流动性前 500 名。[许可](https://firstratedata.com/about/license)要求标注来源，并限制原数据分发。购买、托管和公开结果前再核具体产品授权。
+- 需要查真实成交时，[Tick Data 的美股覆盖说明](https://www.tickdata.com/equity-data/)列至 1993 年。[逐笔文件 v4.7](https://s3-us-west-2.amazonaws.com/tick-data-s3/pdf/TickData_File_Format_Overview_US_Equities.pdf)包含交易场所、可组合的成交条件和更正信息。附录 D 的 O 指场所单一价格开盘交易，Q 为官方开盘参考信息。两者不宜相加统计成交股数。逐年核查编码适用条件，匹配历史主场和实际开盘时间，区分更正、首报、延迟开盘与重新开市。[FAQ](https://www.tickdata.com/equities-faq/)明确由第一、最后一笔构造的日线可能不同于官方开收盘。[另购代码映射](https://www.tickdata.com/product/corporate-symbol-maps/)提供换名和换场等事件，部分标识需要额外许可。完整交易细节、样本价格和使用许可待核实。
+
+**采购顺序。** 先核已许可的免费通道和发行人原件，再向候选商核实能否提供小段旧代码、换主体和压力日的合规样本。样本应允许按当时已知的身份取数，并保留修订前的记录。只有当它减少关键缺口，才有理由考虑全期费用。没有订阅或联系任何供应商。
+
 ## 3. 美国以外的股票市场
 
 先把当地股票、本地 ETF 和美国上市的海外 ETF 分成三种工具。用美元统一比较净值，同时保留当地币种、汇兑贡献、交易时段、预扣税和基金跟踪误差。美股时段交易一只日本 ETF，只能检验该基金的可交易表现。不能据此宣称日股选股已得到验证。
