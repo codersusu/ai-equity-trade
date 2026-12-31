@@ -197,6 +197,15 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <p class="note">净额与补扣均为美元。最后一列单独估算全部订单在同月 Rule 605 市价单价差较高时的额外成本，尚未从前几列扣除。最佳五日及其余日期是一种分组，超量与未超量是另一种分组，两种不能相加。</p>
 </div>
 </details>
+<details class="panel audit" id="filings" hidden><summary>同一天有多份业绩披露，选股贡献多少？</summary>
+<p class="note">固定原信号触发的日期和下单笔数。在当日符合资格的披露股里等概率抽取相同数量，不放回，漏单不补。每天按 3 万美元重新计算，每个名额最多用 1 万美元。表内是包含空仓日的日均基点数，不复利。</p>
+<div class="local"><label>公告策略<select id="filingRule"></select></label><label>观察期间<select id="filingPeriod"></select></label></div>
+<p class="note" id="filingInfo" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="同日选股贡献，窄屏可横向滚动"><table id="filingResults">
+<thead><tr><th>每交易日，bp</th><th>基准</th><th>加压并延迟</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="filingTest"></p>
+<p class="note">分项取每种条件加入顺序下的平均贡献，最后再算按相对成交额排名的影响。四舍五入前各项之和等于原选股减随机选择。这个差值只衡量同一天能否选得更好，不能解释为什么选择这一天。</p>
+</details>
 <details class="panel audit" id="thresholds" hidden><summary>高开与低开信号对参数有多敏感？</summary>
 <p class="note">每行只改一个条件，重新选择前三名。新增与移除均为相对原设定发生改变的订单计划数。最后一列将加压并延迟后的最好五日收益改为零。</p>
 <div class="local"><label>公告策略<select id="edgeRule"></select></label><label>观察期间<select id="edgePeriod"></select></label></div>
@@ -387,6 +396,17 @@ function selection(){
   const g=db.admission[chosen];
   const b=document.createElement("b"); b.textContent=g.passed?"达到历史初筛条件":"未达到模拟门槛";note.append(b);
   const a=document.createElement("p");a.textContent="按原留出检验，Holm 校正 p "+(g.holm<.0001?"":"= ")+shortP(g.holm)+(g.failed.length?"。未通过"+g.failed.join("、")+"。":"。");note.append(a);
+  if(db.joint?.[chosen]){
+   const joint=document.createElement("details");joint.id="jointIntervals";
+   const title=document.createElement("summary");title.textContent="考虑持仓重叠后的区间";joint.append(title);
+   const scope=document.createElement("p");scope.textContent="固定留出期与基准成本。以下为日均基点数和组内 95% 同时区间。42 个账户与 29 组差额分开校正，按同一组日期以 20 日为单位抽样。";joint.append(scope);
+   for(const [ref,[avg,lo,hi,p]] of Object.entries(db.joint[chosen])){
+    const line=document.createElement("p");
+    line.textContent=(ref?chosen+" 减 "+ref:chosen)+"　"+display(avg)+"，区间 "+display(lo)+" 至 "+display(hi)+"，逐步校正 p "+shortP(p)+"。";
+    joint.append(line);
+   }
+   note.append(joint);
+  }
   const detail=document.createElement("details");
   detail.innerHTML="<summary>查看固定门槛</summary><p>验证盈利，留出至少交易 30 天，净年化不低于 3%，夏普不低于 1，42 项 Holm 校正 p 小于 0.05，三个完整年份中至少两年盈利。成本加压、延迟、两者并用、剔除最好五日和最佳年后均盈利。各情景没有无法确认的退出。切换查看情景不改变原判断。</p>";
   note.append(detail);
@@ -507,6 +527,24 @@ function auditTables(){
    }
   }
   $("gridRule").onchange=showGrids;$("gridRoster").onchange=showGrids;showGrids();
+ }
+ if(db.filings&&Object.keys(db.filings).length){
+  $("filings").hidden=false;
+  selector("filingRule",Object.fromEntries(Object.keys(db.filings).map(k=>[k,tags[k]])),"N.up");
+  selector("filingPeriod",{earlier:"较早 2012–14",...periods,summer:"2026 年 7–8 月",later:"2026 年 9 月至 12 月 22 日"},"test");
+  function filings(){
+   const k=$("filingRule").value,w=$("filingPeriod").value;
+   const {base:a,stress_late:b}=db.filings[k][w];
+   const recent=["summer","later"].includes(w);
+   $("filingInfo").textContent=a.sessions+" 天中，原计划在 "+a.order_days+" 天下 "+a.slots+" 笔订单。其中 "+a.choice_days+" 天有其他披露股可选，全部条件满足后还有 "+a.rank_days+" 天能靠排名取舍。"+(recent?"这段使用五分钟数据，延迟只改变买入时刻。":"这段使用一分钟数据，延迟同时改变买卖时刻。");
+   const labels={rank_bp:"原规则选股",draw_bp:"等概率选择",net_difference_bp:"选股净增量",gap_bp:"其中 · 跳空",drift_bp:"其中 · 盘初上涨",breakout_bp:"其中 · 开盘突破",volume_bp:"其中 · 放量",rank_effect_bp:"其中 · 排名"};
+   tableBody("filingResults").innerHTML=Object.entries(labels).filter(([id])=>a[id]!=null).map(([id,label])=>
+    "<tr>"+html("td",label)+[a,b].map(r=>html("td",display(r[id]),color(r[id]))).join("")+"</tr>"
+   ).join("");
+   $("filingTest").hidden=w!=="test";
+   $("filingTest").textContent=w==="test"?"净增量的 95% 区间，基准 "+display(a.low_bp)+" 至 "+display(a.high_bp)+"，加压并延迟 "+display(b.low_bp)+" 至 "+display(b.high_bp)+"。六项 Holm 校正后的单侧 p 值分别为 "+shortP(a.holm)+" 和 "+shortP(b.holm)+"。":"";
+  }
+  $("filingRule").onchange=filings;$("filingPeriod").onchange=filings;filings();
  }
  if(db.edges&&Object.keys(db.edges).length){
   $("thresholds").hidden=false;

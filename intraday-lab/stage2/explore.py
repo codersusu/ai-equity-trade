@@ -247,6 +247,38 @@ def missing_entries():
     return result
 
 
+def simultaneous():
+    if "  test/joint_inference.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    frame = pd.read_csv(RESULTS/"test"/"joint_inference.csv")
+    frame = frame[frame.block.eq(20)]
+    assert len(frame) == 71 and (frame.days == 813).all()
+    result = {k: {} for k in RULES}
+    for row in frame.itertuples():
+        key, _, reference = row.rule.partition(" vs ")
+        assert (reference == "") == (row.family == "primary")
+        assert reference not in result[key]
+        result[key][reference] = [round(x, 6) for x in
+                                  (row.daily_bp, row.lower_bp, row.upper_bp, row.step_down)]
+    assert all("" in v for v in result.values())
+    return result
+
+
+def filing_choices():
+    if "  test/component_summary.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    frame = pd.read_csv(RESULTS/"test"/"component_summary.csv")
+    keys = ("sessions order_days slots choice_days rank_days rank_bp draw_bp net_difference_bp "
+            "gap_bp drift_bp breakout_bp volume_bp rank_effect_bp low_bp high_bp holm").split()
+    result = {}
+    for (name, period), pair in frame.groupby(["rule", "window"], sort=False):
+        x = pair.set_index("scenario", verify_integrity=True)
+        assert set(x.index) == {"base", "stress_late"}
+        result.setdefault(name, {})[period] = values(x, keys)
+    assert len(result) == 3 and all(len(v) == 6 for v in result.values())
+    return result
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -265,6 +297,8 @@ def payload(upto=False):
             result["stockReports"] = stock_reports()
             result["gridChanges"] = roster_changes()
         result["sizes"] = retail_sizes()
+        result["joint"] = simultaneous()
+        result["filings"] = filing_choices()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")
         test = pd.read_csv(src/"inference.csv").query('family == "primary"').set_index("rule")
