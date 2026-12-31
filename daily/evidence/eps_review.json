@@ -1,0 +1,2846 @@
+{
+  "checks": {
+    "01a": {
+      "accepted_et": "2018-08-09T16:32:08-04:00",
+      "accession": "0001144204-18-043320",
+      "days_after_actual_end": 40,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2017-04-01",
+            "id": "Duration_4_1_2017_To_6_30_2017",
+            "through": "2017-06-30",
+            "value": "-1.46"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2017-04-01",
+            "id": "Duration_4_1_2017_To_6_30_2017",
+            "through": "2017-06-30",
+            "value": "5519895"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "Duration_4_1_2018_To_6_30_2018",
+            "through": "2018-06-30",
+            "value": "-0.19"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "Duration_4_1_2018_To_6_30_2018",
+            "through": "2018-06-30",
+            "value": "16464675"
+          }
+        ]
+      },
+      "filed": "2018-08-09",
+      "fsd_filed": "2018-08-09",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -8,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2018-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "01b": {
+      "accepted_et": "2019-08-14T16:06:33-04:00",
+      "accession": "0001558370-19-008168",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "Duration_4_1_2018_To_6_30_2018",
+            "through": "2018-06-30",
+            "value": "-0.68"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "Duration_4_1_2018_To_6_30_2018",
+            "through": "2018-06-30",
+            "value": "4652777"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "Duration_4_1_2019_To_6_30_2019",
+            "through": "2019-06-30",
+            "value": "-0.69"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2019-04-01",
+            "id": "Duration_4_1_2019_To_6_30_2019",
+            "through": "2019-06-30",
+            "value": "7720977"
+          }
+        ]
+      },
+      "filed": "2019-08-14",
+      "fsd_filed": "2019-08-14",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 27,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "02a": {
+      "accepted_et": "2018-08-14T16:22:48-04:00",
+      "accession": "0001628280-18-011119",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "-0.02"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "44440751"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "-0.02"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "84448219"
+          }
+        ]
+      },
+      "filed": "2018-08-14",
+      "fsd_filed": "2018-08-14",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 12,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2018-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "02b": {
+      "accepted_et": "2019-08-14T16:21:58-04:00",
+      "accession": "0001628280-19-010762",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "-1.54"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "844482"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "-0.27"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "5879225"
+          }
+        ]
+      },
+      "filed": "2019-08-14",
+      "fsd_filed": "2019-08-14",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 2,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "03a": {
+      "accepted_et": "2018-07-27T16:04:09-04:00",
+      "accession": "0001020569-18-000082",
+      "days_after_actual_end": 27,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "0.30"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "264930419"
+          },
+          {
+            "decimals": "-3",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "264930000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.33"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "286569000"
+          },
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "286569251"
+          }
+        ]
+      },
+      "filed": "2018-07-27",
+      "fsd_filed": "2018-07-27",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -9,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2018-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "multiple_rounding_compatible",
+        "eps": "agrees",
+        "shares": "multiple_rounding_compatible"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "03b": {
+      "accepted_et": "2019-08-01T16:16:25-04:00",
+      "accession": "0001020569-19-000199",
+      "days_after_actual_end": 32,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.32"
+          },
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.32"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "286569000"
+          },
+          {
+            "decimals": "0",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "286569251"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "0.32"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "0.32"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "287481000"
+          },
+          {
+            "decimals": "0",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "287481288"
+          }
+        ]
+      },
+      "filed": "2019-08-01",
+      "fsd_filed": "2019-08-01",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -25,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "multiple_rounding_compatible",
+        "eps": "agrees",
+        "shares": "multiple_rounding_compatible"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "04a": {
+      "accepted_et": "2018-08-01T17:38:19-04:00",
+      "accession": "0000933036-18-000026",
+      "days_after_actual_end": 33,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "-0.17"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2017-04-01",
+            "id": "FD2017Q2QTD",
+            "through": "2017-06-30",
+            "value": "53292000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.25"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "54295000"
+          }
+        ]
+      },
+      "filed": "2018-08-02",
+      "fsd_filed": "2018-08-02",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -19,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2018-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "only_in_original",
+        "eps": "agrees",
+        "shares": "only_in_original"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "04b": {
+      "accepted_et": "2019-08-08T17:52:28-04:00",
+      "accession": "0000933036-19-000039",
+      "days_after_actual_end": 40,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.25"
+          },
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.25"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "54295000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "1.70"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "1.70"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "55706000"
+          }
+        ]
+      },
+      "filed": "2019-08-09",
+      "fsd_filed": "2019-08-09",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -28,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "only_in_original",
+        "eps": "agrees",
+        "shares": "only_in_original"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "05a": {
+      "accepted_et": "2018-08-07T13:14:46-04:00",
+      "accession": "0001477932-18-003853",
+      "days_after_actual_end": 38,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2017-04-01",
+            "id": "From2017-04-01to2017-06-30",
+            "through": "2017-06-30",
+            "value": "0.00"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2017-04-01",
+            "id": "From2017-04-01to2017-06-30",
+            "through": "2017-06-30",
+            "value": "36675123"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2018-04-01",
+            "id": "From2018-04-01to2018-06-30",
+            "through": "2018-06-30",
+            "value": "-0.01"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2018-04-01",
+            "id": "From2018-04-01to2018-06-30",
+            "through": "2018-06-30",
+            "value": "38776436"
+          }
+        ]
+      },
+      "filed": "2018-08-07",
+      "fsd_filed": "2018-08-07",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 14,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2018-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "05b": {
+      "accepted_et": "2019-08-13T06:07:17-04:00",
+      "accession": "0001477932-19-004706",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2018-04-01",
+            "id": "From2018-04-01to2018-06-30",
+            "through": "2018-06-30",
+            "value": "-0.01"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2018-04-01",
+            "id": "From2018-04-01to2018-06-30",
+            "through": "2018-06-30",
+            "value": "38776436"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "-0.00"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "50774989"
+          }
+        ]
+      },
+      "filed": "2019-08-13",
+      "fsd_filed": "2019-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -17,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "05c": {
+      "accepted_et": "2020-08-13T11:34:21-04:00",
+      "accession": "0001477932-20-004814",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "-0.28"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "15332130"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "-0.06"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "17641667"
+          }
+        ]
+      },
+      "filed": "2020-08-13",
+      "fsd_filed": "2020-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -21,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "06a": {
+      "accepted_et": "2019-08-14T15:52:09-04:00",
+      "accession": "0001185185-19-001143",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "c31_From1Apr2018To30Jun2018",
+            "through": "2018-06-30",
+            "value": "0.10"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2018-04-01",
+            "id": "c31_From1Apr2018To30Jun2018",
+            "through": "2018-06-30",
+            "value": "3204000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "c30_From1Apr2019To30Jun2019",
+            "through": "2019-06-30",
+            "value": "0.08"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "c30_From1Apr2019To30Jun2019",
+            "through": "2019-06-30",
+            "value": "3204000"
+          }
+        ]
+      },
+      "filed": "2019-08-14",
+      "fsd_filed": "2019-08-14",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -9,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "06b": {
+      "accepted_et": "2020-08-13T17:10:09-04:00",
+      "accession": "0001185185-20-001158",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "c31_From1Apr2019To30Jun2019",
+            "through": "2019-06-30",
+            "value": "0.02"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "c31_From1Apr2019To30Jun2019",
+            "through": "2019-06-30",
+            "value": "12816000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "c30_From1Apr2020To30Jun2020",
+            "through": "2020-06-30",
+            "value": "0.01"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "c30_From1Apr2020To30Jun2020",
+            "through": "2020-06-30",
+            "value": "12816000"
+          }
+        ]
+      },
+      "filed": "2020-08-13",
+      "fsd_filed": "2020-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -9,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "07a": {
+      "accepted_et": "2019-08-05T13:26:52-04:00",
+      "accession": "0000717538-19-000178",
+      "days_after_actual_end": 36,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "0.67"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "14480000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "0.62"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "14527000"
+          }
+        ]
+      },
+      "filed": "2019-08-05",
+      "fsd_filed": "2019-08-05",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 8,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "07b": {
+      "accepted_et": "2020-08-06T10:59:58-04:00",
+      "accession": "0000717538-20-000165",
+      "days_after_actual_end": 37,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i8d5cb4ecd62842818ca3882104f0fa6e_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0.60"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i8d5cb4ecd62842818ca3882104f0fa6e_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0.60"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i8d5cb4ecd62842818ca3882104f0fa6e_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0.60"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "i8d5cb4ecd62842818ca3882104f0fa6e_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "14963000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "i8d5cb4ecd62842818ca3882104f0fa6e_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "14963000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "icffa011974684ae8a7f55a195fe23765_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "0.61"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "icffa011974684ae8a7f55a195fe23765_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "0.61"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "icffa011974684ae8a7f55a195fe23765_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "0.61"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "icffa011974684ae8a7f55a195fe23765_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "14998000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "icffa011974684ae8a7f55a195fe23765_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "14998000"
+          }
+        ]
+      },
+      "filed": "2020-08-06",
+      "fsd_filed": "2020-08-06",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 2,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "08a": {
+      "accepted_et": "2019-08-12T16:04:10-04:00",
+      "accession": "0001654954-19-009237",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2018-03-31",
+            "id": "From2018-03-31to2018-06-29",
+            "through": "2018-06-29",
+            "value": "0.11"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2018-03-31",
+            "id": "From2018-03-31to2018-06-29",
+            "through": "2018-06-29",
+            "value": "4931201"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2019-03-30",
+            "id": "From2019-03-30to2019-06-28",
+            "through": "2019-06-28",
+            "value": "0.09"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-03-30",
+            "id": "From2019-03-30to2019-06-28",
+            "through": "2019-06-28",
+            "value": "4631299"
+          }
+        ]
+      },
+      "filed": "2019-08-12",
+      "fsd_filed": "2019-08-12",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -10,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-28",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "08b": {
+      "accepted_et": "2020-08-11T17:25:31-04:00",
+      "accession": "0001654954-20-008882",
+      "days_after_actual_end": 42,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "0.23"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "9939668"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "0.09"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "13549727"
+          }
+        ]
+      },
+      "filed": "2020-08-11",
+      "fsd_filed": "2020-08-11",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 29,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "09a": {
+      "accepted_et": "2019-08-08T16:15:30-04:00",
+      "accession": "0000318833-19-000041",
+      "days_after_actual_end": 39,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "-1.04"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "FD2018Q2QTD",
+            "through": "2018-06-30",
+            "value": "30003000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "0.20"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "FD2019Q2QTD",
+            "through": "2019-06-30",
+            "value": "30467000"
+          }
+        ]
+      },
+      "filed": "2019-08-08",
+      "fsd_filed": "2019-08-08",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 30,
+      "index_available": true,
+      "package_header_stamp": "2019-08-08",
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "only_in_original",
+        "eps": "agrees",
+        "shares": "only_in_original"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "09b": {
+      "accepted_et": "2020-08-06T19:58:11-04:00",
+      "accession": "0000318833-20-000064",
+      "days_after_actual_end": 38,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i475c47680f884da6ba2ddbe75c4d38b6_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0.20"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "i475c47680f884da6ba2ddbe75c4d38b6_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "30467000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "i475c47680f884da6ba2ddbe75c4d38b6_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "30467000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "i3130024cd7794e7a909f6203eb45058c_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "-0.44"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "i3130024cd7794e7a909f6203eb45058c_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "30628000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "i3130024cd7794e7a909f6203eb45058c_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "30628000"
+          }
+        ]
+      },
+      "filed": "2020-08-07",
+      "fsd_filed": "2020-08-07",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -11,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "10a": {
+      "accepted_et": "2019-08-07T07:27:06-04:00",
+      "accession": "0001564590-19-029654",
+      "days_after_actual_end": 38,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "C_0001008848_20180401_20180630",
+            "through": "2018-06-30",
+            "value": "0.98"
+          },
+          {
+            "decimals": "2",
+            "from": "2018-04-01",
+            "id": "C_0001008848_20180401_20180630",
+            "through": "2018-06-30",
+            "value": "0.98"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "C_0001008848_20180401_20180630",
+            "through": "2018-06-30",
+            "value": "47201000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2018-04-01",
+            "id": "C_0001008848_20180401_20180630",
+            "through": "2018-06-30",
+            "value": "47201000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "-0.58"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "-0.58"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "47486000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "47486000"
+          }
+        ]
+      },
+      "filed": "2019-08-07",
+      "fsd_filed": "2019-08-07",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -6,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2019-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "10b": {
+      "accepted_et": "2020-08-07T18:37:10-04:00",
+      "accession": "0001564590-20-038393",
+      "days_after_actual_end": 38,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "-0.58"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "-0.58"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "47486000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "C_0001008848_20190401_20190630",
+            "through": "2019-06-30",
+            "value": "47486000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "-0.37"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "-0.37"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "47705000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "47705000"
+          }
+        ]
+      },
+      "filed": "2020-08-07",
+      "fsd_filed": "2020-08-10",
+      "fsd_minus_filed_days": 3,
+      "fsd_minus_index_seconds": -10,
+      "index_available": true,
+      "package_header_stamp": "2020-08-26",
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "10c": {
+      "accepted_et": "2021-08-12T16:56:14-04:00",
+      "accession": "0001564590-21-044034",
+      "days_after_actual_end": 43,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "-2.19"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "-2.19"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "7960000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "C_0001008848_20200401_20200630",
+            "through": "2020-06-30",
+            "value": "7960000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2021-04-01",
+            "id": "C_0001008848_20210401_20210630",
+            "through": "2021-06-30",
+            "value": "-2.29"
+          },
+          {
+            "decimals": "2",
+            "from": "2021-04-01",
+            "id": "C_0001008848_20210401_20210630",
+            "through": "2021-06-30",
+            "value": "-2.29"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2021-04-01",
+            "id": "C_0001008848_20210401_20210630",
+            "through": "2021-06-30",
+            "value": "9992000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2021-04-01",
+            "id": "C_0001008848_20210401_20210630",
+            "through": "2021-06-30",
+            "value": "9992000"
+          }
+        ]
+      },
+      "filed": "2021-08-12",
+      "fsd_filed": "2021-08-12",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -14,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2021-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "11a": {
+      "accepted_et": "2020-08-12T17:12:37-04:00",
+      "accession": "0001437749-20-017682",
+      "days_after_actual_end": 43,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "d_2019-04-01_2019-06-30",
+            "through": "2019-06-30",
+            "value": "-0.33"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "d_2019-04-01_2019-06-30",
+            "through": "2019-06-30",
+            "value": "28386119"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "0.01"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "63164403"
+          }
+        ]
+      },
+      "filed": "2020-08-12",
+      "fsd_filed": "2020-08-12",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 23,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "11b": {
+      "accepted_et": "2021-08-13T17:01:16-04:00",
+      "accession": "0001437749-21-019912",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "0.21"
+          },
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "0.21"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "3947728"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "d_2020-04-01_2020-06-30",
+            "through": "2020-06-30",
+            "value": "3948000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2021-04-01",
+            "id": "d_2021-04-01_2021-06-30",
+            "through": "2021-06-30",
+            "value": "-0.40"
+          },
+          {
+            "decimals": "INF",
+            "from": "2021-04-01",
+            "id": "d_2021-04-01_2021-06-30",
+            "through": "2021-06-30",
+            "value": "-0.40"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2021-04-01",
+            "id": "d_2021-04-01_2021-06-30",
+            "through": "2021-06-30",
+            "value": "29174565"
+          },
+          {
+            "decimals": "-3",
+            "from": "2021-04-01",
+            "id": "d_2021-04-01_2021-06-30",
+            "through": "2021-06-30",
+            "value": "29175000"
+          }
+        ]
+      },
+      "filed": "2021-08-13",
+      "fsd_filed": "2021-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -16,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2021-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "multiple_rounding_compatible",
+        "eps": "agrees",
+        "shares": "multiple_rounding_compatible"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "12a": {
+      "accepted_et": "2020-08-14T16:51:27-04:00",
+      "accession": "0001558370-20-010685",
+      "days_after_actual_end": 45,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "3",
+            "from": "2019-04-01",
+            "id": "Duration_4_1_2019_To_6_30_2019",
+            "through": "2019-06-30",
+            "value": "-0.004"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2019-04-01",
+            "id": "Duration_4_1_2019_To_6_30_2019",
+            "through": "2019-06-30",
+            "value": "221728764"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "3",
+            "from": "2020-04-01",
+            "id": "Duration_4_1_2020_To_6_30_2020",
+            "through": "2020-06-30",
+            "value": "-0.013"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2020-04-01",
+            "id": "Duration_4_1_2020_To_6_30_2020",
+            "through": "2020-06-30",
+            "value": "1273314893"
+          }
+        ]
+      },
+      "filed": "2020-08-14",
+      "fsd_filed": "2020-08-14",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": -27,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "only_in_original",
+        "eps": "agrees",
+        "shares": "only_in_original"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "12b": {
+      "accepted_et": "2021-08-13T11:05:57-04:00",
+      "accession": "0001558370-21-011615",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "Duration_4_1_2020_To_6_30_2020_WeoaZoKqpkKpg3_lewDUiQ",
+            "through": "2020-06-30",
+            "value": "-6.53"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "0",
+            "from": "2020-04-01",
+            "id": "Duration_4_1_2020_To_6_30_2020_WeoaZoKqpkKpg3_lewDUiQ",
+            "through": "2020-06-30",
+            "value": "2540588"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2021-04-01",
+            "id": "Duration_4_1_2021_To_6_30_2021_DOSq2GP6WkSQCR9B08xX5Q",
+            "through": "2021-06-30",
+            "value": "-1.34"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "0",
+            "from": "2021-04-01",
+            "id": "Duration_4_1_2021_To_6_30_2021_DOSq2GP6WkSQCR9B08xX5Q",
+            "through": "2021-06-30",
+            "value": "3737564"
+          }
+        ]
+      },
+      "filed": "2021-08-13",
+      "fsd_filed": "2021-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 3,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2021-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "only_in_original",
+        "eps": "agrees",
+        "shares": "only_in_original"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "13a": {
+      "accepted_et": "2020-08-05T16:38:42-04:00",
+      "accession": "0001635282-20-000056",
+      "days_after_actual_end": 36,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i8e567a6b57254bd08b6086cc8bff4a84_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0"
+          },
+          {
+            "decimals": "2",
+            "from": "2019-04-01",
+            "id": "i8e567a6b57254bd08b6086cc8bff4a84_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "0"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "i8e567a6b57254bd08b6086cc8bff4a84_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "65535000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2019-04-01",
+            "id": "i8e567a6b57254bd08b6086cc8bff4a84_D20190401-20190630",
+            "through": "2019-06-30",
+            "value": "65535000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "i8b2dd161bd98491abf3bd696f558fdc4_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "-0.05"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "i8b2dd161bd98491abf3bd696f558fdc4_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "-0.05"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "i8b2dd161bd98491abf3bd696f558fdc4_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "68290000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "i8b2dd161bd98491abf3bd696f558fdc4_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "68290000"
+          }
+        ]
+      },
+      "filed": "2020-08-05",
+      "fsd_filed": "2020-08-05",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 18,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "dash",
+        "eps": "agrees"
+      }
+    },
+    "13b": {
+      "accepted_et": "2021-08-04T16:13:30-04:00",
+      "accession": "0001635282-21-000103",
+      "days_after_actual_end": 35,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "i8ff810892d7443768074e5cbda6e87e5_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "-0.06"
+          },
+          {
+            "decimals": "2",
+            "from": "2020-04-01",
+            "id": "i8ff810892d7443768074e5cbda6e87e5_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "-0.06"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "i8ff810892d7443768074e5cbda6e87e5_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "68290000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2020-04-01",
+            "id": "i8ff810892d7443768074e5cbda6e87e5_D20200401-20200630",
+            "through": "2020-06-30",
+            "value": "68290000"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "2",
+            "from": "2021-04-01",
+            "id": "ica35342e7c8344738375030daa2d7274_D20210401-20210630",
+            "through": "2021-06-30",
+            "value": "-0.06"
+          },
+          {
+            "decimals": "2",
+            "from": "2021-04-01",
+            "id": "ica35342e7c8344738375030daa2d7274_D20210401-20210630",
+            "through": "2021-06-30",
+            "value": "-0.06"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "-3",
+            "from": "2021-04-01",
+            "id": "ica35342e7c8344738375030daa2d7274_D20210401-20210630",
+            "through": "2021-06-30",
+            "value": "85343000"
+          },
+          {
+            "decimals": "-3",
+            "from": "2021-04-01",
+            "id": "ica35342e7c8344738375030daa2d7274_D20210401-20210630",
+            "through": "2021-06-30",
+            "value": "85343000"
+          }
+        ]
+      },
+      "filed": "2021-08-04",
+      "fsd_filed": "2021-08-04",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 30,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2021-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "14a": {
+      "accepted_et": "2020-08-12T17:57:55-04:00",
+      "accession": "0001731122-20-000836",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "-0.11"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2019-04-01",
+            "id": "From2019-04-01to2019-06-30",
+            "through": "2019-06-30",
+            "value": "6045320"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "-0.04"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-01to2020-06-30",
+            "through": "2020-06-30",
+            "value": "11159661"
+          }
+        ]
+      },
+      "filed": "2020-08-13",
+      "fsd_filed": "2020-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 5,
+      "index_available": false,
+      "package_header_stamp": "2020-08-13",
+      "reported_end": "2020-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    },
+    "14b": {
+      "accepted_et": "2021-08-13T17:18:48-04:00",
+      "accession": "0001731122-21-001357",
+      "days_after_actual_end": 44,
+      "facts": {
+        "comparative_eps": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-012020-06-30",
+            "through": "2020-06-30",
+            "value": "-0.04"
+          }
+        ],
+        "comparative_shares": [
+          {
+            "decimals": "INF",
+            "from": "2020-04-01",
+            "id": "From2020-04-012020-06-30",
+            "through": "2020-06-30",
+            "value": "11159661"
+          }
+        ],
+        "eps": [
+          {
+            "decimals": "INF",
+            "from": "2021-04-01",
+            "id": "From2021-04-012021-06-30",
+            "through": "2021-06-30",
+            "value": "-0.10"
+          }
+        ],
+        "shares": [
+          {
+            "decimals": "INF",
+            "from": "2021-04-01",
+            "id": "From2021-04-012021-06-30",
+            "through": "2021-06-30",
+            "value": "12726911"
+          }
+        ]
+      },
+      "filed": "2021-08-13",
+      "fsd_filed": "2021-08-13",
+      "fsd_minus_filed_days": 0,
+      "fsd_minus_index_seconds": 12,
+      "index_available": true,
+      "package_header_stamp": null,
+      "reported_end": "2021-06-30",
+      "roles": {
+        "comparative_eps": "agrees",
+        "comparative_shares": "agrees",
+        "eps": "agrees",
+        "shares": "agrees"
+      },
+      "statement": {
+        "comparative_eps": "agrees",
+        "eps": "agrees"
+      }
+    }
+  },
+  "exceptions": {
+    "09a": "Instance link failed twice (502). Extracted EX-101.INS from the same SEC submission text. Matched primary table rows to the separate document.",
+    "10b": "EDGAR filing date differs from the FSD. Checked the full text header without changing either date.",
+    "14a": "Index failed (504), including the .htm variant. Used acceptance, report date, primary submission and EX-101.INS only from that accession's full SEC text."
+  },
+  "period_comparisons": {
+    "01a_01b": {
+      "earlier_as_reported": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "later_comparative": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "result": "agrees"
+    },
+    "02a_02b": {
+      "earlier_as_reported": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "later_comparative": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "result": "agrees"
+    },
+    "03a_03b": {
+      "earlier_as_reported": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "later_comparative": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "result": "agrees"
+    },
+    "04a_04b": {
+      "earlier_as_reported": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "later_comparative": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "result": "agrees"
+    },
+    "05a_05b": {
+      "earlier_as_reported": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "later_comparative": [
+        "2018-04-01",
+        "2018-06-30"
+      ],
+      "result": "agrees"
+    },
+    "05b_05c": {
+      "earlier_as_reported": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "agrees"
+    },
+    "06a_06b": {
+      "earlier_as_reported": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "agrees"
+    },
+    "07a_07b": {
+      "earlier_as_reported": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "agrees"
+    },
+    "08a_08b": {
+      "earlier_as_reported": [
+        "2019-03-30",
+        "2019-06-28"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "different"
+    },
+    "09a_09b": {
+      "earlier_as_reported": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "agrees"
+    },
+    "10a_10b": {
+      "earlier_as_reported": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "later_comparative": [
+        "2019-04-01",
+        "2019-06-30"
+      ],
+      "result": "agrees"
+    },
+    "10b_10c": {
+      "earlier_as_reported": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "later_comparative": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "result": "agrees"
+    },
+    "11a_11b": {
+      "earlier_as_reported": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "later_comparative": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "result": "agrees"
+    },
+    "12a_12b": {
+      "earlier_as_reported": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "later_comparative": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "result": "agrees"
+    },
+    "13a_13b": {
+      "earlier_as_reported": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "later_comparative": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "result": "agrees"
+    },
+    "14a_14b": {
+      "earlier_as_reported": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "later_comparative": [
+        "2020-04-01",
+        "2020-06-30"
+      ],
+      "result": "agrees"
+    }
+  },
+  "readings_sha256": "090a3ab1510ab6754114b8958998ef3f8a2d61b3c3ca6b14f5cb8460480e3c05",
+  "scope": "Purposive strata. Manual context notes are not causal labels. A dash is not read as zero. Multiple share counts compatible at reported precision were not collapsed.",
+  "screen_sha256": "7e9fd7a744f092671bfea89e5876201809480d25b9efafeef2a41492f182112e",
+  "sources": {
+    "epsv_000031883319000041_doc": {
+      "bytes": 1590756,
+      "retrieved_utc": "2026-12-31T05:12:45+00:00",
+      "sha256": "b1ba213269aa3273e3583d98255c4de59e842d7a1818af6088619d21590a6d7f",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883319000041/tisi-06302019x10q.htm"
+    },
+    "epsv_000031883319000041_full": {
+      "bytes": 10497502,
+      "retrieved_utc": "2026-12-31T05:12:53+00:00",
+      "sha256": "d843f73a978e10af4d4b5c51a1b4f98f7b50f5613892ac594fc82ec3e3c09d83",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883319000041/0000318833-19-000041.txt"
+    },
+    "epsv_000031883319000041_idx": {
+      "bytes": 12213,
+      "retrieved_utc": "2026-12-31T05:08:36+00:00",
+      "sha256": "8e00f1799b2151f06bfd7ad1e61c8077b2a353708e37bdf696c3e7fef191e3b0",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883319000041/0000318833-19-000041-index.html"
+    },
+    "epsv_000031883320000064_doc": {
+      "bytes": 3011567,
+      "retrieved_utc": "2026-12-31T05:08:51+00:00",
+      "sha256": "68a9e56d16ff44b784842da89b307664cf5f6413cdfaaf32fed659aff753dcf4",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883320000064/tisi-20200630.htm"
+    },
+    "epsv_000031883320000064_idx": {
+      "bytes": 12277,
+      "retrieved_utc": "2026-12-31T05:08:41+00:00",
+      "sha256": "9493fab0c89acc99763e35c588fdf6abb7485db5eceb5a1eb4b1fbe6495e09f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883320000064/0000318833-20-000064-index.html"
+    },
+    "epsv_000031883320000064_xml": {
+      "bytes": 3132417,
+      "retrieved_utc": "2026-12-31T05:08:47+00:00",
+      "sha256": "0ac12d3d3a6bf9321dc8548b5a8a8a02dda50f74d6df8c923094a8aeabd03b86",
+      "url": "https://www.sec.gov/Archives/edgar/data/318833/000031883320000064/tisi-20200630_htm.xml"
+    },
+    "epsv_000071753819000178_doc": {
+      "bytes": 4106062,
+      "retrieved_utc": "2026-12-31T05:08:01+00:00",
+      "sha256": "6bfc5e996ef884c3e544ce12f85a21aeb0c70a42e12ef4833b2a421ff51d2405",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753819000178/arowform10-qjune2019.htm"
+    },
+    "epsv_000071753819000178_idx": {
+      "bytes": 11766,
+      "retrieved_utc": "2026-12-31T05:07:52+00:00",
+      "sha256": "af8a499658b8bd204839a9311b2fd03c521a53972d38977e50644c0ce15f0089",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753819000178/0000717538-19-000178-index.html"
+    },
+    "epsv_000071753819000178_xml": {
+      "bytes": 5924220,
+      "retrieved_utc": "2026-12-31T05:07:57+00:00",
+      "sha256": "28e7180683ece907dd142ea676566ef3202a8d761c6904ce86df11d79d7deb62",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753819000178/arow-20190630.xml"
+    },
+    "epsv_000071753820000165_doc": {
+      "bytes": 6512786,
+      "retrieved_utc": "2026-12-31T05:08:16+00:00",
+      "sha256": "503d05d6755a332f5b7b3ee17bd6192af9627a8561e0e4d8a9eca5211d03938a",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753820000165/arow-20200630.htm"
+    },
+    "epsv_000071753820000165_idx": {
+      "bytes": 11800,
+      "retrieved_utc": "2026-12-31T05:08:04+00:00",
+      "sha256": "37bd7eb27136bd3fd651d0960650959d0bd6fdf6593d62b1602ad88a5a636d96",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753820000165/0000717538-20-000165-index.html"
+    },
+    "epsv_000071753820000165_xml": {
+      "bytes": 6447601,
+      "retrieved_utc": "2026-12-31T05:08:09+00:00",
+      "sha256": "463b6f367d057b6b1250a34dbf0ba75099b79c67a7328a39afc33cc6a80a5277",
+      "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753820000165/arow-20200630_htm.xml"
+    },
+    "epsv_000093303618000026_doc": {
+      "bytes": 1466884,
+      "retrieved_utc": "2026-12-31T05:06:55+00:00",
+      "sha256": "5c9216ae300c009c1df8011deddf73c6aada6e0ab984013ad9aecea20ec4699a",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303618000026/rac10-q_q22018.htm"
+    },
+    "epsv_000093303618000026_idx": {
+      "bytes": 11707,
+      "retrieved_utc": "2026-12-31T05:06:49+00:00",
+      "sha256": "f0465965b1d3b67b41db9013ee2abdd68d85f4bc800b7946e90a85d06692e6cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303618000026/0000933036-18-000026-index.html"
+    },
+    "epsv_000093303618000026_xml": {
+      "bytes": 1584948,
+      "retrieved_utc": "2026-12-31T05:06:52+00:00",
+      "sha256": "d1bc29393b0032eab5e3293ce01f783a949e4a387725929fae5d927fedee2e86",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303618000026/rcii-20180630.xml"
+    },
+    "epsv_000093303619000039_doc": {
+      "bytes": 2019871,
+      "retrieved_utc": "2026-12-31T05:07:04+00:00",
+      "sha256": "f00697fb457ae20304ebf5cb893607e6d78b4135470813dc6febbd4e1c98a356",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303619000039/rac10-qq22019.htm"
+    },
+    "epsv_000093303619000039_idx": {
+      "bytes": 134889,
+      "retrieved_utc": "2026-12-31T05:06:58+00:00",
+      "sha256": "4e2bcee033a40569c0857daf8dbcdbad9bd39016347912cf5a0ecebead2cbdfb",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303619000039/0000933036-19-000039-index.html"
+    },
+    "epsv_000093303619000039_xml": {
+      "bytes": 1499435,
+      "retrieved_utc": "2026-12-31T05:07:01+00:00",
+      "sha256": "35880e5d8cd4eeadfed0d7d252de75136a84d3c17db8625f99f91cc1bae9edb4",
+      "url": "https://www.sec.gov/Archives/edgar/data/933036/000093303619000039/rac10-qq22019_htm.xml"
+    },
+    "epsv_000102056918000082_doc": {
+      "bytes": 3891219,
+      "retrieved_utc": "2026-12-31T05:06:34+00:00",
+      "sha256": "1fab38ed154d455994af33c497215a996f595308283e31f1e78236e3bc555eb7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056918000082/irm2018630-10q.htm"
+    },
+    "epsv_000102056918000082_idx": {
+      "bytes": 12089,
+      "retrieved_utc": "2026-12-31T05:06:25+00:00",
+      "sha256": "22c0e3f2e47d50736079528eb1a0d7202fa777c2dba136f28dee022194a5a042",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056918000082/0001020569-18-000082-index.html"
+    },
+    "epsv_000102056918000082_xml": {
+      "bytes": 6200887,
+      "retrieved_utc": "2026-12-31T05:06:30+00:00",
+      "sha256": "1b2b545355d08817dce1cad01e5bf806a93fb6c0128ebbd71fcc6318e7397bc4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056918000082/irm-20180630.xml"
+    },
+    "epsv_000102056919000199_doc": {
+      "bytes": 5493079,
+      "retrieved_utc": "2026-12-31T05:06:46+00:00",
+      "sha256": "effd55711d47fc083a2403ad72f4ffaa85dd11db7a452055374c270315a81cc6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056919000199/irm2019630-10q.htm"
+    },
+    "epsv_000102056919000199_idx": {
+      "bytes": 11832,
+      "retrieved_utc": "2026-12-31T05:06:36+00:00",
+      "sha256": "37dc8f6ef4c67d24a0d6c97c4caa0b1335b640db585423f8e994a7ab270aebd3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056919000199/0001020569-19-000199-index.html"
+    },
+    "epsv_000102056919000199_xml": {
+      "bytes": 7312663,
+      "retrieved_utc": "2026-12-31T05:06:42+00:00",
+      "sha256": "2546066aa925cfb9b9f382824d8955feb56b69522972ef24403647dc8daf189b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056919000199/irm2019630-10q_htm.xml"
+    },
+    "epsv_000114420418043320_doc": {
+      "bytes": 447493,
+      "retrieved_utc": "2026-12-31T05:05:50+00:00",
+      "sha256": "af62a0db717270b992f03aabef4ee1e004bb6aa598c9ea02f68b91fbe2162e0b",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000114420418043320/tv498783_10q.htm"
+    },
+    "epsv_000114420418043320_idx": {
+      "bytes": 11734,
+      "retrieved_utc": "2026-12-31T05:05:43+00:00",
+      "sha256": "850c6436d632ad312717ac9fee3c2e44c9c49a9a57f637aa2d09c5737296ade5",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000114420418043320/0001144204-18-043320-index.html"
+    },
+    "epsv_000114420418043320_xml": {
+      "bytes": 973416,
+      "retrieved_utc": "2026-12-31T05:05:47+00:00",
+      "sha256": "6194d3fb94267976c4e90b1c54e7cbf742d016b1ddaa1a24908f5f9f3d2a2e86",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000114420418043320/aphb-20180630.xml"
+    },
+    "epsv_000118518519001143_doc": {
+      "bytes": 628492,
+      "retrieved_utc": "2026-12-31T05:07:41+00:00",
+      "sha256": "464979d2366f639c9e323f52044a4c0ea645b65d0f33ef37a2a359bd3d6aa2f7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518519001143/pacifichco20190630_10q.htm"
+    },
+    "epsv_000118518519001143_idx": {
+      "bytes": 11515,
+      "retrieved_utc": "2026-12-31T05:07:32+00:00",
+      "sha256": "4055000ce19235c27d13d837de693d890cac072dd469baebe3a969a8fd353f0b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518519001143/0001185185-19-001143-index.html"
+    },
+    "epsv_000118518519001143_xml": {
+      "bytes": 235912,
+      "retrieved_utc": "2026-12-31T05:07:38+00:00",
+      "sha256": "234765e688f5cb565f292e721936727a10263189e3868cd7d3bb7e7dcc1a9ef8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518519001143/pfho-20190630.xml"
+    },
+    "epsv_000118518520001158_doc": {
+      "bytes": 617656,
+      "retrieved_utc": "2026-12-31T05:07:50+00:00",
+      "sha256": "ff52686d414796b824e2381b33c4cd9331337402e973ddf392de9a0c0bf4d6b8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518520001158/pacifichco20200630_10q.htm"
+    },
+    "epsv_000118518520001158_idx": {
+      "bytes": 11515,
+      "retrieved_utc": "2026-12-31T05:07:43+00:00",
+      "sha256": "55ca0a13c5c144dadb9b24ae882c5c604a1be013ecb9d2df11d086a0ce7992bc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518520001158/0001185185-20-001158-index.html"
+    },
+    "epsv_000118518520001158_xml": {
+      "bytes": 228664,
+      "retrieved_utc": "2026-12-31T05:07:47+00:00",
+      "sha256": "18f1922801217514c6f5a2bc1435c634d9e9d1ec258021a9949d403fb02990b7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1138476/000118518520001158/pfho-20200630.xml"
+    },
+    "epsv_000143774920017682_doc": {
+      "bytes": 1803465,
+      "retrieved_utc": "2026-12-31T05:09:29+00:00",
+      "sha256": "76ec44f1371caab1fba255ea89b6df9d7f3b81fbac3fe73f8d9ba074a2d16f4a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774920017682/kmph20200630_10q.htm"
+    },
+    "epsv_000143774920017682_idx": {
+      "bytes": 11712,
+      "retrieved_utc": "2026-12-31T05:09:22+00:00",
+      "sha256": "c583bfc3968ee7949aee702dd2e8ebeef902f1daaea9fe94e88853c150ef9f66",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774920017682/0001437749-20-017682-index.html"
+    },
+    "epsv_000143774920017682_xml": {
+      "bytes": 1421330,
+      "retrieved_utc": "2026-12-31T05:09:25+00:00",
+      "sha256": "f47e7906e4ab9d4136bb822b8afd5fd0de4a5ba4f5e4ba627632959752772352",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774920017682/kmph-20200630.xml"
+    },
+    "epsv_000143774921019912_doc": {
+      "bytes": 2349820,
+      "retrieved_utc": "2026-12-31T05:09:38+00:00",
+      "sha256": "d0a3a66a416f9573b2e6bff609735886a447f676f1ebeaee4b34af928e69514d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774921019912/kmph20210630_10q.htm"
+    },
+    "epsv_000143774921019912_idx": {
+      "bytes": 12771,
+      "retrieved_utc": "2026-12-31T05:09:31+00:00",
+      "sha256": "700e73b44939ba8ed2bb851aa2d4ed9b61024fd6794d9055d6a47b25ced66ece",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774921019912/0001437749-21-019912-index.html"
+    },
+    "epsv_000143774921019912_xml": {
+      "bytes": 1520279,
+      "retrieved_utc": "2026-12-31T05:09:34+00:00",
+      "sha256": "fb91541a68854a895e88411126c4900f0b88a76c17e135d9751c4c33dc2fb0c3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143774921019912/kmph20210630_10q_htm.xml"
+    },
+    "epsv_000147793218003853_doc": {
+      "bytes": 263335,
+      "retrieved_utc": "2026-12-31T05:07:12+00:00",
+      "sha256": "c4a2e5374448ae4b78892cb355ab694eb13e3fdf39387047282c5a911b75aab8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793218003853/dloc_10q.htm"
+    },
+    "epsv_000147793218003853_idx": {
+      "bytes": 11115,
+      "retrieved_utc": "2026-12-31T05:07:07+00:00",
+      "sha256": "b029a3d0988e7ea2103de8c3dbb48cc8c71f0dc7d07a6e7ab523c57368c6c3d9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793218003853/0001477932-18-003853-index.html"
+    },
+    "epsv_000147793218003853_xml": {
+      "bytes": 458587,
+      "retrieved_utc": "2026-12-31T05:07:09+00:00",
+      "sha256": "84b76799dd5878bccfcc3650e7d169b3d95b0424485cf63c0465db8e5f339065",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793218003853/dloc-20180630.xml"
+    },
+    "epsv_000147793219004706_doc": {
+      "bytes": 424803,
+      "retrieved_utc": "2026-12-31T05:07:20+00:00",
+      "sha256": "5ecede131f512d50e66e93efd29a71a627a36b040607ff7fd36fcb0695df7161",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793219004706/dloc_10q.htm"
+    },
+    "epsv_000147793219004706_idx": {
+      "bytes": 11765,
+      "retrieved_utc": "2026-12-31T05:07:14+00:00",
+      "sha256": "aeaec73120a1c4fed0e9e46675f38d7e49f789cfafde7e6e280cd3f7a6fea066",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793219004706/0001477932-19-004706-index.html"
+    },
+    "epsv_000147793219004706_xml": {
+      "bytes": 744525,
+      "retrieved_utc": "2026-12-31T05:07:17+00:00",
+      "sha256": "cc054058ab231c545b5845723a097d379614d84854c473955bbfe958f354aaba",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793219004706/dloc-20190630.xml"
+    },
+    "epsv_000147793220004814_doc": {
+      "bytes": 514226,
+      "retrieved_utc": "2026-12-31T05:07:28+00:00",
+      "sha256": "06331b41743934c2984877fdcab5d3c57147d81d6db7311da53a3a2ce1d03323",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793220004814/dloc_10q.htm"
+    },
+    "epsv_000147793220004814_idx": {
+      "bytes": 20877,
+      "retrieved_utc": "2026-12-31T05:07:23+00:00",
+      "sha256": "0d00289519c3ddee44e53dd7bbd5c9b3f019ce5c0ad5b21e6e490c7561af45b6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793220004814/0001477932-20-004814-index.html"
+    },
+    "epsv_000147793220004814_xml": {
+      "bytes": 718647,
+      "retrieved_utc": "2026-12-31T05:07:25+00:00",
+      "sha256": "9734e760e7b3585cdfb5ef37e1433c9f7211ecc789e468e7b4e6a5a03fc794ae",
+      "url": "https://www.sec.gov/Archives/edgar/data/1407878/000147793220004814/dloc-20200630.xml"
+    },
+    "epsv_000155837019008168_doc": {
+      "bytes": 1624533,
+      "retrieved_utc": "2026-12-31T05:06:03+00:00",
+      "sha256": "f880160882ce19f0ae1b1e7cc0fc01232631ecaedfa61889ec0c1dcf3390641f",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000155837019008168/armp-20190630x10q.htm"
+    },
+    "epsv_000155837019008168_idx": {
+      "bytes": 14766,
+      "retrieved_utc": "2026-12-31T05:05:53+00:00",
+      "sha256": "a2530f84ddf1ed3db05e0f1a330c8192c5a1a39d248b52a85fc7cba1f11dc5fe",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000155837019008168/0001558370-19-008168-index.html"
+    },
+    "epsv_000155837019008168_xml": {
+      "bytes": 1145575,
+      "retrieved_utc": "2026-12-31T05:05:58+00:00",
+      "sha256": "263c491a8c7068c280431fced3c8aebb19a77048827a382620a6e1740a7347cf",
+      "url": "https://www.sec.gov/Archives/edgar/data/921114/000155837019008168/armp-20190630.xml"
+    },
+    "epsv_000155837020010685_doc": {
+      "bytes": 2038818,
+      "retrieved_utc": "2026-12-31T05:09:49+00:00",
+      "sha256": "c185c000e3fb51a10d9c8adec40e690fe4b269e28c29ec4181ea68b393e8b196",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837020010685/mdwt-20200630x10q.htm"
+    },
+    "epsv_000155837020010685_idx": {
+      "bytes": 11688,
+      "retrieved_utc": "2026-12-31T05:09:41+00:00",
+      "sha256": "5385a32ec8cd81eb504bf8ba2852a7cc079d982e4a3d8f0614dbbc833a2449b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837020010685/0001558370-20-010685-index.html"
+    },
+    "epsv_000155837020010685_xml": {
+      "bytes": 4063979,
+      "retrieved_utc": "2026-12-31T05:09:46+00:00",
+      "sha256": "95a0a4548e8ae97b6b676a151873fc72eccc395c9bd8494fb254794448f3a99f",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837020010685/mdwt-20200630.xml"
+    },
+    "epsv_000155837021011615_doc": {
+      "bytes": 3712599,
+      "retrieved_utc": "2026-12-31T05:10:01+00:00",
+      "sha256": "afb5e5e7cdc8482fd9ca90810f4ad3611bd73ffc451b49059af874fcf4103ee7",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837021011615/mdwt-20210630x10q.htm"
+    },
+    "epsv_000155837021011615_idx": {
+      "bytes": 11755,
+      "retrieved_utc": "2026-12-31T05:09:52+00:00",
+      "sha256": "5daf2d0a5135f2926d0b6e95b529a6b1aa7ccb87b5f6e266ba907c87c19f733d",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837021011615/0001558370-21-011615-index.html"
+    },
+    "epsv_000155837021011615_xml": {
+      "bytes": 4495435,
+      "retrieved_utc": "2026-12-31T05:09:57+00:00",
+      "sha256": "b45e43d8dfdb20a0e8fb6faf64299193c692f9dea368550fc2a9b3c77e69d48e",
+      "url": "https://www.sec.gov/Archives/edgar/data/355379/000155837021011615/mdwt-20210630x10q_htm.xml"
+    },
+    "epsv_000156459019029654_doc": {
+      "bytes": 2210872,
+      "retrieved_utc": "2026-12-31T05:09:01+00:00",
+      "sha256": "eb9294f3e9b57b80aaf2c1c1a3b3735eaa5f8cb79ac7fb6183ca93910869f9d9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459019029654/acor-10q_20190630.htm"
+    },
+    "epsv_000156459019029654_idx": {
+      "bytes": 12413,
+      "retrieved_utc": "2026-12-31T05:08:54+00:00",
+      "sha256": "3e3e870c7036408b03a3e8cd5564ccda1de74f1c59c5ab685452fdf2066dd1ce",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459019029654/0001564590-19-029654-index.html"
+    },
+    "epsv_000156459019029654_xml": {
+      "bytes": 1854343,
+      "retrieved_utc": "2026-12-31T05:08:57+00:00",
+      "sha256": "20e2b63c1b6347fe6c227185eccbc32d73a59970d28af624919aca6e23717288",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459019029654/acor-10q_20190630_htm.xml"
+    },
+    "epsv_000156459020038393_doc": {
+      "bytes": 2414824,
+      "retrieved_utc": "2026-12-31T05:09:10+00:00",
+      "sha256": "2168a7c8a8e707d453af7b3c88f82584d71ebaaa31bf0a4f381381a3999e2d4b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459020038393/acor-10q_20200630.htm"
+    },
+    "epsv_000156459020038393_full": {
+      "bytes": 9756790,
+      "retrieved_utc": "2026-12-31T05:14:10+00:00",
+      "sha256": "f17df4127f49ebcde6fc871035fedc94fefb676cb8eeb94c326c6ac73bf6d008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459020038393/0001564590-20-038393.txt"
+    },
+    "epsv_000156459020038393_idx": {
+      "bytes": 11751,
+      "retrieved_utc": "2026-12-31T05:09:03+00:00",
+      "sha256": "eb804da11741cd0231dd725225e59640ee386092f7bc73b2effc60d16235e375",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459020038393/0001564590-20-038393-index.html"
+    },
+    "epsv_000156459020038393_xml": {
+      "bytes": 2080129,
+      "retrieved_utc": "2026-12-31T05:09:07+00:00",
+      "sha256": "47a9c432aa97df212c0b8dead8817dcc20c00d4dfef159be93d0d82a26353489",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459020038393/acor-10q_20200630_htm.xml"
+    },
+    "epsv_000156459021044034_doc": {
+      "bytes": 2209688,
+      "retrieved_utc": "2026-12-31T05:09:20+00:00",
+      "sha256": "a791300010b139123cdf0c8201f6619ba895fcafabbe606ddf8d0edf9375857d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459021044034/acor-10q_20210630.htm"
+    },
+    "epsv_000156459021044034_idx": {
+      "bytes": 11757,
+      "retrieved_utc": "2026-12-31T05:09:13+00:00",
+      "sha256": "24ad5885068010650b9e1468e78c28316e2278b4e45a0915979187e0158c1845",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459021044034/0001564590-21-044034-index.html"
+    },
+    "epsv_000156459021044034_xml": {
+      "bytes": 1950806,
+      "retrieved_utc": "2026-12-31T05:09:16+00:00",
+      "sha256": "13f433e9d058bd8557c83ead7f5f2f160aa83c7286021f64e87139c7f09c86cf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459021044034/acor-10q_20210630_htm.xml"
+    },
+    "epsv_000162828018011119_doc": {
+      "bytes": 1371992,
+      "retrieved_utc": "2026-12-31T05:06:13+00:00",
+      "sha256": "3292b1e780cbefb9a9775904ae060388d7adcee98ac92f2d86e621b81c62c50d",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828018011119/a10q-q22018.htm"
+    },
+    "epsv_000162828018011119_idx": {
+      "bytes": 11713,
+      "retrieved_utc": "2026-12-31T05:06:06+00:00",
+      "sha256": "c44bee04d65cee2f22ec86f38f501827859859f54fe398b71346a505eb482057",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828018011119/0001628280-18-011119-index.html"
+    },
+    "epsv_000162828018011119_xml": {
+      "bytes": 1776395,
+      "retrieved_utc": "2026-12-31T05:06:10+00:00",
+      "sha256": "3b9c126c980ea510afa49f299fe456c42374598ee8e72cf4b2ac341c1756bdbb",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828018011119/falc-20180630.xml"
+    },
+    "epsv_000162828019010762_doc": {
+      "bytes": 1329249,
+      "retrieved_utc": "2026-12-31T05:06:22+00:00",
+      "sha256": "0d1a89d42c04b07b0941a1d040d93e79400a9eb5101bf6994a3c13512737ed6e",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828019010762/a10q-q22019.htm"
+    },
+    "epsv_000162828019010762_idx": {
+      "bytes": 12043,
+      "retrieved_utc": "2026-12-31T05:06:16+00:00",
+      "sha256": "2bc1f02ad6c40496d7af45ad5cf81f5faa0f5d38b2820303dafbad17486395ff",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828019010762/0001628280-19-010762-index.html"
+    },
+    "epsv_000162828019010762_xml": {
+      "bytes": 1408909,
+      "retrieved_utc": "2026-12-31T05:06:19+00:00",
+      "sha256": "ab05ee97d886d15ee2cbadf546b1ae0ece8594b7646641dd60a3e36f0846ce86",
+      "url": "https://www.sec.gov/Archives/edgar/data/922521/000162828019010762/falc-20190630.xml"
+    },
+    "epsv_000163528220000056_doc": {
+      "bytes": 2380021,
+      "retrieved_utc": "2026-12-31T05:10:39+00:00",
+      "sha256": "096c9de1c3e9f277e3b819dfb43078e5369858f9f45376210d209d2a2a5e586a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528220000056/rmni-20200630.htm"
+    },
+    "epsv_000163528220000056_idx": {
+      "bytes": 11906,
+      "retrieved_utc": "2026-12-31T05:10:32+00:00",
+      "sha256": "44d6a9828fa928df535376b573149b05f6ba744302338303110d0ffbfdf3f15d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528220000056/0001635282-20-000056-index.html"
+    },
+    "epsv_000163528220000056_xml": {
+      "bytes": 1884844,
+      "retrieved_utc": "2026-12-31T05:10:35+00:00",
+      "sha256": "0b1196032f3c619f338a3afccd0afe938fd5531529e696acf1cd6a79003fb822",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528220000056/rmni-20200630_htm.xml"
+    },
+    "epsv_000163528221000103_doc": {
+      "bytes": 1880340,
+      "retrieved_utc": "2026-12-31T05:10:52+00:00",
+      "sha256": "59fd1622b3c3f5bb5cb25cc67015884f6110aec3126e5a5b65279119cdf85753",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528221000103/rmni-20210630.htm"
+    },
+    "epsv_000163528221000103_idx": {
+      "bytes": 11906,
+      "retrieved_utc": "2026-12-31T05:10:46+00:00",
+      "sha256": "a0455bb9197e77a3eb449f6cd56020e8ac4935d7852f66475e5880d114b6d6b2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528221000103/0001635282-21-000103-index.html"
+    },
+    "epsv_000163528221000103_xml": {
+      "bytes": 1462136,
+      "retrieved_utc": "2026-12-31T05:10:49+00:00",
+      "sha256": "969a9556c45288710db5813dbb21c928d84521f4a98bb1eaaa5c703b0090e8b4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635282/000163528221000103/rmni-20210630_htm.xml"
+    },
+    "epsv_000165495419009237_doc": {
+      "bytes": 759923,
+      "retrieved_utc": "2026-12-31T05:08:25+00:00",
+      "sha256": "1936bdce5d26f0fc37c2186f80737f03e6505a1211f386355005a82ba8e981a8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495419009237/ccni_10q.htm"
+    },
+    "epsv_000165495419009237_idx": {
+      "bytes": 11671,
+      "retrieved_utc": "2026-12-31T05:08:20+00:00",
+      "sha256": "9e94734a1f23440c27b6ad63bf6a9d02d4b8b4777bd5ca1671cf49b45603c973",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495419009237/0001654954-19-009237-index.html"
+    },
+    "epsv_000165495419009237_xml": {
+      "bytes": 376610,
+      "retrieved_utc": "2026-12-31T05:08:23+00:00",
+      "sha256": "615e157541bb5479ac573c2a58ee50e077478e110577be5f1ebd2d3850cef372",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495419009237/ccni-20190329.xml"
+    },
+    "epsv_000165495420008882_doc": {
+      "bytes": 799091,
+      "retrieved_utc": "2026-12-31T05:08:34+00:00",
+      "sha256": "02a214bec0b54932ff6ba3e8cb94382bcf89cf31a1232f9ba34eb159468bfc84",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495420008882/hqi_10q.htm"
+    },
+    "epsv_000165495420008882_idx": {
+      "bytes": 11854,
+      "retrieved_utc": "2026-12-31T05:08:28+00:00",
+      "sha256": "93f2689e143e3792dd39f57edae99b7a556939f2d30ab8d53005b3563be32257",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495420008882/0001654954-20-008882-index.html"
+    },
+    "epsv_000165495420008882_xml": {
+      "bytes": 404590,
+      "retrieved_utc": "2026-12-31T05:08:31+00:00",
+      "sha256": "831dc7c70573ba615f689e4287823acacba7d31c36cdf1563e3822049aa0fe10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140102/000165495420008882/hqi-20200630.xml"
+    },
+    "epsv_000173112220000836_full": {
+      "bytes": 2051291,
+      "retrieved_utc": "2026-12-31T05:14:13+00:00",
+      "sha256": "bbd3eae10033e94064efd976e3c703641beb601e16461e2d2f8e4d921aa88028",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781405/000173112220000836/0001731122-20-000836.txt"
+    },
+    "epsv_000173112221001357_doc": {
+      "bytes": 505735,
+      "retrieved_utc": "2026-12-31T05:12:03+00:00",
+      "sha256": "e566f5ca6b8e6659e137abd4022c33729f65884b0b65e47895236411b05b8b1b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781405/000173112221001357/e3010_10-q.htm"
+    },
+    "epsv_000173112221001357_idx": {
+      "bytes": 11006,
+      "retrieved_utc": "2026-12-31T05:11:58+00:00",
+      "sha256": "47fcc9a78bf3b34cd975d29c9277856ac64fab4240192db20ad13d108ffe99a1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781405/000173112221001357/0001731122-21-001357-index.html"
+    },
+    "epsv_000173112221001357_xml": {
+      "bytes": 349790,
+      "retrieved_utc": "2026-12-31T05:12:00+00:00",
+      "sha256": "340eff0d676073d9c83bf1119df245ff3cee87d4130677b70b58a2356f185303",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781405/000173112221001357/e3010_10-q_htm.xml"
+    }
+  },
+  "summary": {
+    "context_labels": {
+      "accounting_predecessor": 2,
+      "accounting_revision": 2,
+      "equal": 3,
+      "share_basis": 5,
+      "share_basis_and_scope": 1,
+      "unresolved": 1
+    },
+    "different_to_second": 30,
+    "diluted_shares_xml": {
+      "agrees": 44,
+      "multiple_rounding_compatible": 6,
+      "only_in_original": 10
+    },
+    "eps_statement": {
+      "agrees": 59,
+      "dash": 1
+    },
+    "eps_xml": {
+      "agrees": 60
+    },
+    "filed_discrepancies": [
+      "10b"
+    ],
+    "filings": 30,
+    "fsd_minus_edgar_accept_seconds": [
+      -28,
+      30
+    ],
+    "index_available": 29,
+    "packages": 3,
+    "quarter_discrepancies": [
+      "08a_08b"
+    ],
+    "quarters": {
+      "agrees": 15,
+      "different": 1
+    }
+  }
+}

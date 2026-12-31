@@ -30,6 +30,8 @@ EXTRA = {
     "sector_transition": ("sector_transition",),
     "ownership": ("ownership_frame", "ownership"),
     "australia": ("australia",),
+    "eps_vintages": ("eps_vintages",),
+    "eps_review": ("eps_review",),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -93,6 +95,11 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
+    if name == "eps_vintages":
+        reused = read("reading_results")["reference_archive"]
+        if reused["sha256"] != read(name)["reading_2019_sha256"]:
+            raise ValueError("EPS diagnostic references a different filing archive")
+        extra.append(reused)
     if name == "reading_provenance":
         for trial in ("reading", "replication"):
             sample = read(trial + "_sample")

@@ -1,0 +1,490 @@
+{
+  "guide": "Codes a,b,c denote the previous, current and (only in two leakage cases) later 10-Q. The row indexes are zero based after normalization. A null means a printed dash, not a read zero. Context is human judgement after seeing the screen, not an algorithmic diagnosis.",
+  "statements": {
+    "01a": {
+      "accession": "0001144204-18-043320",
+      "quarter_header": 74,
+      "years": 75,
+      "eps": 95,
+      "current": "-0.19",
+      "comparative": "-1.46",
+      "row_digest": "9323d90775c77307633f806805b7039e389f79200b411d372cff9af8e143e3fe"
+    },
+    "01b": {
+      "accession": "0001558370-19-008168",
+      "quarter_header": 97,
+      "years": 99,
+      "eps": 123,
+      "current": "-0.69",
+      "comparative": "-0.68",
+      "row_digest": "041c388844609b4a6ba29345f9921d569f33fc4c1e7de7f6cff4ed7bd6fb1e65"
+    },
+    "02a": {
+      "accession": "0001628280-18-011119",
+      "quarter_header": 95,
+      "years": 96,
+      "eps": 122,
+      "current": "-0.02",
+      "comparative": "-0.02",
+      "row_digest": "b7ff49c4cdc3f5fbfef4d0ea62657599e5b98f2b7b1eb213e80193e5bbae148b"
+    },
+    "02b": {
+      "accession": "0001628280-19-010762",
+      "quarter_header": 99,
+      "years": 100,
+      "eps": 126,
+      "current": "-0.27",
+      "comparative": "-1.54",
+      "row_digest": "2bbab52a15c760c77f673cba3a3ef87ef735855ea417b011610ce2368d82914e"
+    },
+    "03a": {
+      "accession": "0001020569-18-000082",
+      "quarter_header": 105,
+      "years": 106,
+      "eps": 135,
+      "current": "0.33",
+      "comparative": "0.30",
+      "row_digest": "b11653df6d97e1446cd0b5b590496e49f53830ef16f41b3109c8bbfdd5c560a1"
+    },
+    "03b": {
+      "accession": "0001020569-19-000199",
+      "quarter_header": 114,
+      "years": 115,
+      "eps": 143,
+      "current": "0.32",
+      "comparative": "0.32",
+      "row_digest": "ab6e96c850c062060235340c263b4c47a9569c77239acdaeb4bee3fd62e019ae"
+    },
+    "04a": {
+      "accession": "0000933036-18-000026",
+      "quarter_header": 67,
+      "years": 68,
+      "eps": 106,
+      "current": "0.25",
+      "comparative": "-0.17",
+      "row_digest": "cf85c2878a775521149bddf1efbf69b9c025304cad54df5c8aba34bac6307824"
+    },
+    "04b": {
+      "accession": "0000933036-19-000039",
+      "quarter_header": 72,
+      "years": 73,
+      "eps": 110,
+      "current": "1.70",
+      "comparative": "0.25",
+      "row_digest": "8ee0f3b12945e4d8baf05c980827668ef66fddb129361260ba2d1765e8716a9e"
+    },
+    "05a": {
+      "accession": "0001477932-18-003853",
+      "quarter_header": 82,
+      "years": 83,
+      "eps": 111,
+      "current": "-0.01",
+      "comparative": "0.00",
+      "row_digest": "712f50059878b2a7ef5a62a2dd73eb26ac325c15a604c0f686c1188b6967911d"
+    },
+    "05b": {
+      "accession": "0001477932-19-004706",
+      "quarter_header": 93,
+      "years": 94,
+      "eps": 125,
+      "current": "0.00",
+      "comparative": "-0.01",
+      "row_digest": "55119382016153ec7555ae8c2d13a3f5aea7397e1eb9cf7357dcd7461b88e5f6"
+    },
+    "05c": {
+      "accession": "0001477932-20-004814",
+      "quarter_header": 85,
+      "years": 86,
+      "eps": 127,
+      "current": "-0.06",
+      "comparative": "-0.28",
+      "row_digest": "02574d9eae9b18d96b200950617e7ccaa3f9351f09c663620f8b0a260d961224"
+    },
+    "06a": {
+      "accession": "0001185185-19-001143",
+      "quarter_header": 96,
+      "years": 97,
+      "eps": 131,
+      "current": "0.08",
+      "comparative": "0.10",
+      "row_digest": "7a967ad42e526a5d11f8ef845b816dac634ad0f5ea5d1da992bb4d3bc1b492c2"
+    },
+    "06b": {
+      "accession": "0001185185-20-001158",
+      "quarter_header": 97,
+      "years": 98,
+      "eps": 132,
+      "current": "0.01",
+      "comparative": "0.02",
+      "row_digest": "7dc90b74f5063e5038b8014a4f6dcc4f49996f62b079485cd649dc945c4d01bf"
+    },
+    "07a": {
+      "accession": "0000717538-19-000178",
+      "quarter_header": 87,
+      "years": 88,
+      "eps": 132,
+      "current": "0.62",
+      "comparative": "0.67",
+      "row_digest": "a993a90622f182ca8554ee56bf204f7afb41d3ba1f178919d1c5bedc283889eb"
+    },
+    "07b": {
+      "accession": "0000717538-20-000165",
+      "quarter_header": 81,
+      "years": 82,
+      "eps": 126,
+      "current": "0.61",
+      "comparative": "0.60",
+      "row_digest": "fda80b70aed063448cba49b1e0802a2dcdedad8dad701ff5e5c8025cd22b6bd9"
+    },
+    "08a": {
+      "accession": "0001654954-19-009237",
+      "quarter_header": 60,
+      "years": 61,
+      "eps": 75,
+      "current": "0.09",
+      "comparative": "0.11",
+      "row_digest": "83bd965c14003caac04cd7b3b78050a912852a9ac832d94f9d2c631869819e32"
+    },
+    "08b": {
+      "accession": "0001654954-20-008882",
+      "quarter_header": 63,
+      "years": 64,
+      "eps": 87,
+      "current": "0.09",
+      "comparative": "0.23",
+      "row_digest": "7189491b368ba7071bf57dc5748e6bfad34ee06afd3db6087d6eacc5b98cf4ca"
+    },
+    "09a": {
+      "accession": "0000318833-19-000041",
+      "quarter_header": 105,
+      "years": 106,
+      "eps": 124,
+      "current": "0.20",
+      "comparative": "-1.04",
+      "row_digest": "559865d469eb2973c56e919ede3f73bf23bee93b3a60c0f0db59507e326eb26d"
+    },
+    "09b": {
+      "accession": "0000318833-20-000064",
+      "quarter_header": 94,
+      "years": 95,
+      "eps": 116,
+      "current": "-0.44",
+      "comparative": "0.20",
+      "row_digest": "52abeb3f8afb38009a9707c48d5a11248672feea605d1a8194ebdb37f392a2bb"
+    },
+    "10a": {
+      "accession": "0001564590-19-029654",
+      "quarter_header": 75,
+      "years": 75,
+      "eps": 99,
+      "current": "-0.58",
+      "comparative": "0.98",
+      "row_digest": "e6854147b024457efef33bcc4826ff8a55ebfe4e30a4e2001ed2d7b531c0d082"
+    },
+    "10b": {
+      "accession": "0001564590-20-038393",
+      "quarter_header": 75,
+      "years": 75,
+      "eps": 101,
+      "current": "-0.37",
+      "comparative": "-0.58",
+      "row_digest": "be32dd18ac476327824ecf1c3976711942ff4a8e7dcd800082c66ee8ad1124cf"
+    },
+    "10c": {
+      "accession": "0001564590-21-044034",
+      "quarter_header": 76,
+      "years": 76,
+      "eps": 102,
+      "current": "-2.29",
+      "comparative": "-2.19",
+      "row_digest": "fd06c47a31197f0c1825ec2e8116bc980d89aa0cb4793937432191d13d01fa90"
+    },
+    "11a": {
+      "accession": "0001437749-20-017682",
+      "quarter_header": 86,
+      "years": 87,
+      "eps": 108,
+      "current": "0.01",
+      "comparative": "-0.33",
+      "row_digest": "d03ab278cb1caa12ec15eacaef11e2d16af4d9113ee74a9a8300a76c919d6d99"
+    },
+    "11b": {
+      "accession": "0001437749-21-019912",
+      "quarter_header": 83,
+      "years": 84,
+      "eps": 111,
+      "current": "-0.40",
+      "comparative": "0.21",
+      "row_digest": "1a167cf36c88bcda2878fe6c16a9100fe3db036c082d3f26df19aa6f9ee3cca9"
+    },
+    "12a": {
+      "accession": "0001558370-20-010685",
+      "quarter_header": 107,
+      "years": 108,
+      "eps": 134,
+      "current": "-0.013",
+      "comparative": "-0.004",
+      "row_digest": "bf8da0d3afe167338579b422ee42d926ce014dacd6b6a7e53ba55275692bdbfd"
+    },
+    "12b": {
+      "accession": "0001558370-21-011615",
+      "quarter_header": 108,
+      "years": 109,
+      "eps": 136,
+      "current": "-1.34",
+      "comparative": "-6.53",
+      "row_digest": "68dab65a3a528744165b674fc7babb06f58160d5584f3dc080b730891481e20f"
+    },
+    "13a": {
+      "accession": "0001635282-20-000056",
+      "quarter_header": 116,
+      "years": 117,
+      "eps": 145,
+      "current": "-0.05",
+      "comparative": null,
+      "row_digest": "e8342e0a6618f7706cb6fc7c08840866abf86068df22e19cc789a71e9d324646"
+    },
+    "13b": {
+      "accession": "0001635282-21-000103",
+      "quarter_header": 117,
+      "years": 118,
+      "eps": 146,
+      "current": "-0.06",
+      "comparative": "-0.06",
+      "row_digest": "ac362c7be19e6f2ca136773ceddcedb4b231150c38111875b7dd4b61f8c9b6d5"
+    },
+    "14a": {
+      "accession": "0001731122-20-000836",
+      "quarter_header": 71,
+      "years": 73,
+      "eps": 87,
+      "current": "-0.04",
+      "comparative": "-0.11",
+      "row_digest": "31798ce84dee6de33f3bfe59a4e30943f5a0a8462addc8f2a025033ca32366fb"
+    },
+    "14b": {
+      "accession": "0001731122-21-001357",
+      "quarter_header": 58,
+      "years": 59,
+      "eps": 74,
+      "current": "-0.10",
+      "comparative": "-0.04",
+      "row_digest": "997b3858218ddd8c458885093665952501bdc42fcfad6f5f2b32249a581d18e5"
+    }
+  },
+  "reviews": {
+    "01": {
+      "group": "2019_contemporaneous_amount_only",
+      "context_document": "01b",
+      "label": "accounting_predecessor",
+      "note": "C3J is the accounting acquirer. Before the combination the historical statements are C3J's. Exchange ratio about 0.6906 and AmpliPhi 1-for-14 split. Do not equate issuer history with predecessor economics.",
+      "anchors": [
+        [
+          14557,
+          "accounting acquirer"
+        ],
+        [
+          14919,
+          "historical financial statements of C3J"
+        ],
+        [
+          13404,
+          ".6906 shares"
+        ],
+        [
+          13565,
+          "1‐for‐14"
+        ]
+      ]
+    },
+    "02": {
+      "group": "2019_contemporaneous_reversed",
+      "context_document": "02b",
+      "label": "share_basis",
+      "note": "100 old for one new on 2019-08-08, retrospective presentation. Prior diluted shares 84,448,219 versus 844,482. A rounded EPS times the ratio need not equal the comparative value.",
+      "anchors": [
+        [
+          15649,
+          "100-for-1 reverse stock split"
+        ],
+        [
+          16213,
+          "on a retroactive basis"
+        ]
+      ]
+    },
+    "03": {
+      "group": "2019_contemporaneous_tie_changed",
+      "context_document": "03b",
+      "label": "accounting_revision",
+      "note": "Note 2.n describes reserves including Dutch VAT and a revision. The table shows a $0.01 reduction in diluted EPS from continuing operations for the 2018 quarter.",
+      "anchors": [
+        [
+          73428,
+          "Immaterial Restatement"
+        ],
+        [
+          73571,
+          "value-added tax"
+        ],
+        [
+          77682,
+          "Earnings (Losses) per Share - Diluted"
+        ]
+      ]
+    },
+    "04": {
+      "group": "2019_contemporaneous_unchanged",
+      "context_document": "04b",
+      "label": "equal",
+      "note": "The displayed EPS agrees. No causal inference or certification of the entire accounts.",
+      "anchors": []
+    },
+    "05": {
+      "group": "2019_later_overwrite_reversed",
+      "context_document": "05c",
+      "label": "share_basis_and_scope",
+      "note": "The later filing describes a 1:225 reverse split effective 2020-02-14 and discontinued EllisLab operations. Use total diluted EPS row 127. Prior continuing and discontinued rows 119 and 123 do not add to that total. The difference is not reconciled.",
+      "anchors": [
+        [
+          13090,
+          "(1:225)"
+        ],
+        [
+          13258,
+          "retroactive effect"
+        ],
+        [
+          12207,
+          "discontinued it"
+        ]
+      ]
+    },
+    "06": {
+      "group": "2020_contemporaneous_amount_only",
+      "context_document": "06b",
+      "label": "unresolved",
+      "note": "Weighted average diluted share counts on prior and later statement rows 132 and 133 are 3,204,000 and 12,816,000 for the same quarter. Do not infer the cause or adjust EPS using this ratio.",
+      "anchors": [
+        [
+          7343,
+          "12,816,000"
+        ]
+      ]
+    },
+    "07": {
+      "group": "2020_contemporaneous_reversed",
+      "context_document": "07b",
+      "label": "share_basis",
+      "note": "The comparative share and per-share data are restated for the 3% stock dividend on 2019-09-27.",
+      "anchors": [
+        [
+          8332,
+          "September 27, 2019 3 % stock dividend"
+        ]
+      ]
+    },
+    "08": {
+      "group": "2020_contemporaneous_tie_changed",
+      "context_document": "08b",
+      "label": "accounting_predecessor",
+      "note": "Legacy HQ's historical statements replace Command Center's. The earlier report covers thirteen weeks to June 28, the later comparative is through June 30.",
+      "anchors": [
+        [
+          30263,
+          "reverse acquisition"
+        ],
+        [
+          12939,
+          "historical financial statements replace Command Center"
+        ]
+      ]
+    },
+    "09": {
+      "group": "2020_contemporaneous_unchanged",
+      "context_document": "09b",
+      "label": "equal",
+      "note": "The displayed EPS agrees. No inference on changes to other figures.",
+      "anchors": []
+    },
+    "10": {
+      "group": "2020_later_overwrite_reversed",
+      "context_document": "10c",
+      "label": "share_basis",
+      "note": "A 1-for-6 reverse split on 2020-12-31 is reflected retrospectively. The later value is unavailable at the original 10-Q. Separate the split from the earlier filing-date discrepancy.",
+      "anchors": [
+        [
+          21756,
+          "1-for-6 reverse"
+        ],
+        [
+          22598,
+          "retroactively restated"
+        ]
+      ]
+    },
+    "11": {
+      "group": "2021_contemporaneous_amount_only",
+      "context_document": "11b",
+      "label": "share_basis",
+      "note": "One-for-sixteen reverse split on 2020-12-23. The recast covers share and per-share amounts unless disclosed otherwise.",
+      "anchors": [
+        [
+          17047,
+          "one -for- sixteen"
+        ],
+        [
+          17826,
+          "retroactively restated"
+        ]
+      ]
+    },
+    "12": {
+      "group": "2021_contemporaneous_reversed",
+      "context_document": "12b",
+      "label": "share_basis",
+      "note": "Note 16 describes a reverse split, 500 to one, applied retrospectively with effective date 2020-08-27.",
+      "anchors": [
+        [
+          128092,
+          "500 shares of voting"
+        ],
+        [
+          140732,
+          "retrospectively applied"
+        ]
+      ]
+    },
+    "13": {
+      "group": "2021_contemporaneous_tie_changed",
+      "context_document": "13b",
+      "label": "accounting_revision",
+      "note": "Previously issued accounts revised for warrant classification and measurement. The issuer cites a $0.5m impact on the statement of operations for the prior quarter. That is context, not a reconstruction of EPS.",
+      "anchors": [
+        [
+          19099,
+          "Revision of Previously Issued"
+        ],
+        [
+          19306,
+          "improperly classifying"
+        ],
+        [
+          19515,
+          "warrant liability"
+        ],
+        [
+          20120,
+          "associated with this revision"
+        ]
+      ]
+    },
+    "14": {
+      "group": "2021_contemporaneous_unchanged",
+      "context_document": "14b",
+      "label": "equal",
+      "note": "The displayed EPS agrees. No inference on changes to other figures.",
+      "anchors": []
+    }
+  }
+}
