@@ -125,6 +125,10 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 
 可选。运行 `.venv/bin/python -m audit.interest`，复算[相同平均现金、不同每日余额与账户划分](RESULTS.md#平均现金一样为什么利息会不同)。无需下载。使用公开的费率示例，禁止回填历史。
 
+### 账上资金和可用现金
+
+`.venv/bin/python -m audit.cash_fixture` 只检查[虚构的账务样例](RESULTS.md#权益接近一千美元为什么一股也买不了)。固定回执后，分别核对完整、部分、未成交、待确认及不同到账顺序。不读行情，不连接账户。
+
 ### 卖款能否赶上下次检查
 
 可选。使用[同一日历与交割文件](DATA.md#卖出到买入的日期检验)，另取约 313 MB。首次可仅用下面两条命令获得这项检查所需的资料。先核对来源的使用条件，保留出处和声明。全程串行，不与其他下载任务并行。后续只运行第三条命令。
