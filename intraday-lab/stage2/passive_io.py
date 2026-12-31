@@ -39,7 +39,7 @@ def source():
     return s
 
 
-def parse(blob, r):
+def parse(blob, r, *, expected_cik=1100663):
     # Fixed EDGAR tree and filing type. repPdEnd denotes the fiscal year
     # end; the dated holdings in this form apply to repPdDate instead.
     if b"<!DOCTYPE" in blob or b"<!ENTITY" in blob:
@@ -50,7 +50,7 @@ def parse(blob, r):
     meta = root.find("./formData/genInfo")
     assert root.findtext("./headerData/submissionType") == r.form
     assert meta.findtext("seriesId") == r.series
-    assert int(meta.findtext("regCik")) == 1100663
+    assert int(meta.findtext("regCik")) == expected_cik
     assert meta.findtext("repPdDate") == r.period
     assets = float(root.findtext("./formData/fundInfo/netAssets"))
     rows = []
@@ -65,8 +65,11 @@ def parse(blob, r):
         code = tag.attrib.get("value", "") if tag is not None else ""
         if not re.fullmatch(r"[A-Z]{2}[A-Z0-9]{9}[0-9]", code):
             code = ""
+        local_code = (x.findtext("cusip") or "").strip().upper()
+        if not re.fullmatch(r"[A-Z0-9]{9}", local_code) or len(set(local_code)) <= 1:
+            local_code = ""
         rows.append(dict(fund=r.fund, period=r.period, form=r.form, line=line, name=x.findtext("name"),
-                         title=x.findtext("title"), security=code, shares=shares, usd=usd))
+                         title=x.findtext("title"), security=code, domestic=local_code, shares=shares, usd=usd))
     df = pd.DataFrame(rows)
     assert assets > 0 and len(df) >= 300 and df.shares.ge(0).all()
     meta_row = dict(fund=r.fund, period=r.period, form=r.form, accession=r.accession,

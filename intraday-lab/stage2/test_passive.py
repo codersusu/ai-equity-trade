@@ -50,3 +50,18 @@ class PassiveAudit(unittest.TestCase):
         self.assertAlmostEqual(item.at1600_rho, 1.)
         self.assertEqual(item.signed_n, 9)
         self.assertTrue(pd.isna(item.signed_rho))
+
+
+    def test_calendar_offsets_and_duplicate_share_classes(self):
+        from manager_check import dates, crosswalk
+        self.assertEqual(dates("VOO", "2024-06-03"), ("2024-03-31", "2024-06-30"))
+        self.assertEqual(dates("IVOO", "2024-06-03"), ("2024-05-31", "2024-08-31"))
+        self.assertEqual(dates("VIOO", "2024-05-31"), ("2024-02-29", "2024-05-31"))
+        t = pd.DataFrame([dict(fund="VOO", period="2024-06-30", security=i, domestic=d, shares=q)
+                          for i, d, q in [("A", "B", 3.), ("A", "B", 1.), ("", "F", 5.)]])
+        get = crosswalk(t)
+        def number(i, d):
+            return get("VOO", "2024-06-30", SimpleNamespace(security=i, domestic=d))
+        self.assertEqual(number("A", "B"), (4., 0))
+        self.assertEqual(number("X", "B"), (0., 0))
+        self.assertEqual(number("Y", "F"), (5., 1))

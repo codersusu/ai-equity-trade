@@ -668,6 +668,48 @@ def check_inventory(root):
     print("Verified three-fund ledger, effective dates and passive inventory summaries")
 
 
+def check_managers(root):
+    folder = root/"test"
+    keys = ["source_row", "side", "symbol", "date", "window"]
+    first = read(folder/"passive_inventory.csv")
+    sample = first.loc[first.date.gt("2020-03-31") & first.check.eq("primary")].set_index(keys)
+    pin = read(HOME/"manager_inputs.csv")
+    raw = read(HOME/"manager_sources.csv")
+    assert pin.accession.equals(raw.accession) and len(pin) == 153 and pin.counted.sum() == 152
+    assert raw.period.lt(raw.filed).all() and (pin.sha256.str.fullmatch(r"[a-f0-9]{64}")).all()
+    profiles = read(folder/"manager_inventory.csv")
+    data = profiles.set_index(keys)
+    assert data.index.equals(sample.index)
+    assert data["first"].equals(sample.prior) and data["last"].equals(sample.end)
+    assert profiles.vanguard_first.lt(profiles.date).all() and profiles.vanguard_last.ge(profiles.date).all()
+    agree(data.iShares_usd, sample.net_usd, .0005)
+    agree(data.iShares_usd+data.State_Street_usd, data.aligned_usd, .0005)
+    agree(data.Vanguard_usd+data.aligned_usd, data.nine_usd, .0005)
+    agree(data.nine_usd/sample.liquidity, data.nine_L)
+    stats = read(folder/"manager_summary.csv")
+    assert len(stats) == 30
+    for row in stats.itertuples():
+        t = profiles[profiles.side.eq(row.side)]
+        if row.window != "all":
+            t = t[t.window.eq(row.window)]
+        d = t[row.group+"_usd"]
+        agree([len(t), d.count(), (d < 0).sum(), (d > 0).sum(), (d == 0).sum(),
+               (t.iShares_usd*d > 0).sum(), (t.iShares_usd*d < 0).sum()],
+              [row.events, row.supported, row.opposite, row.expected, row.flat, row.same_direction, row.switched])
+    tests = read(folder/"manager_association.csv")
+    assert len(tests) == 18
+    for row in tests.itertuples():
+        t = data[["nine_L"]].join(sample[[row.field]]).reset_index()
+        subset = t[t.side.eq(row.side)]
+        if row.window != "all":
+            subset = subset[subset.window.eq(row.window)]
+        a = subset[["nine_L", row.field]].dropna()
+        z = a.rank().to_numpy()
+        rho = np.corrcoef(z.T)[0, 1] if len(a) >= 10 and np.std(z, axis=0).min() > 0 else np.nan
+        agree([len(a), a.nine_L.quantile(.5), rho], [row.matches, row.median_L, row.rho])
+    print("Verified reporting cutoffs and three-manager comparison")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -685,6 +727,7 @@ def verify(root):
     check_venues(root)
     check_direct_quotes(root)
     check_inventory(root)
+    check_managers(root)
 
 
 if __name__ == "__main__":
