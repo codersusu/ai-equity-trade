@@ -111,6 +111,7 @@ class InventoryTests(TestCase):
                 "settlement_clock": 324,
                 "sector_snapshot": 10,
                 "sector_transition": 41,
+                "source_probe": 6,
                 "basket_budget": 22,
                 "reinvestment_target": 11,
                 "continuity_register": 5,

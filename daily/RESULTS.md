@@ -1083,6 +1083,22 @@ Hertz [5 月 19 日受理的附件](https://www.sec.gov/Archives/edgar/data/1657
 - 联查 [2004 年第四季度](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q4.zip)、2011 年 3 月[前半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103a.zip)与[后半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103b.zip)、[2012 年 1 月下半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201201b.zip)与[2 月上半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201202a.zip)的 SEC 历史文件。相应证券标识在各自期间匹配。共 99 个含目标证券的日期，其中 [LEAN 代码表](https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv)按结算标签日对应有 2 次差异，分别在 2004-12-01 与 2011-03-23。改用前一个股票交易日对应时差异为 0。2012 年所查的 17 条都是 QQQ。
 - SEC 说明价格栏在可得时是前一日收盘价。其中能与样例前一交易日价格比较的仅有 23 条，均相等。标签对齐结果与该定义相容，仍未独立证明第一笔新代码交易的时刻。**这些记录不能填补缺失的 1,588 根日线，更不能用作开盘价。**
 
+### 只按月检查能绕过缺日线吗
+
+很难。[新数据的入门检查](DATA.md#替换数据源时先检查哪些样本)先要求日历有对应价格行，不计算信号。用已知缺口的 LEAN 样本作反例。从 1998 年初开始，QQQ 从 1999-03-10 开始。两段按**观察收盘所属年**分组。月末加下一日指末次交易日和市场下一交易日都有格式合格的记录。连续十个月末还要求当期与之前九个月末都齐备。
+
+| 月末观察期 | 证券 | 月末加下一日 | 连续十个月末加下一日 | 前 253 个交易日含当日及下一日齐备 |
+|---|---|---:|---:|---:|
+| 2000–2011 | SPY、AAPL 各自 | 144 / 144 | 144 / 144 | 144 / 144 |
+| 同上 | QQQ | 68 / 144 | 59 / 144 | 56 / 144 |
+| 2012–2021 | SPY、AAPL 各自 | 110 / 119 | 110 / 119 | 110 / 119 |
+| 同上 | QQQ | 110 / 119 | 110 / 119 | 108 / 119 |
+
+- 统计了完整跨年配对。2011 年末至次年首日归上半段。2021 年最后一天的下一交易日超出范围，所以第二段仅 119 对。与[按下一交易日划组的日历表](#每日复核会带来多少次机会)分母不同。最后一列单独检查约一年连续覆盖，QQQ 早期有两个观察日还不满 253 条历史记录。QQQ 在方案中用作基准，表中没有运行择时规则。
+- QQQ 在旧代码阶段缺 1,588 日。价格恢复后，连续观察期仍不完整，影响延续到 2012 年初。三份示例都只到 2021 年 3 月底，余下 191 个交易日缺失。十个月末齐备时再逐日核查中间交易日，这批文件的计数不变。人为在月中去掉一条后，两种检查会给出不同结果。
+- 降低频率也不会补上信息到达与主场竞价证据。三个证券在完整区间内，能从这些样本同时核实收盘可用时间和竞价字段的记录均为零。这表示字段不足，不能推断历史上没有竞价。
+- **另查公司行为。** 把一组明知有错误的虚构记录送入程序，17 个事件的 71 个字段中，匹配 61 个、缺 1 个、冲突 9 个。整组看只有 9 个事件字段全部吻合。单一字段就能使实物分派变成现金，或者把有条件支付当成无条件支付。此为受控测试，不能作为实际供应商的准确率。[结果文件](evidence/source_probe.json)含三种检查频率和所有人工样例计数。
+
 ### 换一个历史文件会发生什么
 
 **判断。** 历史数据的版本足以影响每月只检查一次的账户。早期样例的变化集中在开、收盘，尤其需要说明是主市场竞价、综合市场的合格成交还是别的定义。版本差不能当作交易成本，也不代表较新文件一定正确。[方法与限制](DATA.md#历史版本和交割报价的范围) · [主检查](spec/vintage_prices.json) · [看到异常后追加的两项检查](spec/vintage_checks.json)。

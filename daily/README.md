@@ -2,7 +2,7 @@
 
 **第一轮 · 2026-12-31 · 方向讨论稿**　研究个人投资者如何在真实交易约束下提高长期复合收益。常规决策每天至多一次，允许每周、月末或条件触发才换仓。持有期由信号决定。初始资金按 1,000、10,000、100,000 美元分开建模。
 
-[候选规则](RESEARCH.md#3-两条首选路线的可执行草案) · [研究论文](RESEARCH.md#2-文献如何改变方案) · [核查结果](RESULTS.md) · [数据与许可](DATA.md) · [拟议参数](spec/round2.json) · [本地复核](#本地复核)
+[候选规则](RESEARCH.md#3-两条首选路线的可执行草案) · [研究论文](RESEARCH.md#2-文献如何改变方案) · [核查结果](RESULTS.md) · [数据与许可](DATA.md) · [拟议参数](spec/round2.json) · [新数据验收](#新数据的最小验收样本) · [本地复核](#本地复核)
 
 ## 现在的判断
 
@@ -100,6 +100,19 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 .venv/bin/python -m audit.inventory --only removal --require
 .venv/bin/python -m audit.removal
 ```
+
+### 新数据的最小验收样本
+
+[本地检查程序](audit/source_probe.py)复用主清单的 6 份文件，约 1.4 MB。无参数时离线复核[三只证券的日期覆盖和人工事件样本](RESULTS.md#只按月检查能绕过缺日线吗)，加 `--fetch` 只补缺失的固定公开文件。空模板不依赖缓存。
+
+```bash
+.venv/bin/python -m audit.source_probe --template bars
+.venv/bin/python -m audit.source_probe --template events
+.venv/bin/python -m audit.source_probe --fetch
+.venv/bin/python -m audit.source_probe
+```
+
+取得许可后，在受控机器按[字段说明](DATA.md#替换数据源时先检查哪些样本)生成本地样本，可选 `--bars data/bars.csv --require` 或 `--events data/events.json --require`。两者各自单独运行，不与 `--fetch` 混用。要求严格检查时，退出码 1 表示字段不全或不符，2 表示本地样本格式等输入错误。即使结构全对，也需复核可用时点、单位、事件和实际成交条件。个人样本不进入 Git。
 
 ### 公开输入
 

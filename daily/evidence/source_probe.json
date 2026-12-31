@@ -1,0 +1,445 @@
+{
+  "limit": "Sample checks only. Verify historical identity, clocks, rights, license and execution separately.",
+  "negative_control": "Calendar and bar shape assuming regular raw USD for the LEAN example only. Ticker labels from its map. Not a verification of venue, receipt or trading hours.",
+  "primary_sha256": {
+    "bars_aapl": "a6f609711a1f550252f95a4edfaa5ac2c6dd75ca9a1fbbb417e853d1516831fe",
+    "bars_qqq": "09de2fda712d1d54f74b4bd2215c7df8787b7e2643b79c0c2ab531d188a5c056",
+    "bars_spy": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "qqq_map": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
+    "spy_distributions": "cda51ef2c83cf024abc960ef072cdb7e4b452598d762bc793a99bd1a7c50e663"
+  },
+  "public_audit_digests": {
+    "round1": "3e8d216276911a93e786d486cfbf644d590664b5005016d6569ff277d5e001c0",
+    "sector_transition": "1ea0f6d178340330f986eaea277f3c02d5826630ae1cf1967ef5e3063fcd5177"
+  },
+  "sample_prices": {
+    "AAPL": {
+      "all_structural_checks_present": 0,
+      "auction": {
+        "absent": 5849
+      },
+      "auction_and_bar_open_differ": 0,
+      "calendar_only": {
+        "development": {
+          "daily": {
+            "full_253_and_next": 3019,
+            "not_listed_for_253": 0,
+            "pair_present": 3019,
+            "reviews": 3019
+          },
+          "month_end": {
+            "full_253_and_next": 144,
+            "not_listed_for_253": 0,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 144,
+            "reviews": 144,
+            "ten_ends_and_next": 144,
+            "through_ten_ends_and_next": 144
+          },
+          "week_end": {
+            "full_253_and_next": 626,
+            "not_listed_for_253": 0,
+            "pair_present": 626,
+            "reviews": 626
+          }
+        },
+        "walk_forward": {
+          "daily": {
+            "full_253_and_next": 2325,
+            "not_listed_for_253": 0,
+            "pair_present": 2325,
+            "reviews": 2516
+          },
+          "month_end": {
+            "full_253_and_next": 110,
+            "not_listed_for_253": 0,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 110,
+            "reviews": 119,
+            "ten_ends_and_next": 110,
+            "through_ten_ends_and_next": 110
+          },
+          "week_end": {
+            "full_253_and_next": 482,
+            "not_listed_for_253": 0,
+            "pair_present": 482,
+            "reviews": 521
+          }
+        }
+      },
+      "close_clock": {
+        "unknown": 5849
+      },
+      "expected": 6040,
+      "first_ten_holes": [
+        {
+          "first": "2021-04-01",
+          "last": "2021-12-31",
+          "sessions": 191
+        }
+      ],
+      "full_sample_fields": false,
+      "holes_in_valid_bars": 1,
+      "invalid_bars": 0,
+      "last_review_outside_followup": "2021-12-31",
+      "missing_rows": 191,
+      "records": 5849,
+      "symbol_mismatch_or_missing": 0,
+      "valid_shape_and_units": 5849
+    },
+    "QQQ": {
+      "all_structural_checks_present": 0,
+      "auction": {
+        "absent": 3964
+      },
+      "auction_and_bar_open_differ": 0,
+      "calendar_only": {
+        "development": {
+          "daily": {
+            "full_253_and_next": 1188,
+            "not_listed_for_253": 45,
+            "pair_present": 1430,
+            "reviews": 3019
+          },
+          "month_end": {
+            "full_253_and_next": 56,
+            "not_listed_for_253": 2,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 68,
+            "reviews": 144,
+            "ten_ends_and_next": 59,
+            "through_ten_ends_and_next": 59
+          },
+          "week_end": {
+            "full_253_and_next": 247,
+            "not_listed_for_253": 9,
+            "pair_present": 297,
+            "reviews": 626
+          }
+        },
+        "walk_forward": {
+          "daily": {
+            "full_253_and_next": 2270,
+            "not_listed_for_253": 0,
+            "pair_present": 2325,
+            "reviews": 2516
+          },
+          "month_end": {
+            "full_253_and_next": 108,
+            "not_listed_for_253": 0,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 110,
+            "reviews": 119,
+            "ten_ends_and_next": 110,
+            "through_ten_ends_and_next": 110
+          },
+          "week_end": {
+            "full_253_and_next": 471,
+            "not_listed_for_253": 0,
+            "pair_present": 482,
+            "reviews": 521
+          }
+        }
+      },
+      "close_clock": {
+        "unknown": 3964
+      },
+      "expected": 5743,
+      "first_ten_holes": [
+        {
+          "first": "2004-12-01",
+          "last": "2011-03-22",
+          "sessions": 1588
+        },
+        {
+          "first": "2021-04-01",
+          "last": "2021-12-31",
+          "sessions": 191
+        }
+      ],
+      "full_sample_fields": false,
+      "holes_in_valid_bars": 2,
+      "invalid_bars": 0,
+      "last_review_outside_followup": "2021-12-31",
+      "missing_rows": 1779,
+      "records": 3964,
+      "symbol_mismatch_or_missing": 0,
+      "valid_shape_and_units": 3964
+    },
+    "SPY": {
+      "all_structural_checks_present": 0,
+      "auction": {
+        "absent": 5849
+      },
+      "auction_and_bar_open_differ": 0,
+      "calendar_only": {
+        "development": {
+          "daily": {
+            "full_253_and_next": 3019,
+            "not_listed_for_253": 0,
+            "pair_present": 3019,
+            "reviews": 3019
+          },
+          "month_end": {
+            "full_253_and_next": 144,
+            "not_listed_for_253": 0,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 144,
+            "reviews": 144,
+            "ten_ends_and_next": 144,
+            "through_ten_ends_and_next": 144
+          },
+          "week_end": {
+            "full_253_and_next": 626,
+            "not_listed_for_253": 0,
+            "pair_present": 626,
+            "reviews": 626
+          }
+        },
+        "walk_forward": {
+          "daily": {
+            "full_253_and_next": 2325,
+            "not_listed_for_253": 0,
+            "pair_present": 2325,
+            "reviews": 2516
+          },
+          "month_end": {
+            "full_253_and_next": 110,
+            "not_listed_for_253": 0,
+            "not_listed_for_ten_ends": 0,
+            "pair_present": 110,
+            "reviews": 119,
+            "ten_ends_and_next": 110,
+            "through_ten_ends_and_next": 110
+          },
+          "week_end": {
+            "full_253_and_next": 482,
+            "not_listed_for_253": 0,
+            "pair_present": 482,
+            "reviews": 521
+          }
+        }
+      },
+      "close_clock": {
+        "unknown": 5849
+      },
+      "expected": 6040,
+      "first_ten_holes": [
+        {
+          "first": "2021-04-01",
+          "last": "2021-12-31",
+          "sessions": 191
+        }
+      ],
+      "full_sample_fields": false,
+      "holes_in_valid_bars": 1,
+      "invalid_bars": 0,
+      "last_review_outside_followup": "2021-12-31",
+      "missing_rows": 191,
+      "records": 5849,
+      "symbol_mismatch_or_missing": 0,
+      "valid_shape_and_units": 5849
+    }
+  },
+  "spec_sha256": "d841a53d1021713418711d43053d0f09f1b5b06880fafc4053b325ff8bfd7b11",
+  "synthetic_event_checks": {
+    "all_supplied": {
+      "all_sample_fields_match": true,
+      "approval": false,
+      "cases": {
+        "AAPL_2020": {
+          "all_fields_match": true,
+          "fields": {
+            "first_post": "matches",
+            "kind": "matches",
+            "new_per_old": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "BMY_CVR_2021": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "effective": "matches",
+            "kind": "matches",
+            "milestone_payment_cents": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "CELG_2019": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "conditional_cents": "matches",
+            "effective": "matches",
+            "fixed_cents": "matches",
+            "kind": "matches",
+            "receive": "matches",
+            "rights_per_old": "matches",
+            "units_per_old": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "GCI_2019": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "effective": "matches",
+            "fixed_cents": "matches",
+            "fraction_rule": "matches",
+            "kind": "matches",
+            "legacy_cik": "matches",
+            "prior_symbol": "matches",
+            "successor_cik": "matches",
+            "successor_symbol": "matches",
+            "units_per_old": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "HERTZ_2021": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "effective": "matches",
+            "fixed_cents": "matches",
+            "kind": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "LNKD_2016": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "effective": "matches",
+            "fixed_cents": "matches",
+            "kind": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "MSFT_FY2016_0001193125-16-662209": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "net_income_usd": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "MSFT_FY2016_0001564590-17-014900": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "net_income_usd": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "MSFT_FY2016_0001564590-18-019062": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "net_income_usd": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "OLD_COPPER_2021": {
+          "all_fields_match": true,
+          "fields": {
+            "accepted_et": "matches",
+            "effective": "matches",
+            "fixed_cents": "matches",
+            "kind": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "SPY_2006_06": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "payment_status": "matches"
+          },
+          "manual_payment_review": true
+        },
+        "SPY_2019_1": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "kind": "matches",
+            "pay": "matches",
+            "usd_per_share": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "SPY_2019_2": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "kind": "matches",
+            "pay": "matches",
+            "usd_per_share": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "SPY_2019_3": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "kind": "matches",
+            "pay": "matches",
+            "usd_per_share": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "SPY_2019_4": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "kind": "matches",
+            "pay": "matches",
+            "usd_per_share": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "XLFS_2016": {
+          "all_fields_match": true,
+          "fields": {
+            "announced_last": "matches",
+            "exchange_filed": "matches",
+            "halt_before_open": "matches",
+            "kind": "matches"
+          },
+          "manual_payment_review": false
+        },
+        "XLF_2016": {
+          "all_fields_match": true,
+          "fields": {
+            "ex_date": "matches",
+            "kind": "matches",
+            "pay": "matches",
+            "receive": "matches",
+            "record": "matches",
+            "units_per_old": "matches"
+          },
+          "manual_payment_review": false
+        }
+      },
+      "counts": {
+        "complete": 17,
+        "different": 0,
+        "matches": 71,
+        "missing": 0
+      }
+    },
+    "four_distributions_only": {
+      "complete": 4,
+      "different": 0,
+      "matches": 16,
+      "missing": 55
+    },
+    "wrong_adapter": {
+      "complete": 9,
+      "different": 9,
+      "matches": 61,
+      "missing": 1
+    }
+  }
+}
