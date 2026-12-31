@@ -210,6 +210,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("manager_check.py", "--out", root, *extra)
     execute("index_routes.py", "--out", root)
     execute("retail.py", "--out", root, *extra)
+    execute("cash_hurdle.py", "--out", root, *extra)
+    execute("verify_hurdle.py", "--out", root, "--source", CACHE/"raw/DGS3MO-201412-202603.csv")
     execute("bridge.py", "--out", root, *extra)
     execute("small_orders.py", "--out", root, *extra)
     execute("extension_data.py", "hourly", *extra)
@@ -348,7 +350,7 @@ def budget():
                                              +amount("class_inputs.csv")),
         "phase 1 price & execution checks": sum(int(r["reference_bytes"]) for r in rows("../inputs.csv")
                                                if r["used_for"] != "world"),
-        "hourly JSON (estimate) & rates": 13603899+13776,
+        "hourly JSON (estimate) & rates": 13603899+13776+46840,
         "validation & development prints": amount("validation_print_inputs.csv"),
         "final period prints": sum(int(r["bytes"]) for r in test),
         "re-read missing-exit months": sum(int(r["bytes"]) for r in test if r["file"][6:12] in exits),
@@ -399,6 +401,7 @@ def main():
         execute("verify_stage.py")
         execute("fill_bounds.py", "--verify")
         execute("verify_extra.py")
+        execute("verify_hurdle.py")
         execute("verify_windows.py")
         execute("verify_dynamic.py")
         execute("verify_breadth.py")
