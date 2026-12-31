@@ -96,10 +96,10 @@ python3 -m venv .venv
 .venv/bin/python -m audit.replay --public --simulations --json > .cache/replay.json
 ```
 
-- 无参数检查单元测试、费用、方案、方案记录、归因、利息、虚构现金账和文档出处。`--list` 仅列命令。`--only` 可重复，`basket_budget` 还会核对调拨余款与碎股，`risk_refresh` 包含延迟诊断。只运行一次同名组。
-- `--public` 在基础检查之外，按[清单](audit/inventory.py)复算所有 31 组有固定输入的 Python 检查。`--simulations` 另外启动两项耗时较长的合成实验。同时启用两项时共 46 条命令。首次下载须按各节的来源、许可和版本要求另行完成。既有文件保存在 `.cache/objects`，中间结果也在 `.cache`。最后一个示例要求已有该目录。
+- 无参数检查单元测试、费用、方案及记录、归因、利息、虚构现金账、信息时点和文档出处。`--list` 仅列命令。`--only` 可重复，`basket_budget` 还会核对调拨余款与碎股，`risk_refresh` 包含延迟诊断。只运行一次同名组。
+- `--public` 在基础检查之外，按[清单](audit/inventory.py)复算所有 31 组有固定输入的 Python 检查。`--simulations` 另外启动两项耗时较长的合成实验。同时启用两项时共 47 条命令。首次下载须按各节的来源、许可和版本要求另行完成。既有文件保存在 `.cache/objects`，中间结果也在 `.cache`。最后一个示例要求已有该目录。
 - [复核入口](audit/replay.py)先按内容指纹去重验收。输入缺失或同名内容被改，记为 `blocked` 并跳过该组。单项出错或超时，停止同组后续命令，继续其他组。默认每条最多 1,800 秒，可用 `--timeout` 调整。只有所选组全部成功才返回 0。`--json` 输出状态、进度、时长、分组和去重计数，不包含原始行情。
-- 纸面研究、另取的论文、目录快照、本地成交报告与 JavaScript 计算器各有独立来源或运行环境，不在这 46 条命令中。程序复核通过只说明在规定输入上重现结果。
+- 纸面研究、另取的论文、目录快照、本地成交报告与 JavaScript 计算器各有独立来源或运行环境，不在这 47 条命令中。程序复核通过只说明在规定输入上重现结果。
 
 ### 区分研究记录和交易试验
 
@@ -182,6 +182,10 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 ### 分层利息会影响择时归因吗
 
 可选。运行 `.venv/bin/python -m audit.interest`，复算[相同平均现金、不同每日余额与账户划分](RESULTS.md#平均现金一样为什么利息会不同)。无需下载。使用公开的费率示例，禁止回填历史。
+
+### 历史时点和更正
+
+`.venv/bin/python -m audit.asof_fixture` 核对[虚构的公告、收件、更正与撤回](RESULTS.md#更正一到历史决策应该读哪个版本)。只读合成示例，完整测试还会验证打乱到达次序、夏令时、重复传送和训练窗口边界。
 
 ### 账上资金和可用现金
 

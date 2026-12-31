@@ -531,6 +531,12 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 - **利息与外汇。** [IBKR 利息](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)示例中，美元首 10,000 不计息，净资产低于 100,000 还会按比例影响适用利率。当前规则不回填过去。基线闲置现金按零，另比真实分层计息与可购买的短债。后者需要最小面额、买入、到期、结算和再投资。[SOFR](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates)和 DTB3 只能作为参照。[示例外汇费表](https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php)的低档手动换汇有最低费用，自动换汇通常含约 0.03% 调整，二者分开建模。
 - **借券与杠杆推迟。** [Reg SHO](https://www.sec.gov/investor/pubs/regsho.htm)的 locate、逐日借券可用量、[借费和抵押金](https://www.interactivebrokers.com/en/pricing/short-sale-cost.php)、召回、强制回补、股息补偿、保证金变化及隔夜缺口须独立验证。卖空成交量、存量空头头寸和[交割失败](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)都不能代替当时的可借库存。[每日重置杠杆基金](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec)也不能用现货累计收益乘倍数代替。
 
+### 哪个时间控制一条记录能否读取
+
+[历史时点检查](audit/asof.py)把数据源、稳定证券标识、具体字段和经济生效时刻合成一个键。保留源版本序号、带时区的发布时间、接收时间、核验完成时间和载荷指纹。同号冲突、时间倒置和载荷变化报错。按纽约市场年界划分研究期，在使用前先检查时间和版本，仅命中有效记录才调用内容读取函数。事件公告和实际生效分开建键。缺测、待核、撤回和已完成分别处理。只含日期而没有时点的真实记录，不能未经考证填入当地零点。
+
+[合成示例](audit/asof_fixture.py)不要求市场原件。[七个检查时点](RESULTS.md#更正一到历史决策应该读哪个版本)覆盖纽约夏令时切换。训练标签要求终点严格早于隔离边界，按拟合时点限定可见信息。标签跨度和交易所日历决定真实隔离长度，示例日期仅用来检验边界。调用方仍须保留不可改写的到达日志、真实版本顺序、分开的终检目录和访问权限。这个读取示例只对经由它调用的内容生效，不能替代物理隔离。
+
 ### 虚构回执的账务验收
 
 [单证券样例](audit/cash_fixture.py)用虚构交易日及日内分钟表示先后，明确指定一张终态确认。[记账检查](audit/cash_identity.py)和[自动测试](tests/test_cash_fixture.py)只处理一笔买入、一次拆股、一次除息和一笔卖出。仅在该样例里限定先完成买款交收，再发生公司行为。没有多标的撮合、真实交易日历、实际竞价、排队、交收风险或经纪商连接。

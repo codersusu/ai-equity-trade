@@ -26,6 +26,7 @@ TASKS = {
         ("audit.attribution",),
         ("audit.interest",),
         ("audit.cash_fixture",),
+        ("audit.asof_fixture",),
         ("audit.references",),
     ),
     **{key: ((f"audit.{key}",),) for key in inventory.GROUPS},

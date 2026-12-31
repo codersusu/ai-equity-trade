@@ -1,0 +1,81 @@
+{
+  "cuts": [
+    {
+      "decision": "2010-10-29T23:30:00-04:00",
+      "status": "unseen",
+      "utc": "2010-10-30T03:30:00+00:00",
+      "value": null
+    },
+    {
+      "decision": "2010-11-01T23:30:00-04:00",
+      "status": "available",
+      "utc": "2010-11-02T03:30:00+00:00",
+      "value": "95"
+    },
+    {
+      "decision": "2010-11-05T23:30:00-04:00",
+      "status": "pending",
+      "utc": "2010-11-06T03:30:00+00:00",
+      "value": null
+    },
+    {
+      "decision": "2010-11-08T23:30:00-05:00",
+      "status": "available",
+      "utc": "2010-11-09T04:30:00+00:00",
+      "value": "73"
+    },
+    {
+      "decision": "2010-11-12T23:30:00-05:00",
+      "status": "available",
+      "utc": "2010-11-13T04:30:00+00:00",
+      "value": "73"
+    },
+    {
+      "decision": "2010-11-15T23:30:00-05:00",
+      "status": "withdrawn",
+      "utc": "2010-11-16T04:30:00+00:00",
+      "value": null
+    },
+    {
+      "decision": "2010-11-30T23:30:00-05:00",
+      "status": "withdrawn",
+      "utc": "2010-12-01T04:30:00+00:00",
+      "value": null
+    }
+  ],
+  "denied_decision_years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "feature_unchanged": true,
+  "label_cases": {
+    "crosses_fold": {
+      "reads": 0,
+      "status": "purged"
+    },
+    "ends_at_purge": {
+      "reads": 0,
+      "status": "purged"
+    },
+    "ready_after_fit": {
+      "reads": 0,
+      "status": "pending"
+    },
+    "ready_at_fit": {
+      "reads": 0,
+      "status": "pending"
+    },
+    "ready_before_fit": {
+      "reads": 1,
+      "status": "available"
+    }
+  },
+  "metadata_order_checks": 168,
+  "payload_reads": 72,
+  "plan_sha256": "7bc4cd7cb1daa88bc1468cf7d3858127a871128ba7bcb48928e28edc843a4493",
+  "proposal_sha256": "d9156befe1c0d22e35cfbbfaa4ab8590bed58f76c3a4d288cbacdbc14773cded",
+  "unseen_metadata_changed": 3
+}
