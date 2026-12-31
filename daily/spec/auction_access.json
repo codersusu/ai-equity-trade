@@ -1,0 +1,19 @@
+{
+  "id": "R1-SPY-historical-auction-access",
+  "status": "Descriptive order-size audit proposed before tabulation. SPY calendar, price versions, 2019-2020 grid and stress events are known from previous audits. Neither a blind test nor a trading rule.",
+  "question": "Would a personal account's opening order ordinarily require handling of less-than-round-lot quantities? What do the historical rules actually establish about odd lots and eligibility for the primary open?",
+  "boundaries": "No positions, signal, fills, performance, broker contact, leverage or access to the terminal window. No inference that one hundred shares was the minimum executable quantity. Keep missing or ambiguous observations. Stop at this one US ETF and the auction mechanism for its alternative QQQ comparator.",
+  "data": {
+    "sources": ["bars_spy", "factor_spy", "cal_XNYS"],
+    "serve_years": [[2000,2011],[2012,2021]],
+    "schedule": "Use the same daily, end-of-ISO-week and month-end calendar as the existing cadence audit. Count the preceding raw closing reference even if the opening is missing; separately count missing reference and next-day records. No gap fills or return calculations. Do not mix other symbols' daily records."
+  },
+  "budget": {
+    "capital_usd": [1000,10000,100000],
+    "target_percent": [50,100],
+    "protective_limit": "102 percent of the most recent session close floored to one cent as a diagnostic only. Apply the same 5 bp and capped minimum commission reserve as affordability.py. No order follows a split until inputs are aligned. Every calculation starts from fresh cash.",
+    "sensitivity": "For the period ending 2001-04-09 inclusive also count size changes with a 1/16 dollar and a 1/8 dollar tick, flooring instead of rounding up. This is sensitivity to the tick choice. It does not reconstruct the effective tick for the security on each date."
+  },
+  "report": "Counts by schedule, period, target and capital. Zero shares, 1-99 shares, exact positive hundreds or positive hundreds plus remainder. Median attainable reference weight and median/max loss of weight (percent of initial cash) if orders must be reduced to the previous multiple of 100. Also report the count of independent reference dates with a non-cent price. No claim that actual brokers always required this hypothetical reduction. No inference that the whole reference budget turns over.",
+  "document_review": "Check the actual listing venues and changes for SPY and QQQ, a prior rule for the open on US exchanges, the role of odd lots and selected changes through time. Use contemporaneous primary SEC and government documents where possible. Separate proposal, approval, launch, accepted order size and eligibility for price formation. Document gaps and stop without assuming today's venue, round lot size, routing or special opening-only order type applied in the past."
+}
