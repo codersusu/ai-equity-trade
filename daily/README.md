@@ -12,6 +12,7 @@
 |---|---|
 | [先做什么](RESEARCH.md#3-两条首选路线的可执行草案) | 先核验 SPY 对现金的月末趋势规则，对照买入持有和固定股票比例。美股个股池通过历史数据验收后，检验只买赢家的中期动量 |
 | [30 只股票需要多大账户](RESULTS.md#真实动量基金里的股价能放进三十个等额仓位吗) | 用 11 份动量基金历史持仓中的 30 种股价试算。固定等额上限和整股，1 万美元能覆盖的仓位中位数为 22 个，名义股票仓位中位为 59.43%。[允许共用余款](RESULTS.md#如果允许仓位之间共用余款)并把单项预留上限放到 5%，中位数升到 25 个、81.91%。1,000 美元即使取消该上限也没有一份能全部覆盖 |
+| [碎股能改变结论吗](RESULTS.md#碎股能使一千美元分散到三十个仓位吗) | 同样预留保护价，假设全部支持 0.001 股和免佣，1,000 美元的名义持股中位数为 97.43%。需另查逐只资格和时段，不能套用开盘价 |
 | [为什么保留海外](RESULTS.md#跨市场信号究竟赶得上哪一次开盘) | 在日本，1 万美元按同样方式配置，年末样本约 92% 的股票一手超过单个仓位预算。零股要另查预留资金、卖出费、午后开盘价和账户资格。若跨时区使用美股收盘数据，应单列周频 |
 | [要不要每天看风险](RESULTS.md#需要每天更新风险估计吗) | 2006–2011 开发样本中，日更风险刻度有 5 年优于月更、4 年优于周更。小模型的平均误差更低，却只在 3 年胜过同延迟的简单方法。支持日常监测，不能据此调整持仓 |
 | [AI 先承担哪一环](RESULTS.md#换两个财报季ai-的增量还在吗) | 用于查证和阅读原文。首轮 AI 摘对 27/29 份。另两个财报季 38/43，5 份弃答。两条规则同意时仍有 6 / 15 次共同错答。按月末检查，新增样本仅 1 次由 AI 独自摘对且可比季报提前使用，尚未验证收益 |
@@ -193,7 +194,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 
 ### 三档本金对照实际股价
 
-可选。运行 `.venv/bin/python -m audit.basket_budget --fetch` 只需主清单中 22 份文件，约 1.13 MB。复算 [189 组静态预算](evidence/basket_budget.json)。去掉 `--fetch` 后完全离线。再以相同输入运行 `.venv/bin/python -m audit.basket_rounding` 核对[跨仓位分配余款](evidence/basket_rounding.json)。
+可选。运行 `.venv/bin/python -m audit.basket_budget --fetch` 只需主清单中 22 份文件，约 1.13 MB。复算 [189 组静态预算](evidence/basket_budget.json)。去掉 `--fetch` 后完全离线。再以相同输入运行 `.venv/bin/python -m audit.basket_rounding` 核对[跨仓位分配余款](evidence/basket_rounding.json)，运行 `.venv/bin/python -m audit.fractional_budget` 复算[碎股数量和资格边界](evidence/fractional_budget.json)。
 
 另可运行 `.venv/bin/python -m audit.sector_snapshot`，使用主清单中 9 份文件和持仓核对中的季度汇编，复算 [11 只行业基金的合并持股、集中度和整份预算](RESULTS.md#三只行业基金能分散多少持仓)。加 `--fetch` 只补缺少的文件，合计约 383 MB。
 
