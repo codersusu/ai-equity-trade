@@ -49,6 +49,7 @@ LINKS = {
     "etf_scale": ("etf_scale", "primary_sha256"),
     "panel_coverage": ("panel_coverage", "primary_sha256"),
     "limit_clock": ("limit_clock", "primary_sha256"),
+    "retrieval": ("retrieval", "primary_sha256"),
     "distribution_budget": ("distribution_budget", "primary_sha256"),
     "basket_activity": ("basket_activity", "primary_sha256"),
     "asset_growth": ("asset_growth", "primary_sha256"),
@@ -131,6 +132,13 @@ def group(name):
             meta = previous[part]
             if meta["sha256"] != sha:
                 raise ValueError("different settlement reference file")
+            extra.append(meta)
+    if name == "retrieval":
+        weeks = read("australia")["sources"]
+        for issue, sha in read(name)["weekly_sha256"].items():
+            meta = weeks[issue]
+            if meta["sha256"] != sha:
+                raise ValueError("different H.10 weekly release")
             extra.append(meta)
     if name == "style_loadings":
         original = (ROOT / "evidence/published_styles.json").read_bytes()

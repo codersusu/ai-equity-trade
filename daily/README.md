@@ -119,9 +119,9 @@ mkdir -p .cache
 ```
 
 - 无参数检查单元测试、费用、方案及记录、归因、利息、[固定费用门槛](audit/fixed_fee.py)、虚构现金账、信息时点和文档出处。`--list` 仅列命令。`--only` 可重复，`basket_budget` 还会核对调拨余款与碎股，`risk_refresh` 包含延迟诊断，`reading_routes` 同时核对引用位置。只运行一次同名组。
-- `--public` 在基础检查之外，按[清单](audit/inventory.py)复算所有 36 组有固定输入的 Python 检查。`--simulations` 另外启动两项耗时较长的合成实验。同时启用两项时共 54 条命令。首次下载须按各节的来源、许可和版本要求另行完成。既有文件保存在 `.cache/objects`，中间结果也在 `.cache`。最后一个示例要求已有该目录。
+- `--public` 在基础检查之外，按[清单](audit/inventory.py)复算所有 37 组有固定输入的 Python 检查。`--simulations` 另外启动两项耗时较长的合成实验。同时启用两项时共 55 条命令。首次下载须按各节的来源、许可和版本要求另行完成。既有文件保存在 `.cache/objects`，中间结果也在 `.cache`。最后一个示例要求已有该目录。
 - [复核入口](audit/replay.py)先按内容指纹去重验收。输入缺失或同名内容被改，记为 `blocked` 并跳过该组。单项出错或超时，停止同组后续命令，继续其他组。默认每条最多 1,800 秒，可用 `--timeout` 调整。只有所选组全部成功才返回 0。`--json` 输出状态、进度、时长、分组和去重计数，不包含原始行情。
-- 纸面研究、另取的论文、目录快照、本地成交报告与 JavaScript 计算器各有独立来源或运行环境，不在这 54 条命令中。程序复核通过只说明在规定输入上重现结果。
+- 纸面研究、另取的论文、目录快照、本地成交报告与 JavaScript 计算器各有独立来源或运行环境，不在这 55 条命令中。程序复核通过只说明在规定输入上重现结果。
 
 ### 复核第一轮简报
 
@@ -300,6 +300,20 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 首次可用 `.venv/bin/python -m audit.australia --compare-latest`。核对 149 个输入，约 7.7 MB。固定日历、持仓和申报日期，逐项比对美联储日历、144 份周报中的日期、币种与汇率以及 2010–2021 年日值。表页标识变动普遍，核查时 144 份周报再次下载都与原始字节不同，纳入计算的字段一致。[绝不替换原版](DATA.md#澳洲新仓门槛与汇率)。
 
 检查成功后，版本差异写入 `.cache/australia-compared.json`。用 `--compare-cached` 离线复查这些版本。无参数时只认原始缓存，`--fetch` 只下载缺件且严格核对原指纹。原版缺失时，`audit.inventory --require` 仍然提示缺件。
+
+### 换了版本的周报能否复核
+
+在具有首次缓存的目录中，`.venv/bin/python -m audit.retrieval` 只读 146 个原始页面并验证[记录的指纹](evidence/retrieval.json)。若重新获取时这批页面指纹变化，严格核验仍会报告原件缺失。可另看[版本差异和检验边界](DATA.md#同一周报为什么有不同指纹)。
+
+已有 `audit --fetch` 及 `audit.australia --compare-latest` 产生的两份缓存索引后，可完全离线运行以下三步。第一步只比周报网页与两份清单，后两步各自复算业务字段和结果。
+
+```bash
+.venv/bin/python -m audit.retrieval --compare-cached
+.venv/bin/python -m audit.australia --compare-cached
+.venv/bin/python -m audit
+```
+
+差异明细写入 `.cache/retrieval-comparison.json`，保留原始与本次指纹。只在复现研究团队当时的第二目录时才额外指定 `--require-first`。普通新下载可能有第三个原始指纹。不能把以上命令当成 `audit.replay --public` 的严格原件复算。若周报换了模板或其他文件有变，先检查来源，保留失败记录。
 
 ### 日本整手与合股
 

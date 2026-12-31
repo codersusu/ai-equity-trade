@@ -120,6 +120,7 @@ class InventoryTests(TestCase):
                 "etf_scale": 43,
                 "panel_coverage": 53,
                 "limit_clock": 6,
+                "retrieval": 146,
                 "distribution_budget": 4,
                 "basket_activity": 45,
                 "asset_growth": 4,
