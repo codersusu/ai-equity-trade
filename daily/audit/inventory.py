@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".cache"
 EXTRA = {
     "main": ("round1",),
+    "replication": ("replication_sample", "replication_results"),
     "reading": ("reading_sample", "reading_results", "reading_clock", "reading_crosscheck"),
     "fund_marks": ("fund_marks",),
     "fund_horizons": ("fund_horizons",),
@@ -66,6 +67,8 @@ def rows(tree):
 def shared(name):
     if name == "reading":
         hashes = {"cal_XNYS": read("reading_clock")["calendar_sha256"]}
+    elif name == "replication":
+        hashes = {"cal_XNYS": read("replication_results")["calendar_sha256"]}
     elif name in LINKS:
         source, key = LINKS[name]
         hashes = read(source)[key]
@@ -176,7 +179,7 @@ def main(argv=None):
     )
     args = parser.parse_args(argv)
     if args.fetch_shared:
-        if args.only not in (*LINKS, "reading"):
+        if args.only not in (*LINKS, "reading", "replication"):
             parser.error("--fetch-shared needs --only and a group with shared main inputs")
         fetch_shared(args.only)
     names = (args.only,) if args.only else GROUPS
