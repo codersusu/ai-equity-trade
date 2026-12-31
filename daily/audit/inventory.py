@@ -28,6 +28,7 @@ EXTRA = {
     "risk_refresh": ("risk_refresh",),
     "settlement_clock": ("settlement_clock",),
     "sector_transition": ("sector_transition",),
+    "ownership": ("ownership_frame", "ownership"),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -41,6 +42,7 @@ LINKS = {
     "settlement_clock": ("settlement_clock", "primary_sha256"),
     "sector_snapshot": ("sector_snapshot", "primary_sha256"),
     "source_probe": ("source_probe", "primary_sha256"),
+    "ownership": ("ownership_frame", "primary_sha256"),
     "sector_transition": ("sector_transition", "primary_sha256"),
 }
 GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity", "reading_provenance")))

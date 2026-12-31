@@ -1,0 +1,602 @@
+{
+  "marked_01": {
+    "class": "offering",
+    "reason": "ipo_allocation",
+    "reference": "F1"
+  },
+  "marked_02": {
+    "class": "unclear",
+    "reason": "plan_in_balance_sale_wording",
+    "reference": "F3"
+  },
+  "marked_03": {
+    "class": "offering",
+    "reason": "underwriting",
+    "reference": "F1"
+  },
+  "marked_04": {
+    "class": "offering",
+    "reason": "ipo_allocation",
+    "reference": "F1"
+  },
+  "marked_05": {
+    "class": "plan",
+    "reason": "stock_purchase_plan",
+    "reference": "F1"
+  },
+  "marked_06": {
+    "class": "offering",
+    "reason": "financing_private_placement",
+    "reference": "F1"
+  },
+  "marked_07": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_08": {
+    "class": "unclear",
+    "reason": "separate_holding",
+    "reference": "F3"
+  },
+  "marked_09": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F2"
+  },
+  "marked_10": {
+    "class": "offering",
+    "reason": "ipo_allocation",
+    "reference": "F1"
+  },
+  "marked_11": {
+    "class": "offering",
+    "reason": "underwriting",
+    "reference": "F1"
+  },
+  "marked_12": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_13": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_14": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "marked_15": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_16": {
+    "class": "unclear",
+    "reason": "prior_plan_in_balance",
+    "reference": "F1"
+  },
+  "marked_17": {
+    "class": "plan",
+    "reason": "stock_purchase_plan",
+    "reference": "F1"
+  },
+  "marked_18": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "marked_19": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "marked_20": {
+    "class": "offering",
+    "reason": "underwriting",
+    "reference": "F2"
+  },
+  "marked_21": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_22": {
+    "class": "plan",
+    "reason": "reinvestment_in_acquisition",
+    "reference": "F1"
+  },
+  "marked_23": {
+    "class": "plan",
+    "reason": "dividend_reinvestment",
+    "reference": "F1"
+  },
+  "marked_24": {
+    "class": "plan",
+    "reason": "stock_purchase_plan",
+    "reference": "F1"
+  },
+  "month_10_01": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_02": {
+    "class": "plan",
+    "reason": "deferred_ownership_plan",
+    "reference": "F1"
+  },
+  "month_10_03": {
+    "class": "unclear",
+    "reason": "scheduled_program_no_venue",
+    "reference": "remarks"
+  },
+  "month_10_04": {
+    "class": "unclear",
+    "reason": "unrelated_vesting",
+    "reference": "F1"
+  },
+  "month_10_05": {
+    "class": "other",
+    "reason": "option_exercise",
+    "reference": "F2"
+  },
+  "month_10_06": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_10_07": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_08": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_10_09": {
+    "class": "plan",
+    "reason": "stock_purchase_plan",
+    "reference": "F1"
+  },
+  "month_10_10": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_11": {
+    "class": "unclear",
+    "reason": "agreement_to_buy_no_venue",
+    "reference": "F1"
+  },
+  "month_10_12": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_13": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_10_14": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_15": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_10_16": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "month_10_17": {
+    "class": "offering",
+    "reason": "underwriting",
+    "reference": "F1"
+  },
+  "month_10_18": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_19": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_20": {
+    "class": "offering",
+    "reason": "public_offering",
+    "reference": "F1"
+  },
+  "month_10_21": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_22": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_10_23": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_24": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "month_10_25": {
+    "class": "unclear",
+    "reason": "currency_translation",
+    "reference": "F1"
+  },
+  "month_10_26": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_27": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_10_28": {
+    "class": "offering",
+    "reason": "ipo_allocation",
+    "reference": "F1"
+  },
+  "month_10_29": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_30": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_10_31": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_10_32": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "month_11_01": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_02": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_03": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_04": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_11_05": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_11_06": {
+    "class": "unclear",
+    "reason": "separate_holding",
+    "reference": "F1"
+  },
+  "month_11_07": {
+    "class": "offering",
+    "reason": "ipo_allocation",
+    "reference": "F1"
+  },
+  "month_11_08": {
+    "class": "unclear",
+    "reason": "average_price_mixed_wording",
+    "reference": "F1"
+  },
+  "month_11_09": {
+    "class": "unclear",
+    "reason": "agreement_to_buy_no_venue",
+    "reference": "F1"
+  },
+  "month_11_10": {
+    "class": "offering",
+    "reason": "private_placement_with_warrants",
+    "reference": "F1"
+  },
+  "month_11_11": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_11_12": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_11_13": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_14": {
+    "class": "unclear",
+    "reason": "unrelated_authority",
+    "reference": "remarks"
+  },
+  "month_11_15": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_16": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_17": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_18": {
+    "class": "unclear",
+    "reason": "sale_wording_on_purchase",
+    "reference": "F1"
+  },
+  "month_11_19": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_20": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_21": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_22": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_11_23": {
+    "class": "unclear",
+    "reason": "title_only",
+    "reference": "remarks"
+  },
+  "month_11_24": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_11_25": {
+    "class": "plan",
+    "reason": "stock_purchase_plan",
+    "reference": "F1"
+  },
+  "month_11_26": {
+    "class": "unclear",
+    "reason": "currency_translation",
+    "reference": "F1"
+  },
+  "month_11_27": {
+    "class": "unclear",
+    "reason": "different_plan_on_other_trade",
+    "reference": "F2"
+  },
+  "month_11_28": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_11_29": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_11_30": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_11_31": {
+    "class": "unclear",
+    "reason": "close_price_no_venue",
+    "reference": "F1"
+  },
+  "month_11_32": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_01": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_02": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_03": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_04": {
+    "class": "unclear",
+    "reason": "voting_arrangement",
+    "reference": "F1"
+  },
+  "month_12_05": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_06": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_07": {
+    "class": "market",
+    "reason": "open_market",
+    "reference": "F1"
+  },
+  "month_12_08": {
+    "class": "unclear",
+    "reason": "unrelated_vesting",
+    "reference": "F1"
+  },
+  "month_12_09": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_10": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_11": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_12": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_13": {
+    "class": "other",
+    "reason": "trust_property_swap",
+    "reference": "F5"
+  },
+  "month_12_14": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_12_15": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_16": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_17": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_12_18": {
+    "class": "unclear",
+    "reason": "cad_usd_amounts",
+    "reference": "F1"
+  },
+  "month_12_19": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_20": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_21": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_22": {
+    "class": "unclear",
+    "reason": "average_price_mixed_wording",
+    "reference": "F1"
+  },
+  "month_12_23": {
+    "class": "unclear",
+    "reason": "balance_note",
+    "reference": "F1"
+  },
+  "month_12_24": {
+    "class": "unclear",
+    "reason": "average_price_mixed_wording",
+    "reference": "F1"
+  },
+  "month_12_25": {
+    "class": "unclear",
+    "reason": "separate_holding",
+    "reference": "F1"
+  },
+  "month_12_26": {
+    "class": "offering",
+    "reason": "underwriting_lockup",
+    "reference": "F1"
+  },
+  "month_12_27": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_28": {
+    "class": "unclear",
+    "reason": "none",
+    "reference": "-"
+  },
+  "month_12_29": {
+    "class": "unclear",
+    "reason": "reinvestment_in_balance",
+    "reference": "F1"
+  },
+  "month_12_30": {
+    "class": "unclear",
+    "reason": "average_price",
+    "reference": "F1"
+  },
+  "month_12_31": {
+    "class": "unclear",
+    "reason": "preplanned_no_venue",
+    "reference": "F1"
+  },
+  "month_12_32": {
+    "class": "unclear",
+    "reason": "sale_wording_on_purchase",
+    "reference": "F1"
+  }
+}

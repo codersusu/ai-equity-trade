@@ -1,0 +1,5478 @@
+{
+  "cases": {
+    "marked_01": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-11-14T13:41:47-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_02": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-21T15:21:17-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_03": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-11-15T16:03:06-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_04": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-29T20:26:54-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_05": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-12-05T16:51:42-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_06": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-12-18T16:26:28-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_07": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-06T13:32:48-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_08": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-13T16:08:39-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_09": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-18T12:25:43-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_10": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-29T20:29:44-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_11": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-29T17:01:38-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_12": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-06T20:40:30-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_13": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-10-17T17:20:10-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_14": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-05T06:11:53-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_15": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-06T19:54:01-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_16": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-13T17:36:05-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_17": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-10-03T16:44:03-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_18": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-06T17:37:55-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_19": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-22T14:22:00-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_20": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-12-20T18:53:06-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_21": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-06T13:36:51-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_22": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-10-17T12:19:32-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_23": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-12-05T16:45:38-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "marked_24": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-05T16:37:10-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_01": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-15T12:26:20-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_02": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-10-28T15:36:11-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_03": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-17T13:20:05-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_04": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-16T16:44:22-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_05": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "other",
+      "timing": {
+        "accepted_et": "2019-10-22T16:18:39-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_06": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-31T16:14:57-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_07": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-11T17:06:22-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_08": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-23T16:44:43-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_09": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-10-03T16:43:22-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_10": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-07T08:53:33-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_11": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-04T16:15:33-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_12": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-15T18:35:04-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_13": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-31T13:52:16-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_14": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-21T11:01:42-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_15": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-25T11:44:58-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_16": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-28T08:56:20-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_17": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-29T16:56:05-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_18": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-17T11:36:05-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_19": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-11T07:21:09-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_20": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-29T20:25:14-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_21": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-03T15:16:38-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_22": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-16T16:33:55-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_23": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-17T17:34:11-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_24": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-25T13:41:49-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_25": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-15T20:41:36-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_26": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-15T14:21:01-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_27": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-28T16:38:10-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_28": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-10-28T21:40:17-04:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_29": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-04T15:53:39-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_30": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-31T08:38:03-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_31": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-30T17:24:38-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_10_32": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-10-29T15:06:55-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_01": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-26T14:14:32-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_02": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-18T17:16:00-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_03": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-15T12:51:12-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_04": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-19T20:35:45-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_05": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-01T11:27:32-04:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_06": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-18T12:12:32-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_07": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-11-14T13:41:06-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_08": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-08T16:14:40-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_09": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-14T17:04:21-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_10": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-11-14T17:32:08-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_11": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-05T15:56:03-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_12": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-08T18:04:16-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_13": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-08T14:23:45-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_14": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-19T08:26:28-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_15": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-27T09:02:28-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_16": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-12T06:07:48-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_17": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-14T18:00:27-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_18": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-20T18:31:56-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_19": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-20T09:00:56-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_20": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-25T16:49:41-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_21": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-04T14:46:40-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_22": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-27T16:01:31-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_23": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-21T17:01:00-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_24": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-12T16:57:58-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_25": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": false,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "plan",
+      "timing": {
+        "accepted_et": "2019-11-05T16:40:43-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_26": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-08T18:10:28-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_27": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-12T16:39:02-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_28": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-13T09:20:25-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_29": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-18T11:27:49-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_30": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-26T09:00:25-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_31": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-15T16:30:31-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_11_32": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-11-21T14:16:31-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_01": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-16T09:15:36-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_02": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-30T11:49:36-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_03": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-20T17:20:07-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_04": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-30T18:55:59-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_05": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-11T16:42:47-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_06": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-09T18:00:24-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_07": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "market",
+      "timing": {
+        "accepted_et": "2019-12-04T17:53:53-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_08": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-05T18:10:56-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_09": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-03T16:23:19-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_10": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-13T15:23:05-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_11": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-20T17:05:44-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_12": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-13T17:20:24-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_13": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "other",
+      "timing": {
+        "accepted_et": "2019-12-30T16:17:30-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_14": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-30T16:53:13-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_15": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-18T07:35:31-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_16": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-26T16:06:45-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_17": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-18T14:12:12-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_18": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-18T19:33:13-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_19": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-17T16:05:43-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_20": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-03T16:02:59-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_21": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-16T13:00:19-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_22": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-09T19:18:08-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_23": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-03T16:49:55-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_24": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-20T12:53:07-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_25": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-10T17:27:57-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_26": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "offering",
+      "timing": {
+        "accepted_et": "2019-12-09T08:47:59-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_27": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-30T17:54:39-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_28": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": false,
+      "notes_present": false,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-03T19:44:19-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_29": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-18T15:48:08-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_30": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-27T07:01:19-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": false,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_31": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": false,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": false,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": false,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": false,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-09T16:15:21-05:00",
+        "after_1730": false,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    },
+    "month_12_32": {
+      "checks": {
+        "all_linked_notes_found": true,
+        "eligible_match": true,
+        "eligible_match_two_decimals": true,
+        "post_selected_price_match": true,
+        "post_selected_share_match": true,
+        "same_filing_day": true,
+        "same_issuer": true,
+        "same_owner_count": true,
+        "same_owner_roles": true,
+        "same_report_markers": true,
+        "table_i_match": true,
+        "table_i_match_two_decimals": true
+      },
+      "financing_or_private": true,
+      "linked": true,
+      "notes_present": true,
+      "reading": "unclear",
+      "timing": {
+        "accepted_et": "2019-12-03T18:32:31-05:00",
+        "after_1730": true,
+        "after_2200": false,
+        "after_2330": false,
+        "after_scheduled_close": true,
+        "same_acceptance_date": true
+      }
+    }
+  },
+  "cutoff_sha256": "87edfd520651f4f51d0b7e5421d7d3427e11b93e99965bf4c5f7bcee1e6c0cc7",
+  "cutoffs": {
+    "additional_marked": {
+      "17:30+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 2,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1.0
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 4,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1.0
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 1,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 7,
+            "maximum_extra": 1,
+            "median_extra_if_late": 1
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 1,
+              "maximum_extra": 4,
+              "median_extra_if_late": 4
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 1,
+            "maximum_extra": 4,
+            "median_extra_if_late": 4
+          }
+        }
+      },
+      "17:30+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 5,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 5,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 3,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 13,
+            "maximum_extra": 1,
+            "median_extra_if_late": 1
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 1,
+              "maximum_extra": 4,
+              "median_extra_if_late": 4
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 1,
+            "maximum_extra": 4,
+            "median_extra_if_late": 4
+          }
+        }
+      },
+      "22:00+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "22:00+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "23:30+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "23:30+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 7,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 11,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 6,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 24,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      }
+    },
+    "monthly_sample": {
+      "17:30+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 5,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 6,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1.0
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 9,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 20,
+            "maximum_extra": 1,
+            "median_extra_if_late": 1.0
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 2,
+              "maximum_extra": 5,
+              "median_extra_if_late": 5.0
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 2,
+            "maximum_extra": 5,
+            "median_extra_if_late": 5.0
+          }
+        }
+      },
+      "17:30+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 13,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 14,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1.0
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 16,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1.0
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 43,
+            "maximum_extra": 1,
+            "median_extra_if_late": 1
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 1,
+              "maximum_extra": 5,
+              "median_extra_if_late": 5
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 3,
+              "maximum_extra": 5,
+              "median_extra_if_late": 5
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 3,
+              "maximum_extra": 5,
+              "median_extra_if_late": 4
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 7,
+            "maximum_extra": 5,
+            "median_extra_if_late": 5
+          }
+        }
+      },
+      "22:00+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "22:00+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 1,
+              "maximum_extra": 1,
+              "median_extra_if_late": 1
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 1,
+            "maximum_extra": 1,
+            "median_extra_if_late": 1
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "23:30+0min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      },
+      "23:30+60min_lag": {
+        "daily": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "month_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        },
+        "week_end": {
+          "by_filing_month": {
+            "2019-10": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-11": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            },
+            "2019-12": {
+              "filings": 32,
+              "later": 0,
+              "maximum_extra": 0,
+              "median_extra_if_late": null
+            }
+          },
+          "summary": {
+            "filings": 96,
+            "later": 0,
+            "maximum_extra": 0,
+            "median_extra_if_late": null
+          }
+        }
+      }
+    }
+  },
+  "frame_sha256": "bd854512ae0da5ae3638e275e57106326a2c3744864ba416a2ea8e76b5b2076e",
+  "labels_sha256": "1fdf11c6900bbf6b91e17625f458c5dea6d3cfa26b0d6a05ef061d0148723756",
+  "review": {
+    "additional_marked": {
+      "class_evidence": {
+        "offering": 7,
+        "plan": 10,
+        "unclear": 7
+      },
+      "context": {
+        "has_notes_or_remarks": 24,
+        "has_qualifying_link": 23
+      },
+      "cross_checks": {
+        "all_linked_notes_found": 24,
+        "eligible_match": 11,
+        "eligible_match_two_decimals": 24,
+        "post_selected_price_match": 17,
+        "post_selected_share_match": 15,
+        "same_filing_day": 24,
+        "same_issuer": 24,
+        "same_owner_count": 24,
+        "same_owner_roles": 24,
+        "same_report_markers": 24,
+        "table_i_match": 11,
+        "table_i_match_two_decimals": 24
+      },
+      "edgar_accepted": {
+        "after_1730": 7,
+        "after_2200": 0,
+        "after_2330": 0,
+        "after_scheduled_close": 16,
+        "same_acceptance_date": 24
+      },
+      "established_markers_vs_review": {
+        "marked": {
+          "offering": 7,
+          "plan": 10,
+          "unclear": 7
+        }
+      },
+      "n": 24
+    },
+    "monthly_sample": {
+      "class_evidence": {
+        "market": 1,
+        "offering": 6,
+        "other": 2,
+        "plan": 3,
+        "unclear": 84
+      },
+      "context": {
+        "has_notes_or_remarks": 65,
+        "has_qualifying_link": 58
+      },
+      "cross_checks": {
+        "all_linked_notes_found": 96,
+        "eligible_match": 54,
+        "eligible_match_two_decimals": 96,
+        "post_selected_price_match": 56,
+        "post_selected_share_match": 92,
+        "same_filing_day": 96,
+        "same_issuer": 96,
+        "same_owner_count": 96,
+        "same_owner_roles": 96,
+        "same_report_markers": 96,
+        "table_i_match": 53,
+        "table_i_match_two_decimals": 96
+      },
+      "edgar_accepted": {
+        "after_1730": 20,
+        "after_2200": 0,
+        "after_2330": 0,
+        "after_scheduled_close": 54,
+        "same_acceptance_date": 96
+      },
+      "established_markers_vs_review": {
+        "marked": {
+          "offering": 6,
+          "plan": 2,
+          "unclear": 6
+        },
+        "not_marked": {
+          "market": 1,
+          "other": 2,
+          "plan": 1,
+          "unclear": 78
+        }
+      },
+      "n": 96
+    }
+  },
+  "review_spec_sha256": "f3a075d98b9d5e29d9acddb0d26dc9f15b605cce1162054c2d0e096d6ca94607",
+  "scope": "Accessions, not people, trades or independent signals. Narrative labels require manual judgment. No order, performance, deadline ruling or same-day availability inferred.",
+  "sources": {
+    "marked_01": {
+      "bytes": 5688,
+      "retrieved_utc": "2026-12-31T04:33:11.349672+00:00",
+      "sha256": "6318b0ee104a9fb50114eac5887589cfb699c20c4a36f49f33ec7f6b772976d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1312109/0001312109-19-000012.txt"
+    },
+    "marked_02": {
+      "bytes": 8637,
+      "retrieved_utc": "2026-12-31T04:33:14.023122+00:00",
+      "sha256": "35460cb2e6457081fd76018833192842185886194630f654690f9e3d197559c0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1463101/0001463101-19-000162.txt"
+    },
+    "marked_03": {
+      "bytes": 6497,
+      "retrieved_utc": "2026-12-31T04:33:16.707852+00:00",
+      "sha256": "1f5849fcb0e9800faad49babdd80f633a122cbbffc92868880e1daf78d8cfe5e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1439222/0001439222-19-000023.txt"
+    },
+    "marked_04": {
+      "bytes": 10984,
+      "retrieved_utc": "2026-12-31T04:33:19.561737+00:00",
+      "sha256": "077bbc71a082b27a1f9d39387c5842ec85105d057603187830aaa843301d45fb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1733413/0001213900-19-021415.txt"
+    },
+    "marked_05": {
+      "bytes": 4700,
+      "retrieved_utc": "2026-12-31T04:33:22.278074+00:00",
+      "sha256": "807b3c57df357d21ab6f6123912e2ba6eb02f7fa704d59c0c220f27a118ff657",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/0001047862-19-000199.txt"
+    },
+    "marked_06": {
+      "bytes": 6734,
+      "retrieved_utc": "2026-12-31T04:33:24.943820+00:00",
+      "sha256": "7b08c57381489d1bb52e253847d0f2c9ac461de46371b8f5e2d18cef3e4dd68f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528930/0001179110-19-012994.txt"
+    },
+    "marked_07": {
+      "bytes": 4588,
+      "retrieved_utc": "2026-12-31T04:33:27.675426+00:00",
+      "sha256": "1730d22dcd41343102f16191c7a3dcda6f84716a2e32930ec681fb27be51674b",
+      "url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-19-000044.txt"
+    },
+    "marked_08": {
+      "bytes": 7909,
+      "retrieved_utc": "2026-12-31T04:33:30.461064+00:00",
+      "sha256": "84ea90f707bba730155ffce62e3d993445321a85834a4b8660f5583adba326b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549848/0001549848-19-000078.txt"
+    },
+    "marked_09": {
+      "bytes": 11294,
+      "retrieved_utc": "2026-12-31T04:33:33.295290+00:00",
+      "sha256": "d83ea451fe630dcb59123e61732e74ab30a4cd61964614a789032c6c7804ac25",
+      "url": "https://www.sec.gov/Archives/edgar/data/714395/0001415889-19-001535.txt"
+    },
+    "marked_10": {
+      "bytes": 8534,
+      "retrieved_utc": "2026-12-31T04:33:35.992559+00:00",
+      "sha256": "6b586833d7409247fe88d9807a4dcfbc8acec811e1ae1b02ec981d527f523923",
+      "url": "https://www.sec.gov/Archives/edgar/data/1733413/0001213900-19-021420.txt"
+    },
+    "marked_11": {
+      "bytes": 6938,
+      "retrieved_utc": "2026-12-31T04:33:38.857935+00:00",
+      "sha256": "5a97491cbd6c7da14e4e792c09114ac5cf8d954cf13e8019fd46c65802a680b6",
+      "url": "https://www.sec.gov/Archives/edgar/data/25743/0001387131-19-007992.txt"
+    },
+    "marked_12": {
+      "bytes": 8246,
+      "retrieved_utc": "2026-12-31T04:33:41.661880+00:00",
+      "sha256": "92c1a4720a78ef599c44e88c4b2e11697331dbcd35de693415a7a4906b0939c3",
+      "url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-19-000047.txt"
+    },
+    "marked_13": {
+      "bytes": 9173,
+      "retrieved_utc": "2026-12-31T04:33:44.329386+00:00",
+      "sha256": "1e507d6725e8758ff2b369e8e507447907567de74109d109dc88df66881b6b47",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/0001050915-19-000079.txt"
+    },
+    "marked_14": {
+      "bytes": 4667,
+      "retrieved_utc": "2026-12-31T04:33:47.075363+00:00",
+      "sha256": "73d06bfd0d67997650b2d179662b1916e57e39be3ef8085a163dbfd92eee8238",
+      "url": "https://www.sec.gov/Archives/edgar/data/1496099/0001701015-19-000002.txt"
+    },
+    "marked_15": {
+      "bytes": 4944,
+      "retrieved_utc": "2026-12-31T04:33:49.744070+00:00",
+      "sha256": "802eeabe225f9c8d35061eeafcf5d9bf0a351ac6c9cc86aa7ad97fdbbb43f91d",
+      "url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-19-000046.txt"
+    },
+    "marked_16": {
+      "bytes": 4715,
+      "retrieved_utc": "2026-12-31T04:33:52.422470+00:00",
+      "sha256": "c3ce4f88272931b5bf15f9a07ff31600eb44b83960f2185961f6fa3f85d3c5fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/816761/0001209191-19-056447.txt"
+    },
+    "marked_17": {
+      "bytes": 5031,
+      "retrieved_utc": "2026-12-31T04:33:55.104368+00:00",
+      "sha256": "1bc10507572b2c10a82da1a3601138b5cd0c8358ee5e7531f4eb288d4e755bc5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/0001047862-19-000164.txt"
+    },
+    "marked_18": {
+      "bytes": 4690,
+      "retrieved_utc": "2026-12-31T04:33:57.813056+00:00",
+      "sha256": "643d9a8fef0c3ffab600747aa76ca997d105368488cc01e1ff4905f4527dbb57",
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/0001209191-19-055546.txt"
+    },
+    "marked_19": {
+      "bytes": 4868,
+      "retrieved_utc": "2026-12-31T04:34:00.449192+00:00",
+      "sha256": "fb4ceb3f10491cf2c7fb65a927a4be27b8f03fab726afd8a3c957e234762dbcb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006830/0001437749-19-020421.txt"
+    },
+    "marked_20": {
+      "bytes": 8284,
+      "retrieved_utc": "2026-12-31T04:34:03.022117+00:00",
+      "sha256": "40d1caf991a3342e4503f834c2370518e80a4aa6c9129788ab16e647907fa5be",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404644/0000899243-19-029824.txt"
+    },
+    "marked_21": {
+      "bytes": 5553,
+      "retrieved_utc": "2026-12-31T04:34:05.736710+00:00",
+      "sha256": "a546339df9425c88471192ffd75588c76d80bb99ee5f6bf772ce147350bf6954",
+      "url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-19-000045.txt"
+    },
+    "marked_22": {
+      "bytes": 4622,
+      "retrieved_utc": "2026-12-31T04:34:08.412286+00:00",
+      "sha256": "afcb31d5ed2e4f530a617f69505dc348648b46d325f9a66a719268b730343170",
+      "url": "https://www.sec.gov/Archives/edgar/data/1412502/0001179110-19-011069.txt"
+    },
+    "marked_23": {
+      "bytes": 9993,
+      "retrieved_utc": "2026-12-31T04:34:11.218417+00:00",
+      "sha256": "bd85e14a3da00f16826c6db97eb134f6fd2bd2aea8e8dd0c90a5ae371547df4d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1284812/0000899243-19-028579.txt"
+    },
+    "marked_24": {
+      "bytes": 5443,
+      "retrieved_utc": "2026-12-31T04:34:13.930056+00:00",
+      "sha256": "5deeffde8bd3c027f8065e38210c7a63696d0d34546d65bf1f9acb7591f8bce4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/0001047862-19-000184.txt"
+    },
+    "month_10_01": {
+      "bytes": 4470,
+      "retrieved_utc": "2026-12-31T04:28:41.601858+00:00",
+      "sha256": "00c606c6291887b172de5b1e57dfad1390c517a16dbef284354ae0d2bba5b26c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1537028/0001537028-19-000053.txt"
+    },
+    "month_10_02": {
+      "bytes": 6240,
+      "retrieved_utc": "2026-12-31T04:28:44.490425+00:00",
+      "sha256": "73c96dfcdd9e3f35b62f661f7f66cce7164041ec491302620252da00b9d35dc0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137547/0001567619-19-020044.txt"
+    },
+    "month_10_03": {
+      "bytes": 5018,
+      "retrieved_utc": "2026-12-31T04:28:47.255251+00:00",
+      "sha256": "e36e64d43c0c7e26d63759c17accb426a58049d783ec1b202b5adf9d214f1198",
+      "url": "https://www.sec.gov/Archives/edgar/data/701719/0001493152-19-015604.txt"
+    },
+    "month_10_04": {
+      "bytes": 7633,
+      "retrieved_utc": "2026-12-31T04:28:50.009758+00:00",
+      "sha256": "d4c41bb8a302132850eea248dd9d13d508cb01a32517be84599701c500869b0c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1172706/0001664015-19-000001.txt"
+    },
+    "month_10_05": {
+      "bytes": 4922,
+      "retrieved_utc": "2026-12-31T04:28:52.748302+00:00",
+      "sha256": "419fb7eebea2015538c660957a0bf7501b04716ac6d727e5ef1ce457f7ab13d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/945989/0001567619-19-019872.txt"
+    },
+    "month_10_06": {
+      "bytes": 4781,
+      "retrieved_utc": "2026-12-31T04:28:55.541216+00:00",
+      "sha256": "ec4c7947bec44c73957097621af8845d04a22a5829d6a4cad46c31c314bb5e13",
+      "url": "https://www.sec.gov/Archives/edgar/data/28823/0000028823-19-000190.txt"
+    },
+    "month_10_07": {
+      "bytes": 9176,
+      "retrieved_utc": "2026-12-31T04:28:58.302474+00:00",
+      "sha256": "6120e2469d58d054b5bca472e99f0abd5fb8c273e72d5b456cb3a18ab50123d0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402436/0001209191-19-053058.txt"
+    },
+    "month_10_08": {
+      "bytes": 4912,
+      "retrieved_utc": "2026-12-31T04:29:01.028090+00:00",
+      "sha256": "9a4cb142129a8d3b7a88fba3478ad1757b3a586d477125257ae87efd83e75957",
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/0001179110-19-011197.txt"
+    },
+    "month_10_09": {
+      "bytes": 6449,
+      "retrieved_utc": "2026-12-31T04:29:03.761544+00:00",
+      "sha256": "62eec468fd63010bab191c8095302c936f4c90941b352aeb39a7087cac23afe5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/0001047862-19-000163.txt"
+    },
+    "month_10_10": {
+      "bytes": 3975,
+      "retrieved_utc": "2026-12-31T04:29:06.456816+00:00",
+      "sha256": "e439b1561d106343c6c5c839878d5782de99fc70de98e7c618f6c3af072a9f2f",
+      "url": "https://www.sec.gov/Archives/edgar/data/810958/0001437749-19-019749.txt"
+    },
+    "month_10_11": {
+      "bytes": 7958,
+      "retrieved_utc": "2026-12-31T04:29:09.167766+00:00",
+      "sha256": "b542656af513c1a08819fbce38a3027529c8c39ef228a84555b06452c18e2dd6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/0001209191-19-052551.txt"
+    },
+    "month_10_12": {
+      "bytes": 14938,
+      "retrieved_utc": "2026-12-31T04:29:12.016643+00:00",
+      "sha256": "71107ff464712e46d73b313f71000bff45d793548deffc6e51668055ece8aad6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528172/0001645470-19-000052.txt"
+    },
+    "month_10_13": {
+      "bytes": 7518,
+      "retrieved_utc": "2026-12-31T04:29:14.742270+00:00",
+      "sha256": "2e426a9589980ef0ebbfead7e2e67d0e49e684bb9ee39727218608834cae59e2",
+      "url": "https://www.sec.gov/Archives/edgar/data/28823/0000028823-19-000186.txt"
+    },
+    "month_10_14": {
+      "bytes": 4310,
+      "retrieved_utc": "2026-12-31T04:29:17.471829+00:00",
+      "sha256": "466eaaa8c8c5ce9d9ab25b25c8cf135d385b686d874d24e870dcc6ba772ac934",
+      "url": "https://www.sec.gov/Archives/edgar/data/1537028/0001537028-19-000083.txt"
+    },
+    "month_10_15": {
+      "bytes": 4727,
+      "retrieved_utc": "2026-12-31T04:29:20.202576+00:00",
+      "sha256": "6891e08c060037d9aa8af3d3edb8cce9274317f2c36405a351298f04cbf9c80b",
+      "url": "https://www.sec.gov/Archives/edgar/data/203596/0001127602-19-031024.txt"
+    },
+    "month_10_16": {
+      "bytes": 5897,
+      "retrieved_utc": "2026-12-31T04:29:23.097766+00:00",
+      "sha256": "4130799ba043ef3705cda892ba2fe2bab44481b91ec99a04e7ac478048fe855a",
+      "url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-19-000040.txt"
+    },
+    "month_10_17": {
+      "bytes": 7454,
+      "retrieved_utc": "2026-12-31T04:29:25.930187+00:00",
+      "sha256": "99e8494ebbb6c82ff362cb72ac5a6a2fdfb6a6b0f13732de829f2e7b4f52a00d",
+      "url": "https://www.sec.gov/Archives/edgar/data/25743/0001387131-19-007989.txt"
+    },
+    "month_10_18": {
+      "bytes": 4337,
+      "retrieved_utc": "2026-12-31T04:29:28.669847+00:00",
+      "sha256": "761f1aaf57ccd643453c876a86d3b3db8d2e7b47a01fa6f55319fbe43582564c",
+      "url": "https://www.sec.gov/Archives/edgar/data/731653/0001199012-19-000013.txt"
+    },
+    "month_10_19": {
+      "bytes": 4443,
+      "retrieved_utc": "2026-12-31T04:29:31.391488+00:00",
+      "sha256": "72a833803d0372ff6d5632ff2f80a4dc2a4c28810bccf3e198a5144d2c94b1d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/925741/0001437749-19-019931.txt"
+    },
+    "month_10_20": {
+      "bytes": 4869,
+      "retrieved_utc": "2026-12-31T04:29:34.128754+00:00",
+      "sha256": "38d10ffd42abc417678a29be0ebdb7facd4717c5cf10178bc9fd9f0b99c47170",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140215/0001493152-19-016155.txt"
+    },
+    "month_10_21": {
+      "bytes": 9514,
+      "retrieved_utc": "2026-12-31T04:29:36.957834+00:00",
+      "sha256": "e52b0a106842a2b400a3933969541f7c6c052f59ee43b1ad8698085b8f96237e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1392994/0001445546-19-004211.txt"
+    },
+    "month_10_22": {
+      "bytes": 5481,
+      "retrieved_utc": "2026-12-31T04:29:39.698694+00:00",
+      "sha256": "f3f598ee0fe95a296fec8582d3e4f545370b7130453c76a32d3eaba2c69d3843",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418135/0001209191-19-053292.txt"
+    },
+    "month_10_23": {
+      "bytes": 4465,
+      "retrieved_utc": "2026-12-31T04:29:42.412730+00:00",
+      "sha256": "831ba15e77cbfdf3e2281505502f8dee92e7fad138168cbcc60a288358832a40",
+      "url": "https://www.sec.gov/Archives/edgar/data/1537028/0001537028-19-000073.txt"
+    },
+    "month_10_24": {
+      "bytes": 4758,
+      "retrieved_utc": "2026-12-31T04:29:45.128828+00:00",
+      "sha256": "0b492117a2ab85b656a131666dd6e161933c2ba55385cd2735ba6ca011f31d6d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1496099/0001515172-19-000004.txt"
+    },
+    "month_10_25": {
+      "bytes": 4767,
+      "retrieved_utc": "2026-12-31T04:29:49.331978+00:00",
+      "sha256": "66ee4dcc98c185d7868fd91ae40f6b06bf97e7872f8db466fa6a57961e3b71da",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543418/0001567619-19-019599.txt"
+    },
+    "month_10_26": {
+      "bytes": 4364,
+      "retrieved_utc": "2026-12-31T04:29:52.046801+00:00",
+      "sha256": "85eddf858bd8eed78254be06e2899e5b81855c2700b3c9664268ef5b66a22d50",
+      "url": "https://www.sec.gov/Archives/edgar/data/108985/0000108985-19-000114.txt"
+    },
+    "month_10_27": {
+      "bytes": 8964,
+      "retrieved_utc": "2026-12-31T04:29:54.879335+00:00",
+      "sha256": "ede1c24d9a1985265b58e1b6adb66ee6860fa44ff14d0c019db1204199df77c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341318/0001567619-19-020067.txt"
+    },
+    "month_10_28": {
+      "bytes": 17794,
+      "retrieved_utc": "2026-12-31T04:29:57.658767+00:00",
+      "sha256": "a0d6d696a78286fb36bccf7c5fd0056522a10790be40ae2a27cddc3fa661f90e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/0000950103-19-014315.txt"
+    },
+    "month_10_29": {
+      "bytes": 4285,
+      "retrieved_utc": "2026-12-31T04:30:00.391702+00:00",
+      "sha256": "eb3a46841f38fb35c3838650b160861dffdb8d89a865c0c13390aae0640a587a",
+      "url": "https://www.sec.gov/Archives/edgar/data/740806/0001603495-19-000029.txt"
+    },
+    "month_10_30": {
+      "bytes": 9407,
+      "retrieved_utc": "2026-12-31T04:30:03.142883+00:00",
+      "sha256": "55646505fe7eb0788eb0d4839b1cf149066c7f88a2f4723f76e7cb730482f5ac",
+      "url": "https://www.sec.gov/Archives/edgar/data/1462418/0001664272-19-000066.txt"
+    },
+    "month_10_31": {
+      "bytes": 4610,
+      "retrieved_utc": "2026-12-31T04:30:05.924859+00:00",
+      "sha256": "1fef488d2eef4cce334a0971ae35771795c09fdd0c8f4dffa019bfe3bd0db1de",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/0001209191-19-054534.txt"
+    },
+    "month_10_32": {
+      "bytes": 4296,
+      "retrieved_utc": "2026-12-31T04:30:08.725153+00:00",
+      "sha256": "08b0bebb01bc586d05490c23c8908d48a4e8ddb8fdc7bfeb913e6c1c789b46eb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006830/0001437749-19-020830.txt"
+    },
+    "month_11_01": {
+      "bytes": 4324,
+      "retrieved_utc": "2026-12-31T04:30:12.928409+00:00",
+      "sha256": "ab7ca2f13eea7e572bb9a1f270e2f31c13ea5eee9dbb5fac4e91454c6e34774d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163389/0001721868-19-000568.txt"
+    },
+    "month_11_02": {
+      "bytes": 4509,
+      "retrieved_utc": "2026-12-31T04:30:15.600574+00:00",
+      "sha256": "70b6e11e84b58c437e0777073b2e71c9eccbfa8462d1046c1698d8609057870a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740332/0001209191-19-056989.txt"
+    },
+    "month_11_03": {
+      "bytes": 4411,
+      "retrieved_utc": "2026-12-31T04:30:18.286780+00:00",
+      "sha256": "855a74d6e3e85a778cc2b45ea3d6f55cb6bcf799bfe611f04b424162ac075a60",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512922/0001493152-19-017704.txt"
+    },
+    "month_11_04": {
+      "bytes": 6887,
+      "retrieved_utc": "2026-12-31T04:30:21.006323+00:00",
+      "sha256": "8cb04851894e37a82469d3126ef6db53bbbbfc1c1e8c59952573a9d7a80df4a1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1658566/0001658566-19-000133.txt"
+    },
+    "month_11_05": {
+      "bytes": 12371,
+      "retrieved_utc": "2026-12-31T04:30:23.782658+00:00",
+      "sha256": "25229617862f59ca1849572a1c30580e588bbd1aac98aeebdd74c6b06a15dc36",
+      "url": "https://www.sec.gov/Archives/edgar/data/37472/0001127602-19-031415.txt"
+    },
+    "month_11_06": {
+      "bytes": 18612,
+      "retrieved_utc": "2026-12-31T04:30:26.525778+00:00",
+      "sha256": "4d132193f0e184ff6dea605a51a829b98c686cd8bc2ae3add07cd78f698d1105",
+      "url": "https://www.sec.gov/Archives/edgar/data/1196298/0000914190-19-000416.txt"
+    },
+    "month_11_07": {
+      "bytes": 5991,
+      "retrieved_utc": "2026-12-31T04:30:29.472813+00:00",
+      "sha256": "c705966d3f2292752cfedfaa5b8cc3a5c3c218e1a00c844d2a3c00de9a31f35e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1312109/0001312109-19-000010.txt"
+    },
+    "month_11_08": {
+      "bytes": 5069,
+      "retrieved_utc": "2026-12-31T04:30:32.016662+00:00",
+      "sha256": "c7f221390f0144a517c981c36d971cb58fc7e54b1ba8757a6349fc68cf5b9381",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434868/0001179110-19-011560.txt"
+    },
+    "month_11_09": {
+      "bytes": 7960,
+      "retrieved_utc": "2026-12-31T04:30:34.739422+00:00",
+      "sha256": "beef44676fec82b8c3e3b94afe95147016613d7327e9b365bbfe2a596deaa1b7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/0001209191-19-056590.txt"
+    },
+    "month_11_10": {
+      "bytes": 8037,
+      "retrieved_utc": "2026-12-31T04:30:37.513667+00:00",
+      "sha256": "78391f394544e16f53bf20c5c42a8dd4bd47a8ea2a5906b540db8ea35a7fa57f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1507957/0001104659-19-064377.txt"
+    },
+    "month_11_11": {
+      "bytes": 4529,
+      "retrieved_utc": "2026-12-31T04:30:40.289929+00:00",
+      "sha256": "7de615ef84f14e4ca96d317951c4a6bc7463758bbe4b6dee6dde0cbe27bcd63b",
+      "url": "https://www.sec.gov/Archives/edgar/data/712534/0000712534-19-000275.txt"
+    },
+    "month_11_12": {
+      "bytes": 4897,
+      "retrieved_utc": "2026-12-31T04:30:43.128797+00:00",
+      "sha256": "ad036bed8132b256b31052d8cf28c93d0ecf893f79a2b64acd5aa1d478dcc379",
+      "url": "https://www.sec.gov/Archives/edgar/data/1747009/0001127602-19-032372.txt"
+    },
+    "month_11_13": {
+      "bytes": 5128,
+      "retrieved_utc": "2026-12-31T04:30:45.793558+00:00",
+      "sha256": "88a88f9e0afaaa80b7ce19fd6c696c60373ee7413148307fee8c3e2281a1de6d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1502292/0001339153-19-000005.txt"
+    },
+    "month_11_14": {
+      "bytes": 7631,
+      "retrieved_utc": "2026-12-31T04:30:48.494769+00:00",
+      "sha256": "a23c9eac6a4efcad672cf7510bf42f363ba2e1b0ed0cae2b26a9f5f07fe010ca",
+      "url": "https://www.sec.gov/Archives/edgar/data/69488/0001209191-19-057068.txt"
+    },
+    "month_11_15": {
+      "bytes": 5866,
+      "retrieved_utc": "2026-12-31T04:30:51.165267+00:00",
+      "sha256": "9f1324572bff16cdc75b5760ebfa4ee1d457c0a34306141776ec643e3a3c5671",
+      "url": "https://www.sec.gov/Archives/edgar/data/893739/0001704171-19-000018.txt"
+    },
+    "month_11_16": {
+      "bytes": 4536,
+      "retrieved_utc": "2026-12-31T04:30:53.869273+00:00",
+      "sha256": "ecaea77776be3a1f1026f08e81e4a8b29328be4cbaf3bec3254b3cd2244a2b99",
+      "url": "https://www.sec.gov/Archives/edgar/data/1427925/0000899243-19-027073.txt"
+    },
+    "month_11_17": {
+      "bytes": 4572,
+      "retrieved_utc": "2026-12-31T04:30:56.580058+00:00",
+      "sha256": "f64b9176f18de0abde25edb053c74ca51abc5d23122d4154aefcd5f0563999b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740332/0001209191-19-056616.txt"
+    },
+    "month_11_18": {
+      "bytes": 5661,
+      "retrieved_utc": "2026-12-31T04:30:59.295074+00:00",
+      "sha256": "09ed1585607320ada9306cc3dfe352f7933efa1d6c3ce874179f34db2ca764b7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372299/0001192482-19-000441.txt"
+    },
+    "month_11_19": {
+      "bytes": 6042,
+      "retrieved_utc": "2026-12-31T04:31:02.125743+00:00",
+      "sha256": "999fc10e42334c3a2221c8904616d6a8434f06dd1c90ef32527287db4b7dd445",
+      "url": "https://www.sec.gov/Archives/edgar/data/893739/0001718102-19-000028.txt"
+    },
+    "month_11_20": {
+      "bytes": 4311,
+      "retrieved_utc": "2026-12-31T04:31:04.791620+00:00",
+      "sha256": "a7adb7f6b7c514391ab4f29102b4f9b32b3e887ab574fb09a2e318e3d68b7af3",
+      "url": "https://www.sec.gov/Archives/edgar/data/930775/0001555569-19-000028.txt"
+    },
+    "month_11_21": {
+      "bytes": 6095,
+      "retrieved_utc": "2026-12-31T04:31:07.449318+00:00",
+      "sha256": "2cb11637bb365b18f3ba20deb36f54ceb6a787d68831647215b3a30c4d27126f",
+      "url": "https://www.sec.gov/Archives/edgar/data/802257/0001185185-19-001496.txt"
+    },
+    "month_11_22": {
+      "bytes": 4051,
+      "retrieved_utc": "2026-12-31T04:31:10.315659+00:00",
+      "sha256": "301a8d719c4876e9f04acbd148f0974962c4f266139c80790f1660d2f69b4d5e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288403/0001437749-19-023637.txt"
+    },
+    "month_11_23": {
+      "bytes": 4580,
+      "retrieved_utc": "2026-12-31T04:31:12.997567+00:00",
+      "sha256": "7a14d12d604954aad154151532d8e4b1ebe8af6a3e21b8cdf6a84a79f42c1e4c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1340476/0000899243-19-027792.txt"
+    },
+    "month_11_24": {
+      "bytes": 4985,
+      "retrieved_utc": "2026-12-31T04:31:15.690994+00:00",
+      "sha256": "697c6d319b1db6ff1b0f154ff0d4be8f4f5d3d4778f7fed8cbba4e8bb19fb565",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640428/0000899243-19-027124.txt"
+    },
+    "month_11_25": {
+      "bytes": 6130,
+      "retrieved_utc": "2026-12-31T04:31:18.458592+00:00",
+      "sha256": "fe5441ba9997f2a4dd54b608e4190c43b9baf4bad28bd3976989be7ff25c883f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/0001047862-19-000187.txt"
+    },
+    "month_11_26": {
+      "bytes": 6192,
+      "retrieved_utc": "2026-12-31T04:31:21.289922+00:00",
+      "sha256": "89bf36378817359db7153aa1de70341e93ee04d883a61c727c448fb5f7cf4c1b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1405663/0001534122-19-000036.txt"
+    },
+    "month_11_27": {
+      "bytes": 6421,
+      "retrieved_utc": "2026-12-31T04:31:24.011742+00:00",
+      "sha256": "990dfff98cf7d4fcad9ea2eb8139c6c5bd06887a111c1468c5e828aeda46a9b2",
+      "url": "https://www.sec.gov/Archives/edgar/data/57725/0001209191-19-056040.txt"
+    },
+    "month_11_28": {
+      "bytes": 6858,
+      "retrieved_utc": "2026-12-31T04:31:26.697721+00:00",
+      "sha256": "d8d0f057d4e62f41863240a67a180e699fe4811623e818b91b69cdbc333d0185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1224133/0001209191-19-056256.txt"
+    },
+    "month_11_29": {
+      "bytes": 5830,
+      "retrieved_utc": "2026-12-31T04:31:29.398404+00:00",
+      "sha256": "4ccf4dc535a18f1d6d4f57cecddf540bcec8ea756352dc4def0230a665fc91f3",
+      "url": "https://www.sec.gov/Archives/edgar/data/946563/0001174567-19-000099.txt"
+    },
+    "month_11_30": {
+      "bytes": 4909,
+      "retrieved_utc": "2026-12-31T04:31:32.115064+00:00",
+      "sha256": "23816320e533c6e5764c2d3fcb34491207054c02e1a591c43b83c3e14c21356b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-19-018406.txt"
+    },
+    "month_11_31": {
+      "bytes": 4782,
+      "retrieved_utc": "2026-12-31T04:31:34.776263+00:00",
+      "sha256": "6ab273f97cc7dd3fe99294f2058d5115db61867ad3a9715054d10f8b4bb111aa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1641631/0001493152-19-017756.txt"
+    },
+    "month_11_32": {
+      "bytes": 4400,
+      "retrieved_utc": "2026-12-31T04:31:37.481743+00:00",
+      "sha256": "fb7dfb0e5c1cf75356e1158aa2065d1620fa1668b14fe29b75d69500ebe7cd23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1085913/0001567619-19-022012.txt"
+    },
+    "month_12_01": {
+      "bytes": 4342,
+      "retrieved_utc": "2026-12-31T04:31:40.166493+00:00",
+      "sha256": "2e9e667e61945fdd6811ee3ea5b314aaca532682727aabeb237681bbe306eb93",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009759/0001770907-19-000038.txt"
+    },
+    "month_12_02": {
+      "bytes": 4786,
+      "retrieved_utc": "2026-12-31T04:31:42.951482+00:00",
+      "sha256": "5651578fa2d98a8039fdc2217cc99593d49f69aac8682277bd6c53d4e71ca414",
+      "url": "https://www.sec.gov/Archives/edgar/data/860546/0001179110-19-013177.txt"
+    },
+    "month_12_03": {
+      "bytes": 4571,
+      "retrieved_utc": "2026-12-31T04:31:45.800007+00:00",
+      "sha256": "6eb55a9d03d9378c2d6cd8dbfc7cd935bd0936720f333e581e2b820793ee3f5e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1578348/0000899243-19-029789.txt"
+    },
+    "month_12_04": {
+      "bytes": 4404,
+      "retrieved_utc": "2026-12-31T04:31:48.519955+00:00",
+      "sha256": "5774a3407887862737c867dc61591f2865171867c0a23e3f69466af5d8559689",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527383/0001127602-19-035957.txt"
+    },
+    "month_12_05": {
+      "bytes": 10715,
+      "retrieved_utc": "2026-12-31T04:31:51.262382+00:00",
+      "sha256": "31291c24539b9056a40600942f1a03f96181c197446aec94db828f6649a413eb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1460329/0001437749-19-024226.txt"
+    },
+    "month_12_06": {
+      "bytes": 7710,
+      "retrieved_utc": "2026-12-31T04:31:53.957842+00:00",
+      "sha256": "1663288f99bb19432d053356f934c16215a635e6be4ada7e3910c5d07b558333",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596961/0001654954-19-013742.txt"
+    },
+    "month_12_07": {
+      "bytes": 4818,
+      "retrieved_utc": "2026-12-31T04:31:56.812208+00:00",
+      "sha256": "34f26fe3cb0fe8b07e85d10b0592e0198b3709b68535ecf5003ab36de20b06b4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1448705/0001553350-19-001245.txt"
+    },
+    "month_12_08": {
+      "bytes": 6547,
+      "retrieved_utc": "2026-12-31T04:31:59.557433+00:00",
+      "sha256": "73e452d46b47eea55e35fa64d1b991416291d06a03e23aca28a49945beb6a09a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1324424/0001225208-19-015310.txt"
+    },
+    "month_12_09": {
+      "bytes": 4635,
+      "retrieved_utc": "2026-12-31T04:32:02.253419+00:00",
+      "sha256": "36905effdf0567599da4b372eecd7c77a16501bd74cc62d28ccc95b89f2a3781",
+      "url": "https://www.sec.gov/Archives/edgar/data/1043186/0001784629-19-000002.txt"
+    },
+    "month_12_10": {
+      "bytes": 4786,
+      "retrieved_utc": "2026-12-31T04:32:04.955855+00:00",
+      "sha256": "14dc6aacc42ef2a5dbf682d80a313c020797b915f3596dfcc91208439baacc37",
+      "url": "https://www.sec.gov/Archives/edgar/data/860546/0001179110-19-012732.txt"
+    },
+    "month_12_11": {
+      "bytes": 4945,
+      "retrieved_utc": "2026-12-31T04:32:07.696128+00:00",
+      "sha256": "34605c9b8a362ec64a046265ff2a2daac90ef0e773132b5bc5402ac0aef4b369",
+      "url": "https://www.sec.gov/Archives/edgar/data/1772016/0001772016-19-000054.txt"
+    },
+    "month_12_12": {
+      "bytes": 4769,
+      "retrieved_utc": "2026-12-31T04:32:10.373157+00:00",
+      "sha256": "bb5ad536e24e1093159d2c91be72ae132c4f2ee5a6828476652e03c22be98a5b",
+      "url": "https://www.sec.gov/Archives/edgar/data/3453/0001225208-19-015811.txt"
+    },
+    "month_12_13": {
+      "bytes": 8974,
+      "retrieved_utc": "2026-12-31T04:32:13.065389+00:00",
+      "sha256": "a3389749d804af5a0310be74bf838cedc999ee8af09e3cf35fef395a39d0cfda",
+      "url": "https://www.sec.gov/Archives/edgar/data/1495320/0001179110-19-013188.txt"
+    },
+    "month_12_14": {
+      "bytes": 7217,
+      "retrieved_utc": "2026-12-31T04:32:15.751690+00:00",
+      "sha256": "3cd80ba146ed478332cb8bb2f8fc0b4ae369129a597f9f43fe5cd3e5ca540b78",
+      "url": "https://www.sec.gov/Archives/edgar/data/1562151/0001562151-19-000078.txt"
+    },
+    "month_12_15": {
+      "bytes": 4730,
+      "retrieved_utc": "2026-12-31T04:32:18.451572+00:00",
+      "sha256": "4998ba52901d523a0f7376a9279cedffebcbcfd4363c3019168a2505d1edcd9b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341235/0000899243-19-029509.txt"
+    },
+    "month_12_16": {
+      "bytes": 6997,
+      "retrieved_utc": "2026-12-31T04:32:21.161140+00:00",
+      "sha256": "19dea210b71b19dfbc54adf79aa754e928e6cfbb354776443909c232116c6f31",
+      "url": "https://www.sec.gov/Archives/edgar/data/886835/0001209191-19-061921.txt"
+    },
+    "month_12_17": {
+      "bytes": 11573,
+      "retrieved_utc": "2026-12-31T04:32:24.086139+00:00",
+      "sha256": "5758dbea709ed9064b41c0896708c7a070acb4193318c4022435d93a09422848",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050606/0001562180-19-006172.txt"
+    },
+    "month_12_18": {
+      "bytes": 13588,
+      "retrieved_utc": "2026-12-31T04:32:26.803156+00:00",
+      "sha256": "0e747472d8a174049597a108f16174baa81ce78a8c2747b8df1da4f82fdda6e6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318482/0001278521-19-000002.txt"
+    },
+    "month_12_19": {
+      "bytes": 5645,
+      "retrieved_utc": "2026-12-31T04:32:30.370632+00:00",
+      "sha256": "0416d88707b60f4b650c2b5d9b93027d8c422f97e4bc09ef597682f9c158e730",
+      "url": "https://www.sec.gov/Archives/edgar/data/1578620/0001104659-19-073411.txt"
+    },
+    "month_12_20": {
+      "bytes": 5125,
+      "retrieved_utc": "2026-12-31T04:32:33.033869+00:00",
+      "sha256": "a69504dfc4eb957cb6d0d5e08b6698c55019745a146d4d1d31bc6c57366252b5",
+      "url": "https://www.sec.gov/Archives/edgar/data/68709/0000914190-19-000439.txt"
+    },
+    "month_12_21": {
+      "bytes": 4975,
+      "retrieved_utc": "2026-12-31T04:32:35.713773+00:00",
+      "sha256": "1fdfce83d8272096371ccbdedda0666185d85afc04e386dc54a2da51c2826def",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/0000905148-19-001033.txt"
+    },
+    "month_12_22": {
+      "bytes": 8235,
+      "retrieved_utc": "2026-12-31T04:32:38.430263+00:00",
+      "sha256": "5197cc78cdf0c0ffe18c09545eb9d767f4e8f1310b2552a5720d01e5f26f3ee7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089511/0001209191-19-059768.txt"
+    },
+    "month_12_23": {
+      "bytes": 7336,
+      "retrieved_utc": "2026-12-31T04:32:42.130109+00:00",
+      "sha256": "daca32fcb2c3fee40d7593a95ddfae1a4ed4adf77c8ef2184f2d1e4e804a4a9a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1716188/0001567619-19-022579.txt"
+    },
+    "month_12_24": {
+      "bytes": 4896,
+      "retrieved_utc": "2026-12-31T04:32:44.951636+00:00",
+      "sha256": "da5ecee9087c839dcb85654609c8d6adac9be2c143d136463017228ed4ddf1dd",
+      "url": "https://www.sec.gov/Archives/edgar/data/863894/0001042167-19-000104.txt"
+    },
+    "month_12_25": {
+      "bytes": 8051,
+      "retrieved_utc": "2026-12-31T04:32:47.648742+00:00",
+      "sha256": "1ea21db68776aae1fa58665ffcae0c22db40e2e410ba9500fcdf4c2e0dfcf104",
+      "url": "https://www.sec.gov/Archives/edgar/data/884650/0001654954-19-013786.txt"
+    },
+    "month_12_26": {
+      "bytes": 4574,
+      "retrieved_utc": "2026-12-31T04:32:50.311920+00:00",
+      "sha256": "a658b839a47e73b4341dc92ede95b5c4ea7ec62093d319c218c87768594f4dbb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1704720/0001127602-19-034493.txt"
+    },
+    "month_12_27": {
+      "bytes": 7027,
+      "retrieved_utc": "2026-12-31T04:32:52.983386+00:00",
+      "sha256": "584905610c0078fadb5dc6b6125803955cfdb336433f572ed1a1bf215b0b141e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1495231/0001495231-19-000190.txt"
+    },
+    "month_12_28": {
+      "bytes": 6019,
+      "retrieved_utc": "2026-12-31T04:32:57.339651+00:00",
+      "sha256": "bb13747a4afe4db150ba60652ea455d596d8b96a3a7bf3636f3fd15e302bf0b2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1394056/0001209191-19-058893.txt"
+    },
+    "month_12_29": {
+      "bytes": 4293,
+      "retrieved_utc": "2026-12-31T04:33:00.084922+00:00",
+      "sha256": "b87fabb4070a23d496aa4d5ce7a5b68bfadf98d2041e6eef991f510fa67b1c48",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006830/0001437749-19-024595.txt"
+    },
+    "month_12_30": {
+      "bytes": 5470,
+      "retrieved_utc": "2026-12-31T04:33:02.923812+00:00",
+      "sha256": "d38fb1992b303b38207379aedee59cc4235513184891cefe696bf72280e7a3d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137883/0001104659-19-076290.txt"
+    },
+    "month_12_31": {
+      "bytes": 6858,
+      "retrieved_utc": "2026-12-31T04:33:05.757223+00:00",
+      "sha256": "b408f040973fa00a33d17b647cfaf601f8391af77641b89ac1bfd019c2e17342",
+      "url": "https://www.sec.gov/Archives/edgar/data/1224133/0001209191-19-059643.txt"
+    },
+    "month_12_32": {
+      "bytes": 8656,
+      "retrieved_utc": "2026-12-31T04:33:08.678072+00:00",
+      "sha256": "d773f288093601c1501d7391dbdf220542d7efe858b5aa7fac542721099f8845",
+      "url": "https://www.sec.gov/Archives/edgar/data/1377121/0001209191-19-058839.txt"
+    }
+  },
+  "timing": {
+    "all_selected": 1615,
+    "decision_schedules": {
+      "file_date": {
+        "daily": {
+          "from_earliest": {
+            "at_most_five": 1536,
+            "at_most_ten": 1556,
+            "count": 1615,
+            "maximum": 759,
+            "median": 2,
+            "one": 323,
+            "p90": 4
+          },
+          "from_filing": {
+            "at_most_five": 1615,
+            "at_most_ten": 1615,
+            "count": 1615,
+            "maximum": 1,
+            "median": 1,
+            "one": 1615,
+            "p90": 1
+          },
+          "from_latest": {
+            "at_most_five": 1559,
+            "at_most_ten": 1580,
+            "count": 1615,
+            "maximum": 759,
+            "median": 2,
+            "one": 409,
+            "p90": 3
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 1245,
+            "review_days_with_any": 61,
+            "with_multiple_owners": 180,
+            "with_multiple_reports": 194,
+            "with_one_repeated_owner_only": 14
+          }
+        },
+        "month_end": {
+          "from_earliest": {
+            "at_most_five": 229,
+            "at_most_ten": 582,
+            "count": 1615,
+            "maximum": 764,
+            "median": 13,
+            "one": 11,
+            "p90": 22
+          },
+          "from_filing": {
+            "at_most_five": 322,
+            "at_most_ten": 727,
+            "count": 1615,
+            "maximum": 23,
+            "median": 11,
+            "one": 43,
+            "p90": 20
+          },
+          "from_latest": {
+            "at_most_five": 243,
+            "at_most_ten": 606,
+            "count": 1615,
+            "maximum": 764,
+            "median": 12,
+            "one": 15,
+            "p90": 21
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 799,
+            "review_days_with_any": 3,
+            "with_multiple_owners": 252,
+            "with_multiple_reports": 343,
+            "with_one_repeated_owner_only": 91
+          }
+        },
+        "week_end": {
+          "from_earliest": {
+            "at_most_five": 1155,
+            "at_most_ten": 1553,
+            "count": 1615,
+            "maximum": 762,
+            "median": 4,
+            "one": 61,
+            "p90": 7
+          },
+          "from_filing": {
+            "at_most_five": 1615,
+            "at_most_ten": 1615,
+            "count": 1615,
+            "maximum": 5,
+            "median": 3,
+            "one": 293,
+            "p90": 5
+          },
+          "from_latest": {
+            "at_most_five": 1213,
+            "at_most_ten": 1577,
+            "count": 1615,
+            "maximum": 762,
+            "median": 4,
+            "one": 77,
+            "p90": 6
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 1046,
+            "review_days_with_any": 14,
+            "with_multiple_owners": 232,
+            "with_multiple_reports": 300,
+            "with_one_repeated_owner_only": 68
+          }
+        }
+      },
+      "one_session_later": {
+        "daily": {
+          "from_earliest": {
+            "at_most_five": 1511,
+            "at_most_ten": 1553,
+            "count": 1615,
+            "maximum": 760,
+            "median": 3,
+            "one": 0,
+            "p90": 5
+          },
+          "from_filing": {
+            "at_most_five": 1615,
+            "at_most_ten": 1615,
+            "count": 1615,
+            "maximum": 2,
+            "median": 2,
+            "one": 0,
+            "p90": 2
+          },
+          "from_latest": {
+            "at_most_five": 1539,
+            "at_most_ten": 1579,
+            "count": 1615,
+            "maximum": 760,
+            "median": 3,
+            "one": 0,
+            "p90": 4
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 1245,
+            "review_days_with_any": 61,
+            "with_multiple_owners": 180,
+            "with_multiple_reports": 194,
+            "with_one_repeated_owner_only": 14
+          }
+        },
+        "month_end": {
+          "from_earliest": {
+            "at_most_five": 189,
+            "at_most_ten": 542,
+            "count": 1615,
+            "maximum": 764,
+            "median": 13,
+            "one": 0,
+            "p90": 22
+          },
+          "from_filing": {
+            "at_most_five": 279,
+            "at_most_ten": 684,
+            "count": 1615,
+            "maximum": 23,
+            "median": 12,
+            "one": 0,
+            "p90": 20
+          },
+          "from_latest": {
+            "at_most_five": 201,
+            "at_most_ten": 564,
+            "count": 1615,
+            "maximum": 764,
+            "median": 13,
+            "one": 0,
+            "p90": 22
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 804,
+            "review_days_with_any": 4,
+            "with_multiple_owners": 249,
+            "with_multiple_reports": 340,
+            "with_one_repeated_owner_only": 91
+          }
+        },
+        "week_end": {
+          "from_earliest": {
+            "at_most_five": 899,
+            "at_most_ten": 1549,
+            "count": 1615,
+            "maximum": 762,
+            "median": 5,
+            "one": 0,
+            "p90": 7
+          },
+          "from_filing": {
+            "at_most_five": 1399,
+            "at_most_ten": 1615,
+            "count": 1615,
+            "maximum": 6,
+            "median": 4,
+            "one": 0,
+            "p90": 6
+          },
+          "from_latest": {
+            "at_most_five": 954,
+            "at_most_ten": 1569,
+            "count": 1615,
+            "maximum": 762,
+            "median": 5,
+            "one": 0,
+            "p90": 7
+          },
+          "grouping": {
+            "distinct_issuers": 639,
+            "issuer_reviews": 1045,
+            "review_days_with_any": 14,
+            "with_multiple_owners": 235,
+            "with_multiple_reports": 305,
+            "with_one_repeated_owner_only": 70
+          }
+        }
+      }
+    },
+    "latest_to_filing": {
+      "at_most_five": 1567,
+      "at_most_ten": 1584,
+      "at_most_two": 1469,
+      "count": 1615,
+      "maximum": 758,
+      "median": 1,
+      "one": 633,
+      "p90": 2,
+      "zero": 409
+    },
+    "quality": {
+      "filing_off_session": 0,
+      "has_deemed_date": 97,
+      "has_late_flag": 0,
+      "has_off_session_transaction": 13,
+      "latest_off_session": 11,
+      "multiple_selected_rows": 312,
+      "period_label_not_latest": 263,
+      "several_trade_dates": 224
+    },
+    "symbol_only": {
+      "matched_symbol_days_with_multiple_selected_issuer_ciks": 0,
+      "stock_on_filing_date": {
+        "absent": 450,
+        "single": 1165
+      }
+    }
+  }
+}
