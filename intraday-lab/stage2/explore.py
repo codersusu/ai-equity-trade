@@ -332,6 +332,29 @@ def cash_paths(view, overhead_data):
     return result
 
 
+def start_months():
+    """Keep both fresh cash scenarios on a shared grid of starts and references."""
+    from start_dates import verified
+    result = {}
+    for row in verified():
+        series = (result.setdefault(row["window"], {}).setdefault(row["rule"], {})
+                  .setdefault(row["months"], {}))
+        date = row["start"]
+        span = series.setdefault(date, [row["end"], float(row["cash_pct"]), int(row["plans"])])
+        assert span[:3] == [row["end"], float(row["cash_pct"]), int(row["plans"])]
+        assert len(span) == (3 if row["scenario"] == "base" else 4)
+        span.append([float(row[k]) for k in ("fresh_pct", "carried_pct", "net_usd", "costs_usd")]
+                    + [int(row[k]) for k in ("trades", "unresolved")])
+    assert set(result) == set(STAGES)
+    for period, group in result.items():
+        assert set(group) == set(RULES)
+        for paths in group.values():
+            assert set(paths) == {"12", "24"}
+            for block in paths.values():
+                assert list(block) == sorted(block) and all(len(r) == 5 for r in block.values())
+    return result
+
+
 def triples():
     """Keep every roster, with rates in hundredths and p-value counts in 20,001."""
     data = pd.read_csv(RESULTS/"test/trio_paths.csv.gz", float_precision="round_trip")
@@ -374,6 +397,7 @@ def payload(upto=False):
             result["books"] = ledger(STAGES, RULES)
         result["overhead"] = overhead()
         result["cash"] = cash_paths(view, result["overhead"])
+        result["starts"] = start_months()
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
         result["uniform"] = comparisons("uniform")
