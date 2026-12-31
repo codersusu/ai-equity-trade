@@ -186,6 +186,67 @@ def price_input():
     return json.dumps(dict(days=days, funds=FUNDS), allow_nan=False).encode("ascii")
 
 
+def check_resampling(root, labels, wire):
+    """Recreate all maxima from independently replayed Node daily returns.
+
+    The generator uses multiplicities of single days and variances of
+    rolled sums. Use multiplicities of block starts, a separate truncated
+    block, and lagged covariances instead. Keep only a batch in memory.
+    """
+    returns = np.frombuffer(wire, dtype="<f8").reshape(len(labels), 813)
+    n = returns.shape[1]
+    reps, span = 20000, 20
+    full, last = divmod(n, span)
+    assert (full, last) == (40, 13) and len(labels) == 16279
+    starts = np.random.default_rng([20261230, n, span]).integers(n, size=(reps, full+1))
+    count = np.zeros((reps, n))
+    np.add.at(count, (np.arange(reps)[:, None], starts[:, :-1]), 1)
+    assert np.all(count.sum(1) == full)
+    ref = read(root/"test/trio_tests.csv.gz")
+    tables = {k: g.set_index("basket") for k, g in ref.groupby("measure")}
+    observed = read(root/"test/trio_max.csv.gz")
+    upper = np.full(reps, -np.inf)
+    lower = np.full(reps, np.inf)
+
+    def samples(x):
+        complete = sum(np.roll(x, -k, axis=0) for k in range(span))
+        tail = sum(np.roll(x, -k, axis=0) for k in range(last))
+        return (count @ complete+tail[starts[:, -1]])/n
+
+    core = labels.index(CORE)
+    delta = returns-returns.mean(axis=1, keepdims=True)
+    core_draws = samples(delta[core, :, None])
+    for start in range(0, len(labels), 256):
+        stop = min(start+256, len(labels))
+        keep = np.arange(start, stop)
+        change = delta[start:stop].T
+        draws = samples(change)
+        for kind in ("level", "vs_core"):
+            ids = keep if kind == "level" else keep[keep != core]
+            use = [labels[i] for i in ids]
+            listed = tables[kind].loc[use]
+            x = change if kind == "level" else change[:, keep != core]-delta[core, :, None]
+            sample = draws if kind == "level" else draws[:, keep != core]-core_draws
+            actual = returns[ids].mean(1)
+            if kind == "vs_core":
+                actual -= returns[core].mean()
+            variance = (x*x).sum(0)
+            for lag in range(1, span):
+                pairs = full*(span-lag)+max(0, last-lag)
+                variance += 2*pairs*(x*np.roll(x, lag, axis=0)).mean(0)
+            se = np.sqrt(np.maximum(0., variance))/n
+            assert (se > 0).all()  # All published comparisons vary.
+            raw = (1+(sample >= actual-1e-15).sum(axis=0))/(reps+1)
+            same(listed.daily_bp, actual*1e4)
+            same(listed.block_se_bp, se*1e4)
+            same(listed.raw_p, raw, 1e-10)
+            upper = np.maximum(upper, np.max(sample/se, axis=1))
+            lower = np.minimum(lower, np.min(sample/se, axis=1))
+    same(observed.maximum, upper, 1e-9)
+    same(observed.absolute, np.maximum(upper, -lower), 1e-9)
+    print("Independently rebuilt all 32,557 statistics and 20,000 pairs of maxima")
+
+
 def verify(root, tape=False):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -194,8 +255,10 @@ def verify(root, tape=False):
     check_search(root, paths)
     check_bridge(root)
     if tape:
-        subprocess.run(["node", str(HOME/"audit_trios.mjs"), str(root.resolve())],
-                       input=price_input(), check=True)
+        result = subprocess.run(["node", str(HOME/"audit_trios.mjs"), str(root.resolve()), "--daily"],
+                                input=price_input(), stdout=subprocess.PIPE, check=True)
+        labels = paths.loc[paths.window.eq("test"), "basket"].tolist()
+        check_resampling(root, labels, result.stdout)
 
 
 if __name__ == "__main__":

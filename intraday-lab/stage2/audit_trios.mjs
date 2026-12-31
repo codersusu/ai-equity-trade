@@ -16,6 +16,11 @@ const tier = { core: [1,3], sector: [2,6], style: [2,6], industry: [3,8], overse
 const cent = x => Math.ceil(100*x-1e-10)/100;
 const profiles = ["", "stress_", "stress_late_", "cheap_"];
 const path = join(process.argv[2], "test", "trio_paths.csv.gz");
+// Only the Python verifier requests these portfolio returns. No prices or
+// identifiers leave the local pair of processes, even in this mode.
+const exporting = process.argv[3] === "--daily";
+const returns = exporting ? Buffer.alloc(16279*813*8) : null;
+let position = 0;
 const csv = gunzipSync(readFileSync(path)).toString().trimEnd();
 assert(!csv.includes('"'));
 const [header, ...lines] = csv.split("\n");
@@ -72,6 +77,7 @@ function choose(group, label) {
 }
 
 function check(values, profile, picks) {
+  const record = exporting && profile === "" && values.window === "test";
   const late = profile === "stress_late_";
   const stress = late || profile === "stress_";
   let orders=0, trades=0, out=0, gross=0, cash=30000, pending=0, nav=30000;
@@ -104,6 +110,7 @@ function check(values, profile, picks) {
     trades++;
     if (gap) out++;
     const r = (credit-debit)/nav;
+    if (record) returns.writeDoubleLE(r, (position*813+d)*8);
     if (r > top[0]) {
       let j=0;
       while (j<4 && top[j+1]<r) { top[j]=top[j+1]; j++; }
@@ -116,6 +123,7 @@ function check(values, profile, picks) {
     dd=Math.min(dd,nav/high-1);
   }
   assert(Math.abs(nav-cash-pending)<1e-6);
+  if (record) position++;
   function compare(field, actual, tol=1e-7) {
     const expected = +values[field];
     if (!(Math.abs(actual-expected)<=tol))
@@ -145,4 +153,8 @@ for (const line of lines) {
   const picks = choose(row.window, row.basket);
   for (const cost of profiles) check(row, cost, picks);
 }
-console.log("Independent Node cash replay verified", lines.length*profiles.length, "roster-period-cost paths");
+console.error("Independent Node cash replay verified", lines.length*profiles.length, "roster-period-cost paths");
+if (exporting) {
+  assert.equal(position, 16279);
+  process.stdout.write(returns);
+}
