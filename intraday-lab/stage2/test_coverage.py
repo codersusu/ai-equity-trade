@@ -132,6 +132,39 @@ class Coverage(unittest.TestCase):
         missing = evaluate({key: {t1: [(100., 40)]}}, a).iloc[0]
         self.assertTrue(np.isfinite(missing.exit_only_usd) and np.isnan(missing.replaced_usd))
 
+    def test_persistence_cutoffs_and_ties(self):
+        from selection_review import cohorts
+        raw = pd.DataFrame(dict(rule=[f"V.{n:02}" for n in range(39)], active=20,
+                                sharpe=1., later_gain=np.arange(39)))
+        raw.loc[1, "active"] = 19
+        raw.loc[2, "sharpe"] = np.nan
+        original = cohorts(raw, "V")
+        self.assertEqual(original.loc["V.00", "prior_rank"], 1.)
+        self.assertEqual(original.loc["V.01", "sample"], "excluded")
+        self.assertEqual(original.loc["V.02", "sample"], "excluded")
+        self.assertEqual((original["sample"] == "top").sum(), 12)
+        self.assertEqual((original["sample"] == "middle").sum(), 13)
+        self.assertEqual((original["sample"] == "bottom").sum(), 12)
+        self.assertEqual(original.loc["V.38", "sample"], "bottom")
+        revised = raw.iloc[::-1].copy()
+        revised["later_gain"] *= -1
+        pd.testing.assert_frame_equal(original, cohorts(revised, "V"))
+
+    def test_leadership_includes_later_inactive(self):
+        from selection_review import compare
+        g = pd.DataFrame(dict(rule=["b", "c", "a", "d", "f", "e"], family="B",
+                              sort_period="develop", prior_rank=np.arange(1, 7),
+                              sample=["top"]*2+["middle"]*2+["bottom"]*2))
+        d = pd.DataFrame(np.tile([.02, .0, .003, .005, -.002, -.01], (100, 1)), columns=g.rule)
+        a = pd.DataFrame(dict(active=(d != 0).sum(0), unresolved=0, gross=d.mean()*10000,
+                              net=d.mean()*10000, commission=0., regulatory=0.,
+                              slip=0., spread=0., outage_cost=0.))
+        rows, tests = compare(g, "validate", d, a)
+        self.assertEqual(rows[0]["no_trade"], 1)
+        self.assertEqual(rows[0]["positive"], 1)
+        self.assertAlmostEqual(tests[0]["daily_bp"], 100.)
+        self.assertAlmostEqual(tests[1]["daily_bp"], 160.)
+
 
 if __name__ == "__main__":
     unittest.main()

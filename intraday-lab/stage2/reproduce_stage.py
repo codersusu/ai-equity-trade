@@ -108,7 +108,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("validation_tape.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     for program in ("historical", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
-                    "scorecard", "stock_evidence", "size_attribution", "rank_effect", "account_attribution",
+                    "scorecard", "stock_evidence", "size_attribution", "rank_effect",
+                    "selection_review", "index_boundaries", "account_attribution",
                     "adverse", "precision_check", "cost_check"):
         execute(program+".py", "--out", root)
     execute("retail.py", "--out", root, *extra)

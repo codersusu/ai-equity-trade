@@ -337,6 +337,93 @@ def check_ranking(root):
     print("Verified ranking controls and 50 paired comparisons")
 
 
+def check_group_tests(root):
+    from verify_stage import adjust, resample
+    folder = root/"test"
+    members = read(root/"leadership_groups.csv")
+    assert len(members) == 2*156 and not members.duplicated(["sort_period", "rule"]).any()
+    keys = ["outcome", "sort_period", "family"]
+    results = read(folder/"leadership_tests.csv")
+    x = read(folder/"leadership_costs.csv")
+    facts = read(folder/"leadership.csv").set_index(keys+["sample"])
+    for col in ["commission", "regulatory", "spread", "slip", "outage_cost"]:
+        assert (x[col] >= 0).all()
+    agree(x.gross-x.net, x[["commission", "regulatory", "spread", "slip", "outage_cost"]].sum(1))
+    for (period, family), group in members.groupby(["sort_period", "family"]):
+        scores = read(root/"validate"/period/"single.csv").set_index("rule")
+        chosen = scores.loc[group.rule]
+        ranks = group.set_index("rule")
+        order = sorted((s for s in chosen.index if chosen.at[s, "active"] >= 20
+                        and np.isfinite(chosen.at[s, "sharpe"])), key=lambda s: (-chosen.at[s, "sharpe"], s))
+        m = len(order)//3
+        assert group.rule.str.startswith(family+".").all() and len(group) == 39
+        agree(ranks.loc[order, "prior_rank"], np.arange(len(order))+1)
+        for k, roster in [("top", order[:m]), ("bottom", order[-m:]), ("middle", order[m:-m]),
+                          ("excluded", set(chosen.index)-set(order))]:
+            assert set(group.loc[group["sample"].eq(k), "rule"]) == set(roster)
+    for w in ["validate", "test"]:
+        daily = read(root/w/w/"single_daily.csv.gz").set_index("date")
+        detail = x[x.outcome.eq(w)].set_index("rule").loc[daily.columns]
+        agree(detail.net, daily.mean()*10000)
+        tests, expected = [], []
+        subset = results[results.outcome.eq(w)]
+        assert len(subset) == (8 if w == "validate" else 16)
+        for (outcome, period, family), t in subset.groupby(keys):
+            prior = members[members.sort_period.eq(period) & members.family.eq(family)]
+            values = {}
+            for sample, z in prior.groupby("sample"):
+                actual = facts.loc[(w, period, family, sample)]
+                chosen = daily[z.rule]
+                values[sample] = chosen.sum(1)/len(z)
+                assert actual.accounts == len(z)
+                assert actual.positive == (chosen.add(1).prod(0) > 1).sum()
+                agree((chosen.add(1).prod(0).pow(252/len(chosen))-1).mean()*100,
+                      actual.mean_account_cagr_pct)
+                agree(actual.daily_net_bp, values[sample].mean()*10000)
+                agree(actual.gross_bp, detail.loc[z.rule, "gross"].mean())
+            for label, series in [("top", values["top"]),
+                                  ("top_minus_bottom", values["top"]-values["bottom"])]:
+                tests.append(t[t.contrast.eq(label)].iloc[0])
+                expected.append(series.to_numpy())
+        d = pd.DataFrame(tests)
+        series = np.column_stack(expected)
+        p, (lo, hi) = resample(series, 20)
+        agree(series.mean(0)*10000., d.daily_bp)
+        agree(p, d.p)
+        agree(lo, d.low_bp)
+        agree(hi, d.high_bp)
+        if w == "test":
+            agree(adjust(p), d.holm_16)
+            joint = read(folder/"pool_family_66.csv").set_index("rule")
+            assert len(joint) == 66
+            original = read(folder/"pool_family.csv").set_index("rule")
+            agree(original.p, joint.loc[original.index].p)
+            agree(joint.holm_66, adjust(joint.p.values))
+            ix = d.family+"."+d.sort_period+"."+d.contrast
+            agree(joint.loc[ix].p, p)
+            agree(joint.loc[ix].holm_66, d.holm_66)
+        else:
+            assert d.holm_16.isna().all()
+    print("Verified earlier cohorts and 66 related tests")
+
+
+def check_index(root):
+    report = read(root/"index_alignment.csv")
+    tags = ["source_row", "symbol", "side", "flow_date", "effective_open"]
+    notices = read(HOME/"index_inputs.csv")
+    pd.testing.assert_frame_equal(report[tags], notices.loc[notices.status.eq("in_scope"), tags]
+                                  .reset_index(drop=True))
+    ok = report.member_on_flow.eq(report.side.eq("drop")) & report.member_after.eq(report.side.eq("add"))
+    assert ok.equals(report.agrees) and len(report) == 315 and ok.sum() == 313
+    changes = read(root/"index_recheck.csv").fillna("")
+    assert changes.rule.nunique() == 3 and changes.date.nunique() == 42
+    assert len(changes) == 126 and not changes.duplicated(["date", "rule"]).any()
+    assert changes.reordered.eq(changes.before.ne(changes.after)).all()
+    assert changes.changed_names.eq([set(a.split("|")) != set(b.split("|"))
+                                      for a, b in zip(changes.before, changes.after, strict=True)]).all()
+    print("Verified S&P 500 membership reconciliation")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -347,6 +434,8 @@ def verify(root):
     check_validation_trf(root)
     check_midas(root)
     check_ranking(root)
+    check_group_tests(root)
+    check_index(root)
 
 
 if __name__ == "__main__":
