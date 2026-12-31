@@ -51,6 +51,7 @@ LINKS = {
     "asset_growth": ("asset_growth", "primary_sha256"),
     "asset_dates": ("asset_dates", "primary_sha256"),
     "risk_refresh": ("risk_refresh", "primary_sha256"),
+    "market_score": ("market_score", "primary_sha256"),
     "basket_budget": ("basket_budget", "input_sha256"),
     "reinvestment_target": ("reinvestment_checks", "hashes"),
     "continuity_register": ("continuity_register", "directory_sha256"),

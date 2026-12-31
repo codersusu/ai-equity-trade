@@ -42,6 +42,8 @@
 
 ### 其他成熟市场是对假设的检验
 
+[Longin 与 Solnik 2001 年 JF 摘要](https://doi.org/10.1111/0022-1082.00340)发现国际市场的尾部相关性存在方向差别。直接比较高波动与低波动样本的相关系数可能造成误判，见 [Forbes 与 Rigobon 2002 年 JF 摘要](https://doi.org/10.1111/0022-1082.00494)。所以[四地检查](RESULTS.md#美国跌得最重时其他市场能提供多少保护)只按固定时段比较相关性，在美国极端下跌时单列各地是否同月亏损，不据此判断危机传染机制。1991–1999 年与 2000–2011 年的美国市场组合复合年化分别为 21.01% 和 1.07%。固定开发期、改变对照和检验跨期稳定性都很重要。
+
 [美国](https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf)、[日本](https://www.spglobal.com/spdji/en/documents/spiva/spiva-japan-year-end-2025.pdf)、[加拿大](https://www.spglobal.com/spdji/en/documents/spiva/spiva-canada-year-end-2025.pdf)、[欧洲](https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-year-end-2025.pdf)和[澳大利亚](https://www.spglobal.com/spdji/en/documents/spiva/spiva-australia-scorecard-year-end-2025.pdf)的 SPIVA 2025 年末报告表 1a 都显示，本地主要主动股票基金类别十年期落后各自指数者占多数。举例说，美国大型股类相对标普 500 为 85.59%，日本股票类相对 S&P Japan 500 为 77.67%。加拿大股票类相对 S&P/TSX Composite 达 98.82%，但表 2 显示起点只有 85 只，十年存续率为 52.94%。不同市场的分母、类别、指数、币种和税费不同。基金面临与个人不一样的约束，不能据此排列地区盈利潜力或推算本项目的成功率。仅用公开汇总衡量先验难度。
 
 | 外部检验 | 为什么值得做 | 怎样避免在新市场重选参数 |
@@ -448,6 +450,7 @@ A 的现金分支默认无息、可动用，不假定所有人都有高息账户
 | R1 · 美国开盘委托大小 | 3 个频率、2 个时段、3 档本金、2 种比例的 36 组静态检查，另测三种早期报价档位。独立以整数刻度复算 | 百股不能当最低下单量。提前舍入的历史报价可能造成无效限价。主市场和竞价规则都曾变化 | 未检查资金演变、收益或实际成交。保留缺记录的日期 |
 | R1 · 加拿大与美国估值 | 单独核 21 个输入。以既有 13F、EWC 和收盘样本检查一个申报季度。追加 2 个异常追查，另一种表格连接方法复核核心计数与中位数 | 78 条汇率反向，另有 5 条方向不明。2 笔苹果持仓触发同家族 69 笔核查，权重全对却没有一笔所列股数与年报相同 | 隔离可疑数量。只作事后验真，不按估值时间选股，不寻找套利 |
 | R1 · 挑战目标 | [预先锁定两个档案](https://github.com/codersusu/ai-equity-trade/commit/58ab45822dabad6552fa3109ae24889dc736a75d)，后按元数据[固定规则](https://github.com/codersusu/ai-equity-trade/commit/aeab23d5d24c28827f8ef7c16b73b24c26424f69)。独立按表连接复算汇总。18 个原定位置，观察数字后[再登记 10 项诊断](https://github.com/codersusu/ai-equity-trade/commit/32d677530834997e1e0a070591a8c3f885999cc5) | 一个五年回报标签是原表的百倍，四个标普对照标签贴错行。首轮手工统计遗漏 37 行，[已把 212/14,119 更正为 249/14,156](https://github.com/codersusu/ai-equity-trade/commit/570ded561a4b77ad5241da30356aaf864d3c9b7e)，筛选方法不变 | 两期十年回报共 6,800 个系列观测，不能视为相互独立试验。业绩比较不用于选股和调参 |
+| R1 · 统一口径 | [先定义完整年份、极端月和自相关检查](spec/market_score.json)，核对[四地市场指标](evidence/market_score.json) | 美国最差的 13 个月有 12 个四地全跌，Sharpe 的小幅领先随口径改变 | 用其他市场验证迁移性。单独检查危机保护与长期恢复 |
 | R1 · 市场亏损 | [登记十年、回撤与恢复](spec/market_horizons.json)。核美国长历史和四个市场共同区间，另比较四份旧版、两路 CPI 与舍入 | 美国长窗有 103 段十年名义盈利而购买力下降。重叠期不能互当独立证据 | 不对市场作收益排名，记录每日净值与未恢复时长 |
 | R1 · 公布的动量组合 | 四个地区各 144 个月，对照六个规模和动量组与多空因子，核查长端、短端与大盘中间组，按半段和删年看误差 | 576 个地区月可在输入精度内对回，但多空的符号与大盘赢家相对市场经常不同 | 仅开发期的公开研究汇总。无个股选择、复利年化、交易或调参。没有把地区结果据为自己策略的证据 |
 | R1 · 公开买入申报 | [档案范围](https://github.com/codersusu/ai-equity-trade/commit/f2dd9178cf1faf7a9157dc49009d5488866210e4)、[筛选](https://github.com/codersusu/ai-equity-trade/commit/20fa8d651ccda27a70034156d3303623721bc31f)与[抽取 96 份加补查 24 份](https://github.com/codersusu/ai-equity-trade/commit/7453a0e046d93d580d794052266d9590e0d0b22d)分阶段记录。看过时刻总数后[追加核查](https://github.com/codersusu/ai-equity-trade/commit/f288907e81eac7dcdd59d09edead01f27226d310) | 日周月中位滞后 2、4、12 个交易日。96 份中 84 份渠道未定 | 不跟单。区分报告人、交易行、持有余额和实际时间 |

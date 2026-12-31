@@ -1,0 +1,1598 @@
+{
+  "pairs": {
+    "common": {
+      "Europe__Asia_Pacific_ex_Japan": {
+        "both_negative": 71,
+        "correlation": 0.749931,
+        "different_rf": 0,
+        "months": 252
+      },
+      "Japan__Asia_Pacific_ex_Japan": {
+        "both_negative": 72,
+        "correlation": 0.468555,
+        "different_rf": 0,
+        "months": 252
+      },
+      "Japan__Europe": {
+        "both_negative": 73,
+        "correlation": 0.477498,
+        "different_rf": 0,
+        "months": 252
+      },
+      "US__Asia_Pacific_ex_Japan": {
+        "both_negative": 68,
+        "correlation": 0.721165,
+        "different_rf": 1,
+        "months": 252
+      },
+      "US__Europe": {
+        "both_negative": 70,
+        "correlation": 0.798088,
+        "different_rf": 1,
+        "months": 252
+      },
+      "US__Japan": {
+        "both_negative": 66,
+        "correlation": 0.419681,
+        "different_rf": 1,
+        "months": 252
+      }
+    },
+    "early": {
+      "Europe__Asia_Pacific_ex_Japan": {
+        "both_negative": 24,
+        "correlation": 0.524277,
+        "different_rf": 0,
+        "months": 108
+      },
+      "Japan__Asia_Pacific_ex_Japan": {
+        "both_negative": 29,
+        "correlation": 0.348159,
+        "different_rf": 0,
+        "months": 108
+      },
+      "Japan__Europe": {
+        "both_negative": 26,
+        "correlation": 0.424457,
+        "different_rf": 0,
+        "months": 108
+      },
+      "US__Asia_Pacific_ex_Japan": {
+        "both_negative": 23,
+        "correlation": 0.574146,
+        "different_rf": 1,
+        "months": 108
+      },
+      "US__Europe": {
+        "both_negative": 19,
+        "correlation": 0.612631,
+        "different_rf": 1,
+        "months": 108
+      },
+      "US__Japan": {
+        "both_negative": 20,
+        "correlation": 0.276317,
+        "different_rf": 1,
+        "months": 108
+      }
+    },
+    "later": {
+      "Europe__Asia_Pacific_ex_Japan": {
+        "both_negative": 47,
+        "correlation": 0.876729,
+        "different_rf": 0,
+        "months": 144
+      },
+      "Japan__Asia_Pacific_ex_Japan": {
+        "both_negative": 43,
+        "correlation": 0.595745,
+        "different_rf": 0,
+        "months": 144
+      },
+      "Japan__Europe": {
+        "both_negative": 47,
+        "correlation": 0.560775,
+        "different_rf": 0,
+        "months": 144
+      },
+      "US__Asia_Pacific_ex_Japan": {
+        "both_negative": 45,
+        "correlation": 0.817764,
+        "different_rf": 0,
+        "months": 144
+      },
+      "US__Europe": {
+        "both_negative": 51,
+        "correlation": 0.869481,
+        "different_rf": 0,
+        "months": 144
+      },
+      "US__Japan": {
+        "both_negative": 46,
+        "correlation": 0.553384,
+        "different_rf": 0,
+        "months": 144
+      }
+    }
+  },
+  "plan_sha256": "825c51da8f41e30dbab656e2bfea679bef007c47c48485ba4502c354d4f92a76",
+  "primary_sha256": {
+    "pub_mom_Asia_Pacific_ex_Japan_market": "82ca45aa38a741300d34ef4692e774c0f52f9623979219b6ee65b6a0f72d143a",
+    "pub_mom_Europe_market": "a8615ddb136af22e47608f1f01249cc369878b2d6f3556427fa63e05d6ca782f",
+    "pub_mom_Japan_market": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7",
+    "pub_mom_US_market": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba"
+  },
+  "us_lowest_13": {
+    "all_negative": 12,
+    "negative_markets_per_month": {
+      "199808": 4,
+      "200011": 4,
+      "200102": 4,
+      "200109": 4,
+      "200207": 4,
+      "200209": 4,
+      "200806": 4,
+      "200809": 4,
+      "200810": 4,
+      "200811": 3,
+      "200901": 4,
+      "200902": 4,
+      "201005": 4
+    },
+    "on_these_months": {
+      "Asia_Pacific_ex_Japan": {
+        "median_market_pct": -7.6,
+        "negative": 13,
+        "positive": 0
+      },
+      "Europe": {
+        "median_market_pct": -10.99,
+        "negative": 13,
+        "positive": 0
+      },
+      "Japan": {
+        "median_market_pct": -6.5,
+        "negative": 12,
+        "positive": 1
+      },
+      "US": {
+        "median_market_pct": -9.2,
+        "negative": 13,
+        "positive": 0
+      }
+    },
+    "rf_discrepancies_bp": {
+      "199504": {
+        "Asia_Pacific_ex_Japan": 45,
+        "Europe": 45,
+        "Japan": 45,
+        "US": 44
+      }
+    }
+  },
+  "windows": {
+    "common": {
+      "Asia_Pacific_ex_Japan": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 37.457397
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": 7.642995
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 83.773328
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": -15.229851
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": 15.171353
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 23.67143
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": -21.184988
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": -7.799936
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 47.886192
+          },
+          "2000": {
+            "bill": 5.882781,
+            "market": -14.859073
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -7.857887
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -7.077357
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 51.806361
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 27.88472
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 13.146966
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 34.868765
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 36.453028
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -51.356526
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 78.023432
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 22.838152
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -15.239414
+          }
+        },
+        "annualized_market_vol_pct": 21.684363,
+        "below_bill_years": 8,
+        "bill_compound_annual_pct": 3.283444,
+        "calmar": 0.187279,
+        "compound_annual_pct": 11.245776,
+        "cumulative_pct": 837.462997,
+        "monthly_es_loss_pct": {
+          "95": 14.053651,
+          "99": 22.611587
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 41,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 60.048299,
+          "peak": 200710,
+          "recovered": 201103,
+          "trough": 200902
+        },
+        "months": 252,
+        "negative_years": 8,
+        "serial_sensitivity": 0.384427,
+        "sharpe": 0.453427,
+        "sortino": 0.675299,
+        "worst_month": 200810,
+        "worst_month_pct": -25.92,
+        "worst_year": 2008,
+        "worst_year_pct": -51.356526
+      },
+      "Europe": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 10.143852
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": -7.780312
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 28.403675
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": 3.422861
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": 18.961891
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 21.704865
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": 20.084987
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 25.390108
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 19.706422
+          },
+          "2000": {
+            "bill": 5.882781,
+            "market": -9.986319
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -20.088059
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -14.07782
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 42.712086
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 23.754398
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 11.811231
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 37.038644
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 14.361131
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -45.854506
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 35.240297
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 6.418835
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -13.070082
+          }
+        },
+        "annualized_market_vol_pct": 17.583939,
+        "below_bill_years": 7,
+        "bill_compound_annual_pct": 3.283444,
+        "calmar": 0.127089,
+        "compound_annual_pct": 7.494053,
+        "cumulative_pct": 356.113754,
+        "monthly_es_loss_pct": {
+          "95": 12.150159,
+          "99": 17.315714
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 50,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 58.966836,
+          "peak": 200710,
+          "recovered": null,
+          "trough": 200902
+        },
+        "months": 252,
+        "negative_years": 6,
+        "serial_sensitivity": 0.272117,
+        "sharpe": 0.317622,
+        "sortino": 0.449405,
+        "worst_month": 200810,
+        "worst_month_pct": -21.94,
+        "worst_year": 2008,
+        "worst_year_pct": -45.854506
+      },
+      "Japan": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 6.600361
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": -23.561837
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 24.458186
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": 22.736012
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": -2.382515
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": -16.114857
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": -28.643357
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 7.579881
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 81.72699
+          },
+          "2000": {
+            "bill": 5.882781,
+            "market": -33.057696
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -28.752052
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -7.915498
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 41.560347
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 17.319123
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 27.175618
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 0.006547
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": -5.13156
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -25.895675
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 5.346276
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 15.949797
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -9.881489
+          }
+        },
+        "annualized_market_vol_pct": 20.448419,
+        "below_bill_years": 11,
+        "bill_compound_annual_pct": 3.283444,
+        "calmar": 0.001687,
+        "compound_annual_pct": 0.097993,
+        "cumulative_pct": 2.078138,
+        "monthly_es_loss_pct": {
+          "95": 10.758571,
+          "99": 14.142222
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 144,
+          "elapsed_months_to_trough": 39,
+          "loss_pct": 58.096215,
+          "peak": 199912,
+          "recovered": null,
+          "trough": 200303
+        },
+        "months": 252,
+        "negative_years": 10,
+        "serial_sensitivity": -0.043195,
+        "sharpe": -0.052663,
+        "sortino": -0.077053,
+        "worst_month": 199311,
+        "worst_month_pct": -15.97,
+        "worst_year": 2000,
+        "worst_year_pct": -33.057696
+      },
+      "US": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 34.816431
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": 9.779175
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 11.160181
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": -0.148207
+          },
+          "1995": {
+            "bill": 5.598649,
+            "market": 36.851774
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 21.206786
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": 31.247058
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 24.260683
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 25.242405
+          },
+          "2000": {
+            "bill": 5.882781,
+            "market": -11.592112
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -11.2014
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -21.138775
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 31.692914
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 11.931462
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 6.100784
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 15.39844
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 5.73789
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -36.656078
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 28.627883
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 17.411856
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": 0.501031
+          }
+        },
+        "annualized_market_vol_pct": 15.482163,
+        "below_bill_years": 5,
+        "bill_compound_annual_pct": 3.282954,
+        "calmar": 0.18243,
+        "compound_annual_pct": 9.178348,
+        "cumulative_pct": 532.218096,
+        "monthly_es_loss_pct": {
+          "95": 10.156825,
+          "99": 15.096825
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 50,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 50.311707,
+          "peak": 200710,
+          "recovered": null,
+          "trough": 200902
+        },
+        "months": 252,
+        "negative_years": 5,
+        "serial_sensitivity": 0.390494,
+        "sharpe": 0.439358,
+        "sortino": 0.626952,
+        "worst_month": 200810,
+        "worst_month_pct": -17.12,
+        "worst_year": 2008,
+        "worst_year_pct": -36.656078
+      }
+    },
+    "early": {
+      "Asia_Pacific_ex_Japan": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 37.457397
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": 7.642995
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 83.773328
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": -15.229851
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": 15.171353
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 23.67143
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": -21.184988
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": -7.799936
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 47.886192
+          }
+        },
+        "annualized_market_vol_pct": 21.421239,
+        "below_bill_years": 3,
+        "bill_compound_annual_pct": 4.608611,
+        "calmar": 0.300842,
+        "compound_annual_pct": 15.037678,
+        "cumulative_pct": 252.826309,
+        "monthly_es_loss_pct": {
+          "95": 12.343333,
+          "99": 21.263333
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 29,
+          "elapsed_months_to_trough": 13,
+          "loss_pct": 49.985272,
+          "peak": 199707,
+          "recovered": null,
+          "trough": 199808
+        },
+        "months": 108,
+        "negative_years": 3,
+        "serial_sensitivity": 0.500549,
+        "sharpe": 0.551859,
+        "sortino": 0.899891,
+        "worst_month": 199710,
+        "worst_month_pct": -21.93,
+        "worst_year": 1997,
+        "worst_year_pct": -21.184988
+      },
+      "Europe": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 10.143852
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": -7.780312
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 28.403675
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": 3.422861
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": 18.961891
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 21.704865
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": 20.084987
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 25.390108
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 19.706422
+          }
+        },
+        "annualized_market_vol_pct": 12.762711,
+        "below_bill_years": 2,
+        "bill_compound_annual_pct": 4.608611,
+        "calmar": 0.967047,
+        "compound_annual_pct": 15.008315,
+        "cumulative_pct": 252.016608,
+        "monthly_es_loss_pct": {
+          "95": 7.23037,
+          "99": 11.341111
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 13,
+          "elapsed_months_to_trough": 2,
+          "loss_pct": 15.51973,
+          "peak": 199807,
+          "recovered": 199908,
+          "trough": 199809
+        },
+        "months": 108,
+        "negative_years": 1,
+        "serial_sensitivity": 1.046236,
+        "sharpe": 0.812263,
+        "sortino": 1.306387,
+        "worst_month": 199808,
+        "worst_month_pct": -11.65,
+        "worst_year": 1992,
+        "worst_year_pct": -7.780312
+      },
+      "Japan": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 6.600361
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": -23.561837
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 24.458186
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": 22.736012
+          },
+          "1995": {
+            "bill": 5.609163,
+            "market": -2.382515
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": -16.114857
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": -28.643357
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 7.579881
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 81.72699
+          }
+        },
+        "annualized_market_vol_pct": 23.663894,
+        "below_bill_years": 4,
+        "bill_compound_annual_pct": 4.608611,
+        "calmar": 0.074183,
+        "compound_annual_pct": 3.988344,
+        "cumulative_pct": 42.187677,
+        "monthly_es_loss_pct": {
+          "95": 11.028148,
+          "99": 15.61
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 65,
+          "elapsed_months_to_trough": 51,
+          "loss_pct": 53.763735,
+          "peak": 199406,
+          "recovered": 199911,
+          "trough": 199809
+        },
+        "months": 108,
+        "negative_years": 4,
+        "serial_sensitivity": 0.073961,
+        "sharpe": 0.089315,
+        "sortino": 0.140536,
+        "worst_month": 199311,
+        "worst_month_pct": -15.97,
+        "worst_year": 1997,
+        "worst_year_pct": -28.643357
+      },
+      "US": {
+        "annual_pct": {
+          "1991": {
+            "bill": 5.598602,
+            "market": 34.816431
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": 9.779175
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 11.160181
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": -0.148207
+          },
+          "1995": {
+            "bill": 5.598649,
+            "market": 36.851774
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 21.206786
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": 31.247058
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 24.260683
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 25.242405
+          }
+        },
+        "annualized_market_vol_pct": 13.02091,
+        "below_bill_years": 1,
+        "bill_compound_annual_pct": 4.607454,
+        "calmar": 1.212965,
+        "compound_annual_pct": 21.013982,
+        "cumulative_pct": 456.570237,
+        "monthly_es_loss_pct": {
+          "95": 6.719259,
+          "99": 14.871111
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 5,
+          "elapsed_months_to_trough": 2,
+          "loss_pct": 17.324476,
+          "peak": 199806,
+          "recovered": 199811,
+          "trough": 199808
+        },
+        "months": 108,
+        "negative_years": 1,
+        "serial_sensitivity": 1.693458,
+        "sharpe": 1.198801,
+        "sortino": 1.986453,
+        "worst_month": 199808,
+        "worst_month_pct": -15.62,
+        "worst_year": 1994,
+        "worst_year_pct": -0.148207
+      }
+    },
+    "later": {
+      "Asia_Pacific_ex_Japan": {
+        "annual_pct": {
+          "2000": {
+            "bill": 5.882781,
+            "market": -14.859073
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -7.857887
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -7.077357
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 51.806361
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 27.88472
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 13.146966
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 34.868765
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 36.453028
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -51.356526
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 78.023432
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 22.838152
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -15.239414
+          }
+        },
+        "annualized_market_vol_pct": 21.927385,
+        "below_bill_years": 5,
+        "bill_compound_annual_pct": 2.300597,
+        "calmar": 0.141288,
+        "compound_annual_pct": 8.484102,
+        "cumulative_pct": 165.700991,
+        "monthly_es_loss_pct": {
+          "95": 15.333333,
+          "99": 23.365556
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 41,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 60.048299,
+          "peak": 200710,
+          "recovered": 201103,
+          "trough": 200902
+        },
+        "months": 144,
+        "negative_years": 5,
+        "serial_sensitivity": 0.300504,
+        "sharpe": 0.380088,
+        "sortino": 0.536668,
+        "worst_month": 200810,
+        "worst_month_pct": -25.92,
+        "worst_year": 2008,
+        "worst_year_pct": -51.356526
+      },
+      "Europe": {
+        "annual_pct": {
+          "2000": {
+            "bill": 5.882781,
+            "market": -9.986319
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -20.088059
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -14.07782
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 42.712086
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 23.754398
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 11.811231
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 37.038644
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 14.361131
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -45.854506
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 35.240297
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 6.418835
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -13.070082
+          }
+        },
+        "annualized_market_vol_pct": 20.415606,
+        "below_bill_years": 5,
+        "bill_compound_annual_pct": 2.300597,
+        "calmar": 0.03701,
+        "compound_annual_pct": 2.182338,
+        "cumulative_pct": 29.571658,
+        "monthly_es_loss_pct": {
+          "95": 13.596944,
+          "99": 19.795
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 50,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 58.966836,
+          "peak": 200710,
+          "recovered": null,
+          "trough": 200902
+        },
+        "months": 144,
+        "negative_years": 5,
+        "serial_sensitivity": 0.077655,
+        "sharpe": 0.09784,
+        "sortino": 0.133992,
+        "worst_month": 200810,
+        "worst_month_pct": -21.94,
+        "worst_year": 2008,
+        "worst_year_pct": -45.854506
+      },
+      "Japan": {
+        "annual_pct": {
+          "2000": {
+            "bill": 5.882781,
+            "market": -33.057696
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -28.752052
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -7.915498
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 41.560347
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 17.319123
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 27.175618
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 0.006547
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": -5.13156
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -25.895675
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 5.346276
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 15.949797
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": -9.881489
+          }
+        },
+        "annualized_market_vol_pct": 17.683997,
+        "below_bill_years": 7,
+        "bill_compound_annual_pct": 2.300597,
+        "calmar": -0.046887,
+        "compound_annual_pct": -2.723956,
+        "cumulative_pct": -28.208871,
+        "monthly_es_loss_pct": {
+          "95": 10.548056,
+          "99": 12.996389
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 144,
+          "elapsed_months_to_trough": 39,
+          "loss_pct": 58.096215,
+          "peak": 199912,
+          "recovered": null,
+          "trough": 200303
+        },
+        "months": 144,
+        "negative_years": 6,
+        "serial_sensitivity": -0.149631,
+        "sharpe": -0.195518,
+        "sortino": -0.264048,
+        "worst_month": 200810,
+        "worst_month_pct": -13.47,
+        "worst_year": 2000,
+        "worst_year_pct": -33.057696
+      },
+      "US": {
+        "annual_pct": {
+          "2000": {
+            "bill": 5.882781,
+            "market": -11.592112
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -11.2014
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -21.138775
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 31.692914
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 11.931462
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 6.100784
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 15.39844
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 5.73789
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -36.656078
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 28.627883
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 17.411856
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": 0.501031
+          }
+        },
+        "annualized_market_vol_pct": 16.815117,
+        "below_bill_years": 4,
+        "bill_compound_annual_pct": 2.300597,
+        "calmar": 0.021221,
+        "compound_annual_pct": 1.067668,
+        "cumulative_pct": 13.59179,
+        "monthly_es_loss_pct": {
+          "95": 10.708611,
+          "99": 15.005556
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 50,
+          "elapsed_months_to_trough": 16,
+          "loss_pct": 50.311707,
+          "peak": 200710,
+          "recovered": null,
+          "trough": 200902
+        },
+        "months": 144,
+        "negative_years": 4,
+        "serial_sensitivity": 0.010685,
+        "sharpe": 0.012547,
+        "sortino": 0.016776,
+        "worst_month": 200810,
+        "worst_month_pct": -17.12,
+        "worst_year": 2008,
+        "worst_year_pct": -36.656078
+      }
+    },
+    "us_whole_years": {
+      "US": {
+        "annual_pct": {
+          "1927": {
+            "bill": 3.134078,
+            "market": 32.583723
+          },
+          "1928": {
+            "bill": 3.535598,
+            "market": 39.078597
+          },
+          "1929": {
+            "bill": 4.739768,
+            "market": -14.8523
+          },
+          "1930": {
+            "bill": 2.42618,
+            "market": -28.726014
+          },
+          "1931": {
+            "bill": 1.085244,
+            "market": -43.763389
+          },
+          "1932": {
+            "bill": 0.943673,
+            "market": -8.658574
+          },
+          "1933": {
+            "bill": 0.300364,
+            "market": 56.795652
+          },
+          "1934": {
+            "bill": 0.180141,
+            "market": 3.263777
+          },
+          "1935": {
+            "bill": 0.140089,
+            "market": 45.004657
+          },
+          "1936": {
+            "bill": 0.180145,
+            "market": 32.153306
+          },
+          "1937": {
+            "bill": 0.290372,
+            "market": -34.728916
+          },
+          "1938": {
+            "bill": -0.040014,
+            "market": 28.167847
+          },
+          "1939": {
+            "bill": 0.009997,
+            "market": 2.505469
+          },
+          "1940": {
+            "bill": -0.020001,
+            "market": -7.206559
+          },
+          "1941": {
+            "bill": 0.04,
+            "market": -10.550184
+          },
+          "1942": {
+            "bill": 0.280355,
+            "market": 16.49378
+          },
+          "1943": {
+            "bill": 0.350562,
+            "market": 28.319965
+          },
+          "1944": {
+            "bill": 0.330498,
+            "market": 21.344771
+          },
+          "1945": {
+            "bill": 0.320468,
+            "market": 38.7357
+          },
+          "1946": {
+            "bill": 0.360595,
+            "market": -6.396094
+          },
+          "1947": {
+            "bill": 0.50113,
+            "market": 3.433767
+          },
+          "1948": {
+            "bill": 0.812989,
+            "market": 1.855188
+          },
+          "1949": {
+            "bill": 1.115662,
+            "market": 20.198664
+          },
+          "1950": {
+            "bill": 1.216729,
+            "market": 30.066784
+          },
+          "1951": {
+            "bill": 1.490068,
+            "market": 20.694463
+          },
+          "1952": {
+            "bill": 1.652361,
+            "market": 13.474906
+          },
+          "1953": {
+            "bill": 1.825047,
+            "market": 0.718615
+          },
+          "1954": {
+            "bill": 0.863378,
+            "market": 50.305632
+          },
+          "1955": {
+            "bill": 1.57112,
+            "market": 25.355601
+          },
+          "1956": {
+            "bill": 2.467424,
+            "market": 8.337524
+          },
+          "1957": {
+            "bill": 3.154689,
+            "market": -10.004076
+          },
+          "1958": {
+            "bill": 1.530314,
+            "market": 44.981
+          },
+          "1959": {
+            "bill": 2.969531,
+            "market": 12.760655
+          },
+          "1960": {
+            "bill": 2.671854,
+            "market": 1.200968
+          },
+          "1961": {
+            "bill": 2.120305,
+            "market": 26.938754
+          },
+          "1962": {
+            "bill": 2.733631,
+            "market": -10.187043
+          },
+          "1963": {
+            "bill": 3.113541,
+            "market": 20.958714
+          },
+          "1964": {
+            "bill": 3.525707,
+            "market": 16.07336
+          },
+          "1965": {
+            "bill": 3.918637,
+            "market": 14.435287
+          },
+          "1966": {
+            "bill": 4.750339,
+            "market": -8.806073
+          },
+          "1967": {
+            "bill": 4.208973,
+            "market": 28.695715
+          },
+          "1968": {
+            "bill": 5.220876,
+            "market": 14.135085
+          },
+          "1969": {
+            "bill": 6.569704,
+            "market": -10.954187
+          },
+          "1970": {
+            "bill": 6.516706,
+            "market": 0.089938
+          },
+          "1971": {
+            "bill": 4.385609,
+            "market": 16.162777
+          },
+          "1972": {
+            "bill": 3.835711,
+            "market": 16.916061
+          },
+          "1973": {
+            "bill": 6.940965,
+            "market": -19.312022
+          },
+          "1974": {
+            "bill": 8.0093,
+            "market": -27.819933
+          },
+          "1975": {
+            "bill": 5.798432,
+            "market": 38.328838
+          },
+          "1976": {
+            "bill": 5.08471,
+            "market": 26.980323
+          },
+          "1977": {
+            "bill": 5.126496,
+            "market": -3.117502
+          },
+          "1978": {
+            "bill": 7.196501,
+            "market": 8.255925
+          },
+          "1979": {
+            "bill": 10.383344,
+            "market": 23.453245
+          },
+          "1980": {
+            "bill": 11.258733,
+            "market": 33.226004
+          },
+          "1981": {
+            "bill": 14.717475,
+            "market": -3.259492
+          },
+          "1982": {
+            "bill": 10.534508,
+            "market": 21.455436
+          },
+          "1983": {
+            "bill": 8.795732,
+            "market": 22.550772
+          },
+          "1984": {
+            "bill": 9.837053,
+            "market": 3.850527
+          },
+          "1985": {
+            "bill": 7.720291,
+            "market": 32.623861
+          },
+          "1986": {
+            "bill": 6.157041,
+            "market": 16.417506
+          },
+          "1987": {
+            "bill": 5.472425,
+            "market": 1.644766
+          },
+          "1988": {
+            "bill": 6.357536,
+            "market": 17.99273
+          },
+          "1989": {
+            "bill": 8.375046,
+            "market": 28.85742
+          },
+          "1990": {
+            "bill": 7.838118,
+            "market": -6.023993
+          },
+          "1991": {
+            "bill": 5.598602,
+            "market": 34.816431
+          },
+          "1992": {
+            "bill": 3.504995,
+            "market": 9.779175
+          },
+          "1993": {
+            "bill": 2.897778,
+            "market": 11.160181
+          },
+          "1994": {
+            "bill": 3.908056,
+            "market": -0.148207
+          },
+          "1995": {
+            "bill": 5.598649,
+            "market": 36.851774
+          },
+          "1996": {
+            "bill": 5.199929,
+            "market": 21.206786
+          },
+          "1997": {
+            "bill": 5.252282,
+            "market": 31.247058
+          },
+          "1998": {
+            "bill": 4.854677,
+            "market": 24.260683
+          },
+          "1999": {
+            "bill": 4.687749,
+            "market": 25.242405
+          },
+          "2000": {
+            "bill": 5.882781,
+            "market": -11.592112
+          },
+          "2001": {
+            "bill": 3.824801,
+            "market": -11.2014
+          },
+          "2002": {
+            "bill": 1.632075,
+            "market": -21.138775
+          },
+          "2003": {
+            "bill": 1.024772,
+            "market": 31.692914
+          },
+          "2004": {
+            "bill": 1.186345,
+            "market": 11.931462
+          },
+          "2005": {
+            "bill": 2.979774,
+            "market": 6.100784
+          },
+          "2006": {
+            "bill": 4.812968,
+            "market": 15.39844
+          },
+          "2007": {
+            "bill": 4.666772,
+            "market": 5.73789
+          },
+          "2008": {
+            "bill": 1.591265,
+            "market": -36.656078
+          },
+          "2009": {
+            "bill": 0.090035,
+            "market": 28.627883
+          },
+          "2010": {
+            "bill": 0.100045,
+            "market": 17.411856
+          },
+          "2011": {
+            "bill": 0.040006,
+            "market": 0.501031
+          }
+        },
+        "annualized_market_vol_pct": 18.958605,
+        "below_bill_years": 27,
+        "bill_compound_annual_pct": 3.581154,
+        "calmar": 0.113936,
+        "compound_annual_pct": 9.531015,
+        "cumulative_pct": 229332.260653,
+        "monthly_es_loss_pct": {
+          "95": 12.224706,
+          "99": 20.26902
+        },
+        "monthly_peak_to_trough": {
+          "elapsed_months_to_recovery_or_end": 185,
+          "elapsed_months_to_trough": 34,
+          "loss_pct": 83.652247,
+          "peak": 192908,
+          "recovered": 194501,
+          "trough": 193206
+        },
+        "months": 1020,
+        "negative_years": 22,
+        "serial_sensitivity": 0.359842,
+        "sharpe": 0.389812,
+        "sortino": 0.585074,
+        "worst_month": 193109,
+        "worst_month_pct": -28.71,
+        "worst_year": 1931,
+        "worst_year_pct": -43.763389
+      }
+    }
+  }
+}

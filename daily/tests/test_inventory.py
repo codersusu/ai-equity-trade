@@ -108,6 +108,7 @@ class InventoryTests(TestCase):
                 "market_horizons": 10,
                 "japan_transition": 11,
                 "risk_refresh": 2,
+                "market_score": 4,
                 "settlement_clock": 324,
                 "sector_snapshot": 10,
                 "sector_transition": 41,
