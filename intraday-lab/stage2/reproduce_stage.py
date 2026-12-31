@@ -138,6 +138,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("earlier_io.py", "--workers", min(workers, 2), *extra)
     execute("earlier.py", "--out", root)
     execute("news_pools.py", "--out", root)
+    execute("release_coverage.py", "--out", root)
     execute("later_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("later.py", "--out", root)
     execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)

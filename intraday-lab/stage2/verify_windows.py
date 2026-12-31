@@ -651,6 +651,93 @@ def seasonal(root):
     print("Three clocks, two periods and August concentration verified", len(t))
 
 
+def reach(root):
+    """Reconcile the news denominator with immutable decisions and monthly counts."""
+    home = root/"test"
+    t = read(home/"release_reach.csv.gz")
+    keys = ["date", "symbol"]
+    stages = read(home/"release_stages.csv")
+    fields = ["turnover_known", "liquid", "ready", "any_record", "first15", "admitted"]
+    flags = ["mapped", "identified", *fields, "relative"]
+    assert not t.duplicated(["date", "cik"]).any() and t[flags].isin([0, 1]).all().all()
+    assert t.mapped.eq(t.symbol.notna().astype(int)).all()
+    for chain in (["mapped", "identified", "turnover_known", "liquid", "ready"],
+                  ["identified", "any_record", "first15", "admitted", "relative"],
+                  ["liquid", "admitted"]):
+        assert (np.diff(t[chain].values, axis=1) <= 0).all()
+    assert t.kind.eq("unused").equals(t.identified.eq(0))
+    assert t.later_kind.eq("unused").equals(t.identified.eq(0))
+    assert t.cap_rank.isin([-1, *range(1, 11)]).all()
+    assert not t[t.identified.eq(1)].duplicated(keys).any()
+    t["overnight"] = 1
+    t["year"] = t.date.str[:4].astype(int)
+    t["month"] = t.date.str[:7]
+    audit = read(home/"audit/event_counts.csv")
+    audit = audit[audit.kind.eq("results")].set_index("month")
+    for col, field in [("identified", "mapped"), ("admitted", "liquid_and_rich")]:
+        agree(t.groupby("month")[col].sum().loc[audit.index], audit[field])
+    counts = read(home/"rerank_months.csv.gz")
+    ranked = counts[counts.month.ge("2015-01") & counts.pool.eq("original")]
+    requested = []
+    for period in ("develop", "validate", "test"):
+        folder = root/("test" if period == "test" else "validate")/period
+        for file in ("trades", "missed"):
+            part = read(folder/(file+".csv.gz"))
+            requested.append(part[[*keys, "rule"]].assign(window=period))
+    orders = pd.concat(requested, ignore_index=True)
+    for mode in ("up", "down", "break"):
+        rule = "N."+mode
+        n = mode+"_rank"
+        assert t[n].ge(0).all() and (t.loc[t[n].gt(0), "relative"] == 1).all()
+        if mode != "break":
+            assert t.loc[t[n].gt(0), "ready"].eq(1).all()
+        ranked_days = t[t[n].gt(0)].sort_values(["date", n])
+        agree(ranked_days[n], ranked_days.groupby("date").cumcount()+1)
+        t[mode] = t[n].gt(0).astype(int)
+        t[mode+"_order"] = t[n].between(1, 3).astype(int)
+        selected = t[t[mode+"_order"].eq(1)]
+        observed = orders[orders.rule.eq(rule)]
+        assert len(observed) == len(selected) == len(observed.merge(
+            selected, on=["window", *keys], validate="1:1"))
+        group = ranked[ranked.rule.eq(rule)].set_index("month")
+        for field, column in [(mode, "candidates"), (mode+"_order", "orders")]:
+            agree(t.groupby("month")[field].sum().loc[group.index], group[column])
+    ids = ["window", "year"]
+    expected = stages.set_index(ids)
+    compiled = t.groupby(ids)[list(expected.columns)].sum()
+    assert set(compiled.index) == set(expected.index) and expected.index.is_unique
+    agree(compiled.loc[expected.index], expected)
+    results = read(home/"release_attrition.csv")
+    assert len(results) == 36 and not results.duplicated(["window", "sample", "field"]).any()
+    for (period, sample), block in results.groupby(["window", "sample"]):
+        assert set(block.field) == set(fields) and sample in ("identified", "ready")
+        block = block.set_index("field").loc[fields]
+        group = t[t.window.eq(period) & t.kind.eq("stock")]
+        if sample == "ready":
+            group = group[group.ready.eq(1)]
+        joint = ["month", "cap_rank"]
+        a = group[group.later_kind.ne("stock")]
+        b = group[group.later_kind.eq("stock")]
+        weights = a[a.cap_rank.gt(0)].groupby(joint).size()
+        controls = b.groupby(joint).size()
+        valid = weights.loc[weights.index.intersection(controls.index)]
+        assert block.cells.eq(len(valid)).all()
+        for key, x in [("missing", a), ("retained", b)]:
+            assert block[key].eq(len(x)).all()
+            agree(block[key+"_observed"], x[fields].sum())
+            agree(block[key+"_pct"], x[fields].mean()*100)
+            cells = x.set_index(joint)
+            keep = cells[cells.index.isin(valid.index)]
+            assert block[key+"_matched"].eq(len(keep)).all()
+            if not len(valid):
+                assert block[key+"_matched_pct"].isna().all()
+                continue
+            scale = valid/keep.groupby(level=[0, 1]).size()
+            w = scale.reindex(keep.index).to_numpy()
+            agree(block[key+"_matched_pct"], (w @ keep[fields].values)/w.sum()*100)
+    print("Release denominator and later classifications verified", len(t))
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -662,6 +749,7 @@ def verify(root):
     transfers(root)
     cases(root)
     items(root)
+    reach(root)
     for sample in ["primary", "later", "summer"]:
         documents(root, sample)
     tape(root)
