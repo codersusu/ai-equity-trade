@@ -375,13 +375,132 @@ def cases(root):
     print("Both sides of the announced case sample verified")
 
 
+def items(root):
+    keys = ["cik", "accession"]
+    entries = read(HOME/"filing_items.csv.gz")
+    assert len(entries) == 1718+217 and not entries.duplicated(keys).any()
+    folder = root/"test"
+    trades = pd.concat([read(folder/f"release_{k}.csv.gz") for k in ["primary", "later"]])
+    linked = trades.merge(entries, on=keys, validate="m:1")
+    assert len(linked) == len(trades) == 1718+270
+    labels = linked.index_items.fillna("")
+    seen = labels.str.contains("2.02", regex=False)
+    simple = labels.isin(["2.02", "2.02|9.01"])
+    fd = labels.isin(["2.02|7.01", "2.02|7.01|9.01"])
+    linked["bucket"] = np.select([simple, fd, ~seen], ["results", "results_fd", "unknown"], default="multiple")
+    diffs = read(folder/"item_conflicts.csv")
+    assert not diffs.duplicated(keys).any()
+    assert not diffs.header_items.eq(diffs.index_items).any()
+    assert len(diffs.merge(entries, on=keys+["index_items"])) == len(diffs)
+    linked["agreed"] = ~linked.set_index(keys).index.isin(diffs.set_index(keys).index)
+    reports = read(folder/"item_groups.csv")
+    assert len(reports) == 24 and not reports.duplicated(["window", "rule", "mix"]).any()
+    for row in reports.itertuples():
+        all_fills = linked[linked.window.eq(row.window) & linked.rule.eq(row.rule)]
+        t = all_fills[all_fills.bucket.eq(row.mix)]
+        agree([row.trades, row.total, row.share_pct, row.days, row.agree, row.checked, row.net_usd,
+               row.contribution_bp, row.wins], [len(t), len(all_fills), 100*len(t)/len(all_fills),
+               t.date.nunique(), t.agreed.sum(), t.verified.sum(), t.pnl.sum(),
+               1e4*t.contribution.sum(), t.pnl.gt(0).sum()])
+    case = read(HOME/"case_documents.csv")
+    c = case.merge(entries.rename(columns={"accession": "event"}), on=["cik", "event"], validate="m:1")
+    assert len(c) == len(case) and c["items"].eq(c.index_items).all()
+    print("SEC item partitions verified for", len(entries), "filings")
+
+
+def weekday_intervals(table, days, row):
+    """Reconstruct rolling multiplicities by start/end differences."""
+    n, count = len(days), 20_000
+    r = np.random.default_rng([20261231, n, 20])
+    start = r.integers(0, n, size=(count, (n+19)//20))
+    length = np.full(start.shape[1], 20)
+    length[-1] = n-(start.shape[1]-1)*20
+    n_firms = table.cik.nunique()
+    dates = pd.Index(days).get_indexer(table.date)
+    assert (dates >= 0).all()
+    x = (table.adjusted_bp*table.weight).to_numpy()/n
+    if n_firms:
+        issuer = table.cik.rank(method="dense").astype(int).values-1
+        prng = np.random.default_rng([20261231, n, n_firms])
+    block, joint = [], []
+    for sub in np.split(start, 80):
+        hits = np.zeros((len(sub), n+21), dtype=np.int32)
+        i = np.arange(len(sub))[:, None]
+        np.add.at(hits, (i, sub), 1)
+        np.add.at(hits, (i, sub+length), -1)
+        mult = hits.cumsum(axis=1)
+        mult[:, :20] += mult[:, n:n+20]
+        assert np.all(mult[:, :n].sum(1) == n)
+        selected = mult[:, dates]*x
+        block.append(selected.sum(1))
+        if n_firms:
+            parts = np.zeros((len(sub), n_firms))
+            np.add.at(parts, (i, issuer), selected)
+            choices = prng.integers(n_firms, size=parts.shape)
+            joint.append(parts[i, choices].sum(1))
+    agree(np.percentile(np.concatenate(block), [2.5, 97.5]), [row.low_bp, row.high_bp])
+    if n_firms:
+        agree(np.percentile(np.concatenate(joint), [2.5, 97.5]),
+              [row.both_low_bp, row.both_high_bp])
+    else:
+        assert np.isnan(row.both_low_bp) and np.isnan(row.both_high_bp)
+
+
+def weekdays(root):
+    keys = ["window", "date", "rule", "symbol"]
+    expected = {"B.3", "B.12", "B.30", "B.39", "M.QQQ",
+                "N.up", "N.down", "N.break", "N.eps", "N.buy"}
+    pairs = read(root/"test/weekday_pairs.csv.gz")
+    summary = read(root/"test/weekday_summary.csv")
+    assert set(pairs.rule) == set(summary.rule) == expected
+    assert len(summary) == 30 and not summary.duplicated(["window", "rule"]).any()
+    assert pairs.prior_mask.between(0, 15).all()
+    assert pairs.prior_mask.map(int.bit_count).eq(pairs.references).all()
+    assert (pairs.matched <= (pairs.references.ge(2) & pairs.exact)).all()
+    links = read(root/"test/stock_links.csv.gz")
+    for w in ["develop", "validate", "test"]:
+        loc = root/("validate" if w != "test" else "test")/w
+        t = read(loc/"trades.csv.gz")
+        t = t[t.rule.isin(expected)]
+        p = pairs[pairs.window.eq(w)]
+        d = read(loc/"daily.csv.gz")
+        u = t.merge(p, on=keys, validate="1:1", suffixes=("_book", ""))
+        assert len(u) == len(t) == len(p) and u.weight.between(0, .91).all()
+        assert u.exact.eq(u.exit_min.eq(u.exit_plan) & u.entry_min.eq(u.entry_plan)).all()
+        for field in ["pnl", "net_bp", "gross_bp"]:
+            agree(u[field], u[field+"_book"])
+        agree(u.net_bp*u.weight, u.contribution*1e4)
+        idmap = links.set_index(keys).cik.reindex(pd.MultiIndex.from_frame(u[keys]))
+        agree(u.cik, idmap)
+        extra = ["prior_bp", "event_spy_bp", "prior_spy_bp", "timing_bp", "adjusted_bp"]
+        assert u[extra].notna().all(axis=1).eq(u.matched).all()
+        assert u[extra].isna().all(axis=1).eq(~u.matched).all()
+        agree(u.net_bp-u.prior_bp, u.timing_bp)
+        agree((u.net_bp-u.event_spy_bp)-(u.prior_bp-u.prior_spy_bp), u.adjusted_bp)
+        for row in summary[summary.window.eq(w)].itertuples():
+            obs = u[u.rule.eq(row.rule)]
+            a, b = obs[obs.matched], obs[~obs.matched]
+            assert row.sessions == len(d) and row.days == a.date.nunique()
+            assert len(obs) == row.trades and len(a) == row.paired and a.cik.nunique() == row.issuers
+            agree([a.pnl.sum(), b.pnl.sum(), a.references.mean()],
+                  [row.paired_usd, row.missing_usd, row.avg_prior])
+            cols = ["net_bp", "prior_bp", "timing_bp", "adjusted_bp"]
+            agree((a[cols].T@a.weight)/len(d), [row.matched_net_bp, row.prior_bp,
+                  row.timing_bp, row.adjusted_bp])
+            agree(row.common_bp, row.timing_bp-row.adjusted_bp)
+            weekday_intervals(a, d.date, row)
+    print("All", len(pairs), "same-asset comparisons and 45 sampling bands checked")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
     historical(root)
     recent(root)
     analogues(root)
+    weekdays(root)
     cases(root)
+    items(root)
     for sample in ["primary", "later"]:
         documents(root, sample)
     tape(root)
