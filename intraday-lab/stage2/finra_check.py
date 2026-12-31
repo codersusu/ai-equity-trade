@@ -33,7 +33,7 @@ PIN = HOME/"print_inputs.csv"
 FOLDER = CACHE/"trf"
 
 
-def request(month, download):
+def request(month, download, manifest=PIN):
     file = f"FNYXsh{month.replace('-', '')}.zip"
     url = f"https://cdn.finra.org/equity/regsho/monthly/{file}"
     src = OLD/file
@@ -46,14 +46,14 @@ def request(month, download):
         digest = hashlib.sha256(src.getbuffer()).hexdigest()
     else:
         raise FileNotFoundError(file)
-    for pin in (PARENT/"print_inputs.csv", PIN):
+    for pin in (PARENT/"print_inputs.csv", manifest):
         if not pin.exists():
             continue
         x = pd.read_csv(pin).set_index("file")
         if file in x.index:
             if x.loc[file, "sha256"] != digest or x.loc[file, "url"] != url:
                 raise ValueError(f"{pin} changed: {file}")
-        elif pin == PIN:
+        elif pin == manifest:
             raise ValueError(file)
     return src, dict(file=file, url=url, bytes=size, sha256=digest)
 
