@@ -12,6 +12,7 @@ import numpy as np
 import pandas as pd
 
 from bars import MONTHS
+from daily_cross import CrossCheck
 from inputs import CACHE
 from issuers import (DAYS, ORD, buy_events, events_for, load_issuers, next_trade,
                      overnight)
@@ -68,10 +69,10 @@ def alternate(panel, edit):
     return observe_month(panel, variations)
 
 
-def correction_impact(main, changed, windows=WINDOWS_USED):
+def correction_impact(main, changed, windows=WINDOWS_USED, names=AFFECTED):
     out = []
     for w in windows:
-        for name in AFFECTED:
+        for name in names:
             a = replay(main[name], 3, w)
             b = replay(changed[name], 3, w)
             before, after = [set(zip(t.trades.date, t.trades.symbol, strict=True)) for t in (a, b)]
@@ -168,7 +169,7 @@ def membership(month, panel):
 
 
 def sample_evidence(panel, holdings):
-    use = ["i", "symbol", "known", "sic", "sp", "rv", "rv_sp", "gap", "prior",
+    use = ["i", "symbol", "o0", "known", "sic", "sp", "rv", "rv_sp", "gap", "prior",
            "early", "sec", "results", "eps", "buy"]
     out = holdings.merge(panel.info[use], how="left", on=["symbol", "i"], validate="m:1")
     assert out.known.notna().all()
@@ -190,6 +191,7 @@ def run(root=OUT):
     correction, recovered = corrected_events(src, pd.read_csv(OUT/"form4_cutoff.csv"))
     updated = defaultdict(list)
     monthly, mapped, counts, extra = [], [], [], []
+    prices = CrossCheck()
     for m in MONTHS[1:]:
         pan = prepare_month(m, src)
         days = pan.stats.i.to_numpy()
@@ -198,6 +200,7 @@ def run(root=OUT):
             updated[label].extend(obs)
         monthly.append(membership(m, pan))
         mapped.append(sample_evidence(pan, trades[trades.m == m]))
+        prices.step(pan, m, mapped[-1])
         y = pan.info[pan.info.sec]
         counts.append(y[["i", "symbol", "known", "sp"]].assign(year=int(m[:4])))
         r = recovered[recovered.i.isin(days)]
@@ -215,6 +218,7 @@ def run(root=OUT):
     publish(ag.reset_index(), dest/"annual_access.csv")
     publish(pd.DataFrame(monthly), dest/"eligible_stocks.csv")
     publish(pd.concat(extra, ignore_index=True), dest/"recovered_eligibility.csv")
+    prices.finish(root, main, read_net, correction_impact)
     impact = correction_impact(main, updated)
     publish(impact, dest/"filing_sensitivity.csv")
     last_seen = set().union(*(set(day_records(k).symbol) for k in MONTHS[-3:]))

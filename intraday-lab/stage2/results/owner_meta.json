@@ -1,0 +1,10 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip",
+  "size": 1588612761,
+  "sha256": "443d81cf41b4cad34c07fab6d9c0096db9645689c9a368914b1ba51de00ea71f",
+  "modified": "Wed, 30 Dec 2026 23:18:09 GMT",
+  "etag": "\"73b3d4868f5c95643c6b2f6a6b3e245b-190\"",
+  "targets": 984221,
+  "matched": 984208,
+  "exceptions": 71
+}

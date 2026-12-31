@@ -102,8 +102,9 @@ def primary(root):
 
 def supplements(root, download, workers, reuse_prints):
     extra = ["--download"] if download else []
+    execute("daily_check.py", *extra)
     for program in ("historical", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
-                    "stock_evidence", "size_attribution", "adverse", "precision_check", "cost_check"):
+                    "scorecard", "stock_evidence", "size_attribution", "adverse", "precision_check", "cost_check"):
         execute(program+".py", "--out", root)
     execute("retail.py", "--out", root, *extra)
     execute("bridge.py", "--out", root, *extra)

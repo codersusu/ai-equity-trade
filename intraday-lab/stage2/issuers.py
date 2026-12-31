@@ -8,7 +8,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from inputs import PARENT, sp_inputs
+from inputs import HOME, PARENT, sp_inputs
 from ledger import CAL
 from clock_audit import releases
 import fundamentals
@@ -53,9 +53,46 @@ def quarters(kind, end, folder, keys, **kw):
     return pd.concat(frames, ignore_index=True)
 
 
+def ownership_availability(records, reviewed=None):
+    """Apply the later-of rule to individually checked filing exceptions.
+
+    Current tickers are never an input. Where a single retained link was
+    chosen among several filings, delay that link too (conservative).
+    """
+    if reviewed is None:
+        reviewed = pd.read_csv(HOME/"owner_review.csv", keep_default_na=False)
+    if not reviewed.accession.is_unique:
+        raise ValueError("Repeated ownership review")
+    changes = reviewed.set_index("accession")
+    affected = records.ACCESSION_NUMBER.isin(changes.index)
+    if not affected.any():
+        return records
+    x = records.loc[affected]
+    rows = changes.loc[x.ACCESSION_NUMBER]
+    missing = rows.accepted_et.eq("")
+    if missing.any():
+        # A document missing in both the discovery ZIP and the original
+        # archives may have been withdrawn. Remove only that exact link.
+        if ("review" not in rows or "usd" in records or
+                not rows.loc[missing, "review"].isin(["unavailable", "http_404"]).all() or
+                not rows.loc[missing, "sec_timestamp"].eq("").all()):
+            raise ValueError("Unresolved ownership date")
+        unavailable = rows.index[missing]
+        retained = records.loc[~records.ACCESSION_NUMBER.isin(unavailable)]
+        return ownership_availability(retained, reviewed)
+    filed = pd.to_datetime(rows.file_date, format="%Y-%m-%d")
+    when = pd.to_datetime(rows.accepted_et, format="%Y-%m-%d %H:%M:%S").dt.normalize()
+    if not np.array_equal(filed.values, x.date.values) or not np.array_equal(rows.cik.values, x.cik.values):
+        raise ValueError("Date or issuer mismatch in reviewed ownership filings")
+    output = records.copy()
+    output.loc[affected, "date"] = np.maximum(when.values, filed.values)
+    return output
+
+
 def links_from_files(end):
-    return quarters("links", end, insiders.DEST, insiders.QTRS, parse_dates=["date"],
-                    usecols=["date", "cik", "ticker"])
+    rows = quarters("links", end, insiders.DEST, insiders.QTRS, parse_dates=["date"],
+                    usecols=["ACCESSION_NUMBER", "date", "cik", "ticker"])
+    return ownership_availability(rows).drop(columns="ACCESSION_NUMBER")
 
 
 def statement_availability(frame):
@@ -178,6 +215,7 @@ def eps_events(reports):
 
 def buy_events(end, minimum=100_000):
     data = quarters("purchases", end, insiders.DEST, insiders.QTRS, parse_dates=["date"])
+    data = ownership_availability(data)
     data = data.rename(columns={"ACCESSION_NUMBER": "accession", "usd": "score",
                                 "ticker": "filed_symbol"})
     return data[data.score >= minimum].copy()

@@ -8,6 +8,9 @@ import argparse
 from datetime import datetime
 import hashlib
 import json
+import re
+import time
+from urllib.request import Request, urlopen
 from pathlib import Path
 import zipfile
 from zoneinfo import ZoneInfo
@@ -16,7 +19,7 @@ import pandas as pd
 
 from acquire_sec import BULK, ranges
 from clock_audit import DEST, ZONE, request_detail
-from inputs import CACHE
+from inputs import CACHE, UA
 import insiders
 
 TZ = ZoneInfo(ZONE)
@@ -85,21 +88,57 @@ def scan(source, meta):
 def check(download):
     DEST.mkdir(parents=True, exist_ok=True)
     table = pd.read_csv(CACHE/"owner_exceptions.csv")
+    missing = pd.read_csv(CACHE/"owner_missing.csv")
+    missing = missing.assign(sec_filed="", sec_when="", local="")[table.columns]
+    table = pd.concat([table, missing], ignore_index=True)
     if len(table) > 2500:
         raise ValueError("Check batch and timestamp format first")
     rows = []
     for r in table.itertuples():
         data = request_detail(r, download)
         rows.append(dict(accession=r.accession, cik=r.cik, file_date=r.date, sec_file_date=r.sec_filed,
-            sec_timestamp=r.sec_when, accepted_et=data["detail_et"], matches=int(data["equal"]), url=data["url"]))
+            sec_timestamp=r.sec_when, accepted_et=data["detail_et"],
+            matches=int(data["equal"]) if r.sec_when else "", url=data["url"]))
         if len(rows) % 25 == 0:
-            print(len(rows), sum(t["matches"] for t in rows), flush=True)
-        if len(rows) >= 3 and not any(t["accepted_et"] for t in rows[-3:]):
+            print(len(rows), sum(t["matches"] or 0 for t in rows), flush=True)
+        # Unlike a date exception, an absent document may also be absent
+        # on the public detail server; never infer its publication time.
+        if r.sec_filed and len(rows) >= 3 and not any(t["accepted_et"] for t in rows[-3:]):
             raise ValueError("Check SEC detail-page availability")
     if rows:
         result = pd.DataFrame(rows)
         result.to_csv(CACHE/"owner_review.csv", index=False)
-        print(len(result), result.matches.sum(), result.accepted_et.ne("").sum(), flush=True)
+        print(len(result), sum(t["matches"] or 0 for t in rows), result.accepted_et.ne("").sum(), flush=True)
+
+
+def resolve_missing(download):
+    """Treat 0101-01-01 on a withdrawn filing page as unknown. Try header."""
+    dates = pd.read_csv(CACHE/"owner_review.csv", keep_default_na=False)
+    dates["review"] = "page"
+    for r in dates.itertuples():
+        if r.accepted_et and r.accepted_et[:4] >= "2003":
+            continue
+        path = DEST/(r.accession+".header.json")
+        url = r.url.replace("-index.html", ".txt")
+        if not path.exists():
+            if not download:
+                raise FileNotFoundError(path)
+            stamp = ""
+            try:
+                with urlopen(Request(url, headers={"User-Agent": UA}), timeout=45) as f:
+                    data = f.read(12_000)
+                hit = re.search(rb"<ACCEPTANCE-DATETIME>([0-9]{14})", data)
+                if hit and hit[1][:4] >= b"2003" and r.accession.encode() in data:
+                    stamp = str(datetime.strptime(hit[1].decode(), "%Y%m%d%H%M%S"))
+                status = "header" if stamp else "unavailable"
+            except OSError as err:
+                status = "http_"+str(getattr(err, "code", 0))
+            path.write_text(json.dumps(dict(accepted=stamp, status=status)))
+            time.sleep(.85)
+        extra = json.loads(path.read_text())
+        dates.loc[r.Index, ["accepted_et", "review", "url"]] = [extra["accepted"], extra["status"], url]
+    print(dates.review.value_counts(), flush=True)
+    dates.to_csv(CACHE/"review_final.csv", index=False)
 
 
 if __name__ == "__main__":
@@ -108,8 +147,11 @@ if __name__ == "__main__":
     source.add_argument("--fetch", action="store_true")
     source.add_argument("--zip", type=Path)
     source.add_argument("--details", action="store_true")
+    source.add_argument("--headers", action="store_true")
     args = cli.parse_args()
-    if args.details:
+    if args.headers:
+        resolve_missing(True)
+    elif args.details:
         check(True)
     elif args.fetch:
         scan(*ranges())

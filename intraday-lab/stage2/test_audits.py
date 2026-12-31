@@ -11,13 +11,14 @@ import numpy as np
 import pandas as pd
 
 from cost_check import bucket
+from daily_check import compact as compact_daily, FIELDS as DAILY_COLUMNS
 from small_orders import update_spread
 from size_attribution import stock_weights, breadth_weights
 from document_check import form4, financial
 from extension import breadth as hourly_breadth, FULL, UNIVERSE, pairs
 from finra_check import scan, first, HEADER, START, CLOSE
 from ledger import CAL, CASES, Plan, PrintPair, Observation
-from issuers import statement_availability, next_trade, eps_history
+from issuers import statement_availability, ownership_availability, next_trade, eps_history
 from panels import read_panel, write_panel, decisions
 from run_stage import check_validation, hashes
 from scoring import admission
@@ -32,6 +33,25 @@ class IntegrityChecks(unittest.TestCase):
         effective = statement_availability(a)
         days = next_trade(effective).i
         self.assertEqual(list(CAL.dates[days].strftime("%Y-%m-%d")), ["2024-03-12", "2024-03-13"])
+
+    def test_backdated_owner_files(self):
+        frame = pd.DataFrame(dict(ACCESSION_NUMBER=["c", "a", "b"], cik=[2, 1, 3],
+                date=pd.to_datetime(["2024-06-13", "2024-06-13", "2024-06-17"])))
+        review = pd.DataFrame(dict(accession=["b", "c"], cik=[3, 2],
+                file_date=["2024-06-17", "2024-06-13"],
+                accepted_et=["2024-06-14 16:00:00", "2024-06-14 15:00:00"]))
+        f = ownership_availability(frame, review)
+        d = next_trade(f).i
+        self.assertEqual(list(CAL.dates[d].strftime("%Y-%m-%d")),
+                         ["2024-06-17", "2024-06-14", "2024-06-18"])
+        with self.assertRaises(ValueError):
+            ownership_availability(frame, review.assign(cik=50))
+        with self.assertRaises(ValueError):
+            ownership_availability(frame, review.assign(accepted_et=""))
+        withdrawn = review.assign(accepted_et="", review="http_404", sec_timestamp="")
+        self.assertEqual(list(ownership_availability(frame, withdrawn).ACCESSION_NUMBER), ["a"])
+        with self.assertRaises(ValueError):
+            ownership_availability(frame.assign(usd=200000), withdrawn)
 
     def test_aged_out_eps_extreme(self):
         a = pd.DataFrame({"form": "10-Q", "cik": 1, "fp": "Q1", "period": np.arange(10),
@@ -168,6 +188,20 @@ class EvidenceChecks(unittest.TestCase):
     def test_605_buckets(self):
         sizes = np.array([1, 99, 100, 499, 500, 1999, 2000, 4999, 5000, 9999, 10000])
         np.testing.assert_array_equal(bucket(sizes), [0, 0, 21, 21, 22, 22, 23, 23, 24, 24, 0])
+
+    def test_daily_ratios_and_missing_predecessor(self):
+        dates = pd.Series(["2025-01-02", "2025-01-03", "2025-01-07"])
+        data = pd.DataFrame(dict(zip(DAILY_COLUMNS, [dates, [100, 98, 97], [102, 106, 101],
+                [99, 95, 94], [100, 100, 100], [98, 100, 100], [1, 1, 1]], strict=True)))
+        d, n = compact_daily(data.copy(), "AAA")
+        self.assertEqual(len(d), n)
+        self.assertAlmostEqual(d.gap_day.iat[1], -.02)
+        self.assertAlmostEqual(d.gap_adj.iat[1], 0.)
+        self.assertTrue(np.isnan(d.gap_adj.iat[2]))
+        dup = pd.concat([data, data.iloc[:1]])
+        d, _ = compact_daily(dup, "AAA")
+        self.assertEqual(len(d), 2)
+        self.assertTrue(d.gap_day.isna().all())
 
     def test_independent_signal_gaps(self):
         frame = pd.DataFrame(.01, index=FULL, columns=UNIVERSE)
