@@ -176,6 +176,9 @@ def supplements(root, download, workers, reuse_prints):
     execute("turnover_probe.py", "--out", root)
     execute("turn_cases_io.py", "--out", root, "--resume", *extra)
     execute("turn_cases.py", "--out", root)
+    execute("tokyo_news.py")
+    execute("pacific_io.py", *extra)
+    execute("pacific.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
@@ -194,6 +197,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_episodes.py", "--out", root)
     execute("verify_dollar.py", "--out", root)
     execute("verify_joint.py", "--out", root)
+    execute("verify_pacific.py", "--out", root)
 
 
 def budget():
@@ -244,6 +248,7 @@ def budget():
         "three earlier five-minute vintages": amount("summer_inputs.csv"),
         "four facilities in 2023-25": amount("holdout_sources.csv"),
         "Nasdaq annual transfer clocks": amount("ndx_inputs.csv"),
+        "Tokyo and Toronto bar samples": amount("pacific_inputs.csv"),
     }
     print("Estimated cold transfers (decimal GB). Repeated reads included. No downloads.")
     print("Verification: 0 GB once installed.")
@@ -285,6 +290,7 @@ def main():
         execute("verify_episodes.py")
         execute("verify_dollar.py")
         execute("verify_joint.py")
+        execute("verify_pacific.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")

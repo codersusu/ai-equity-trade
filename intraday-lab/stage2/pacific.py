@@ -46,7 +46,8 @@ def clock(place, idx):
 
 def order(z, place, case, budget):
     lot = 100 if place == "jp" or case == "lot" else 1
-    planned = lot*floor(min(.9*budget/z.reference, .01*z.known_volume)/lot)
+    planned = (lot*floor(min(.9*budget/z.reference, .01*z.known_volume)/lot)
+               if isfinite(z.known_volume) else 0)
     late = case == "joint"
     idx = int(z.entry_id)+int(late)
     px, volume = (z.late, z.late_v) if late else (z.buy, z.buy_v)

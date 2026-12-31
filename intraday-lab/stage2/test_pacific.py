@@ -113,6 +113,7 @@ class CashTests(unittest.TestCase):
         self.assertLess(z["pnl"], -.05*z["entry_price"]*z["filled"])
 
     def test_qty_from_past_bar(self):
+        self.assertEqual(order(sale(known_volume=np.nan), "ca", "base", 40000)["status"], "size")
         self.assertEqual(order(sale(known_volume=9999), "jp", "base", 1500000)["status"], "size")
         self.assertEqual(order(sale(late_v=9999), "jp", "joint", 1500000)["status"], "capacity")
         z = order(sale(late_v=20000, end_v=9999), "jp", "joint", 1500000)
