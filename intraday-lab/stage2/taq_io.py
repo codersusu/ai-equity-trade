@@ -90,7 +90,7 @@ def subset(t):
     return x[["symbol", "hhmm", "stamp", "seq", "price", "qty", "odd"]]
 
 
-def reduce_block(body):
+def reduce_block(body, extra=None):
     types = {k: (pa.int64() if v in ("stamp", "seq") else
                  pa.float64() if v in ("price", "qty") else pa.string()) for k, v in FIELDS.items()}
     table = csv.read_csv(pa.BufferReader(body),
@@ -103,6 +103,8 @@ def reduce_block(body):
         raise ValueError("Malformed trade block")
     times = table["Time"].to_numpy()
     minute = times//(100*NS)
+    if extra is not None:
+        extra.collect(table, minute)
     ids = np.flatnonzero(np.isin(minute, CLOCKS))
     if not len(ids):
         return None, n, 0, 0
@@ -121,7 +123,7 @@ def reduce_block(body):
     return pd.concat(compact, ignore_index=True), n, len(ids), len(valid)
 
 
-def extract(raw, day, block=8*MB):
+def extract(raw, day, block=8*MB, *, extra=None):
     parts = []
     count = matched = valid = 0
     with gzip.GzipFile(fileobj=raw) as src:
@@ -135,7 +137,7 @@ def extract(raw, day, block=8*MB):
                 tail = full
                 continue
             body, tail = full[:split], full[split:]
-            data, n, k, v = reduce_block(body)
+            data, n, k, v = reduce_block(body, extra)
             count += n
             matched += k
             valid += v
@@ -150,7 +152,7 @@ def extract(raw, day, block=8*MB):
     return first, count, matched, valid
 
 
-def save(day, kind, download, resume):
+def save(day, kind, download, resume, *, also_open=False):
     filename, dest, mark = files(day, kind)
     n = TRADE[day] if kind == "TRADE" else DAYS[day][0]
     url = URL+filename
@@ -161,19 +163,25 @@ def save(day, kind, download, resume):
         return frame
     if not download:
         raise FileNotFoundError(f"{filename}: use --download or --resume")
+    extra = None
     if kind == "REF_MASTER":
         data = read_url(url, n)
         reduced = codes(data, day)
         rows = matched = valid = len(reduced)
         fingerprint = hashlib.sha256(data.getbuffer()).hexdigest()
     else:
+        if also_open:
+            from morning_io import Collector
+            extra = Collector()
         with ThreadPoolExecutor(1) as pool:
             reader = Reader(ranges(pool, url, n))
-            reduced, rows, matched, valid = extract(io.BufferedReader(reader, buffer_size=MB), day)
+            reduced, rows, matched, valid = extract(io.BufferedReader(reader, buffer_size=MB), day, extra=extra)
             assert reader.count == n
             fingerprint = reader.digest.hexdigest()
     if PIN.exists() and pd.read_csv(PIN).set_index("file").at[filename, "sha256"] != fingerprint:
         raise ValueError(f"{filename}: changed archive")
+    if extra is not None:
+        extra.release(day, rows, fingerprint)
     reduced.to_parquet(dest, compression="zstd", index=False)
     result = pd.DataFrame([dict(file=filename, url=url, bytes=n, rows=rows, selected_minutes=matched,
                               regular=valid, retained=len(reduced), sha256=fingerprint, reduced=sha(dest))])
@@ -182,11 +190,11 @@ def save(day, kind, download, resume):
     return result
 
 
-def build(day=None, master=False, download=False, resume=False):
+def build(day=None, master=False, download=False, resume=False, also_open=False):
     FOLDER.mkdir(exist_ok=True, parents=True)
     kinds = ["REF_MASTER"] if master else ["REF_MASTER", "TRADE"]
     days = [day] if day is not None else list(DAYS)
-    refs = [save(d, k, download, resume) for k in kinds for d in days]
+    refs = [save(d, k, download, resume, also_open=also_open) for k in kinds for d in days]
     frame = pd.concat(refs, ignore_index=True)
     quotes = HOME/"nbbo_inputs.csv"
     if quotes.exists():
@@ -205,6 +213,7 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--day", choices=list(DAYS))
     cli.add_argument("--master", action="store_true")
+    cli.add_argument("--also-open", action="store_true", help="collect three opening bins on fresh reads")
     cli.add_argument("--download", action="store_true")
     cli.add_argument("--resume", action="store_true")
     build(**vars(cli.parse_args()))
