@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -104,6 +105,35 @@ def primary(root):
     execute("run_stage.py", "test", "--out", root)
     execute("verify_stage.py", "--out", root, "--regenerated")
     compare_files(root, OUT)
+
+
+def primary_paths(reference):
+    """Files produced by primary alone. No post-test supplement is eligible."""
+    fixed = {"training.csv", "selection.csv", "validation.sha256", "test/continuous.csv",
+             "test/continuous_daily.csv.gz", "test/years.csv", "test/summary.csv"}
+    for folder in ("validate", "test/audit", "test/test"):
+        fixed.update(p.relative_to(reference).as_posix()
+                     for p in (reference/folder).rglob("*") if p.is_file())
+    return sorted(fixed)
+
+
+def import_primary(source, root, reference):
+    """Accept an exact earlier primary run. Write only to the clean new tree."""
+    names = primary_paths(reference)
+    if source.resolve() == reference.resolve():
+        raise ValueError("Supply the output of a separate primary build")
+    if any(root.iterdir()):
+        raise ValueError("Expected an empty target")
+    actual = sorted(p.relative_to(source).as_posix() for p in source.rglob("*") if p.is_file())
+    if actual != names or any(p.is_symlink() for p in source.rglob("*")):
+        raise ValueError("Expected precisely the regular files of a completed primary run")
+    if any(sha(source/name) != sha(reference/name) for name in names):
+        raise ValueError("Primary run differs from the frozen files")
+    for name in names:
+        path = root/name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source/name, path)
+    compare_files(root, reference)
 
 
 def supplements(root, download, workers, reuse_prints):
@@ -285,10 +315,14 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("scope", nargs="?", choices=("verify", "primary", "full", "budget"), default="verify")
     cli.add_argument("--out", type=Path, help="empty output directory; default is private temporary folder")
+    cli.add_argument("--from-primary", type=Path,
+                     help="full only: extend an exact earlier primary build in a new directory")
     cli.add_argument("--download", action="store_true", help="opt into free public data downloads")
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--reuse-prints", action="store_true", help="allow verified reduced monthly print cache")
     args = cli.parse_args()
+    if args.from_primary and args.scope != "full":
+        cli.error("--from-primary requires full")
     if args.scope == "budget":
         if args.download or args.out:
             cli.error("Budget does not fetch files")
@@ -327,11 +361,19 @@ def main():
     root.mkdir(exist_ok=True, parents=True)
     if any(root.iterdir()) or root == OUT or OUT in root.parents:
         cli.error("--out must be an empty folder outside the published result tree")
+    if args.from_primary:
+        prior = args.from_primary.resolve()
+        if prior in root.parents:
+            cli.error("Use a new folder outside the primary build")
+        import_primary(prior, root, OUT)
     print("Writing fresh results to", root, flush=True)
     full = args.scope == "full"
     prepare(args.download, args.workers, full)
     execute("-m", "unittest", "-q")
-    primary(root)
+    if args.from_primary:
+        execute("verify_stage.py", "--out", root, "--regenerated")
+    else:
+        primary(root)
     if full:
         supplements(root, args.download, args.workers, args.reuse_prints)
     print("Verified:", args.scope, root, flush=True)
