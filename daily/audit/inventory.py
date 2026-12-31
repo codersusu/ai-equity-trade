@@ -34,6 +34,7 @@ LINKS = {
     "reinvestment_target": ("reinvestment_checks", "hashes"),
     "continuity_register": ("continuity_register", "directory_sha256"),
     "settlement_clock": ("settlement_clock", "primary_sha256"),
+    "sector_snapshot": ("sector_snapshot", "primary_sha256"),
 }
 GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity")))
 
@@ -79,6 +80,11 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
+    if name == "sector_snapshot":
+        quarter = read("fund_marks")["sources"]["bulk"]
+        if quarter["sha256"] != read(name)["quarter_sha256"]:
+            raise ValueError("sector snapshot references a different filing archive")
+        extra.append(quarter)
     if name in {"fund_continuity", "continuity_register"}:
         annual = read("fund_horizons")["sources"]
         extra.extend(annual[k] for k in ("2011", "2021"))

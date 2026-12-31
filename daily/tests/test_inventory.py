@@ -105,6 +105,7 @@ class InventoryTests(TestCase):
                 "removal": 407,
                 "market_horizons": 10,
                 "settlement_clock": 324,
+                "sector_snapshot": 10,
                 "basket_budget": 22,
                 "reinvestment_target": 11,
                 "continuity_register": 5,
