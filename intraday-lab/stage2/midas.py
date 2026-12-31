@@ -98,9 +98,11 @@ def build(through):
 
 
 def comparison(rows, existing, n, field):
-    retained = ["rule", "daily_bp", "p", "p5", "p60"]
+    # Three fixed ETF references also appear among 156 diagnostics.
+    # Preserve the frozen multiplicity and identify tests by (family, rule).
+    retained = ["rule", "family", "daily_bp", "p", "p5", "p60"]
     total = pd.concat([existing[retained], rows[retained]], ignore_index=True)
-    assert len(total) == n and total.rule.is_unique
+    assert len(total) == n and not total.duplicated(["family", "rule"]).any()
     for col in ["p", "p5", "p60"]:
         total[f"{col}_holm_{n}"] = holm(total[col].to_numpy())
     total["comparison"] = field
@@ -284,7 +286,7 @@ def run(root=OUT, validation=False):
     book = pd.concat(trades, ignore_index=True)
     publish(book.drop(columns=["notional", "liquidity", "score"]), scope/"midas_trades.csv.gz",
             precision="%.12g")
-    publish(pd.concat(missed, ignore_index=True), scope/"midas_missed.csv")
+    publish(pd.concat([m for m in missed if len(m)] or missed[:1], ignore_index=True), scope/"midas_missed.csv")
     holdings = [book]
     for w in WINDOWS_USED:
         file = "test" if w == "test" else "validate"

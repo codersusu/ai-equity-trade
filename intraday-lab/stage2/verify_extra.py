@@ -270,13 +270,14 @@ def check_midas(root):
         p, _ = resample(combined.values, block)
         checks = pd.Series(p, index=combined.columns)
         for group, source_name in [(200, "inference"), (31, "paired")]:
-            data = read(f/f"midas_{group}.csv").set_index("rule")
-            reference = read(f/"test"/f"{source_name}.csv").set_index("rule")
+            identity = ["family", "rule"]
+            data = read(f/f"midas_{group}.csv").set_index(identity)
+            reference = read(f/"test"/f"{source_name}.csv").set_index(identity)
             assert len(data) == group and data.index.is_unique
             agree(data.loc[reference.index, col], reference[col])
             rest = data.index.difference(reference.index)
             assert len(rest) == 2
-            agree(data.loc[rest, col], checks.loc[rest])
+            agree(data.loc[rest, col], checks.loc[rest.get_level_values("rule")])
             agree(data[f"{col}_holm_{group}"], adjust(data[col].to_numpy()))
     print("Verified two additional stock pools, their clocks, attributions and inference")
 

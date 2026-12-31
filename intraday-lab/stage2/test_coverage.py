@@ -201,5 +201,16 @@ class Coverage(unittest.TestCase):
         self.assertTrue(np.isnan(seen.median_absolute_pct))
 
 
+class FamilyKeys(unittest.TestCase):
+    def test_expanded_correction_keeps_overlapping_references(self):
+        old = pd.DataFrame(dict(rule=["M.QQQ", "M.QQQ"], family=["primary", "diagnostic"],
+                                daily_bp=1., p=.02, p5=.02, p60=.02))
+        rows = old.iloc[:1].assign(rule="X.midas", family="coverage", p=.01)
+        both = midas.comparison(rows, old, 3, "level")
+        np.testing.assert_allclose(both.p_holm_3, [.04, .04, .03])
+        with self.assertRaises(AssertionError):
+            midas.comparison(old.iloc[:1], old, 3, "level")
+
+
 if __name__ == "__main__":
     unittest.main()
