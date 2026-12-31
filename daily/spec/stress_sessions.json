@@ -1,0 +1,41 @@
+{
+  "id": "R1-us-stress-sessions",
+  "status": "Register before the targeted daily-bar comparisons. The full files have already been used for calendar, distribution and opening-gap QA. The events and published numbers are known, not a holdout.",
+  "question": "Can open, low and daily volume in an example daily file establish primary-auction eligibility, market-wide and symbol-specific halt states, or validate fills for an account?",
+  "selection": "Seven purposefully selected US event days from four official reviews. Three symbols already in the pinned QA set. Not an exhaustive list, a random sample, or an estimate of halt rates.",
+  "sessions": {
+    "2010-05-06": "broken_trades",
+    "2015-07-08": "venue_suspension",
+    "2015-08-24": "delayed_opens_and_luld",
+    "2020-03-09": "mwcb_1",
+    "2020-03-12": "mwcb_1",
+    "2020-03-16": "mwcb_1",
+    "2020-03-18": "mwcb_1"
+  },
+  "symbols": ["spy","qqq","aapl"],
+  "method": "Use the prior XNYS session, unadjusted units. No forward fill, drop or inference from a missing day. Check for ex-dates and splits from the pinned factors. For each usable pair record 100*(open, low or close / prior close - 1), 100*(high-low)/close, counts of gaps at or below -2%, and the daily-low -7% flag. Compare this deliberately naive SPY flag with market-wide halts in the two 2015 and four 2020 observations under the post-2013 rule. Do not apply those thresholds to 2010. No fills, P&L, predictions, tuning or strategy comparisons.",
+  "august_2015": {
+    "date": "2015-08-24",
+    "control": ["2015-07-27","2015-08-21"],
+    "source": "SEC staff Research Note. Only Very Large ETP = SPY (text following Table I-1). Table IV-3 primary cross relative to prior primary closing cross. Executive summary and II.C rounded daily lows and close relative to prior close. Tables VI-1/VI-2 control and event all-day figures, not the opening volume comparison with Aug 17. Ranges divide by that day's close. Compare mean of daily control ranges. Control volume is mean shares per day.",
+    "comparisons": {
+      "spy_primary_open_pct": "-5.23",
+      "spy_low_pct": "-7.8",
+      "spy_close_pct": "-4.2",
+      "spy_range_pct": "8.0",
+      "spy_control_mean_range_pct": "1.1",
+      "spy_volume": "509882000",
+      "spy_control_mean_volume": "124336940",
+      "spy_volume_multiple": "4.1"
+    },
+    "qqq_low_pct_strictly_below": "-17",
+    "nyse_sp500_opens_by_five_minutes_from_0930": [148,109,74,19,20,15],
+    "rule": "Report each comparison independently. Tolerance for a decimal is half its last printed unit inclusive. For shares require equality. Test the one-sided QQQ description literally. Disagreements can reflect coverage, definitions, corrections or different auctions. Exact agreement cannot establish executability."
+  },
+  "official_manual_references": [
+    ["https://www.sec.gov/files/marketevents-report.pdf","e533cf9ffca3cffc3c0b11d2a85900fd3f7dcafb74548c290e16732bef318eb6","executive summary, broken trades"],
+    ["https://www.sec.gov/about/corporate-stock-trading-volume-spreads-depth-during-after-nyse-trading-suspension-july-8-2015","4c1ecb58d8e9c9d217996eb9d527e1dc007d077ceec2b9e13fa480638d6446db","What Happened"],
+    ["https://www.sec.gov/marketstructure/research/equity_market_volatility.pdf","a20fbef1ed414f6bbb02b60a9d8c2ccc26b6e635b30be87efddbaaa7ab1d4550","August 24 numbers above, II.D and Table IV-2"],
+    ["https://www.govinfo.gov/content/pkg/FR-2022-03-22/pdf/2022-05980.pdf","dd746a60010244cd4774e4fd66db6bd95965b572e24d5b2ea2230403ae8e50ef","87 FR 16286, notes 25, 58, 60 and accompanying text"]
+  ]
+}
