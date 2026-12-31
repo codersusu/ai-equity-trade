@@ -101,9 +101,10 @@ def index_choices(memo, liq, day, tape):
     return seen
 
 
-def early_choices(day, src, announcements, past, table, liq):
+def early_choices(day, src, announcements, past, table, liq, *, asof=None):
     i = DAYS.get_loc(day)
-    asof = direct(src, day)
+    if asof is None:
+        asof = direct(src, day)
     sp = src.members
     today = set(sp.columns[sp.loc[day]])
     large = liq[liq.index.isin(today)].sort_index().sort_values(ascending=False, kind="stable")
