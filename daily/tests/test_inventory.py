@@ -116,6 +116,7 @@ class InventoryTests(TestCase):
                 "australia": 149,
                 "etf_scale": 43,
                 "panel_coverage": 53,
+                "limit_clock": 6,
                 "asset_growth": 4,
                 "asset_dates": 125,
                 "eps_vintages": 4,

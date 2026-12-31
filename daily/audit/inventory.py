@@ -46,6 +46,7 @@ LINKS = {
     "market_horizons": ("market_horizons", "market_sha256"),
     "etf_scale": ("etf_scale", "primary_sha256"),
     "panel_coverage": ("panel_coverage", "primary_sha256"),
+    "limit_clock": ("limit_clock", "primary_sha256"),
     "asset_growth": ("asset_growth", "primary_sha256"),
     "asset_dates": ("asset_dates", "primary_sha256"),
     "risk_refresh": ("risk_refresh", "primary_sha256"),

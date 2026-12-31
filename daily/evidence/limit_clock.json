@@ -1,0 +1,1743 @@
+{
+  "against_project_file": {
+    "sample_spy_499248fe1": {
+      "daily": {
+        "changed_equality": [
+          "2011-09-27"
+        ],
+        "common": 3019,
+        "only_other_above": [
+          "2008-11-21"
+        ],
+        "only_primary_above": [
+          "2008-11-24"
+        ],
+        "scheduled": 3019
+      },
+      "month_end": {
+        "changed_equality": [],
+        "common": 144,
+        "only_other_above": [],
+        "only_primary_above": [],
+        "scheduled": 144
+      },
+      "week_end": {
+        "changed_equality": [],
+        "common": 626,
+        "only_other_above": [],
+        "only_primary_above": [
+          "2008-11-24"
+        ],
+        "scheduled": 626
+      }
+    },
+    "sample_spy_7eb452672": {
+      "daily": {
+        "changed_equality": [
+          "2011-09-27"
+        ],
+        "common": 3019,
+        "only_other_above": [
+          "2008-11-21"
+        ],
+        "only_primary_above": [
+          "2008-11-24"
+        ],
+        "scheduled": 3019
+      },
+      "month_end": {
+        "changed_equality": [],
+        "common": 144,
+        "only_other_above": [],
+        "only_primary_above": [],
+        "scheduled": 144
+      },
+      "week_end": {
+        "changed_equality": [],
+        "common": 626,
+        "only_other_above": [],
+        "only_primary_above": [
+          "2008-11-24"
+        ],
+        "scheduled": 626
+      }
+    },
+    "sample_spy_c0e9d99df": {
+      "daily": {
+        "changed_equality": [],
+        "common": 3019,
+        "only_other_above": [
+          "2008-11-21"
+        ],
+        "only_primary_above": [],
+        "scheduled": 3019
+      },
+      "month_end": {
+        "changed_equality": [],
+        "common": 144,
+        "only_other_above": [],
+        "only_primary_above": [],
+        "scheduled": 144
+      },
+      "week_end": {
+        "changed_equality": [],
+        "common": 626,
+        "only_other_above": [],
+        "only_primary_above": [],
+        "scheduled": 626
+      }
+    }
+  },
+  "files": {
+    "bars_spy": {
+      "daily": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 11,
+          "below": 22,
+          "equal": 0
+        },
+        "above_then_second_below_new": 31,
+        "early": {
+          "above": 2,
+          "below": 318,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 33,
+          "below": 2986,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 42,
+        "first_by_year": {
+          "2000": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 2,
+            "below": 246,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 2,
+            "below": 249,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 13,
+            "below": 240,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 5,
+            "below": 247,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 2,
+            "below": 20,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 11,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-28",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "53.566020",
+            "same": 21,
+            "smaller": 12
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "1097.065260",
+            "same": 2,
+            "smaller": 29
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "11274.291635",
+            "same": 1,
+            "smaller": 30
+          }
+        }
+      },
+      "month_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "above_then_second_below_new": 0,
+        "early": {
+          "above": 0,
+          "below": 16,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 0,
+          "below": 144,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 2,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "10000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "100000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          }
+        }
+      },
+      "week_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 6,
+          "below": 6,
+          "equal": 0
+        },
+        "above_then_second_below_new": 10,
+        "early": {
+          "above": 0,
+          "below": 67,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 12,
+          "below": 614,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 12,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 1,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 53,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 5,
+            "below": 47,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 2,
+            "below": 50,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 2,
+            "below": 6,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 4,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-11-24",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "40.479480",
+            "same": 6,
+            "smaller": 6
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "1097.065260",
+            "same": 2,
+            "smaller": 9
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "11274.291635",
+            "same": 1,
+            "smaller": 10
+          }
+        }
+      }
+    },
+    "sample_spy_499248fe1": {
+      "daily": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 10,
+          "below": 22,
+          "equal": 1
+        },
+        "above_then_second_below_new": 32,
+        "early": {
+          "above": 2,
+          "below": 318,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 33,
+          "below": 2985,
+          "equal": 1,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 43,
+        "first_by_year": {
+          "2000": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 2,
+            "below": 246,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 2,
+            "below": 249,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 13,
+            "below": 240,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 5,
+            "below": 247,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 4,
+            "below": 247,
+            "equal": 1,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 1,
+            "below": 21,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 11,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-28",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "56.207340",
+            "same": 22,
+            "smaller": 11
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "1106.790120",
+            "same": 2,
+            "smaller": 29
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "11268.973980",
+            "same": 0,
+            "smaller": 31
+          }
+        }
+      },
+      "month_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "above_then_second_below_new": 0,
+        "early": {
+          "above": 0,
+          "below": 16,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 0,
+          "below": 144,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 2,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "10000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "100000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          }
+        }
+      },
+      "week_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 5,
+          "below": 5,
+          "equal": 1
+        },
+        "above_then_second_below_new": 10,
+        "early": {
+          "above": 0,
+          "below": 67,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 11,
+          "below": 615,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 12,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 1,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 53,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 4,
+            "below": 48,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 2,
+            "below": 50,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 1,
+            "below": 6,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 4,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "29.313900",
+            "same": 6,
+            "smaller": 5
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "1106.790120",
+            "same": 2,
+            "smaller": 8
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "11268.973980",
+            "same": 0,
+            "smaller": 10
+          }
+        }
+      }
+    },
+    "sample_spy_7eb452672": {
+      "daily": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 10,
+          "below": 22,
+          "equal": 1
+        },
+        "above_then_second_below_new": 32,
+        "early": {
+          "above": 2,
+          "below": 318,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 33,
+          "below": 2985,
+          "equal": 1,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 42,
+        "first_by_year": {
+          "2000": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 2,
+            "below": 246,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 2,
+            "below": 249,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 13,
+            "below": 240,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 5,
+            "below": 247,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 4,
+            "below": 247,
+            "equal": 1,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 1,
+            "below": 21,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 11,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-28",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "56.207340",
+            "same": 22,
+            "smaller": 11
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "1116.514980",
+            "same": 2,
+            "smaller": 29
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "11469.329105",
+            "same": 0,
+            "smaller": 31
+          }
+        }
+      },
+      "month_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "above_then_second_below_new": 0,
+        "early": {
+          "above": 0,
+          "below": 16,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 0,
+          "below": 144,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 2,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "10000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "100000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          }
+        }
+      },
+      "week_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 5,
+          "below": 5,
+          "equal": 1
+        },
+        "above_then_second_below_new": 10,
+        "early": {
+          "above": 0,
+          "below": 67,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 11,
+          "below": 615,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 11,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 1,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 53,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 4,
+            "below": 48,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 2,
+            "below": 50,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 1,
+            "below": 6,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 4,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "30.214350",
+            "same": 6,
+            "smaller": 5
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "1116.514980",
+            "same": 2,
+            "smaller": 8
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "11469.329105",
+            "same": 0,
+            "smaller": 10
+          }
+        }
+      }
+    },
+    "sample_spy_c0e9d99df": {
+      "daily": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 10,
+          "below": 24,
+          "equal": 0
+        },
+        "above_then_second_below_new": 31,
+        "early": {
+          "above": 2,
+          "below": 318,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 34,
+          "below": 2985,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 41,
+        "first_by_year": {
+          "2000": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 2,
+            "below": 246,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 252,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 2,
+            "below": 249,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 14,
+            "below": 239,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 5,
+            "below": 247,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 251,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 4,
+            "below": 248,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 3,
+            "below": 20,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 11,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-10-28",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "53.566020",
+            "same": 22,
+            "smaller": 12
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "1097.065260",
+            "same": 2,
+            "smaller": 30
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 2,
+            "maximum_extra_reserve_usd": "11274.291635",
+            "same": 1,
+            "smaller": 31
+          }
+        }
+      },
+      "month_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "above_then_second_below_new": 0,
+        "early": {
+          "above": 0,
+          "below": 16,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 0,
+          "below": 144,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 2,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 0,
+            "below": 12,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "10000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          },
+          "100000": {
+            "earliest_largest_gap_d1": null,
+            "larger": 0,
+            "maximum_extra_reserve_usd": "0",
+            "same": 0,
+            "smaller": 0
+          }
+        }
+      },
+      "week_end": {
+        "above_no_second": 0,
+        "above_then_low": {
+          "above": 5,
+          "below": 7,
+          "equal": 0
+        },
+        "above_then_second_below_new": 10,
+        "early": {
+          "above": 0,
+          "below": 67,
+          "equal": 0,
+          "missing": 0
+        },
+        "first": {
+          "above": 12,
+          "below": 614,
+          "equal": 0,
+          "missing": 0
+        },
+        "first_at_or_below_98pct_of_d0_close": 11,
+        "first_by_year": {
+          "2000": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2001": {
+            "above": 1,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2002": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2003": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2004": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2005": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2006": {
+            "above": 0,
+            "below": 52,
+            "equal": 0,
+            "missing": 0
+          },
+          "2007": {
+            "above": 0,
+            "below": 53,
+            "equal": 0,
+            "missing": 0
+          },
+          "2008": {
+            "above": 5,
+            "below": 47,
+            "equal": 0,
+            "missing": 0
+          },
+          "2009": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2010": {
+            "above": 1,
+            "below": 51,
+            "equal": 0,
+            "missing": 0
+          },
+          "2011": {
+            "above": 2,
+            "below": 50,
+            "equal": 0,
+            "missing": 0
+          }
+        },
+        "second_old_by_new": {
+          "above": {
+            "above": 2,
+            "below": 6,
+            "equal": 0
+          },
+          "below": {
+            "above": 0,
+            "below": 4,
+            "equal": 0
+          },
+          "equal": {
+            "above": 0,
+            "below": 0,
+            "equal": 0
+          }
+        },
+        "size_under_new_cap": {
+          "1000": {
+            "earliest_largest_gap_d1": "2008-11-24",
+            "larger": 0,
+            "maximum_extra_reserve_usd": "40.479480",
+            "same": 6,
+            "smaller": 6
+          },
+          "10000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "1097.065260",
+            "same": 2,
+            "smaller": 9
+          },
+          "100000": {
+            "earliest_largest_gap_d1": "2008-10-13",
+            "larger": 1,
+            "maximum_extra_reserve_usd": "11274.291635",
+            "same": 1,
+            "smaller": 10
+          }
+        }
+      }
+    }
+  },
+  "primary_sha256": {
+    "bars_spy": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "factor_spy": "ad53e292de2e7076ff36721e1dcffd1db0d04fe6813b59aeece8620fb0d4cec1",
+    "sample_spy_2b0fd2e60": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+    "sample_spy_499248fe1": "1350b7a0105737d10902aa1ac20a9525398348d53a49d2c28ffd88c87e6c2979",
+    "sample_spy_7eb452672": "c70480aa59a83c3ff7a150637fa6173317a13f9f3f6e4e06d989af68d2294a4d",
+    "sample_spy_c0e9d99df": "699f79dafc219ffe06fd7e6b6fe716a68ba1e6571c7eb71ddc9cab693859af36"
+  },
+  "spec_sha256": "ca29363c1a5e1dd4b6f4d6a712f85ecd3e65bd42968734dad1578e603617c228"
+}
