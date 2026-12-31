@@ -1,0 +1,13 @@
+year,posted,url,bytes,sha256
+2014,2014-04-01,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2014.csv,7976319,85b4707d2a9ac4bf84e60ff9944012793b232f4470b736d315329192c97ecd33
+2015,2015-09-25,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2015.csv,7794671,d0728708a10957bc2712f4139db34cea28a2539a68793fc294dba70fc85a64d5
+2016,2016-09-23,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class.csv,8168212,278a8f140c3c83fd0c23a74cb7b91a10859af164346c1bd55bd12c11baa7bf63
+2017,2017-09-15,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2017.csv,8577111,389f985f10695824ef4a09ed99bdf2ca309fefab7500ee8cb8da1430675d41aa
+2018,2018-07-23,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2018.csv,8537033,8ec95d680b0036aba992d18618a0efad1efe8f8bb185c71a25fc2c9fb525b84d
+2019,2019-07-09,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv,8464523,b675c5e4f027c0afc2cdf86df2275fbc0832a4106eb23c88e78e738572c59b5d
+2020,2020-07-13,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv,8163791,69d5c01312086c3f118c121738d97344c697daf057156b4a7956bce2754f7844
+2021,2021-07-12,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2021.csv,8000080,19e92dde3de3a37b40d904e7f22eed5b22f60d7498c3494d329c4562881b3437
+2022,2022-06-27,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2022.csv,7918491,bdaf56d5b5e9bbc55fce843887bc2115f6898767d256387eabaa8de8aa28eaf0
+2023,2023-06-08,https://www.sec.gov/files/investment/data/other/investment-company-series-class-information/investment_company_series_class_2023.csv,7755961,42befad11a9680a44c679d9ea5ac53f7fe104960f05f979a652598a3529eb47b
+2024,2024-06-05,https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment-company-series-class-2024.csv,7561794,3fda2bbe552034e76a5a1c7b03017006159d8a01fb0d19b368f9db8eb08326c2
+2025,2025-06-02,https://www.sec.gov/files/investment/data/other/investment-company-series-class-information/investment-company-series-class-2025.csv,7601010,a5d267968f8f64bf64b09669179adce7d5c2b0c4911b2a3fae64e1f1ff10433c
