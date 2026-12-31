@@ -1,0 +1,14 @@
+stratum,report_relation,item_scope,evidence,day_check,filings
+date_control,same,other_items,body,possible,2
+date_control,same,other_items,both,possible,28
+date_control,same,results_only,body,possible,7
+date_control,same,results_only,both,possible,111
+report_differs,after,other_items,both,possible,5
+report_differs,after,results_only,body,possible,1
+report_differs,after,results_only,both,possible,12
+report_differs,before,other_items,body,possible,7
+report_differs,before,other_items,both,before_prior,1
+report_differs,before,other_items,both,possible,98
+report_differs,before,results_only,both,before_prior,3
+report_differs,before,results_only,both,possible,19
+report_differs,before,results_only,conflict,conflict,2

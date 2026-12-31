@@ -1,0 +1,7 @@
+# Keep published digests reproducible when a checkout uses autocrlf.
+*.csv text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.sha256 text eol=lf
+*.md text eol=lf
+*.png binary

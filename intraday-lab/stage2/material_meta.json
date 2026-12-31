@@ -1,0 +1,12 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip",
+  "size": 1588612761,
+  "sha256": "443d81cf41b4cad34c07fab6d9c0096db9645689c9a368914b1ba51de00ea71f",
+  "modified": "Wed, 30 Dec 2026 23:18:09 GMT",
+  "etag": "\"73b3d4868f5c95643c6b2f6a6b3e245b-190\"",
+  "first": "2011-12-01",
+  "last": "2026-12-23",
+  "issuer_rows": 76883,
+  "filing_rows": 1517372,
+  "filings_uncompressed_sha256": "eca46e9bff8ed3bd2fc956f147f33b13d1374197de92fee77a64bcf3e3955d76"
+}

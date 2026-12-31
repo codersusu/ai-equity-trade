@@ -1,0 +1,5 @@
+file,used_for,scope,sha256,reference_bytes,registered_utc,url
+finn-2025-12.parquet,overlap,bytes,ba34c61ac54a782f17d7d2fb3fa9ef98ff5e38ec2e1f83a95b0ff8a41b8d4df2,401427461,2026-12-30,https://huggingface.co/datasets/Rrishab/OHLCV-1m/resolve/84e96caf891ba29d43bc96c6c3763b22fd7bd8d8/data/ohlcv_2025-12.parquet
+finn-2026-01.parquet,overlap,bytes,3ae293ab7f0eba0f8c52d46d412db01d760e540e6e5f0efd0d2d40e80b311fa7,407987109,2026-12-30,https://huggingface.co/datasets/Rrishab/OHLCV-1m/resolve/84e96caf891ba29d43bc96c6c3763b22fd7bd8d8/data/ohlcv_2026-01.parquet
+finn-2026-02.parquet,overlap,bytes,6bf98c7a70ae13ac8ba5883c64dc6c23379829f8bea593599fef10ef3b306989,418722584,2026-12-30,https://huggingface.co/datasets/Rrishab/OHLCV-1m/resolve/84e96caf891ba29d43bc96c6c3763b22fd7bd8d8/data/ohlcv_2026-02.parquet
+finn-2026-03.parquet,overlap,bytes,8d04558b3dbf93f9be2f10cceabf1667224f370a2c0da65d24faa67f389b5559,464192938,2026-12-30,https://huggingface.co/datasets/Rrishab/OHLCV-1m/resolve/84e96caf891ba29d43bc96c6c3763b22fd7bd8d8/data/ohlcv_2026-03.parquet

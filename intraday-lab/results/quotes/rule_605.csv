@@ -1,0 +1,3 @@
+symbol,size_floor,orders,shares,executed_shares,executed_shares_pct,cancelled_shares_pct,executed_lt10ms_pct,outside_quote_pct,any_fill_orders_pct,approx_quoted_bp,effective_bp,approx_effective_bp
+IVE,20000,7970,1059792.867,1058298.95,99.8590369,4.472477734e-06,87.71826919,0.02910330772,,1.198968152,0.1344669784,0.1350942525
+WDC,5000,66508,1160316.235,1138738.197,98.14033126,7.162659409e-05,98.15462039,0.05084393362,,11.63214554,0.6160202123,0.6141032215

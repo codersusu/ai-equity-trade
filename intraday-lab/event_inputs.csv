@@ -1,0 +1,4 @@
+file,used_for,scope,sha256,reference_bytes,registered_utc,url
+FNRAsh202504.zip,ADF,bytes,705f09e158939edb56ea43ab9ba829709a6666a69070d02d17d19de1b8779472,200,2026-12-30,https://cdn.finra.org/equity/regsho/monthly/FNRAsh202504.zip
+FNQCsh202504.zip,Chicago,bytes,c4c2f78196d8777587c20364f48bf66762273c4c5715d245889a636bd7632477,60161246,2026-12-30,https://cdn.finra.org/equity/regsho/monthly/FNQCsh202504.zip
+FNSQsh202504_2.zip,Carteret,bytes,07afb7733210490a3181ec758b526ea5b159e39ea5be8b649e7bf57207298168,689699155,2026-12-30,https://cdn.finra.org/equity/regsho/monthly/FNSQsh202504_2.zip

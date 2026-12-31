@@ -1,0 +1,7 @@
+window,rule,reference,existing,signals,shared,additional,lost,jaccard
+develop,X.midas,X.sec,3344,3261,2894,367,450,0.7798437079
+develop,X.midas_ex,X.ex,1893,1603,1513,90,380,0.7629853757
+validate,X.midas,X.sec,2067,2031,1774,257,293,0.7633390706
+validate,X.midas_ex,X.ex,1733,1633,1415,218,318,0.7252690928
+test,X.midas,X.sec,2219,2186,1985,201,234,0.8202479339
+test,X.midas_ex,X.ex,1729,1625,1499,126,230,0.8080862534

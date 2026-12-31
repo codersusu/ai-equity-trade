@@ -1,0 +1,11 @@
+{
+  "url": "https://www.kaggle.com/api/v1/datasets/download/benjaminpo/finance-dataset?datasetVersionNumber=118",
+  "bytes": 616960524,
+  "sha256": "70a7271a7da46d7a94f26725991dcc138bab2181ef4d841ace837997771b0255",
+  "files": 6640,
+  "rows": 11041280,
+  "processed": 10750517,
+  "no_sessions": 498,
+  "reduced": "3e111ab3b159776cbd07dc6e5729764d9c1cfe959c693f73ac1bdf31d86550aa",
+  "reduced_bytes": 355535142
+}

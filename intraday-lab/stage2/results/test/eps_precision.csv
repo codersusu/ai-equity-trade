@@ -1,0 +1,4 @@
+window,computed,positive,uncertain_positive,mapped_uncertain,after_screens_uncertain,trades_planned,active_decisions,uncertified_days,uncertified_plans,retained_pct,original_pct
+develop,39548,8746,123,53,5,941,498,6,16,-36.92813133,-36.47653067
+validate,23754,5360,72,37,2,527,271,3,9,-3.779634175,-4.558219649
+test,32845,5747,364,66,5,461,250,3,6,8.873925275,8.8680292

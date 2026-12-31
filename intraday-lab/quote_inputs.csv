@@ -1,0 +1,3 @@
+file,used_for,scope,sha256,reference_bytes,registered_utc,url
+IVE_ticks.csv,quotes,bytes,5330acb40ba5753b880d1e6fafa661f4dff9bb6b05677f3d554975255eec1d7a,2012386,2026-12-30,https://api.kibot.com/?get=qeoWgfEE
+WDC_ticks.csv,quotes,bytes,b4f5a5bd1b76c05491b982c0343d0a14d15e64f9194df26a7f549c5ac8be6644,33057012,2026-12-30,https://api.kibot.com/?get=1UJrjjE4

@@ -1,0 +1,6 @@
+file,used_for,scope,sha256,reference_bytes,retrieved_utc,url
+spy_2015-09-30.html,identity,bytes,3f05e022c8c34b522665144ad86e133c7ca5b1306894c4665f5b5d63ade677de,767904,2026-12-30,https://www.sec.gov/Archives/edgar/data/884394/000119312515390230/d80506dn30d.htm
+spy_2016-09-30.html,identity,bytes,c8063d8f59d1d842efe4a16898ff22c396fc39d1e23def894eabe8ae6b57345d,787082,2026-12-30,https://www.sec.gov/Archives/edgar/data/884394/000119312516777823/d235904dn30d.htm
+spy_2017-09-30.html,identity,bytes,0a1bdd84fa3b99eca6d37eebe52af30f20a6192ca3dfd1061e85830599752c8c,812494,2026-12-30,https://www.sec.gov/Archives/edgar/data/884394/000119312517355427/d418234dn30d.htm
+spy_2018-09-30.html,identity,bytes,9bdbe9e7e2e2007b46aba58f0d62874f85b64596870b1ce77e578f88179f1393,818774,2026-12-30,https://www.sec.gov/Archives/edgar/data/884394/000119312518334730/d613130dn30d.htm
+spy_2019-09-30.html,identity,bytes,a7cff601cef2578ad3c8cb5b740999421852a5678c084ab917d0013524637380,823051,2026-12-30,https://www.sec.gov/Archives/edgar/data/884394/000119312519302203/d818891dn30d.htm

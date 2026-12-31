@@ -1,0 +1,11 @@
+comparison,case,first,second,scale,mean_day_delta_bp,low_bp,high_bp,p
+pick_vs_three_orders,all,winner,same_basket,1,1.14977078,0.161656359,2.14016604,0.01259937
+pick_vs_three_orders,without_Apr9,winner,same_basket,1,1.00528746,0.0674987062,1.94643436,0.0187490625
+pick_vs_random_single,all,winner,same_average,1,0.755973219,-0.208872312,1.72220296,0.0640967952
+pick_vs_random_single,without_Apr9,winner,same_average,1,0.619218703,-0.302390998,1.54372533,0.0942452877
+timing_with_three_orders,all,same_basket,all_basket,0.31048951,2.11539936,-0.439298584,5.3088744,0.0801959902
+timing_with_three_orders,without_Apr9,same_basket,all_basket,0.31048951,1.30783362,-0.605497546,3.16728578,0.0840957952
+timing_with_random_single,all,same_average,all_average,0.31048951,2.04574853,-0.537636507,5.26753103,0.0881455927
+timing_with_random_single,without_Apr9,same_average,all_average,0.31048951,1.23800648,-0.711519171,3.13022381,0.100094995
+combined_vs_random_single,all,winner,all_average,0.31048951,2.80172175,-0.240744604,6.48620905,0.0590970451
+combined_vs_random_single,without_Apr9,winner,all_average,0.31048951,1.85722519,-0.453907899,4.13319355,0.0544472776

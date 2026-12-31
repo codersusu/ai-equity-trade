@@ -1,0 +1,2 @@
+first,last,full,joint_observable,trigger_B,trigger_C,both,same_pick,both_fills,signal_match_pct,mean_B_bp,mean_C_bp,median_abs_gap_bp,p95_abs_gap_bp,full_B_trades,full_C_trades,full_B_net_pct,full_C_net_pct
+2025-03-28,2026-09-28,374,356,123,123,123,118,117,100,18.53678,18.03909,0.9394984,5.531915,126,124,17.73118,15.81153

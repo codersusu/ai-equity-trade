@@ -1,0 +1,5 @@
+rule,pricing,group,n,profit_base_usd,profit_capped_usd
+C.X,ohlc4,full,89,2351.809,2456.7025
+C.X,ohlc4,partial,80,-1732.4571,-563.08973
+C.X,adverse,full,90,2718.305,366.73936
+C.X,adverse,partial,79,-2098.9531,-1493.6544

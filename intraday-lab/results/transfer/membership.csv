@@ -1,0 +1,13 @@
+rule,condition,value,symbols,trades,pnl_dollars,without_pct
+T.X,in_index_at_end,False,87,368,1817.2714,-66.288325
+T.X,in_index_at_end,True,323,2626,-20697.647,10.095782
+T.X,fixed65,False,351,2335,-13428.682,-27.356073
+T.X,fixed65,True,59,659,-5451.6931,-48.803177
+T.Y,in_index_at_end,False,108,848,-9525.1047,-82.898493
+T.Y,in_index_at_end,True,435,2869,-17483.685,-41.579071
+T.Y,fixed65,False,494,3422,-26322.368,-9.4567824
+T.Y,fixed65,True,49,295,-686.42145,-88.976004
+T.Z,in_index_at_end,False,67,1122,-6206.1886,-56.817118
+T.Z,in_index_at_end,True,228,2556,-14246.122,-26.251561
+T.Z,fixed65,False,268,3324,-18637.728,-9.6420098
+T.Z,fixed65,True,27,354,-1814.5816,-64.772011
