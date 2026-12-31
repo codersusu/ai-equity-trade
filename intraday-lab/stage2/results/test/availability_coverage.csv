@@ -1,0 +1,13 @@
+window,file_status,records,issuers,dates,after_hours,short_notice,page_checked,different
+develop,prior,43314,4607,1211,310,1,358,0
+develop,same,34483,4375,1196,5108,3600,328,0
+develop,after,17,17,5,17,0,0,0
+develop,missing,0,0,0,0,0,0,0
+test,prior,30648,3820,781,98,0,286,0
+test,same,23202,3530,776,2037,1504,255,0
+test,after,6,6,4,6,0,0,0
+test,missing,0,0,0,0,0,0,0
+validate,prior,28808,4008,727,292,1,286,0
+validate,same,21765,3718,724,2568,1716,205,0
+validate,after,16,16,4,16,0,0,0
+validate,missing,0,0,0,0,0,0,0
