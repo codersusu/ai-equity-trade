@@ -1,0 +1,17 @@
+{
+  "id": "R1-AUD-parcel",
+  "stage": "Static affordability diagnostic after worldwide 2019 ETF marks and whole/fractional tests. One US$10,000 account divided into 30 slots was already seen to fall short at the 2019-11-22 reference rate. The 2010-01-25 and 2019 samples, current Selfwealth public minimums and prices, H.10 directory and Australian dollar history schema have been consulted. No historical counts from this protocol computed yet. No stock signals, outcomes, positions or changes to round 2.",
+  "question": "How often could a 30-way new Australian share allocation fail merely because of a per-holding floor? Which FX rate could a research calculation actually have used? How much does whole-share rounding add at one valuation snapshot?",
+  "screen": "Use the last scheduled XASX session date each month of 2010 through 2021 inclusive. At 23:30 Sydney, use the most recent H.10 weekly release whose scheduled release day in New York at 16:15 has passed. Use its last reported nonmissing US dollars per Australian dollar. Validate direction and release dates. Measure quote and publication lags in calendar dates, note unusual or missing releases and do not manufacture a usable price. These clocks and currency references are illustrative, not retail FX quotes.",
+  "contrast": "Separately read the Australian dollar history on the Fed website. Compare the archived date's value if present and the most recent dated nonmissing New York noon observation by that Sydney cutoff. Mark the latter as ex post and measure its relative difference, not as the tradable or public value at the time. Recalculate threshold counts with that rate and count side changes. Only observations through 2021 are in scope. No exposure or performance statistics.",
+  "budgets_usd": [1000, 10000, 100000],
+  "slots": [1, 10, 30, 50],
+  "conditions": {
+    "minimum": "500",
+    "with_brokerage": "509.50",
+    "protected": "519.755",
+    "currency_stress": "524.95255"
+  },
+  "method": "Each amount in AUD is per new position. First check AUD500 excluding brokerage, then add a single illustrative AUD9.50 charge, then reserve 2% extra on the order with five bp on gross reserved stock value plus AUD9.50 per position. Finally multiply the latter total by 1.01 to stress currency conversion. Comparisons before rounding. Continuous dollars give necessary, not sufficient, conditions in the idealized case of a buy at the reference closing value. Report unsupported month count for each size and floor, annual breakdown of 10000/30 and maximum continuous slots. These current product conditions are hypothetical even on historical dates, not a reconstruction of past rules. Do not mix brokerage terms between products.",
+  "cross_section": "For the same 62 Australian dollar EC/Long used rows in EWA at 2019-11-30, infer an AUD price by applying each reported exchange rate to valUSD per unit, check which way the quotation runs against the prior review. Each is an independent hypothetical purchase. At the 2019-11-22 published reference FX use the ceiling of 500 AUD divided by each mark, plus 2 percent reservation, 5 bp and a flat 9.50 in the protected case. Compare continuous and whole costs. Report per-slot and 30-fold USD capital requirements and fail counts for 30 slots. No cent or tick rounding and no legal eligibility or closing-price assumption for the real asset. Separate a documented below-minimum top-up example. No extra thresholds or other market data."
+}

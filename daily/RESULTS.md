@@ -288,7 +288,7 @@
 
 - 小盘股的单股价格较低，也不一定解决整手问题。即使在 SCJ，1 万美元分 30 份时假设每笔 100 股，仍有 914 条超预算。基金编码不保证当地交易单位。上节 JPX 真实整手数更适合评估日本普通股。两次检验的日期、分母不同。
 - 在加拿大，1 股和 100 股情景差距大。[TSX 零股](https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features)与普通限价簿的成交机制不同。香港每手股数必须逐只查，1 股情景全通过不能推出实际可执行。
-- [ASX 程序定义](https://www.asx.com.au/content/dam/asx/rules-guidance-notes-waivers/asx-operating-rules/rules/asx_or_procedures.pdf)的普通权益 Marketable Parcel 门槛为 500 澳元。按 [2019 年 11 月 25 日已发布 H.10](https://www.federalreserve.gov/releases/h10/20191125/)所载 11 月 22 日参考汇率，约合 339.20 美元，高于 1 万分 30 份的 333.33 美元。若渠道要求首次买入达到该门槛，EWA 一股情景零超额也不够。是否适用于具体账户、新仓、加仓及经纪商需另证。
+- [Selfwealth 说明](https://help.selfwealth.com.au/hc/en-au/articles/360031496691-What-is-the-minimum-trade-value-I-can-buy)要求澳股新持仓按收盘价至少达到 500 澳元，佣金另付。按 [2019 年 11 月 25 日已发布 H.10](https://www.federalreserve.gov/releases/h10/20191125/)所载 11 月 22 日参考汇率，约合 339.20 美元，高于 1 万分 30 份的 333.33 美元。即使 EWA 中一股超预算的项目为零，新开 30 个仓位也过不了该渠道的最低金额。此处套用当前说明，不能认作当年费表或所有账户的通行规则。
 
 **成本量级。** 同一笔 333.33 美元等值订单，只用[核查时的 IBKR Fixed 最低收费栏](https://www.interactivebrokers.com/en/pricing/commissions-stocks.php)，有路由差异时取智能路由，配合上面的历史汇率示例，折算相当于美股 1 美元 30.00 bp、加拿大 1 加元 22.57 bp、日本 80 日元 22.09 bp、德国或法国 3 欧元 99.26 bp、英国 3 英镑 115.46 bp、香港 18 港元 69.02 bp、澳洲 6 澳元 122.11 bp。把名义订单金额固定是为了看费率尺度。它没有扣历史费用、计算按股或按金额费用、上限、汇兑、税和最低委托资格，也不代表报价或可成交订单。见 [复验代码](audit/international.py)。美国开盘与其他市场的委托类型和最终成交成本需分开核算。
 
