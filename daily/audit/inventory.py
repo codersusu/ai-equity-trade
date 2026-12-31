@@ -25,6 +25,7 @@ EXTRA = {
     "removal": ("removal_frame", "removal_links"),
     "market_horizons": ("market_horizons",),
     "japan_transition": ("japan_transition",),
+    "risk_refresh": ("risk_refresh",),
     "settlement_clock": ("settlement_clock",),
 }
 # These store only digests for files that are in the main manifest.
@@ -32,6 +33,7 @@ LINKS = {
     "fund_marks": ("fund_marks", "anchor_hashes"),
     "removal": ("removal_frame", "anchor_hashes"),
     "market_horizons": ("market_horizons", "market_sha256"),
+    "risk_refresh": ("risk_refresh", "primary_sha256"),
     "basket_budget": ("basket_budget", "input_sha256"),
     "reinvestment_target": ("reinvestment_checks", "hashes"),
     "continuity_register": ("continuity_register", "directory_sha256"),
