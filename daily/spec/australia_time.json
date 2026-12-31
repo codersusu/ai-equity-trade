@@ -1,0 +1,6 @@
+{
+  "follows": "R1-AUD-parcel",
+  "stage": "While collecting the weekly notices and before any budget counts. The 2011-10-24 page has a 25 October title and update, and the 2012-10-29 page has a 1 November 2012 title and last update. A 2010 notice labels an index revision. The date directory alone cannot identify the original posted version. No inference about the cause.",
+  "guard": "Keep the original schedule-based counts labelled hypothetical. Independently report the subset where the last-update date in the release document is earlier than the New York cutoff date, and identify any pages with a later update than the printed release date. No replacement with the preceding rate or a new signal. If the printed date conflicts with the directory, quarantine that item. An archive last-update date may reflect unrelated content. Even a matching date does not prove receipt.",
+  "replay": "Store raw digests for every file. Permit a separate, explicit field-by-field comparison if the archive template, country page or date directory later changes. For that mode verify all covered release dates, five day labels and AUD cells, printed release/update dates, units and required daily observations in the fixed 2010-2021 interval. Record any changed files as different; never call a normalized match a byte-for-byte match."
+}
