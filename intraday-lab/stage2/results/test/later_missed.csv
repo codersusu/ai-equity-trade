@@ -1,0 +1,8 @@
+rule,scenario,date,symbol,event,cik,qty,entry,reason
+N.break,base,2026-10-27,IQV,0001628280-26-067406,1478242,32,20,missing_entry
+N.break,free,2026-10-27,IQV,0001628280-26-067406,1478242,32,20,missing_entry
+N.break,stress,2026-10-27,IQV,0001628280-26-067406,1478242,31,20,missing_entry
+N.break,stock15,2026-10-27,IQV,0001628280-26-067406,1478242,31,20,missing_entry
+N.break,10k,2026-10-27,IQV,0001628280-26-067406,1478242,10,20,missing_entry
+N.break,outage5,2026-10-27,IQV,0001628280-26-067406,1478242,32,20,missing_entry
+X.sec,10k,2026-10-12,VMI,,102729,0,20,size
