@@ -1,0 +1,23 @@
+{
+  "id": "R1-trend-product",
+  "status": "Mechanics and costs only. Register before reading the designated Pacer and RBS filings. This is a deliberately selected case, not a random fund sample, blind test or performance comparison.",
+  "question": "What has a real US large-cap trend product had to implement? Distinguish daily monitoring, effective exposure, portfolio turnover, advisory fees and commissions. Does a common product name, ticker or series preserve the rule?",
+  "selection": "Pacer's US large-cap Trendpilot ETF for direct relevance to A0. The expected design is a daily moving average with confirmation and a short-bill allocation, different from A0. Include the earlier RBS Trendpilot note and the later ETF using TRND as an identity check only. No replacement case.",
+  "known": "2019-2021 SEC class directories already used for other products. Have seen the 2017 PTLC name 750 ETF, later class names, the list of prospectus and quarterly filing dates, 2018 and 2020 amendment metadata and title of a 2020 indicator supplement. Historical search returned RBS filings mentioning TRND and Trendpilot. No returns to be collected.",
+  "sec_registrant": "0001616668",
+  "series": "S000048689",
+  "class": "C000153418",
+  "as_filed_through": "2021-12-31",
+  "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=S000048689&type=497&dateb=20211231&owner=exclude&count=80&output=atom",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=S000048689&type=NPORT-P&dateb=20211231&owner=exclude&count=40&output=atom"
+  ],
+  "target": "From SEC series lookup, all eight 497K through 2021, 497 supplements related to indicators and benchmark changes, all nine public NPORT-P (2019-10-31 to 2021-10-31 every three months), N-CEN filing family for fiscal years ending Apr 2019, 2020, 2021, including NT and amendments. Check turnover and expense ratios against financial highlights in April year-end N-CSR, including the 2018 amendment. Distinguish 2016 partial year. If form coverage differs, report the gap. Do not mix in other series or October fiscal years.",
+  "questions": [
+    "Record rule versions, index substitutions, indicator inputs, lags, exposure states and limits on claiming one continuous rule. For evidence use contemporaneous prospectuses, supplements and the fund's disclosures. Do not infer publication dates from financial period ends.",
+    "For every quarter sum reported common-equity, debt and other valuations in USD divided by fund NAV, report residual, leverage and derivatives if present, and effective date versus public filing lag. If available, split bills from other debt. Do not impute dates of changes from snapshots or reconstruct signals.",
+    "Check stated turnover in successive summary prospectuses versus financial highlights. Verify definition, in-kind exclusion and instruments of one year or less. Compare disclosed expenses and aggregate commissions / reported average assets, where present. Check original versus amended and unknowns. Do not treat commissions as all-in trading costs, add costs already reflected in NAV, infer turnover from snapshots, or assume a personal account can obtain fund terms.",
+    "Use official records for the earlier RBS note linked to TRND, its exit, and subsequent use of the ticker by another entity. Distinguish fund holdings, unsecured debt, issuer event, and index history."
+  ],
+  "limits": "Use only rule, accounting, portfolio, cost and security identity fields. No strategy signals, purchases, performance, forward labels or asset selection. No changes to A0 or pricing inputs from this case. No look-through to post-2021 holdings."
+}
