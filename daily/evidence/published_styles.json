@@ -1,0 +1,1353 @@
+{
+  "end": 201112,
+  "months": 144,
+  "primary_sha256": {
+    "pub_mom_Asia_Pacific_ex_Japan_cells": "b3b869725dd304f41791f3bcafe35b5149cd1ce04aa14b9804654754a3a7998c",
+    "pub_mom_Asia_Pacific_ex_Japan_market": "82ca45aa38a741300d34ef4692e774c0f52f9623979219b6ee65b6a0f72d143a",
+    "pub_mom_Asia_Pacific_ex_Japan_mom": "1552ab4a417dff296cfae3fc5e4cdf775c7989995bf285db70483f8ff713550c",
+    "pub_mom_Europe_cells": "5894e7b00811990824478ffe2c43de380b5ce98cb21bb540079b8d6226e6f750",
+    "pub_mom_Europe_market": "a8615ddb136af22e47608f1f01249cc369878b2d6f3556427fa63e05d6ca782f",
+    "pub_mom_Europe_mom": "2006c004b5b8e10d1ae2c1b9d579166682934405d562122ef86351040af68b5d",
+    "pub_mom_Japan_cells": "d62a093478f52d089c53b2f2f90e0dc7e995a557f46c5c5da017f74db118eec8",
+    "pub_mom_Japan_market": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7",
+    "pub_mom_Japan_mom": "ca8965806929d2429c4eb24f2cc0b903dca03ea779ffd5118f16b6f22e37b0ea",
+    "pub_mom_US_cells": "32f2acc76ea85f2a9f207e224f528c2650a7609a175de71be6729b9faae01395",
+    "pub_mom_US_market": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
+    "pub_mom_US_mom": "ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b"
+  },
+  "regions": {
+    "Asia_Pacific_ex_Japan": {
+      "ff5_vs_ff3": {
+        "hml": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "market_including_rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        }
+      },
+      "provider_stamps": {
+        "cells": "202610 Bloomberg",
+        "ff5": "202610 Bloomberg",
+        "invest": "202610 Bloomberg",
+        "market": "202610 Bloomberg",
+        "mom": "202610 Bloomberg",
+        "profit": "202610 Bloomberg",
+        "value": "202610 Bloomberg"
+      },
+      "summary": {
+        "invest": {
+          "large_trails_market_despite_positive_posted": 17,
+          "positive_posted": 80,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 84,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 24.36111,
+              "late_bp": -1.30556,
+              "monthly_mean_bp": 11.52778,
+              "omit_year_bp": [
+                -2.16667,
+                26.12121
+              ],
+              "se12_bp": 19.51671
+            },
+            "large_minus_mid": {
+              "early_bp": 23.875,
+              "late_bp": -7.80556,
+              "monthly_mean_bp": 8.03472,
+              "omit_year_bp": [
+                -3.18939,
+                22.21212
+              ],
+              "se12_bp": 17.48048
+            },
+            "posted": {
+              "early_bp": 36.91667,
+              "late_bp": 26.51389,
+              "monthly_mean_bp": 31.71528,
+              "omit_year_bp": [
+                11.81061,
+                55.16667
+              ],
+              "se12_bp": 24.53854
+            },
+            "small_minus_mid": {
+              "early_bp": -44.11111,
+              "late_bp": 36.40278,
+              "monthly_mean_bp": -3.85417,
+              "omit_year_bp": [
+                -13.95455,
+                3.59848
+              ],
+              "se12_bp": 22.91715
+            }
+          }
+        },
+        "momentum": {
+          "large_trails_market_despite_positive_posted": 19,
+          "positive_posted": 98,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 83,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 36.0,
+              "late_bp": 10.76389,
+              "monthly_mean_bp": 23.38194,
+              "omit_year_bp": [
+                13.55303,
+                36.97727
+              ],
+              "se12_bp": 21.67147
+            },
+            "large_minus_mid": {
+              "early_bp": 2.43056,
+              "late_bp": 10.40278,
+              "monthly_mean_bp": 6.41667,
+              "omit_year_bp": [
+                -0.93182,
+                31.53788
+              ],
+              "se12_bp": 27.92332
+            },
+            "posted": {
+              "early_bp": 105.65278,
+              "late_bp": 26.13889,
+              "monthly_mean_bp": 65.89583,
+              "omit_year_bp": [
+                47.47727,
+                105.22727
+              ],
+              "se12_bp": 49.20752
+            },
+            "small_minus_mid": {
+              "early_bp": 6.45833,
+              "late_bp": 22.22222,
+              "monthly_mean_bp": 14.34028,
+              "omit_year_bp": [
+                2.34848,
+                42.30303
+              ],
+              "se12_bp": 30.13599
+            }
+          }
+        },
+        "profit": {
+          "large_trails_market_despite_positive_posted": 21,
+          "positive_posted": 85,
+          "reconstruction_gap": {
+            "max_abs_bp": 11.0,
+            "nonzero": 120,
+            "over_1_5bp": 28
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 33.22222,
+              "late_bp": 3.81944,
+              "monthly_mean_bp": 18.52083,
+              "omit_year_bp": [
+                13.0303,
+                22.93182
+              ],
+              "se12_bp": 12.85429
+            },
+            "large_minus_mid": {
+              "early_bp": 26.94444,
+              "late_bp": -7.01389,
+              "monthly_mean_bp": 9.96528,
+              "omit_year_bp": [
+                3.09848,
+                15.42424
+              ],
+              "se12_bp": 16.17285
+            },
+            "posted": {
+              "early_bp": 62.43056,
+              "late_bp": 14.79167,
+              "monthly_mean_bp": 38.61111,
+              "omit_year_bp": [
+                26.29545,
+                46.66667
+              ],
+              "se12_bp": 25.36447
+            },
+            "small_minus_mid": {
+              "early_bp": -20.91667,
+              "late_bp": 11.73611,
+              "monthly_mean_bp": -4.59028,
+              "omit_year_bp": [
+                -12.13636,
+                4.00758
+              ],
+              "se12_bp": 16.95748
+            }
+          }
+        },
+        "value": {
+          "large_trails_market_despite_positive_posted": 18,
+          "positive_posted": 77,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 90,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 36.30556,
+              "late_bp": -15.45833,
+              "monthly_mean_bp": 10.42361,
+              "omit_year_bp": [
+                2.0,
+                17.52273
+              ],
+              "se12_bp": 17.09258
+            },
+            "large_minus_mid": {
+              "early_bp": 32.44444,
+              "late_bp": -21.41667,
+              "monthly_mean_bp": 5.51389,
+              "omit_year_bp": [
+                -3.06061,
+                17.78788
+              ],
+              "se12_bp": 18.38344
+            },
+            "posted": {
+              "early_bp": 113.09722,
+              "late_bp": 12.06944,
+              "monthly_mean_bp": 62.58333,
+              "omit_year_bp": [
+                49.59848,
+                70.84848
+              ],
+              "se12_bp": 25.54546
+            },
+            "small_minus_mid": {
+              "early_bp": 56.01389,
+              "late_bp": 20.81944,
+              "monthly_mean_bp": 38.41667,
+              "omit_year_bp": [
+                32.73485,
+                46.29545
+              ],
+              "se12_bp": 16.53702
+            }
+          }
+        }
+      },
+      "with_momentum": {
+        "invest": {
+          "correlations": {
+            "large_favorable": 0.88091,
+            "large_minus_market": -0.01633,
+            "large_minus_mid": 0.08322,
+            "posted": 0.17172
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -819.43769,
+            "cov_momentum_market": 399792.3914,
+            "cov_other_market": 349023.43031,
+            "cov_raw": 350103.66995,
+            "market_variance": 397892.71407
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 40.84746,
+            "months": 59,
+            "other_above_market": 37
+          },
+          "negative_market": {
+            "both_large_negative": 39,
+            "months": 53
+          }
+        },
+        "profit": {
+          "correlations": {
+            "large_favorable": 0.90894,
+            "large_minus_market": 0.09718,
+            "large_minus_mid": -0.10193,
+            "posted": 0.0872
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": 4095.85663,
+            "cov_momentum_market": 399792.3914,
+            "cov_other_market": 381125.5733,
+            "cov_raw": 387121.10725,
+            "market_variance": 397892.71407
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": -6.54237,
+            "months": 59,
+            "other_above_market": 24
+          },
+          "negative_market": {
+            "both_large_negative": 40,
+            "months": 53
+          }
+        },
+        "value": {
+          "correlations": {
+            "large_favorable": 0.85163,
+            "large_minus_market": -0.1135,
+            "large_minus_mid": 0.09555,
+            "posted": -0.10573
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -7089.62013,
+            "cov_momentum_market": 399792.3914,
+            "cov_other_market": 405267.13764,
+            "cov_raw": 400077.19483,
+            "market_variance": 397892.71407
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 43.05085,
+            "months": 59,
+            "other_above_market": 35
+          },
+          "negative_market": {
+            "both_large_negative": 36,
+            "months": 53
+          }
+        }
+      }
+    },
+    "Europe": {
+      "ff5_vs_ff3": {
+        "hml": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "market_including_rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        }
+      },
+      "provider_stamps": {
+        "cells": "202610 Bloomberg",
+        "ff5": "202610 Bloomberg",
+        "invest": "202610 Bloomberg",
+        "market": "202610 Bloomberg",
+        "mom": "202610 Bloomberg",
+        "profit": "202610 Bloomberg",
+        "value": "202610 Bloomberg"
+      },
+      "summary": {
+        "invest": {
+          "large_trails_market_despite_positive_posted": 17,
+          "positive_posted": 82,
+          "reconstruction_gap": {
+            "max_abs_bp": 2.0,
+            "nonzero": 87,
+            "over_1_5bp": 1
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 16.77778,
+              "late_bp": 7.79167,
+              "monthly_mean_bp": 12.28472,
+              "omit_year_bp": [
+                6.60606,
+                16.32576
+              ],
+              "se12_bp": 11.27645
+            },
+            "large_minus_mid": {
+              "early_bp": 9.08333,
+              "late_bp": 13.23611,
+              "monthly_mean_bp": 11.15972,
+              "omit_year_bp": [
+                6.04545,
+                15.96212
+              ],
+              "se12_bp": 11.41998
+            },
+            "posted": {
+              "early_bp": 88.09722,
+              "late_bp": 11.27778,
+              "monthly_mean_bp": 49.6875,
+              "omit_year_bp": [
+                38.35606,
+                59.46212
+              ],
+              "se12_bp": 26.1181
+            },
+            "small_minus_mid": {
+              "early_bp": 9.18056,
+              "late_bp": -16.875,
+              "monthly_mean_bp": -3.84722,
+              "omit_year_bp": [
+                -8.02273,
+                -0.06818
+              ],
+              "se12_bp": 7.66192
+            }
+          }
+        },
+        "momentum": {
+          "large_trails_market_despite_positive_posted": 21,
+          "positive_posted": 98,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 91,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 0.375,
+              "late_bp": 18.79167,
+              "monthly_mean_bp": 9.58333,
+              "omit_year_bp": [
+                -1.39394,
+                26.87879
+              ],
+              "se12_bp": 25.26265
+            },
+            "large_minus_mid": {
+              "early_bp": -26.70833,
+              "late_bp": -1.01389,
+              "monthly_mean_bp": -13.86111,
+              "omit_year_bp": [
+                -23.56818,
+                11.36364
+              ],
+              "se12_bp": 29.96218
+            },
+            "posted": {
+              "early_bp": 77.36111,
+              "late_bp": 72.18056,
+              "monthly_mean_bp": 74.77083,
+              "omit_year_bp": [
+                47.59091,
+                113.12121
+              ],
+              "se12_bp": 48.26574
+            },
+            "small_minus_mid": {
+              "early_bp": 15.11111,
+              "late_bp": 32.20833,
+              "monthly_mean_bp": 23.65972,
+              "omit_year_bp": [
+                12.40152,
+                43.62879
+              ],
+              "se12_bp": 24.43355
+            }
+          }
+        },
+        "profit": {
+          "large_trails_market_despite_positive_posted": 22,
+          "positive_posted": 90,
+          "reconstruction_gap": {
+            "max_abs_bp": 7.0,
+            "nonzero": 112,
+            "over_1_5bp": 23
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": -21.51389,
+              "late_bp": 17.09722,
+              "monthly_mean_bp": -2.20833,
+              "omit_year_bp": [
+                -9.15152,
+                2.82576
+              ],
+              "se12_bp": 12.10404
+            },
+            "large_minus_mid": {
+              "early_bp": -34.59722,
+              "late_bp": 12.83333,
+              "monthly_mean_bp": -10.88194,
+              "omit_year_bp": [
+                -21.98485,
+                -5.30303
+              ],
+              "se12_bp": 17.39926
+            },
+            "posted": {
+              "early_bp": 11.77778,
+              "late_bp": 56.27778,
+              "monthly_mean_bp": 34.02778,
+              "omit_year_bp": [
+                25.12121,
+                43.29545
+              ],
+              "se12_bp": 16.07846
+            },
+            "small_minus_mid": {
+              "early_bp": -9.11111,
+              "late_bp": 7.33333,
+              "monthly_mean_bp": -0.88889,
+              "omit_year_bp": [
+                -8.56061,
+                5.2197
+              ],
+              "se12_bp": 10.16985
+            }
+          }
+        },
+        "value": {
+          "large_trails_market_despite_positive_posted": 17,
+          "positive_posted": 90,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 84,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 44.18056,
+              "late_bp": -10.77778,
+              "monthly_mean_bp": 16.70139,
+              "omit_year_bp": [
+                11.17424,
+                24.27273
+              ],
+              "se12_bp": 15.45752
+            },
+            "large_minus_mid": {
+              "early_bp": 14.33333,
+              "late_bp": -9.80556,
+              "monthly_mean_bp": 2.26389,
+              "omit_year_bp": [
+                -5.81818,
+                10.11364
+              ],
+              "se12_bp": 15.49946
+            },
+            "posted": {
+              "early_bp": 161.875,
+              "late_bp": -16.22222,
+              "monthly_mean_bp": 72.82639,
+              "omit_year_bp": [
+                56.31818,
+                90.04545
+              ],
+              "se12_bp": 39.0406
+            },
+            "small_minus_mid": {
+              "early_bp": 83.75,
+              "late_bp": -10.79167,
+              "monthly_mean_bp": 36.47917,
+              "omit_year_bp": [
+                26.79545,
+                46.59848
+              ],
+              "se12_bp": 20.02556
+            }
+          }
+        }
+      },
+      "with_momentum": {
+        "invest": {
+          "correlations": {
+            "large_favorable": 0.87577,
+            "large_minus_market": 0.06063,
+            "large_minus_mid": 0.03025,
+            "posted": 0.17477
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": 1898.24363,
+            "cov_momentum_market": 296977.40837,
+            "cov_other_market": 323968.86719,
+            "cov_raw": 277925.72309,
+            "market_variance": 344918.7961
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 9.80952,
+            "months": 63,
+            "other_above_market": 33
+          },
+          "negative_market": {
+            "both_large_negative": 50,
+            "months": 62
+          }
+        },
+        "profit": {
+          "correlations": {
+            "large_favorable": 0.91401,
+            "large_minus_market": 0.47618,
+            "large_minus_mid": 0.51184,
+            "posted": 0.48502
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": 17259.28819,
+            "cov_momentum_market": 296977.40837,
+            "cov_other_market": 310206.16127,
+            "cov_raw": 279524.06173,
+            "market_variance": 344918.7961
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": -50.12698,
+            "months": 63,
+            "other_above_market": 26
+          },
+          "negative_market": {
+            "both_large_negative": 52,
+            "months": 62
+          }
+        },
+        "value": {
+          "correlations": {
+            "large_favorable": 0.82951,
+            "large_minus_market": -0.38549,
+            "large_minus_mid": -0.18921,
+            "posted": -0.22062
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -20017.36748,
+            "cov_momentum_market": 296977.40837,
+            "cov_other_market": 389570.7827,
+            "cov_raw": 321612.02749,
+            "market_variance": 344918.7961
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 71.95238,
+            "months": 63,
+            "other_above_market": 38
+          },
+          "negative_market": {
+            "both_large_negative": 50,
+            "months": 62
+          }
+        }
+      }
+    },
+    "Japan": {
+      "ff5_vs_ff3": {
+        "hml": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "market_including_rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        }
+      },
+      "provider_stamps": {
+        "cells": "202610 Bloomberg",
+        "ff5": "202610 Bloomberg",
+        "invest": "202610 Bloomberg",
+        "market": "202610 Bloomberg",
+        "mom": "202610 Bloomberg",
+        "profit": "202610 Bloomberg",
+        "value": "202610 Bloomberg"
+      },
+      "summary": {
+        "invest": {
+          "large_trails_market_despite_positive_posted": 15,
+          "positive_posted": 80,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 92,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 36.25,
+              "late_bp": 15.20833,
+              "monthly_mean_bp": 25.72917,
+              "omit_year_bp": [
+                16.61364,
+                36.2803
+              ],
+              "se12_bp": 15.67591
+            },
+            "large_minus_mid": {
+              "early_bp": 28.65278,
+              "late_bp": 13.25,
+              "monthly_mean_bp": 20.95139,
+              "omit_year_bp": [
+                8.70455,
+                32.44697
+              ],
+              "se12_bp": 18.77323
+            },
+            "posted": {
+              "early_bp": 55.79167,
+              "late_bp": 40.04167,
+              "monthly_mean_bp": 47.91667,
+              "omit_year_bp": [
+                26.78788,
+                67.94697
+              ],
+              "se12_bp": 24.68261
+            },
+            "small_minus_mid": {
+              "early_bp": 4.09722,
+              "late_bp": -9.58333,
+              "monthly_mean_bp": -2.74306,
+              "omit_year_bp": [
+                -13.50758,
+                5.56061
+              ],
+              "se12_bp": 13.55896
+            }
+          }
+        },
+        "momentum": {
+          "large_trails_market_despite_positive_posted": 17,
+          "positive_posted": 81,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 94,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": -21.56944,
+              "late_bp": -21.94444,
+              "monthly_mean_bp": -21.75694,
+              "omit_year_bp": [
+                -31.81818,
+                -6.47727
+              ],
+              "se12_bp": 20.78176
+            },
+            "large_minus_mid": {
+              "early_bp": -34.61111,
+              "late_bp": -23.875,
+              "monthly_mean_bp": -29.24306,
+              "omit_year_bp": [
+                -44.90909,
+                0.09848
+              ],
+              "se12_bp": 29.98749
+            },
+            "posted": {
+              "early_bp": -13.56944,
+              "late_bp": -14.95833,
+              "monthly_mean_bp": -14.26389,
+              "omit_year_bp": [
+                -29.7197,
+                12.51515
+              ],
+              "se12_bp": 36.48461
+            },
+            "small_minus_mid": {
+              "early_bp": -20.68056,
+              "late_bp": -21.80556,
+              "monthly_mean_bp": -21.24306,
+              "omit_year_bp": [
+                -29.65152,
+                -4.25758
+              ],
+              "se12_bp": 19.14441
+            }
+          }
+        },
+        "profit": {
+          "large_trails_market_despite_positive_posted": 27,
+          "positive_posted": 67,
+          "reconstruction_gap": {
+            "max_abs_bp": 34.0,
+            "nonzero": 104,
+            "over_1_5bp": 21
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": -46.16667,
+              "late_bp": 3.98611,
+              "monthly_mean_bp": -21.09028,
+              "omit_year_bp": [
+                -25.47727,
+                -14.36364
+              ],
+              "se12_bp": 10.17977
+            },
+            "large_minus_mid": {
+              "early_bp": -49.16667,
+              "late_bp": 1.375,
+              "monthly_mean_bp": -23.89583,
+              "omit_year_bp": [
+                -32.7803,
+                -11.41667
+              ],
+              "se12_bp": 15.16174
+            },
+            "posted": {
+              "early_bp": -31.19444,
+              "late_bp": -4.75,
+              "monthly_mean_bp": -17.97222,
+              "omit_year_bp": [
+                -28.96212,
+                -9.26515
+              ],
+              "se12_bp": 15.39738
+            },
+            "small_minus_mid": {
+              "early_bp": 20.54167,
+              "late_bp": -24.31944,
+              "monthly_mean_bp": -1.88889,
+              "omit_year_bp": [
+                -13.14394,
+                5.64394
+              ],
+              "se12_bp": 17.50538
+            }
+          }
+        },
+        "value": {
+          "large_trails_market_despite_positive_posted": 17,
+          "positive_posted": 95,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.5,
+            "nonzero": 92,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 93.27778,
+              "late_bp": 12.63889,
+              "monthly_mean_bp": 52.95833,
+              "omit_year_bp": [
+                33.45455,
+                60.34848
+              ],
+              "se12_bp": 23.85701
+            },
+            "large_minus_mid": {
+              "early_bp": 61.40278,
+              "late_bp": 5.56944,
+              "monthly_mean_bp": 33.48611,
+              "omit_year_bp": [
+                23.18939,
+                43.91667
+              ],
+              "se12_bp": 20.6381
+            },
+            "posted": {
+              "early_bp": 143.05556,
+              "late_bp": 59.875,
+              "monthly_mean_bp": 101.46528,
+              "omit_year_bp": [
+                71.53788,
+                114.26515
+              ],
+              "se12_bp": 32.16254
+            },
+            "small_minus_mid": {
+              "early_bp": 61.58333,
+              "late_bp": 34.15278,
+              "monthly_mean_bp": 47.86806,
+              "omit_year_bp": [
+                38.0,
+                54.74242
+              ],
+              "se12_bp": 14.65302
+            }
+          }
+        }
+      },
+      "with_momentum": {
+        "invest": {
+          "correlations": {
+            "large_favorable": 0.83684,
+            "large_minus_market": 0.02436,
+            "large_minus_mid": 0.22789,
+            "posted": 0.0834
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": 1167.94777,
+            "cov_momentum_market": 259935.7881,
+            "cov_other_market": 250871.53135,
+            "cov_raw": 253181.89241,
+            "market_variance": 258793.37481
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 17.41892,
+            "months": 74,
+            "other_above_market": 41
+          },
+          "negative_market": {
+            "both_large_negative": 59,
+            "months": 71
+          }
+        },
+        "profit": {
+          "correlations": {
+            "large_favorable": 0.85501,
+            "large_minus_market": -0.03398,
+            "large_minus_mid": 0.21146,
+            "posted": -0.08497
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -1135.64472,
+            "cov_momentum_market": 259935.7881,
+            "cov_other_market": 248714.45245,
+            "cov_raw": 248721.22102,
+            "market_variance": 258793.37481
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": -7.22973,
+            "months": 74,
+            "other_above_market": 35
+          },
+          "negative_market": {
+            "both_large_negative": 63,
+            "months": 71
+          }
+        },
+        "value": {
+          "correlations": {
+            "large_favorable": 0.79828,
+            "large_minus_market": -0.02661,
+            "large_minus_mid": 0.00725,
+            "posted": -0.0378
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -1592.77459,
+            "cov_momentum_market": 259935.7881,
+            "cov_other_market": 242210.50039,
+            "cov_raw": 241760.13908,
+            "market_variance": 258793.37481
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 51.39189,
+            "months": 74,
+            "other_above_market": 46
+          },
+          "negative_market": {
+            "both_large_negative": 58,
+            "months": 71
+          }
+        }
+      }
+    },
+    "US": {
+      "ff5_vs_ff3": {
+        "hml": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        },
+        "market_including_rf": {
+          "max_abs_bp": 6.0,
+          "nonzero": 23,
+          "over_1_5bp": 5
+        },
+        "rf": {
+          "max_abs_bp": 0.0,
+          "nonzero": 0,
+          "over_1_5bp": 0
+        }
+      },
+      "provider_stamps": {
+        "cells": "202610 CRSP",
+        "ff5": "202610 CRSP",
+        "invest": "202610 CRSP",
+        "market": "202610 CRSP",
+        "mom": "202610 CRSP",
+        "profit": "202610 CRSP",
+        "value": "202610 CRSP"
+      },
+      "summary": {
+        "invest": {
+          "large_trails_market_despite_positive_posted": 16,
+          "positive_posted": 76,
+          "reconstruction_gap": {
+            "max_abs_bp": 0.5,
+            "nonzero": 144,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 53.43681,
+              "late_bp": -1.47139,
+              "monthly_mean_bp": 25.98271,
+              "omit_year_bp": [
+                13.72098,
+                31.2103
+              ],
+              "se12_bp": 18.46204
+            },
+            "large_minus_mid": {
+              "early_bp": 22.55681,
+              "late_bp": -3.63597,
+              "monthly_mean_bp": 9.46042,
+              "omit_year_bp": [
+                2.78212,
+                12.9972
+              ],
+              "se12_bp": 11.3648
+            },
+            "posted": {
+              "early_bp": 87.38889,
+              "late_bp": 16.23611,
+              "monthly_mean_bp": 51.8125,
+              "omit_year_bp": [
+                31.71212,
+                61.95455
+              ],
+              "se12_bp": 25.7496
+            },
+            "small_minus_mid": {
+              "early_bp": -19.81167,
+              "late_bp": 9.86833,
+              "monthly_mean_bp": -4.97167,
+              "omit_year_bp": [
+                -16.38386,
+                1.47614
+              ],
+              "se12_bp": 21.54622
+            }
+          }
+        },
+        "momentum": {
+          "large_trails_market_despite_positive_posted": 11,
+          "positive_posted": 83,
+          "reconstruction_gap": {
+            "max_abs_bp": 1.0,
+            "nonzero": 89,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 15.63889,
+              "late_bp": -0.54167,
+              "monthly_mean_bp": 7.54861,
+              "omit_year_bp": [
+                -0.5303,
+                17.12879
+              ],
+              "se12_bp": 17.43714
+            },
+            "large_minus_mid": {
+              "early_bp": 3.13889,
+              "late_bp": -21.66667,
+              "monthly_mean_bp": -9.26389,
+              "omit_year_bp": [
+                -19.87879,
+                5.04545
+              ],
+              "se12_bp": 26.76232
+            },
+            "posted": {
+              "early_bp": 55.68056,
+              "late_bp": -21.31944,
+              "monthly_mean_bp": 17.18056,
+              "omit_year_bp": [
+                -2.61364,
+                67.7803
+              ],
+              "se12_bp": 52.84516
+            },
+            "small_minus_mid": {
+              "early_bp": 22.81944,
+              "late_bp": -28.91667,
+              "monthly_mean_bp": -3.04861,
+              "omit_year_bp": [
+                -9.35606,
+                17.71212
+              ],
+              "se12_bp": 24.26087
+            }
+          }
+        },
+        "profit": {
+          "large_trails_market_despite_positive_posted": 25,
+          "positive_posted": 92,
+          "reconstruction_gap": {
+            "max_abs_bp": 0.5,
+            "nonzero": 144,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 4.22222,
+              "late_bp": 25.23903,
+              "monthly_mean_bp": 14.73062,
+              "omit_year_bp": [
+                7.64121,
+                21.75909
+              ],
+              "se12_bp": 12.74753
+            },
+            "large_minus_mid": {
+              "early_bp": -14.70319,
+              "late_bp": 39.66292,
+              "monthly_mean_bp": 12.47986,
+              "omit_year_bp": [
+                -0.03727,
+                19.62689
+              ],
+              "se12_bp": 17.5362
+            },
+            "posted": {
+              "early_bp": 72.93056,
+              "late_bp": 59.125,
+              "monthly_mean_bp": 66.02778,
+              "omit_year_bp": [
+                53.74242,
+                83.79545
+              ],
+              "se12_bp": 32.10172
+            },
+            "small_minus_mid": {
+              "early_bp": -0.66667,
+              "late_bp": 16.55958,
+              "monthly_mean_bp": 7.94646,
+              "omit_year_bp": [
+                -3.22568,
+                15.8647
+              ],
+              "se12_bp": 12.00374
+            }
+          }
+        },
+        "value": {
+          "large_trails_market_despite_positive_posted": 20,
+          "positive_posted": 79,
+          "reconstruction_gap": {
+            "max_abs_bp": 0.49,
+            "nonzero": 142,
+            "over_1_5bp": 0
+          },
+          "views": {
+            "large_minus_market": {
+              "early_bp": 74.30556,
+              "late_bp": -34.14514,
+              "monthly_mean_bp": 20.08021,
+              "omit_year_bp": [
+                -7.78477,
+                30.03348
+              ],
+              "se12_bp": 34.89807
+            },
+            "large_minus_mid": {
+              "early_bp": 10.18361,
+              "late_bp": -32.99361,
+              "monthly_mean_bp": -11.405,
+              "omit_year_bp": [
+                -24.53265,
+                0.95894
+              ],
+              "se12_bp": 24.32022
+            },
+            "posted": {
+              "early_bp": 118.86111,
+              "late_bp": -25.0,
+              "monthly_mean_bp": 46.93056,
+              "omit_year_bp": [
+                20.89394,
+                63.95455
+              ],
+              "se12_bp": 37.16739
+            },
+            "small_minus_mid": {
+              "early_bp": 37.35708,
+              "late_bp": -30.11444,
+              "monthly_mean_bp": 3.62132,
+              "omit_year_bp": [
+                -4.15674,
+                14.12432
+              ],
+              "se12_bp": 17.00087
+            }
+          }
+        }
+      },
+      "with_momentum": {
+        "invest": {
+          "correlations": {
+            "large_favorable": 0.78329,
+            "large_minus_market": -0.06574,
+            "large_minus_mid": -0.17896,
+            "posted": 0.12582
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -3001.47371,
+            "cov_momentum_market": 206485.10938,
+            "cov_other_market": 211088.05769,
+            "cov_raw": 180584.50586,
+            "market_variance": 233987.1875
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 49.32443,
+            "months": 61,
+            "other_above_market": 34
+          },
+          "negative_market": {
+            "both_large_negative": 50,
+            "months": 60
+          }
+        },
+        "profit": {
+          "correlations": {
+            "large_favorable": 0.84712,
+            "large_minus_market": 0.15705,
+            "large_minus_mid": 0.08846,
+            "posted": 0.11917
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": 5251.33167,
+            "cov_momentum_market": 206485.10938,
+            "cov_other_market": 194887.67814,
+            "cov_raw": 172636.93169,
+            "market_variance": 233987.1875
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 0.93541,
+            "months": 61,
+            "other_above_market": 28
+          },
+          "negative_market": {
+            "both_large_negative": 50,
+            "months": 60
+          }
+        },
+        "value": {
+          "correlations": {
+            "large_favorable": 0.70911,
+            "large_minus_market": -0.14743,
+            "large_minus_mid": -0.18916,
+            "posted": -0.12022
+          },
+          "covariances_bp_squared": {
+            "cov_minus_market": -11653.7797,
+            "cov_momentum_market": 206485.10938,
+            "cov_other_market": 250366.72755,
+            "cov_raw": 211210.86973,
+            "market_variance": 233987.1875
+          },
+          "momentum_below_market": {
+            "mean_other_minus_market_bp": 100.71443,
+            "months": 61,
+            "other_above_market": 35
+          },
+          "negative_market": {
+            "both_large_negative": 45,
+            "months": 60
+          }
+        }
+      }
+    }
+  },
+  "scope": "Reported value-weighted research cells. Monthly arithmetic in bp. Gross, not tradable. Conditions refer to realized same-month outcomes. No signals, trading simulation, portfolio construction or out-of-sample inference.",
+  "sources": {
+    "styles_Asia_Pacific_ex_Japan_ff5": {
+      "bytes": 6986,
+      "retrieved_utc": "2026-12-31T05:32:30+00:00",
+      "sha256": "698bf8fc607411f29f5c93c1c56a96516fe97ada8ab3fb1aea3d27f309968209",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip"
+    },
+    "styles_Asia_Pacific_ex_Japan_invest": {
+      "bytes": 28271,
+      "retrieved_utc": "2026-12-31T05:32:28+00:00",
+      "sha256": "db48b68cdf923700253ac5bdc75eb8a9e7d3411668688dfd6b14db3131b78e88",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_INV_CSV.zip"
+    },
+    "styles_Asia_Pacific_ex_Japan_profit": {
+      "bytes": 28145,
+      "retrieved_utc": "2026-12-31T05:32:26+00:00",
+      "sha256": "0a93514425ae49bba6be6ed5adbf39ebfac558f99b96abcab453f3cf43ac3284",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_OP_CSV.zip"
+    },
+    "styles_Asia_Pacific_ex_Japan_value": {
+      "bytes": 28093,
+      "retrieved_utc": "2026-12-31T05:32:25+00:00",
+      "sha256": "a09a0927daad770211c10bb2ab5a14c6ab1d72a1c14efb7d6ae694840a9ceae0",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_BE-ME_CSV.zip"
+    },
+    "styles_Europe_ff5": {
+      "bytes": 6830,
+      "retrieved_utc": "2026-12-31T05:32:23+00:00",
+      "sha256": "aaa118e117dce4409629b8686b198cc16071248b6ccf78fa923ddc12ce897796",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_5_Factors_CSV.zip"
+    },
+    "styles_Europe_invest": {
+      "bytes": 29121,
+      "retrieved_utc": "2026-12-31T05:32:21+00:00",
+      "sha256": "b17fc9825379086c711043fa7957e75dbc51d9df29bf9995263894347ac9bee1",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_INV_CSV.zip"
+    },
+    "styles_Europe_profit": {
+      "bytes": 29118,
+      "retrieved_utc": "2026-12-31T05:32:20+00:00",
+      "sha256": "0f763ed68825ede744809787786fe80c85265f6d48348c160ce1c26826723304",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_OP_CSV.zip"
+    },
+    "styles_Europe_value": {
+      "bytes": 29181,
+      "retrieved_utc": "2026-12-31T05:32:18+00:00",
+      "sha256": "f76acebbe9eae10227ad2c50ff2cbfc36bde7968205104941522d3156b267713",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip"
+    },
+    "styles_Japan_ff5": {
+      "bytes": 6993,
+      "retrieved_utc": "2026-12-31T05:32:16+00:00",
+      "sha256": "e45b8c573578ad12529e8a72606cf208abbc446c4a5e9a6241913be6d0a66daa",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_5_Factors_CSV.zip"
+    },
+    "styles_Japan_invest": {
+      "bytes": 27526,
+      "retrieved_utc": "2026-12-31T05:32:15+00:00",
+      "sha256": "b4e9291a81908cc99adb9abe6fe8018641ae0607b1e1760f4e797010640fb61f",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_INV_CSV.zip"
+    },
+    "styles_Japan_profit": {
+      "bytes": 27632,
+      "retrieved_utc": "2026-12-31T05:32:13+00:00",
+      "sha256": "2c57e78ca8d280b81f943ec46c82f027a19572a794973c243844308682cc5811",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_OP_CSV.zip"
+    },
+    "styles_Japan_value": {
+      "bytes": 27743,
+      "retrieved_utc": "2026-12-31T05:32:11+00:00",
+      "sha256": "a964959833c406806a717d246e59c896e98dddc33b81c82082993cbf8bbadd4b",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_BE-ME_CSV.zip"
+    },
+    "styles_US_ff5": {
+      "bytes": 11961,
+      "retrieved_utc": "2026-12-31T05:32:09+00:00",
+      "sha256": "d261c5ca313a95388bd06ccbd619ab2ea89e903460542ae7b3afe1ee8e4a9422",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip"
+    },
+    "styles_US_invest": {
+      "bytes": 106205,
+      "retrieved_utc": "2026-12-31T05:32:08+00:00",
+      "sha256": "ee5808860c4f05ade94eb265945c2a8d81222999427c73f731596b792e17efc0",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_INV_2x3_CSV.zip"
+    },
+    "styles_US_profit": {
+      "bytes": 106218,
+      "retrieved_utc": "2026-12-31T05:32:06+00:00",
+      "sha256": "881eac380f495ef3542af4a6f3c261d3570c9ed954c26500de84972b48186e1a",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_OP_2x3_CSV.zip"
+    },
+    "styles_US_value": {
+      "bytes": 149538,
+      "retrieved_utc": "2026-12-31T05:32:03+00:00",
+      "sha256": "9b2df595953a45509158ce7f3d5efbf0a652024f55bf0c3e7e0974e24cf1d088",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_2x3_CSV.zip"
+    }
+  },
+  "spec_sha256": "0266b19c093df074cdaedc41a3fc42a713f9e3ade9db1ce4c64f395dd18e35a0",
+  "start": 200001
+}

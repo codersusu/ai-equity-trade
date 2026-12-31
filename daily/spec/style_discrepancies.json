@@ -1,0 +1,9 @@
+{
+  "id": "R1-published-styles-review",
+  "status": "Post-result discrepancy review. The previous report found 23 US market-month disagreements in 144, 72 international RMW mismatches over 1.5 bp, and one European CMA mismatch. No changes to the first report or comparison period.",
+  "question": "Can another format, a different release, or rounding account for the mismatches? How much does taking the other published series alter the prior summary? The provider uses the same underlying data for TXT and CSV. Treat the two formats as a parsing check only.",
+  "window": [200001,201112],
+  "formats": "Read the nine TXT twins of US market and US FF5, Japanese OP and FF5, European OP, INV and FF5, and Asia Pacific ex Japan OP and FF5, only the first value-weighted monthly block. Compare all relevant columns month by month to the pinned CSV versions. No interpolation or substitution.",
+  "vintage": "For August updates of 2020, 2021, 2024 and 2025, pair the already used US three-factor CSV archives with same-update five-factor files linked from the provider's historical archive. Verify publication and database months separately. Compare the total market, RF and HML only, excluding SMB, in the same 2000-2011 span. No other vintages. Retain any failure and refrain from assigning a cause to the vendor.",
+  "diagnostics": "Report per affected pair all months outside tolerance, maximum difference and earliest tied case, raw source cells of that case, signs and means of discrepancies, and results when switching data columns mechanically rather than changing portfolios. For the US show changes to big favorable minus market means, market-relative correlations with momentum, negative-market and lagging counts. For international portfolios compare posted and cell-derived premia and correlations with the same posted momentum. No performance selection, holdings, additional candidate, or account-level estimate."
+}
