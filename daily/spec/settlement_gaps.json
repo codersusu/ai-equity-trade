@@ -1,0 +1,12 @@
+{
+  "id": "R1-sale-funding-gaps",
+  "stage": "Coverage follow-up. The first combined reader computed a provisional table in a private cache alongside coverage diagnostics. The table failed the no-bridging condition and is discarded. This note is written after reading the date differences and before consulting any funding counts or selecting any cases from them. It is not a new independent test.",
+  "unresolved": ["2004-08-09", "2004-11-03", "2004-11-04", "2006-12-26"],
+  "reason": "The fixed diagnostic implies possible clearing on these four dates. The SEC files contain no corresponding settlement labels. Treat these as gaps even though the archive and trailer checks pass. Preserve the original calendar comparison. Do not fill or infer closures, and do not adjust the diagnostic to make it fit. Use no other calendar as an automatic replacement.",
+  "censor": [
+    "Finish a continuous run on the last known day before each gap. Begin a fresh run strictly after each gap. Take anchors from the full trading calendar. Censor a sale date in a gap, or if either settlement date would reach the gap or beyond. Use the same remaining sale dates for date comparisons and collisions on both clocks.",
+    "For first buying opportunities also require both opening dates strictly before the next gap. For remaining attempts also require the original next review anchor strictly before the next gap. Never use a later anchor as a substitute. Retain the previous terminal censoring at end 2021. Report each reason and denominator separately.",
+    "If there is any other unexplained disagreement with the original fixed diagnostic or any unaccounted-for long gap, fail and record the reason before any further use."
+  ],
+  "limits": "Retrospective diagnostic only. This is not a reconstruction of actual release times, a forecast of holiday closes or an estimate of tradeable days for a particular broker."
+}
