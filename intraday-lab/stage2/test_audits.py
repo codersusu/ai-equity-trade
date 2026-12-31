@@ -13,6 +13,7 @@ from cost_check import bucket
 from document_check import form4, financial
 from finra_check import scan, first, HEADER, START, CLOSE
 from ledger import CAL, CASES, Plan, PrintPair, Observation
+from issuers import statement_availability, next_trade, eps_history
 from panels import read_panel, write_panel, decisions
 from run_stage import check_validation, hashes
 from scoring import admission
@@ -21,6 +22,19 @@ from verify_stage import adjust, resample
 
 
 class IntegrityChecks(unittest.TestCase):
+    def test_backdated_financials(self):
+        a = pd.DataFrame(dict(filed=["20240308", "20240312"],
+                 accepted=["2024-03-11 17:16:00.0", "2024-03-11 19:01:00.0"]))
+        effective = statement_availability(a)
+        days = next_trade(effective).i
+        self.assertEqual(list(CAL.dates[days].strftime("%Y-%m-%d")), ["2024-03-12", "2024-03-13"])
+
+    def test_aged_out_eps_extreme(self):
+        a = pd.DataFrame({"form": "10-Q", "cik": 1, "fp": "Q1", "period": np.arange(10),
+             "accession": np.arange(10), "current": np.r_[1e13, np.arange(9)*.01], "year_ago": 1.,
+             "date": pd.date_range("2020-01-01", periods=10)})
+        self.assertAlmostEqual(eps_history(a).scale.iat[-1], np.std(np.arange(8)*.01, ddof=1))
+
     def test_digest_and_gzip_pin(self):
         with tempfile.TemporaryDirectory() as name:
             root = Path(name)

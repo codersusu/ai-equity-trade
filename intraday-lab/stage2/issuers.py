@@ -58,12 +58,27 @@ def links_from_files(end):
                     usecols=["date", "cik", "ticker"])
 
 
+def statement_availability(frame):
+    """Use the first calendar date after both filing and actual acceptance.
+
+    SEC can backdate a filing. 'date' denotes last information date, so
+    next_trade and both issuer lookups remain strictly after this date.
+    """
+    frame = frame.copy()
+    frame["file_date"] = pd.to_datetime(frame.filed, format="%Y%m%d")
+    frame["accepted_date"] = pd.to_datetime(frame.accepted, errors="raise").dt.normalize()
+    if frame.accepted_date.isna().any():
+        raise ValueError("Check missing statement acceptance")
+    frame["date"] = frame[["file_date", "accepted_date"]].max(axis=1)
+    return frame
+
+
 def reports_from_files(end):
     frame = quarters("data", end, fundamentals.DEST, fundamentals.QTRS,
                      dtype={"filed": str, "period": str, "cik": int})
     if not frame.accession.is_unique:
         raise ValueError("Check differences across SEC quarterly snapshots")
-    frame["date"] = pd.to_datetime(frame.filed, format="%Y%m%d")
+    frame = statement_availability(frame)
     for k in ["sic", "current", "year_ago"]:
         frame[k] = pd.to_numeric(frame[k], errors="coerce")
     return frame
@@ -142,9 +157,11 @@ def eps_history(reports):
     data = data.sort_values(["cik", "date", "accession"]).drop_duplicates(["cik", "period"])
     data = data.dropna(subset=["current", "year_ago"]).copy()
     data["change"] = data.current-data.year_ago
-    past = data.groupby("cik").change.shift()
-    scale = past.groupby(data.cik).rolling(8, min_periods=6).std().droplevel(0)
-    data["scale"] = scale
+    # Form each window from scratch: an extreme old EPS can spoil
+    # subtractions in an incremental rolling variance after it ages out.
+    values = data.groupby("cik", sort=False).change
+    samples = pd.concat([values.shift(k) for k in range(1, 9)], axis=1)
+    data["scale"] = samples.std(axis=1, ddof=1).where(samples.count(axis=1) >= 6)
     # Tied filing dates use the scale preceding the first filing on that
     # date, even if it is missing. 'groupby.first' would skip a null.
     initial = data.drop_duplicates(["cik", "date"]).set_index(["cik", "date"]).scale
