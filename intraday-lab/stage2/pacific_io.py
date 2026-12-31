@@ -8,7 +8,6 @@ import argparse
 from collections import Counter
 import hashlib
 import io
-from pathlib import Path
 import re
 import zipfile
 
@@ -159,7 +158,10 @@ def prepare(exchange):
         if len(seen) % 500 == 0:
             print("Aggregated", len(seen), flush=True)
     assert stats["crc_ok"] == size
-    assert len(seen) == 3863 if exchange == "jp" else seen == set(FUNDS)
+    if exchange == "jp":
+        assert len(seen) == 3863
+    else:
+        assert seen == set(FUNDS)
     panel = pd.concat(groups, ignore_index=True)
     dest = CACHED/f"{exchange}.parquet"
     panel.to_parquet(dest, compression="zstd", index=False)
