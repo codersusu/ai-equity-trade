@@ -8,6 +8,7 @@ The fixtures neither implement the proposed rules nor measure any returns on dat
 from __future__ import annotations
 
 import json
+from fractions import Fraction
 from math import fsum, isfinite, log, log1p, sqrt
 from statistics import mean
 
@@ -90,6 +91,36 @@ def independent_switch(p=0.5, sigma=0.18):
     }
 
 
+def ex_date(previous, split, receivable, boundary, close):
+    """Split an incumbent's total return at one hypothetical valuation point.
+
+    The holder starts with one old share. Units are integers or Fractions.
+    Split is new shares per old share, the fixed receivable per old share is
+    still unpaid, and prices after the split are per new share. No fees, tax,
+    other cash flows, withholding, odd-lot liquidation or time discounting.
+    The boundary price is a mark, never a promised fill.
+    """
+    require(
+        all(type(x) in (int, Fraction) and x > 0 for x in (previous, split, boundary, close))
+        and type(receivable) in (int, Fraction)
+        and receivable >= 0,
+        "exact positive inputs and a nonnegative receivable",
+    )
+    initial = Fraction(previous)
+    mark = Fraction(split) * boundary + receivable
+    end = Fraction(split) * close + receivable
+    new_buyer = Fraction(close) / boundary
+    whole = end / initial
+    return {
+        "whole": whole,
+        "incumbent_first": mark / initial,
+        "incumbent_second": end / mark,
+        "new_buyer_second": new_buyer,
+        "residual_first_given_stock_only_second": whole / new_buyer,
+        "error_bp_if_receivable_moves_like_shares": 10_000 * (mark / initial * new_buyer - whole),
+    }
+
+
 def examples():
     # Hard-coded weights and arithmetic inputs. No search over mixed schedules.
     four = decompose([(1.1, 1, 1), (0.9, 1, 1), (1.1, 1, 0), (0.9, 1, 0)], 0.5)
@@ -98,6 +129,10 @@ def examples():
         "uses_market_data": False,
         "four_equal_periods": four,
         "two_point_distribution": independent_switch(),
+        "ex_date_gross_factors_except_bp": {
+            k: {name: float(value) for name, value in ex_date(100, 2, 2, price, 51).items()}
+            for k, price in (("auction_mark", 49), ("first_half_hour_vwap", 50))
+        },
     }
 
 

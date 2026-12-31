@@ -1,7 +1,47 @@
+from fractions import Fraction as F
 from math import exp, log, sqrt
 from unittest import TestCase
 
 from audit import attribution as a
+
+
+class OwnershipTests(TestCase):
+    def test_receivable_is_fixed_after_cutoff(self):
+        x = a.ex_date(100, 2, 2, 49, 51)
+        self.assertEqual(x["incumbent_first"], 1)
+        self.assertEqual(x["incumbent_second"], F(104, 100))
+        self.assertEqual(x["new_buyer_second"], F(51, 49))
+        self.assertEqual(x["error_bp_if_receivable_moves_like_shares"], F(400, 49))
+        y = a.ex_date(100, 2, 2, 50, 51)
+        self.assertEqual(y["incumbent_first"], F(102, 100))
+        self.assertEqual(y["incumbent_second"], F(104, 102))
+        self.assertEqual(y["whole"], x["whole"])
+
+    def test_both_decompositions_reconcile_but_offer_different_intervals(self):
+        for split in (2, 1, F(1, 5)):
+            for boundary in (F(2301, 50), 50, 51):
+                for cash in (0, 3):
+                    x = a.ex_date(100, split, cash, boundary, 50)
+                    self.assertEqual(x["incumbent_first"] * x["incumbent_second"], x["whole"])
+                    self.assertEqual(
+                        x["residual_first_given_stock_only_second"] * x["new_buyer_second"],
+                        x["whole"],
+                    )
+                    self.assertEqual(
+                        x["error_bp_if_receivable_moves_like_shares"],
+                        F(cash * 100) * (F(50) / boundary - 1),
+                    )
+
+    def test_refuse_missing_prices_and_rounded_floats(self):
+        for row in (
+            (100, 2, 2, None, 51),
+            (100, 0, 0, 10, 5),
+            (1, 1, -1, 1, 1),
+            (True, 1, 1, 1, 1),
+            (100, 2, 0.1, 49, 51),
+        ):
+            with self.assertRaises(ValueError):
+                a.ex_date(*row)
 
 
 class TimingTests(TestCase):
