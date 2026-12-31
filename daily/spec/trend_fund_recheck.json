@@ -1,0 +1,14 @@
+{
+  "id": "R1-trend-disclosure-recheck",
+  "parent": "R1-trend-product",
+  "status": "Post-observation diagnostic. Register before sourcing the three N-CSRS files. Do not replace annual totals or create new performance tests.",
+  "known": "2016-2021 PTLC annual turnover and expense columns, management descriptions and nine quarterly positions are known. Notable tension in FY 2020. A disclosed move from equities to bills coexists with 5% turnover, 108812402 USD in ordinary sales, 63276120 USD in sales associated with in-kind transactions and 152994042 USD realized gains on in-kind redemptions. Also a table headed long-term US government transactions. In 2021 ordinary purchases exceed ordinary sales many times over. Annual reports, prospectuses and N-CEN are already available. The comparison to a prior interim filing is new.",
+  "scope": "Use all October half-year statements immediately preceding April 2019, 2020 and 2021 for the same series. Confirm report period, acceptance, identity, scope of amounts and non-annualized turnover. Report missing or mismatched fields. Annual figures for earlier years are used only to compare repeated columns.",
+  "sources": [
+    "0000898531-19-000010",
+    "0001398344-20-000497",
+    "0001398344-21-000213"
+  ],
+  "test": "Compare like-named gross purchases, sales, in-kind amounts (magnitudes), and government purchases and sales where separately stated. If a gross cumulative amount at six months exceeds the twelve-month amount under the same headings, flag for review. Do not subtract to impute negative second-half trades. Show interim and annual turnover separately, never subtract or require monotonicity of ratios with changing denominators. Compare the gain line to reported in-kind sales magnitudes as a diagnostic only, never presume definitions align. Do not claim issuer error, capital loss, transaction counts or price effects without further evidence.",
+  "stop": "Stop after these three filing comparisons. Protect all original versions. Cross-source disagreement blocks importing a fund turnover rate into a private-account execution model even when the ratio is repeated consistently elsewhere."
+}
