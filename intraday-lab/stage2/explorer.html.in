@@ -85,6 +85,11 @@ tbody tr:hover td{background:#eff6f6}
 .audit label{flex:1 1 190px;max-width:360px}
 .audit td:first-child,.audit th:first-child{padding-left:0}
 .audit .hscroll{margin-top:12px}
+.note.slide{margin:11px 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.slide+.hscroll{margin-top:0}
+.panel>p.slide{padding-left:13px}
+.audit>p.slide,#singles>p.slide{padding-left:0}
+@media print{.note.slide{display:none}}
 @media(max-width:600px){.audit{padding:15px 13px}.audit td:first-child,.audit th:first-child{font-size:13px;white-space:normal;min-width:108px;max-width:121px}}
 #source{border-top:1px solid var(--hair);padding:12px 0 0}#source p{margin:5px 0}
 footer a{display:inline-block;margin:7px 22px 0 0}
@@ -148,6 +153,14 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <div class="hscroll" tabindex="0" aria-label="扩池比较，窄屏可横向滚动"><table id="poolResults">
 <thead><tr><th>名单</th><th>开发</th><th>验证</th><th>留出</th><th>加压</th><th>加压并延迟</th><th>基准去五日</th><th>往返</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
 <p class="note">“往返”和“未确认退出”使用基准费用。若往返为零，账户保留全部现金。事后新增的资产池不能进入主策略筛选。</p>
+</details>
+<details class="panel audit" id="grids" hidden><summary>选股数据和买卖时刻，哪个改变了结果？</summary>
+<p class="note">前四行是同一份留出期行情。第一项是信号用的分钟数，第二项是成交时钟。1 分钟在 09:46 买入，5 分钟在 09:50 买入，均计划在 15:55 卖出。后两行来自 2026 年另一数据源，均为五分钟。每行独立投入 3 万美元。</p>
+<div class="local"><label>规则<select id="gridRule"></select></label><label>候选名单<select id="gridRoster"></select></label></div>
+<p class="note" id="gridNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="不同数据粒度与成交时钟，窄屏可横向滚动"><table id="gridResults">
+<thead><tr><th>信号和成交</th><th>基准累计</th><th>往返</th><th>加压并延迟</th><th>去五日</th><th>去首位公司</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
+<p class="note">去首位公司指去掉对日收益正贡献合计最多的发行人，不补仓。去五日和去首位公司分别按基准账户计算。五分钟信号对历史成交频率的要求更宽，可能换掉大部分候选。</p>
 </details>
 <details class="panel audit" id="thresholds" hidden><summary>高开与低开信号对参数有多敏感？</summary>
 <p class="note">每行只改一个条件，重新选择前三名。新增与移除均为相对原设定发生改变的订单计划数。最后一列将加压并延迟后的最好五日收益改为零。</p>
@@ -378,6 +391,22 @@ function auditTables(){
   }
   $("rosterRule").onchange=showPools;$("rosterPeriod").onchange=showPools;showPools();
  }
+ if(db.grids&&Object.keys(db.grids).length){
+  $("grids").hidden=false;
+  const keys=Object.keys(db.grids);
+  selector("gridRule",Object.fromEntries(keys.map(k=>[k,tags[k]])),"X.sec");
+  selector("gridRoster",Object.fromEntries(["original","member","outside","thin","union"].map(k=>[k,rosters[k]])),"thin");
+  const names=["1 分钟 · 1 分钟","1 分钟 · 5 分钟","5 分钟 · 1 分钟","5 分钟 · 5 分钟","7–8 月","9 月至 12 月 22 日"];
+  function showGrids(){
+   const k=$("gridRule").value,p=$("gridRoster").value;
+   const rows=db.grids[k][p],x=rows[2];
+   $("gridNote").textContent="同一留出期，1 分钟信号有 "+x[6]+" 笔计划，改用 5 分钟信号后有 "+x[7]+" 笔，其中 "+x[5]+" 笔选中了同一天的同一只股票。";
+   tableBody("gridResults").innerHTML=rows.map((r,i)=>{
+    return "<tr>"+html("td",names[i])+currency(r[0])+html("td",r[1])+r.slice(2,5).map(currency).join("")+html("td",r[8])+"</tr>";
+   }).join("");
+  }
+  $("gridRule").onchange=showGrids;$("gridRoster").onchange=showGrids;showGrids();
+ }
  if(db.edges&&Object.keys(db.edges).length){
   $("thresholds").hidden=false;
   selector("edgeRule",{"N.up":tags["N.up"],"N.down":tags["N.down"]},"N.up");
@@ -393,6 +422,15 @@ function auditTables(){
    }).join("");
   }
   $("edgeRule").onchange=showEdges;$("edgePeriod").onchange=showEdges;showEdges();
+ }
+}
+function tableHints(){
+ for(const area of document.querySelectorAll(".hscroll")){
+  const hint=document.createElement("p");
+  hint.className="note slide";hint.textContent="横向滑动可查看其余列 →";hint.hidden=true;
+  area.before(hint);
+  const resize=new ResizeObserver(()=>{hint.hidden=area.clientWidth===0||area.scrollWidth<=area.clientWidth+1;});
+  resize.observe(area);resize.observe(area.querySelector("table"));
  }
 }
 function repaint(){
@@ -421,7 +459,7 @@ $("chart").onpointermove=ev=>{
  const x=(ev.clientX-rect.left)*w/rect.width;
  $("month").value=Math.min(n,Math.max(0,Math.round((x-ll)/(rr-ll)*n)));cursor()
 };
-auditTables();repaint();
+auditTables();repaint();tableHints();
 new ResizeObserver(()=>draw()).observe($("chart").parentElement);
 </script>
 </body></html>

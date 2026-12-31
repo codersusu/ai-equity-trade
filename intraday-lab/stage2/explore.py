@@ -114,6 +114,29 @@ def sensitivity():
     return data
 
 
+def time_grids():
+    """Keep changes to signals and execution clocks independently selectable."""
+    if "  test/resolution_summary.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    table = pd.read_csv(RESULTS/"test"/"resolution_summary.csv")
+    key = ["window", "signal", "execution", "scenario"]
+    pairs = [("test", 1, 1), ("test", 1, 5), ("test", 5, 1), ("test", 5, 5),
+             ("summer", 5, 5), ("later", 5, 5)]
+    data = {}
+    for (name, pool), t in table.groupby(["rule", "pool"], sort=False):
+        x = t.set_index(key)
+        assert len(t) == 24 and x.index.is_unique
+        out = []
+        for pair in pairs:
+            row = x.loc[(*pair, "base")]
+            out.append([float(row.total_pct), int(row.trades),
+                        float(x.at[(*pair, "stress_late"), "total_pct"]),
+                        float(row.ex_five_pct), float(row.ex_cik_pct),
+                        int(row.common), int(row.comparator), int(row.signals), int(row.unresolved)])
+        data.setdefault(name, {})[pool] = out
+    return data
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -124,6 +147,7 @@ def payload(upto=False):
     if not upto:
         result["comparisons"] = comparisons()
         result["edges"] = sensitivity()
+        result["grids"] = time_grids()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")
         test = pd.read_csv(src/"inference.csv").query('family == "primary"').set_index("rule")

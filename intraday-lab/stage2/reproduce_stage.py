@@ -147,6 +147,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("summer.py", "--out", root)
     execute("gap_edges.py", "--out", root)
     execute("opening_capacity.py", "--out", root)
+    execute("resolution.py", "--out", root)
     execute("nbbo_events.py", "--out", root)
     execute("morning_check.py", "--out", root)
     execute("taq_check.py", "--out", root)
@@ -175,6 +176,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
+    execute("verify_resolution.py", "--out", root)
 
 
 def budget():
@@ -258,6 +260,7 @@ def main():
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
+        execute("verify_resolution.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")
