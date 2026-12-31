@@ -1,0 +1,8 @@
+{
+  "follows": "R1-basket-activity",
+  "stage": "After observing 330 rows, 260 tentative symbol links, 250 with usable volumes and 138/250 exceedances at 1 percent of the reported mean for the 100000 USD illustration. Already know the 123 distinct linked symbols and the five with 10 missing windows, and have read issuer disclosures for the missing names. No de-duplicated sensitivity results seen.",
+  "question": "How often do the same price and volume observations recur? Could repeated fund holdings explain this volume sensitivity?",
+  "rule": "Keep all pooled denominators as primary. Additionally group the exact same linked symbols at the same end dates with complete activity, and check if their filing CUSIPs and activity totals agree. Report duplicate multiplicities, differing marks, differing whole-share quantities and minimum and maximum possible counts above the same volume stresses for the 100000 USD independent budget when keeping exactly one observed mark per group. Also report distinct linked symbols with adequate volume, how many are in more than one historical window, and the number of unique complete end dates. Symbols need not be stable across time. Do not select one preferred mark or infer an issuer portfolio.",
+  "missing": "For the same linked keys with missing MIDAS Stock rows, count how many lack all 20 dates. Any explanation based on public filings is a separate manual clue, not proof of the reason or an exchange classification. Do not export the raw security rows.",
+  "stop": "No price changes, signals, eligibility, execution or attribution of effects to particular firms. No reclassification of the earlier pooled result. Not an independent data set."
+}
