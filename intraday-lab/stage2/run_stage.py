@@ -72,6 +72,8 @@ def evaluate_window(scope, which, main, single, peers, groups):
         book = replay(peers[name], 3, which)
         controls[name] = book.daily.ret
     publish(pd.DataFrame(controls).reset_index(names="date"), folder/"no_202.csv.gz", precision="%.16g")
+    publish(pd.DataFrame(report).reset_index(names="date"), folder/"single_daily.csv.gz",
+            precision="%.16g")
     singles = pd.DataFrame(fund_score)
     summary = pd.DataFrame(score)
     if which == "test":
@@ -81,8 +83,6 @@ def evaluate_window(scope, which, main, single, peers, groups):
         both["holm_all_198"] = holm(both.p.to_numpy())
         publish(both, folder/"inference.csv", precision="%.14g")
         publish(compare(primary), folder/"paired.csv", precision="%.14g")
-        publish(pd.DataFrame(report).reset_index(names="date"), folder/"single_daily.csv.gz",
-                precision="%.16g")
         validation = check_validation(scope.parent)
         publish(admission(validation, summary, main_test), folder/"admission.csv")
     publish(singles, folder/"single.csv")
@@ -91,15 +91,18 @@ def evaluate_window(scope, which, main, single, peers, groups):
 
 def entire_range(scope, main):
     # Descriptive only: fitted identities are chosen using part of this span.
-    scores, annual = [], []
+    scores, annual, calendar = [], [], {}
     for name in sorted(main):
         for case in ["base", "free", "stress", "stress_late", "historical"]:
             book = replay(main[name], slots_for(name), "full", case)
             scores.append(dict(rule=name, scenario=case, **evaluate(book)))
+            calendar[f"{name}/{case}"] = book.daily.ret
             if case == "base":
                 annual.extend([dict(rule=name, **z) for z in risk_diagnostics(book, {})])
     publish(pd.DataFrame(scores), scope/"continuous.csv")
     publish(pd.DataFrame(annual), scope/"years.csv")
+    publish(pd.DataFrame(calendar).reset_index(names="date"), scope/"continuous_daily.csv.gz",
+            precision="%.16g")
 
 
 def run(phase, root, reuse):
