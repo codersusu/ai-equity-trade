@@ -1,0 +1,7 @@
+{
+  "follows": "R1-removal-notice",
+  "status": "After the first attempted issuer retrieval. The first accession 0000049728-19-000106 has no primary_doc.xml. The index lists an HTML primary. No new removal XML or issuer document body has been read in this extension. Known examples from the prior identity audit remain non-blind.",
+  "change": "For voluntary 25 and 25/A, inspect the index first. Use the actual primary it lists, retain the form and explicitly distinguish unstructured filings from XML cases. Do not equate absence of XML with missing notice. For exchange filings try the issuer XML path and then the index if needed. If the issuer directory is unavailable, try only the same accession via the recorded exchange CIK.",
+  "coverage": "Retain undetermined, incomplete and inconsistent dimensions. Where voluntary texts differ use bounded manual reading with checkable evidence for description, rule and signing date, or report as unknown. Do not force nonstandard narratives into a numeric delisting reason. The common-share subsample remains restricted to original exchange notices.",
+  "limit": "No changes to quarter, case cap, outcome scope or selection method."
+}
