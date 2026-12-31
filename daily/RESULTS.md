@@ -661,6 +661,26 @@ Hertz [5 月 19 日受理的附件](https://www.sec.gov/Archives/edgar/data/1657
 
 另查已知极值 TQQQ，早期 `SCN` 已有相同系列和份额，交易代码为空，未通过一年标签筛选。因而它在后段十年样本内，却不属于起点的 4,556 个系列。若后续研究做基金池，须追踪合并、换类、实际清算、承接和现金处理。[程序](audit/fund_continuity.py) · [逐层计数](evidence/fund_continuity.json) · [字段与限制](DATA.md#两期档案能否连上同一份额)。
 
+#### 用另一种名册再查一次
+
+知道上述缺口以后[单独登记](spec/continuity_register.json)，只用已有的[2019](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2019.csv)、[2020](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2020.csv)、[2021](https://www.sec.gov/files/investment/data/other/investment-company-series-and-class-information/investment_company_series_class_2021.csv)三份年中 CSV。两套资料都由 SEC 发布，日期、用途和收录规则不同。
+
+| 2011 起点按后期申报的缺口分组 | 起点数 | 2021 年 7 月名册中同一主申报人、系列和份额 |
+|---|---:|---:|
+| 后期申报缺系列 | 1,733 | 179 |
+| 后期申报有系列但缺原份额 | 68 | 13 |
+| 有原份额但未通过申报条件 | 214 | 214 |
+| 年份或一年数不合格 | 580 | 580 |
+| 最早有效报告缺十年数 | 2 | 2 |
+| 有同份额十年数 | 1,959 | 1,958 |
+| 合计 | 4,556 | 2,946 |
+
+**找不到报告就判清盘会出错。** 未能接上十年数的 2,597 个起点中，988 个在最后一期名册仍有原身份。1,733 个缺系列者中，三次名册至少一次能查到原系列的有 488 个，查到同份额的有 472 个。2 个份额在 2019 年有记录、2020 年缺、2021 年又出现。从后一期出发，2020 年末 4,479 个十年记录中，4,469 个在 2021 年 7 月的目录有相同身份，另 10 个未匹配。这些例子只能确定两种口径不等价。
+
+**只用原代码会连接错多少。** 起点 4,556 个份额中 1,572 个没有代码。2,984 个非空代码在起点没有重复。到 2021 年目录，995 个原字符串没有对应，7 个对应多个身份。另有 1,982 个看似唯一的结果，但其中 **117 个**与原来的三项标识不符，约 5.90%。8 个原身份还在同一个目录中。不能仅凭字符串认定还是原来的产品，也不能排除有合法继承关系。
+
+[SEC 说明](https://www.sec.gov/data-research/sec-markets-data/investment-company-series-class-information)提醒，目录可能仍含已停运但尚未转为非活动状态的记录。目录的 2,946 和可比报告的 1,959 都不能当作存续数。正式对照要有实际注册和退市时刻、合并前后对应关系、分派及可投资窗口。[逐项核对](audit/continuity_register.py) · [三个年度计数](evidence/continuity_register.json)。
+
 ### 十年区间只错开一年，影响有多大
 
 对 SPY 与 QQQ 各取 2001–2011 年 11 个 9 月财年，即从 2000 年 9 月底至 2011 年 9 月底。只比较发行人已披露的基金净值总回报。读取 QQQ 年报前已[登记范围和冲突处理](https://github.com/codersusu/ai-equity-trade/commit/03b0663cbf8b7b594d05d91e06b74f38773a2178)。[核对代码](audit/benchmark_reports.py)不读取行情。这里没有按收盘价成交、账户税费或策略信号。

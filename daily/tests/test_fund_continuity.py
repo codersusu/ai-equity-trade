@@ -4,6 +4,7 @@ from datetime import datetime
 from decimal import Decimal as D
 
 from audit import continuity_inputs as ci
+from audit import continuity_register as reg
 from audit import fund_continuity as fc
 from audit import horizon_inputs as hx
 
@@ -110,3 +111,54 @@ class IdentityTest(unittest.TestCase):
         self.assertEqual(fc.label_change("", "abc"), "blank_at_start")
         self.assertEqual(fc.label_change("abc", ""), "blank_at_end")
         self.assertEqual(ci.normalize("A &amp; B  X "), ci.normalize(" a & B x"))
+
+
+def add(directory, r, ticker="AB"):
+    directory.add(
+        {"CIK Number": str(r.cik), "Series ID": r.series, "Class ID": r.cl, "Class Ticker": ticker}
+    )
+
+
+class DirectoryTest(unittest.TestCase):
+    def test_exact_identity_with_missing_middle_year(self):
+        x, y = reg.Registry(), reg.Registry()
+        add(x, item())
+        add(y, item(C2))
+        info = reg.track([item()], {"a": x, "b": y, "c": x})
+        self.assertEqual(info["exact_history"], {"101": 1})
+        self.assertEqual(info["membership"]["b"], {"series_only": 1})
+        self.assertEqual(info["ever_pair"], 1)
+
+    def test_directory_has_no_fact_for_economic_continuity(self):
+        x = reg.Registry()
+        add(x, item(), "[NULL]")
+        add(x, item(), "[NULL]")
+        add(x, item(cik=987), "ab")
+        add(x, item(cl="z"), "cd")
+        self.assertEqual(reg.label_stage(item(), x), "one_wrong")
+        self.assertEqual(reg.membership(item(), x), "all_three")
+        self.assertEqual(reg.membership(item(cik=100), x), "pair_only")
+        self.assertEqual(x.tally()["class_id_conflicts"], 1)
+        self.assertEqual(x.tally()["rows"], 4)
+        self.assertEqual(
+            x.tally()["status"],
+            {"valid": 2, "repeated": 1, "incomplete_id": 1, "blank_ticker_among_valid_rows": 2},
+        )
+
+    def test_ticker_multiple_wrong_blank_missing(self):
+        x = reg.Registry()
+        add(x, item(C2))
+        self.assertEqual(reg.label_stage(item(), x), "one_wrong")
+        add(x, item())
+        self.assertEqual(reg.label_stage(item(), x), "multiple_including_id")
+        self.assertEqual(reg.label_stage(item(cik=3), x), "multiple_excluding_id")
+        self.assertEqual(reg.label_stage(replace(item(), labels=("a", "a", "")), x), "blank")
+        self.assertEqual(
+            reg.label_stage(replace(item(), labels=("a", "a", "xyz")), x), "not_in_directory"
+        )
+        z = reg.symbols([item(), item(C2)], x)
+        self.assertEqual(z["unique_nonblank"], 0)
+        self.assertEqual(z["distinct_nonblank"], 1)
+        self.assertEqual(z["matched_links_before_resolving"], 4)
+        self.assertEqual(z["distinct_ids_before_resolving"], 2)
+        self.assertEqual(x.tally()["ticker_has_multiple_ids"], 1)

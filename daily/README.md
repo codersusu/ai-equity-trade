@@ -92,7 +92,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 .venv/bin/python -m audit.fund_continuity
 ```
 
-最后一项[双向核查](RESULTS.md#站在十年前还能找到多少相同份额)仅用两份年包。单独加 `--fetch` 时只需约 143 MB。4,556 个早期代表份额中仅 1,959 个能接上相同注册人和份额的十年披露。缺失不等于清盘。
+`audit.fund_continuity` 的[双向核查](RESULTS.md#站在十年前还能找到多少相同份额)仅用两份年包。单独加 `--fetch` 时只需约 143 MB。4,556 个早期代表份额中仅 1,959 个能接上相同注册人和份额的十年披露。缺失不等于清盘。另可运行 `.venv/bin/python -m audit.continuity_register`，它也复算双向核查，另需主清单中 2019–2021 三个 SEC 目录。加 `--fetch` 时可以只取这五份输入。
 
 ### 加拿大和美国基金持仓核对
 

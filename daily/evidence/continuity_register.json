@@ -1,0 +1,279 @@
+{
+  "directory": {
+    "series_2019": {
+      "class_id_conflicts": 0,
+      "pairs": 44894,
+      "rows": 44894,
+      "series": 14990,
+      "status": {
+        "blank_ticker_among_valid_rows": 13704,
+        "valid": 44894
+      },
+      "ticker_has_multiple_ids": 117,
+      "ticker_strings": 31073
+    },
+    "series_2020": {
+      "class_id_conflicts": 0,
+      "pairs": 43194,
+      "rows": 43194,
+      "series": 14781,
+      "status": {
+        "blank_ticker_among_valid_rows": 12740,
+        "valid": 43194
+      },
+      "ticker_has_multiple_ids": 178,
+      "ticker_strings": 30276
+    },
+    "series_2021": {
+      "class_id_conflicts": 0,
+      "pairs": 42209,
+      "rows": 42209,
+      "series": 14764,
+      "status": {
+        "blank_ticker_among_valid_rows": 12419,
+        "valid": 42209
+      },
+      "ticker_has_multiple_ids": 124,
+      "ticker_strings": 29666
+    }
+  },
+  "directory_sha256": {
+    "series_2019": "b675c5e4f027c0afc2cdf86df2275fbc0832a4106eb23c88e78e738572c59b5d",
+    "series_2020": "69d5c01312086c3f118c121738d97344c697daf057156b4a7956bce2754f7844",
+    "series_2021": "19e92dde3de3a37b40d904e7f22eed5b22f60d7498c3494d329c4562881b3437"
+  },
+  "earlier": {
+    "ever_pair": 3242,
+    "ever_series": 3310,
+    "exact_history": {
+      "000": 1314,
+      "100": 136,
+      "101": 2,
+      "110": 160,
+      "111": 2944
+    },
+    "membership": {
+      "series_2019": {
+        "absent": 1246,
+        "all_three": 3242,
+        "series_only": 68
+      },
+      "series_2020": {
+        "absent": 1390,
+        "all_three": 3104,
+        "series_only": 62
+      },
+      "series_2021": {
+        "absent": 1552,
+        "all_three": 2946,
+        "series_only": 58
+      }
+    },
+    "n": 4556
+  },
+  "earlier_by_rr_status": {
+    "class_absent": {
+      "ever_pair": 16,
+      "ever_series": 68,
+      "exact_history": {
+        "000": 52,
+        "100": 2,
+        "110": 1,
+        "111": 13
+      },
+      "membership": {
+        "series_2019": {
+          "all_three": 16,
+          "series_only": 52
+        },
+        "series_2020": {
+          "all_three": 14,
+          "series_only": 54
+        },
+        "series_2021": {
+          "all_three": 13,
+          "series_only": 55
+        }
+      },
+      "n": 68
+    },
+    "matched": {
+      "ever_pair": 1958,
+      "ever_series": 1958,
+      "exact_history": {
+        "000": 1,
+        "111": 1958
+      },
+      "membership": {
+        "series_2019": {
+          "absent": 1,
+          "all_three": 1958
+        },
+        "series_2020": {
+          "absent": 1,
+          "all_three": 1958
+        },
+        "series_2021": {
+          "absent": 1,
+          "all_three": 1958
+        }
+      },
+      "n": 1959
+    },
+    "no_dated_one_year": {
+      "ever_pair": 580,
+      "ever_series": 580,
+      "exact_history": {
+        "111": 580
+      },
+      "membership": {
+        "series_2019": {
+          "all_three": 580
+        },
+        "series_2020": {
+          "all_three": 580
+        },
+        "series_2021": {
+          "all_three": 580
+        }
+      },
+      "n": 580
+    },
+    "no_eligible_scn": {
+      "ever_pair": 214,
+      "ever_series": 214,
+      "exact_history": {
+        "111": 214
+      },
+      "membership": {
+        "series_2019": {
+          "all_three": 214
+        },
+        "series_2020": {
+          "all_three": 214
+        },
+        "series_2021": {
+          "all_three": 214
+        }
+      },
+      "n": 214
+    },
+    "no_ten_in_first_dated": {
+      "ever_pair": 2,
+      "ever_series": 2,
+      "exact_history": {
+        "111": 2
+      },
+      "membership": {
+        "series_2019": {
+          "all_three": 2
+        },
+        "series_2020": {
+          "all_three": 2
+        },
+        "series_2021": {
+          "all_three": 2
+        }
+      },
+      "n": 2
+    },
+    "series_absent": {
+      "ever_pair": 472,
+      "ever_series": 488,
+      "exact_history": {
+        "000": 1261,
+        "100": 134,
+        "101": 2,
+        "110": 159,
+        "111": 177
+      },
+      "membership": {
+        "series_2019": {
+          "absent": 1245,
+          "all_three": 472,
+          "series_only": 16
+        },
+        "series_2020": {
+          "absent": 1389,
+          "all_three": 336,
+          "series_only": 8
+        },
+        "series_2021": {
+          "absent": 1551,
+          "all_three": 179,
+          "series_only": 3
+        }
+      },
+      "n": 1733
+    }
+  },
+  "earlier_ticker_to_last": {
+    "by_id_presence": {
+      "absent": {
+        "blank": 554,
+        "multiple_excluding_id": 1,
+        "not_in_directory": 889,
+        "one_wrong": 108
+      },
+      "all_three": {
+        "blank": 999,
+        "multiple_including_id": 6,
+        "not_in_directory": 68,
+        "one_correct": 1865,
+        "one_wrong": 8
+      },
+      "pair_only": {},
+      "series_only": {
+        "blank": 19,
+        "not_in_directory": 38,
+        "one_wrong": 1
+      }
+    },
+    "distinct_ids_before_resolving": 1996,
+    "distinct_nonblank": 2984,
+    "linkage": {
+      "blank": 1572,
+      "multiple_excluding_id": 1,
+      "multiple_including_id": 6,
+      "not_in_directory": 995,
+      "one_correct": 1865,
+      "one_wrong": 117
+    },
+    "matched_links_before_resolving": 1996,
+    "n": 4556,
+    "nonblank": 2984,
+    "unique_nonblank": 2984
+  },
+  "interpretation": "Different calendar snapshots and archives. Exact reporting keys are not proof of trading, economic continuity or live operation.",
+  "later": {
+    "ever_pair": 4471,
+    "ever_series": 4471,
+    "exact_history": {
+      "000": 8,
+      "001": 64,
+      "011": 21,
+      "100": 1,
+      "110": 1,
+      "111": 4384
+    },
+    "membership": {
+      "series_2019": {
+        "absent": 73,
+        "all_three": 4386,
+        "series_only": 20
+      },
+      "series_2020": {
+        "absent": 55,
+        "all_three": 4406,
+        "series_only": 18
+      },
+      "series_2021": {
+        "absent": 10,
+        "all_three": 4469
+      }
+    },
+    "n": 4479
+  },
+  "prior_sha256": "d2848fe266019acd1b10f6e095fa1c6b4b4bc24b544be759312554613486f071",
+  "spec_sha256": "d54a357ed2a8a92c728d16f910af82c592745e34a172458e72569264c601a7d8"
+}
