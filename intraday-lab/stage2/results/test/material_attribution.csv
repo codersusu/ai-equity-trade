@@ -1,0 +1,13 @@
+window,group,selected,trades,net_usd
+earlier,qualifies,2,2,86.57158799999979
+earlier,rest,43,42,2608.430122000006
+develop,qualifies,3,3,-1001.143627999996
+develop,rest,55,55,-175.730335999978
+validate,qualifies,8,8,386.0808700000009
+validate,rest,139,138,8104.533671600082
+test,qualifies,4,4,4719.353577999997
+test,rest,74,74,4506.112500000032
+summer,qualifies,3,3,-364.1496660227117
+summer,rest,115,115,-6442.27332234852
+later,qualifies,16,16,3111.17158285409
+later,rest,183,178,841.0597563482357
