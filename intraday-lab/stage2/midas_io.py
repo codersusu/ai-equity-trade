@@ -23,6 +23,9 @@ KEYS = ["Date", "Ticker", "Security", "McapRank"]
 
 
 def url(q):
+    # The SEC catalog links this one quarter under a different directory.
+    if q == pd.Period("2019Q4"):
+        return "https://www.sec.gov/files/node/add/data_distribution/individual_security_2019_q4.zip"
     return ("https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/"
             f"individual_security_{q.year}_q{q.quarter}.zip")
 
