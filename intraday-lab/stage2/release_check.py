@@ -49,9 +49,9 @@ def primary(root):
     return t
 
 
-def later(root):
-    t = pd.read_csv(root/"test/later_trades.csv.gz", keep_default_na=False)
-    return t[t.rule.str.startswith("N.") & t.scenario.eq("base")].assign(window="later")
+def later(root, sample="later"):
+    t = pd.read_csv(root/f"test/{sample}_trades.csv.gz", keep_default_na=False)
+    return t[t.rule.str.startswith("N.") & t.scenario.eq("base")].assign(window=sample)
 
 
 def address(cik, accession):
@@ -161,7 +161,7 @@ def explain(x):
 
 
 def run(root=OUT, sample="primary", download=False):
-    x = (primary if sample == "primary" else later)(root)
+    x = primary(root) if sample == "primary" else later(root, sample)
     x = x.rename(columns={"event": "accession"})
     x["cik"] = x.cik.astype(int)
     cols = ["window", "rule", "date", "symbol", *KEYS, "pnl", "contribution", "net_bp"]
@@ -179,6 +179,6 @@ def run(root=OUT, sample="primary", download=False):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--out", type=Path, dest="root", default=OUT)
-    cli.add_argument("--sample", choices=["primary", "later"], default="primary")
+    cli.add_argument("--sample", choices=["primary", "later", "summer"], default="primary")
     cli.add_argument("--download", action="store_true")
     run(**vars(cli.parse_args()))

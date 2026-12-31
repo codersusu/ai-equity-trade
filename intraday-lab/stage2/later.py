@@ -25,7 +25,6 @@ RULES = ["N.up", "N.down", "N.break", "X.65", "X.sec"]
 SCENARIOS = ["base", "free", "stress", "stock15", "late", "stress_late", "10k", "outage5"]
 START, SWITCH = "2026-09-01", "2026-11-01"
 DAYS = CAL.dates
-ORD = DAYS.to_numpy("datetime64[D]").astype("i8")
 OBS = np.flatnonzero(DAYS >= START)
 STAGE = np.flatnonzero((DAYS >= START) & CAL.full)
 PRIORS = [("2025q3", False), ("2025q4", False), ("2026q1", False), ("2026q2", True)]
@@ -34,9 +33,11 @@ OLD = set(old_pool())
 
 def book(quarter):
     """Lag the availability of the two new SEC bulk snapshots."""
-    if quarter not in ("2026q2", "2026q3"):
+    if quarter not in ("2026q1", "2026q2", "2026q3"):
         raise ValueError(quarter)
     blocks = PRIORS+([("2026q3", True)] if quarter == "2026q3" else [])
+    if quarter == "2026q1":
+        blocks = [("2025q2", False)]+PRIORS[:-1]
     link, report = [], []
     for q, extra in blocks:
         folder = DEST if extra else insiders.DEST
@@ -55,20 +56,22 @@ def book(quarter):
     return Identity(seen.loc[seen.date <= cutoff], data.loc[data.date <= cutoff])
 
 
-def overnight(data):
-    cut = DAYS+pd.Timedelta(hours=9, minutes=15)
-    records = data[data.reported_et.between(pd.Timestamp("2026-08-31 16:00"), cut[-1])].copy()
+def overnight(data, cal=CAL, first=STAGE[0]):
+    assert first > 0
+    cut = cal.dates+pd.Timedelta(hours=9, minutes=15)
+    start = cal.dates[first-1]+pd.Timedelta(hours=16)
+    records = data[data.reported_et.between(start, cut[-1])].copy()
     i = cut.searchsorted(records.reported_et)
     assert (i > 0).all()
-    recorded = records.reported_et.ge(DAYS[i-1]+pd.Timedelta(hours=16))
+    recorded = records.reported_et.ge(cal.dates[i-1]+pd.Timedelta(hours=16))
     records["i"] = i
-    return records[recorded & CAL.full[i] & CAL.full[i-1]].copy()
+    return records[recorded & cal.full[i] & cal.full[i-1]].copy()
 
 
-def features(panel):
+def features(panel, cal=CAL, stage=STAGE):
     """All history uses the full grid of days, including missing vendor rows."""
     assert not panel.duplicated(["symbol", "day"]).any()
-    assert len(panel) == panel.symbol.nunique()*int(CAL.full.sum())
+    assert len(panel) == panel.symbol.nunique()*int(cal.full.sum())
     hist = panel.loc[~panel.symbol.isin(FUNDS)].copy()
     assert hist.groupby("symbol", sort=False).day.apply(lambda x: x.is_monotonic_increasing).all()
     hist.loc[hist.bars < 60, "dollars"] = np.nan
@@ -76,21 +79,22 @@ def features(panel):
     for k, field in [("dollars", "liquidity"), ("dv15", "median15")]:
         hist[field] = old[k].groupby(hist.symbol, sort=False).rolling(20, min_periods=16).median().droplevel(0)
     hist["rv"] = hist.dv15/hist.median15
-    hist["gap"] = (hist.o0/old.close-1).where(CAL.full[hist.day.to_numpy()-1])
+    hist["gap"] = (hist.o0/old.close-1).where(cal.full[hist.day.to_numpy()-1])
     hist["early"] = hist.c14/hist.o0-1
     hist["breakout"] = hist.c4.gt(hist.o0) & hist.c14.gt(hist.h5)
     hist["ready"] = hist.c14.ge(10.) & hist.cap15.ge(1) & hist.dv15.notna()
     fields = "symbol day ready breakout gap early rv liquidity cap15 c14 dv15 bars".split()
-    return hist.loc[hist.day.isin(STAGE), fields].rename(columns={"day": "i"}).reset_index(drop=True)
+    return hist.loc[hist.day.isin(stage), fields].rename(columns={"day": "i"}).reset_index(drop=True)
 
 
-def identities(day_ids, quarter, events, grid):
+def identities(day_ids, quarter, events, grid, cal=CAL):
     ref = book(quarter)
+    ordinal = cal.dates.to_numpy("datetime64[D]").astype("i8")
     selected = events[events.i.isin(day_ids)].copy()
-    selected["symbol"], selected["sic"] = ref.symbols_for(selected.cik.to_numpy(), ORD[selected.i])
+    selected["symbol"], selected["sic"] = ref.symbols_for(selected.cik.to_numpy(), ordinal[selected.i])
     roster = pd.Index(sorted(set(ref.symbols)-set(FUNDS)))
     codes = ref.symbols.get_indexer(roster)+1
-    known, sector = ref.resolve(codes[None, :], ORD[day_ids, None])
+    known, sector = ref.resolve(codes[None, :], ordinal[day_ids, None])
     mask = (known > 0) & (sector > 0)
     g = grid[grid.i.isin(day_ids)].copy()
     s = roster.get_indexer(g.symbol)
@@ -110,7 +114,7 @@ def identities(day_ids, quarter, events, grid):
         intent = selected[selected.i.eq(i)]
         available = g[g.i.eq(i)]
         quoted = y[y.i.eq(i)]
-        counts.append(dict(date=DAYS[i], quarter=quarter, filings=len(intent),
+        counts.append(dict(date=cal.dates[i], quarter=quarter, filings=len(intent),
              located=int(intent.symbol.ne("").sum()), reported=int(intent.sic.gt(0).sum()),
              unique_links=len(quoted), in_vendor=int(quoted.bars.notna().sum()),
              price_obs=int(quoted.dv15.notna().sum()), liquid=int(quoted.large.eq(True).sum()),
@@ -122,7 +126,7 @@ def identities(day_ids, quarter, events, grid):
     return g, counts
 
 
-def select(g):
+def select(g, *, days=DAYS, stage=STAGE):
     event = g.accession.notna()
     broad = g.sec & g.rv.ge(2)
     high = broad & g.early.gt(0) & event
@@ -137,16 +141,16 @@ def select(g):
         m = masks[rule]
         ix = choose(g, m, g.rv).index
         chosen.append(g.loc[ix].assign(rule=rule))
-        frequency.append(g[m].groupby("i").size().reindex(STAGE, fill_value=0).rename(rule))
+        frequency.append(g[m].groupby("i").size().reindex(stage, fill_value=0).rename(rule))
     freqs = pd.concat(frequency, axis=1)
-    freqs["date"] = DAYS[STAGE]
+    freqs["date"] = days[stage]
     t = pd.concat(chosen, ignore_index=True)
-    t["date"] = DAYS[t.i]
+    t["date"] = days[t.i]
     t["event"] = t.accession.fillna("")
     return t, freqs
 
 
-def execute(t, name, scenario):
+def execute(t, name, scenario, sessions=DAYS[OBS]):
     """Iterate attributed net cash flows without using intraday proceeds."""
     initial = 10000. if scenario == "10k" else 30000.
     cash = equity = initial
@@ -157,7 +161,7 @@ def execute(t, name, scenario):
     for z in t[t.rule.eq(name)].itertuples():
         orders[z.date].append(z)
     labels = dict(rule=name, scenario=scenario)
-    for dt in DAYS[OBS]:
+    for dt in sessions:
         cash += due.pop(dt, 0.)
         np.testing.assert_allclose(cash+sum(due.values()), equity, atol=1e-7, rtol=0.)
         start = cash
@@ -223,20 +227,24 @@ def run(root=OUT):
     # Orders have already been selected. Do not rank using print availability.
     records = raw.rename(columns={"day": "i"})["i symbol o20 o25 v20 v25 x385 v385 last".split()]
     fixed = chosen.merge(records, on=["i", "symbol"], how="left", validate="m:1")
+    files(fixed, out, "later", DAYS[OBS])
+    print("Later period", len(coverage), "full sessions,", len(chosen), "plans", flush=True)
+
+
+def files(fixed, out, sample, sessions):
     summaries, accounts, trades, misses = [], [], [], []
     for name in RULES:
         for scenario in SCENARIOS:
-            report, days, success, failures = execute(fixed, name, scenario)
+            report, days, success, failures = execute(fixed, name, scenario, sessions)
             summaries.append(report)
             accounts.extend(days)
             trades.extend(success)
             misses.extend(failures)
     failed = "rule scenario date symbol event cik qty entry reason".split()
-    publish(pd.DataFrame(summaries), out/"later_summary.csv", precision="%.14g")
-    publish(pd.DataFrame(accounts), out/"later_daily.csv.gz", precision="%.16g")
-    publish(pd.DataFrame(trades), out/"later_trades.csv.gz", precision="%.14g")
-    publish(pd.DataFrame(misses, columns=failed), out/"later_missed.csv")
-    print("Later period", len(coverage), "full sessions,", len(chosen), "plans", flush=True)
+    publish(pd.DataFrame(summaries), out/f"{sample}_summary.csv", precision="%.14g")
+    publish(pd.DataFrame(accounts), out/f"{sample}_daily.csv.gz", precision="%.16g")
+    publish(pd.DataFrame(trades), out/f"{sample}_trades.csv.gz", precision="%.14g")
+    publish(pd.DataFrame(misses, columns=failed), out/f"{sample}_missed.csv")
 
 
 if __name__ == "__main__":

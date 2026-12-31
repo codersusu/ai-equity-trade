@@ -36,15 +36,15 @@ SEC = {q+"-"+kind: (url, size)
            ("data", fundamentals.BASE+q+".zip", b)]}
 
 
-def span(start, end):
+def span(start, end, *, source=SOURCE, total=TOTAL):
     """Exclusive end. Reject silent truncation and whole-file responses."""
     result = io.BytesIO()
     for lo in range(start, end, 32*1024**2):
         hi = min(end, lo+32*1024**2)-1
-        wanted = f"bytes {lo}-{hi}/{TOTAL}"
+        wanted = f"bytes {lo}-{hi}/{total}"
         for i in range(5):
             try:
-                req = Request(SOURCE, headers={"User-Agent": UA, "Range": f"bytes={lo}-{hi}"})
+                req = Request(source, headers={"User-Agent": UA, "Range": f"bytes={lo}-{hi}"})
                 with urlopen(req, timeout=220) as r:
                     if r.status != 206 or r.headers.get("Content-Range", "") != wanted:
                         raise IOError("Unexpected range")
@@ -99,9 +99,12 @@ def members(index, section):
     assert contents[chosen[0]].header_offset+DIRECTORY == BEGIN
     assert contents[chosen[-1]+1].header_offset+DIRECTORY == END
     assert len({contents[j].filename for j in chosen}) == len(chosen)
-    for j in chosen:
-        p = contents[j]
-        section.seek(p.header_offset+DIRECTORY-BEGIN)
+    yield from decode([contents[j] for j in chosen], section, DIRECTORY-BEGIN)
+
+
+def decode(entries, section, offset):
+    for p in entries:
+        section.seek(p.header_offset+offset)
         # Parse only the local file name and extra length, not an arbitrary
         # extraction path. Size and CRC come from the central directory.
         header = section.read(30)
@@ -117,13 +120,13 @@ def members(index, section):
         yield p.filename, raw
 
 
-def stamps():
-    d = CAL.dates[CAL.full].tz_localize("America/New_York")+pd.Timedelta(hours=9, minutes=30)
+def stamps(cal=CAL):
+    d = cal.dates[cal.full].tz_localize("America/New_York")+pd.Timedelta(hours=9, minutes=30)
     offsets = pd.to_timedelta(np.arange(78)*5, unit="min")
     return pd.Index((d.repeat(78)+np.tile(offsets, len(d))).tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%S%z"))
 
 
-def reduce_bars(x, name, grid, stats):
+def reduce_bars(x, name, grid, stats, cal=CAL):
     """Keep 5-minute prices for the fixed clocks and independent daily totals."""
     stats["rows"] += len(x)
     a = grid.get_indexer(x.Datetime)
@@ -142,7 +145,7 @@ def reduce_bars(x, name, grid, stats):
     o, h, _, c, v = cube.T.reshape(5, -1, 78)
     bars = np.isfinite(o).sum(axis=1)
     final = 77-np.isfinite(o[:, ::-1]).argmax(1)
-    return pd.DataFrame(dict(symbol=name, day=np.flatnonzero(CAL.full).astype("int16"),
+    return pd.DataFrame(dict(symbol=name, day=np.flatnonzero(cal.full).astype("int16"),
         bars=bars.astype("int16"), dollars=np.nansum(c*v, axis=1),
         dv15=(c[:, :3]*v[:, :3]).sum(axis=1), o0=o[:, 0], h5=h[:, 0], c4=c[:, 0], c14=c[:, 2],
         cap15=np.floor(v[:, 2]*.01), close=c[:, -1], o20=o[:, 4], v20=v[:, 4], o25=o[:, 5],
