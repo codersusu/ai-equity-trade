@@ -1,0 +1,575 @@
+{
+  "cases": {
+    "A03": {
+      "011": {
+        "note": "headline_quarter_earnings",
+        "position": {
+          "cell": null,
+          "offset": 331,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "015": {
+        "note": "contingent_credit",
+        "position": {
+          "cell": null,
+          "offset": 510,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      },
+      "019": {
+        "note": "quarter_net_income",
+        "position": {
+          "cell": null,
+          "offset": 802,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "A04": {
+      "008": {
+        "note": "current_net_income",
+        "position": {
+          "cell": null,
+          "offset": 559,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "014": {
+        "note": "prior_adjusted",
+        "position": {
+          "cell": null,
+          "offset": 867,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      }
+    },
+    "A05": {
+      "009": {
+        "note": "current_common",
+        "position": {
+          "cell": null,
+          "offset": 370,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "A07": {
+      "007": {
+        "note": "current_common",
+        "position": {
+          "cell": null,
+          "offset": 412,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "A08": {
+      "041": {
+        "note": "prior_adjusted",
+        "position": {
+          "cell": null,
+          "offset": 2434,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      },
+      "225": {
+        "note": "current_quarter_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 13282,
+          "row": 23,
+          "table": 6
+        },
+        "status": "supported_table"
+      }
+    },
+    "A11": {},
+    "A12": {
+      "012": {
+        "note": "gaap_headline",
+        "position": {
+          "cell": 3,
+          "offset": 346,
+          "row": 1,
+          "table": 1
+        },
+        "status": "supported_prose"
+      },
+      "015": {
+        "note": "gaap_quarter",
+        "position": {
+          "cell": null,
+          "offset": 518,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "167": {
+        "note": "fiscal_quarter_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 10474,
+          "row": 37,
+          "table": 7
+        },
+        "status": "supported_table"
+      }
+    },
+    "A15": {
+      "011": {
+        "note": "continuing_operations",
+        "position": {
+          "cell": 2,
+          "offset": 278,
+          "row": 2,
+          "table": 1
+        },
+        "status": "metric"
+      },
+      "139": {
+        "note": "pension_item",
+        "position": {
+          "cell": null,
+          "offset": 8216,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      },
+      "142": {
+        "note": "earlier_pension_item",
+        "position": {
+          "cell": null,
+          "offset": 8327,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      }
+    },
+    "B03": {
+      "008": {
+        "note": "current_quarter_diluted",
+        "position": {
+          "cell": null,
+          "offset": 370,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "024": {
+        "note": "ongoing_adjusted",
+        "position": {
+          "cell": null,
+          "offset": 1330,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      }
+    },
+    "B07": {
+      "076": {
+        "note": "combined_loss_current_quarter",
+        "position": {
+          "cell": 4,
+          "offset": 10501,
+          "row": 20,
+          "table": 1
+        },
+        "status": "supported_table"
+      }
+    },
+    "B10": {
+      "006": {
+        "note": "quarter_net_loss",
+        "position": {
+          "cell": null,
+          "offset": 347,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "B11": {
+      "014": {
+        "note": "gaap_headline",
+        "position": {
+          "cell": 4,
+          "offset": 442,
+          "row": 7,
+          "table": 1
+        },
+        "status": "supported_prose"
+      },
+      "031": {
+        "note": "gaap_quarter",
+        "position": {
+          "cell": null,
+          "offset": 1515,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "B12": {
+      "013": {
+        "note": "quarterly_loss_headline",
+        "position": {
+          "cell": 3,
+          "offset": 591,
+          "row": 1,
+          "table": 4
+        },
+        "status": "supported_prose"
+      },
+      "032": {
+        "note": "quarter_net_loss",
+        "position": {
+          "cell": null,
+          "offset": 1748,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "B14": {
+      "005": {
+        "note": "quarter_shareholder_loss",
+        "position": {
+          "cell": null,
+          "offset": 397,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "007": {
+        "note": "prior_year",
+        "position": {
+          "cell": null,
+          "offset": 548,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      }
+    },
+    "B15": {
+      "087": {
+        "note": "quarterly_common_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 2999,
+          "row": 20,
+          "table": 3
+        },
+        "status": "supported_table"
+      }
+    },
+    "C01": {
+      "012": {
+        "note": "sales_growth",
+        "position": {
+          "cell": 2,
+          "offset": 403,
+          "row": 2,
+          "table": 3
+        },
+        "status": "metric"
+      }
+    },
+    "C02": {
+      "007": {
+        "note": "continuing_operations",
+        "position": {
+          "cell": null,
+          "offset": 372,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      },
+      "036": {
+        "note": "prior_adjusted",
+        "position": {
+          "cell": null,
+          "offset": 3217,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      },
+      "761": {
+        "note": "total_operations_diluted",
+        "position": {
+          "cell": 5,
+          "offset": 26455,
+          "row": 44,
+          "table": 5
+        },
+        "status": "supported_table"
+      }
+    },
+    "C03": {
+      "010": {
+        "note": "quarter_common",
+        "position": {
+          "cell": null,
+          "offset": 513,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "C06": {
+      "031": {
+        "note": "fiscal_quarter_diluted",
+        "position": {
+          "cell": 3,
+          "offset": 887,
+          "row": 13,
+          "table": 1
+        },
+        "status": "supported_table"
+      },
+      "125": {
+        "note": "prior_nine_months",
+        "position": {
+          "cell": null,
+          "offset": 7743,
+          "row": null,
+          "table": null
+        },
+        "status": "period"
+      }
+    },
+    "C07": {
+      "214": {
+        "note": "prior_basic_six_months",
+        "position": {
+          "cell": 13,
+          "offset": 22823,
+          "row": 20,
+          "table": 4
+        },
+        "status": "period"
+      },
+      "215": {
+        "note": "quarter_loss_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 22841,
+          "row": 21,
+          "table": 4
+        },
+        "status": "supported_table"
+      }
+    },
+    "C08": {
+      "010": {
+        "note": "quarter_net_income_headline",
+        "position": {
+          "cell": null,
+          "offset": 261,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      },
+      "014": {
+        "note": "quarter_net_income",
+        "position": {
+          "cell": null,
+          "offset": 918,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "C16": {
+      "012": {
+        "note": "continuing_operations",
+        "position": {
+          "cell": 2,
+          "offset": 304,
+          "row": 2,
+          "table": 2
+        },
+        "status": "metric"
+      },
+      "083": {
+        "note": "continuing_operations",
+        "position": {
+          "cell": 3,
+          "offset": 3813,
+          "row": 21,
+          "table": 12
+        },
+        "status": "metric"
+      }
+    },
+    "D03": {
+      "008": {
+        "note": "headline_quarter_earnings",
+        "position": {
+          "cell": 2,
+          "offset": 707,
+          "row": 2,
+          "table": 1
+        },
+        "status": "supported_prose"
+      },
+      "157": {
+        "note": "quarter_shareholder_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 14696,
+          "row": 23,
+          "table": 7
+        },
+        "status": "supported_table"
+      }
+    },
+    "D04": {
+      "011": {
+        "note": "total_earnings",
+        "position": {
+          "cell": null,
+          "offset": 654,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      },
+      "012": {
+        "note": "gaap_diluted",
+        "position": {
+          "cell": null,
+          "offset": 705,
+          "row": null,
+          "table": null
+        },
+        "status": "supported_prose"
+      }
+    },
+    "D05": {
+      "009": {
+        "note": "outside_earnings",
+        "position": {
+          "cell": null,
+          "offset": 167,
+          "row": null,
+          "table": null
+        },
+        "status": "metric"
+      }
+    },
+    "D06": {},
+    "D08": {
+      "142": {
+        "note": "prior_total_six_months",
+        "position": {
+          "cell": 14,
+          "offset": 12265,
+          "row": 19,
+          "table": 10
+        },
+        "status": "period"
+      },
+      "143": {
+        "note": "combined_loss_current_quarter",
+        "position": {
+          "cell": 3,
+          "offset": 12313,
+          "row": 21,
+          "table": 10
+        },
+        "status": "supported_table"
+      },
+      "147": {
+        "note": "shares_outstanding",
+        "position": {
+          "cell": 2,
+          "offset": 12417,
+          "row": 24,
+          "table": 10
+        },
+        "status": "metric"
+      }
+    },
+    "D09": {},
+    "D12": {
+      "055": {
+        "note": "prior_twelve_months_basic",
+        "position": {
+          "cell": 16,
+          "offset": 3105,
+          "row": 15,
+          "table": 2
+        },
+        "status": "period"
+      },
+      "056": {
+        "note": "current_quarter_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 3121,
+          "row": 16,
+          "table": 2
+        },
+        "status": "supported_table"
+      }
+    },
+    "D15": {},
+    "D16": {
+      "258": {
+        "note": "prior_basic_six_months",
+        "position": {
+          "cell": 16,
+          "offset": 20275,
+          "row": 31,
+          "table": 21
+        },
+        "status": "period"
+      },
+      "259": {
+        "note": "current_quarter_diluted",
+        "position": {
+          "cell": 4,
+          "offset": 20312,
+          "row": 34,
+          "table": 21
+        },
+        "status": "supported_table"
+      }
+    }
+  },
+  "codes_sha256": "c20fe9bc148cbd7fcdd67991e35d9c2ccf7cada9e5164e8ddd3bd7d5972fdeca",
+  "picks_sha256": "a22265dc8a7ed630680d0ffbaf199a23c0667a5411376dd5820ff81fafbc2d46",
+  "plan_sha256": "84fd27ec2db40d9a15c29f6fbd41e67b79ec47aeb18eb0579c8d5e98026bf88b"
+}
