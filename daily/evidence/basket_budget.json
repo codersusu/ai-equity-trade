@@ -1,0 +1,3752 @@
+{
+  "by_slots": {
+    "30": {
+      "cases": {
+        "1000": {
+          "amom_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "2.856000",
+              "cost_bp_marked_units": "105.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "2.720000",
+              "remaining_after_marked_cost_pct": "97.251440",
+              "reserved_pct": "2.801106",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "8.593306",
+              "uniform_expected_slots": "3.387097"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.136000",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "2.720000",
+              "remaining_after_marked_cost_pct": "97.278640",
+              "reserved_pct": "2.773386",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "8.593306",
+              "uniform_expected_slots": "3.387097"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "2.720000",
+              "remaining_after_marked_cost_pct": "97.280000",
+              "reserved_pct": "2.720000",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "8.593306",
+              "uniform_expected_slots": "3.387097"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "1.753920",
+              "uniform_expected_slots": "0.720000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "1.753920",
+              "uniform_expected_slots": "0.720000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "1.753920",
+              "uniform_expected_slots": "0.720000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.439120",
+              "uniform_expected_slots": "0.960000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.439120",
+              "uniform_expected_slots": "0.960000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.439120",
+              "uniform_expected_slots": "0.960000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.125440",
+              "uniform_expected_slots": "0.720000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.125440",
+              "uniform_expected_slots": "0.720000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "2.125440",
+              "uniform_expected_slots": "0.720000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.759750",
+              "cost_bp_marked_units": "105.000000",
+              "effective_names": "3.907818",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "9.295000",
+              "remaining_after_marked_cost_pct": "90.607402",
+              "reserved_pct": "9.577519",
+              "slots_with_units": 4,
+              "uniform_expected_notional_pct": "19.010515",
+              "uniform_expected_slots": "7.500000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.464750",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "3.907818",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "9.295000",
+              "remaining_after_marked_cost_pct": "90.700352",
+              "reserved_pct": "9.482739",
+              "slots_with_units": 4,
+              "uniform_expected_notional_pct": "19.010515",
+              "uniform_expected_slots": "7.500000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "3.907818",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "9.295000",
+              "remaining_after_marked_cost_pct": "90.705000",
+              "reserved_pct": "9.295000",
+              "slots_with_units": 4,
+              "uniform_expected_notional_pct": "19.437574",
+              "uniform_expected_slots": "7.500000"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "2.677500",
+              "cost_bp_marked_units": "105.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "2.550000",
+              "remaining_after_marked_cost_pct": "97.423225",
+              "reserved_pct": "2.628310",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "2.940000",
+              "uniform_expected_slots": "1.200000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.127500",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "2.550000",
+              "remaining_after_marked_cost_pct": "97.448725",
+              "reserved_pct": "2.602300",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "2.940000",
+              "uniform_expected_slots": "1.200000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "1.969563",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "5.824000",
+              "remaining_after_marked_cost_pct": "94.176000",
+              "reserved_pct": "5.824000",
+              "slots_with_units": 2,
+              "uniform_expected_notional_pct": "4.904400",
+              "uniform_expected_slots": "1.800000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.567300",
+              "uniform_expected_slots": "0.300000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.567300",
+              "uniform_expected_slots": "0.300000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.567300",
+              "uniform_expected_slots": "0.300000"
+            }
+          }
+        },
+        "10000": {
+          "amom_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "30.495405",
+              "cost_bp_marked_units": "43.622134",
+              "effective_names": "26.188953",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "69.908100",
+              "remaining_after_marked_cost_pct": "29.786946",
+              "reserved_pct": "71.608852",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "70.148688",
+              "uniform_expected_slots": "26.875000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.513515",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "26.148527",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "70.270300",
+              "remaining_after_marked_cost_pct": "29.694565",
+              "reserved_pct": "71.708436",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "72.410500",
+              "uniform_expected_slots": "27.500000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "26.138170",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "71.367700",
+              "remaining_after_marked_cost_pct": "28.632300",
+              "reserved_pct": "71.367700",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "74.095750",
+              "uniform_expected_slots": "27.500000"
+            }
+          },
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "27.077225",
+              "cost_bp_marked_units": "43.996174",
+              "effective_names": "23.245525",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "61.544500",
+              "remaining_after_marked_cost_pct": "38.184728",
+              "reserved_pct": "63.043686",
+              "slots_with_units": 24,
+              "uniform_expected_notional_pct": "65.274588",
+              "uniform_expected_slots": "25.294118"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.077225",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "23.245525",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "61.544500",
+              "remaining_after_marked_cost_pct": "38.424728",
+              "reserved_pct": "62.803686",
+              "slots_with_units": 24,
+              "uniform_expected_notional_pct": "65.274588",
+              "uniform_expected_slots": "25.294118"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "23.331357",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "64.299700",
+              "remaining_after_marked_cost_pct": "35.700300",
+              "reserved_pct": "64.299700",
+              "slots_with_units": 24,
+              "uniform_expected_notional_pct": "67.139824",
+              "uniform_expected_slots": "25.294118"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "24.971470",
+              "cost_bp_marked_units": "42.018715",
+              "effective_names": "21.523919",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "59.429400",
+              "remaining_after_marked_cost_pct": "40.320885",
+              "reserved_pct": "60.866508",
+              "slots_with_units": 22,
+              "uniform_expected_notional_pct": "57.754020",
+              "uniform_expected_slots": "22.200000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.025900",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "21.541801",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "60.518000",
+              "remaining_after_marked_cost_pct": "39.451741",
+              "reserved_pct": "61.757363",
+              "slots_with_units": 22,
+              "uniform_expected_notional_pct": "58.407180",
+              "uniform_expected_slots": "22.200000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "21.568699",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "61.611700",
+              "remaining_after_marked_cost_pct": "38.388300",
+              "reserved_pct": "61.611700",
+              "slots_with_units": 22,
+              "uniform_expected_notional_pct": "59.063400",
+              "uniform_expected_slots": "22.200000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "20.312400",
+              "cost_bp_marked_units": "43.920602",
+              "effective_names": "17.575090",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "46.248000",
+              "remaining_after_marked_cost_pct": "53.548876",
+              "reserved_pct": "47.375086",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "48.271440",
+              "uniform_expected_slots": "18.600000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.312400",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "17.575090",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "46.248000",
+              "remaining_after_marked_cost_pct": "53.728876",
+              "reserved_pct": "47.195086",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "48.271440",
+              "uniform_expected_slots": "18.600000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "18.518124",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "49.534800",
+              "remaining_after_marked_cost_pct": "50.465200",
+              "reserved_pct": "49.534800",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "51.229140",
+              "uniform_expected_slots": "19.200000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "22.689760",
+              "cost_bp_marked_units": "42.178038",
+              "effective_names": "19.395784",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "53.795200",
+              "remaining_after_marked_cost_pct": "45.977902",
+              "reserved_pct": "55.093433",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "73.957234",
+              "uniform_expected_slots": "26.129032"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.693160",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "19.387769",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "53.863200",
+              "remaining_after_marked_cost_pct": "46.109868",
+              "reserved_pct": "54.962768",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "75.044347",
+              "uniform_expected_slots": "26.370968"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "19.363693",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "54.753200",
+              "remaining_after_marked_cost_pct": "45.246800",
+              "reserved_pct": "54.753200",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "77.033565",
+              "uniform_expected_slots": "26.612903"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "18.208515",
+              "cost_bp_marked_units": "41.223435",
+              "effective_names": "15.778392",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.170300",
+              "remaining_after_marked_cost_pct": "55.647615",
+              "reserved_pct": "45.234526",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "62.924424",
+              "uniform_expected_slots": "23.520000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.208515",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "15.778392",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.170300",
+              "remaining_after_marked_cost_pct": "55.807615",
+              "reserved_pct": "45.074526",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "63.081024",
+              "uniform_expected_slots": "23.520000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "15.778392",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.170300",
+              "remaining_after_marked_cost_pct": "55.829700",
+              "reserved_pct": "44.170300",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "63.993576",
+              "uniform_expected_slots": "23.520000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "18.157895",
+              "cost_bp_marked_units": "42.073166",
+              "effective_names": "15.681116",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "43.157900",
+              "remaining_after_marked_cost_pct": "56.660521",
+              "reserved_pct": "44.200609",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "63.077208",
+              "uniform_expected_slots": "23.760000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.212325",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "15.699029",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.246500",
+              "remaining_after_marked_cost_pct": "55.731377",
+              "reserved_pct": "45.151464",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "63.394320",
+              "uniform_expected_slots": "23.760000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "15.699029",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.246500",
+              "remaining_after_marked_cost_pct": "55.753500",
+              "reserved_pct": "44.246500",
+              "slots_with_units": 16,
+              "uniform_expected_notional_pct": "64.737384",
+              "uniform_expected_slots": "23.760000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "19.078950",
+              "cost_bp_marked_units": "45.886024",
+              "effective_names": "16.434455",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "41.579000",
+              "remaining_after_marked_cost_pct": "58.230210",
+              "reserved_pct": "42.600405",
+              "slots_with_units": 17,
+              "uniform_expected_notional_pct": "56.314944",
+              "uniform_expected_slots": "21.840000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.078950",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "16.434455",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "41.579000",
+              "remaining_after_marked_cost_pct": "58.400210",
+              "reserved_pct": "42.430405",
+              "slots_with_units": 17,
+              "uniform_expected_notional_pct": "56.576112",
+              "uniform_expected_slots": "21.840000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "16.434455",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "41.579000",
+              "remaining_after_marked_cost_pct": "58.421000",
+              "reserved_pct": "41.579000",
+              "slots_with_units": 17,
+              "uniform_expected_notional_pct": "58.450944",
+              "uniform_expected_slots": "22.080000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "30.765000",
+              "cost_bp_marked_units": "40.856574",
+              "effective_names": "26.497672",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "75.300000",
+              "remaining_after_marked_cost_pct": "24.392350",
+              "reserved_pct": "77.106599",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "84.120110",
+              "uniform_expected_slots": "29.117647"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.765000",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "26.497672",
+              "fewer_units_than_preceding_mode": 3,
+              "notional_pct": "75.300000",
+              "remaining_after_marked_cost_pct": "24.662350",
+              "reserved_pct": "76.836599",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "84.184235",
+              "uniform_expected_slots": "29.117647"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "26.451132",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "75.825100",
+              "remaining_after_marked_cost_pct": "24.174900",
+              "reserved_pct": "75.825100",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "86.154816",
+              "uniform_expected_slots": "29.117647"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "28.343120",
+              "cost_bp_marked_units": "42.390222",
+              "effective_names": "24.272391",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "66.862400",
+              "remaining_after_marked_cost_pct": "32.854169",
+              "reserved_pct": "68.479498",
+              "slots_with_units": 25,
+              "uniform_expected_notional_pct": "64.632540",
+              "uniform_expected_slots": "24.600000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.343120",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "24.272391",
+              "fewer_units_than_preceding_mode": 4,
+              "notional_pct": "66.862400",
+              "remaining_after_marked_cost_pct": "33.104169",
+              "reserved_pct": "68.229498",
+              "slots_with_units": 25,
+              "uniform_expected_notional_pct": "64.632540",
+              "uniform_expected_slots": "24.600000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "24.351314",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "69.915200",
+              "remaining_after_marked_cost_pct": "30.084800",
+              "reserved_pct": "69.915200",
+              "slots_with_units": 25,
+              "uniform_expected_notional_pct": "71.557560",
+              "uniform_expected_slots": "25.800000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "33.730110",
+              "cost_bp_marked_units": "45.213291",
+              "effective_names": "29.173969",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "74.602200",
+              "remaining_after_marked_cost_pct": "25.060499",
+              "reserved_pct": "76.429146",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "75.689820",
+              "uniform_expected_slots": "28.500000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.730110",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.173969",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "74.602200",
+              "remaining_after_marked_cost_pct": "25.360499",
+              "reserved_pct": "76.129146",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "75.689820",
+              "uniform_expected_slots": "28.500000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.173969",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "74.602200",
+              "remaining_after_marked_cost_pct": "25.397800",
+              "reserved_pct": "74.602200",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "76.135920",
+              "uniform_expected_slots": "28.500000"
+            }
+          }
+        },
+        "100000": {
+          "amom_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.756172",
+              "cost_bp_marked_units": "8.153796",
+              "effective_names": "29.980059",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.123450",
+              "remaining_after_marked_cost_pct": "4.798988",
+              "reserved_pct": "97.100741",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.308144",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.756172",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.980059",
+              "fewer_units_than_preceding_mode": 16,
+              "notional_pct": "95.123450",
+              "remaining_after_marked_cost_pct": "4.828988",
+              "reserved_pct": "97.070741",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.308144",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.975548",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "97.296780",
+              "remaining_after_marked_cost_pct": "2.703220",
+              "reserved_pct": "97.296780",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "97.581631",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.723466",
+              "cost_bp_marked_units": "8.175634",
+              "effective_names": "29.963391",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "94.469330",
+              "remaining_after_marked_cost_pct": "5.453435",
+              "reserved_pct": "96.433167",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.576794",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.723466",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.963391",
+              "fewer_units_than_preceding_mode": 12,
+              "notional_pct": "94.469330",
+              "remaining_after_marked_cost_pct": "5.483435",
+              "reserved_pct": "96.403167",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.576794",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.948520",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "96.074580",
+              "remaining_after_marked_cost_pct": "3.925420",
+              "reserved_pct": "96.074580",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "96.465653",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.695738",
+              "cost_bp_marked_units": "8.194386",
+              "effective_names": "29.964017",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "93.914770",
+              "remaining_after_marked_cost_pct": "6.008273",
+              "reserved_pct": "95.868695",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "93.876324",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.701182",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.962352",
+              "fewer_units_than_preceding_mode": 10,
+              "notional_pct": "94.023630",
+              "remaining_after_marked_cost_pct": "5.929358",
+              "reserved_pct": "95.949781",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "93.941640",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.945162",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.322550",
+              "remaining_after_marked_cost_pct": "4.677450",
+              "reserved_pct": "95.322550",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.112816",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.586472",
+              "cost_bp_marked_units": "8.270488",
+              "effective_names": "29.635924",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "91.729430",
+              "remaining_after_marked_cost_pct": "8.194705",
+              "reserved_pct": "93.638831",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "92.785314",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.586472",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.635924",
+              "fewer_units_than_preceding_mode": 6,
+              "notional_pct": "91.729430",
+              "remaining_after_marked_cost_pct": "8.224705",
+              "reserved_pct": "93.608831",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "92.785314",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.710886",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "93.866400",
+              "remaining_after_marked_cost_pct": "6.133600",
+              "reserved_pct": "93.866400",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.164614",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.843039",
+              "cost_bp_marked_units": "8.338267",
+              "effective_names": "29.932678",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "94.060780",
+              "remaining_after_marked_cost_pct": "5.860790",
+              "reserved_pct": "96.015638",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.902391",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.715599",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.933013",
+              "fewer_units_than_preceding_mode": 10,
+              "notional_pct": "94.311980",
+              "remaining_after_marked_cost_pct": "5.640864",
+              "reserved_pct": "96.240586",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.963165",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.918784",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.309430",
+              "remaining_after_marked_cost_pct": "4.690570",
+              "reserved_pct": "95.309430",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "97.667932",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.666910",
+              "cost_bp_marked_units": "8.214118",
+              "effective_names": "29.953099",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "93.338190",
+              "remaining_after_marked_cost_pct": "6.585141",
+              "reserved_pct": "95.280291",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.366429",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.666910",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.953099",
+              "fewer_units_than_preceding_mode": 10,
+              "notional_pct": "93.338190",
+              "remaining_after_marked_cost_pct": "6.615141",
+              "reserved_pct": "95.250291",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.366429",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.938900",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "94.827680",
+              "remaining_after_marked_cost_pct": "5.172320",
+              "reserved_pct": "94.827680",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "96.091625",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.722770",
+              "cost_bp_marked_units": "8.176102",
+              "effective_names": "29.954355",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "94.455410",
+              "remaining_after_marked_cost_pct": "5.467362",
+              "reserved_pct": "96.419601",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.684010",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.728214",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.953126",
+              "fewer_units_than_preceding_mode": 10,
+              "notional_pct": "94.564270",
+              "remaining_after_marked_cost_pct": "5.388448",
+              "reserved_pct": "96.500686",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "94.733194",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.960367",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "96.273130",
+              "remaining_after_marked_cost_pct": "3.726870",
+              "reserved_pct": "96.273130",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "96.496226",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.555849",
+              "cost_bp_marked_units": "8.292471",
+              "effective_names": "29.452775",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "91.116980",
+              "remaining_after_marked_cost_pct": "8.807462",
+              "reserved_pct": "93.013719",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "93.576979",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.555849",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.452775",
+              "fewer_units_than_preceding_mode": 7,
+              "notional_pct": "91.116980",
+              "remaining_after_marked_cost_pct": "8.837462",
+              "reserved_pct": "92.983719",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "93.576979",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.431120",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "92.366740",
+              "remaining_after_marked_cost_pct": "7.633260",
+              "reserved_pct": "92.366740",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.314426",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.829510",
+              "cost_bp_marked_units": "8.219941",
+              "effective_names": "29.902216",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.250200",
+              "remaining_after_marked_cost_pct": "4.671505",
+              "reserved_pct": "97.225903",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "96.429384",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.762510",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.902216",
+              "fewer_units_than_preceding_mode": 19,
+              "notional_pct": "95.250200",
+              "remaining_after_marked_cost_pct": "4.702175",
+              "reserved_pct": "97.195233",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "96.444962",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.890486",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "96.945280",
+              "remaining_after_marked_cost_pct": "3.054720",
+              "reserved_pct": "96.945280",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "98.471495",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.778302",
+              "cost_bp_marked_units": "8.139190",
+              "effective_names": "29.977992",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.566040",
+              "remaining_after_marked_cost_pct": "4.356177",
+              "reserved_pct": "97.551196",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.600994",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.778302",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.977992",
+              "fewer_units_than_preceding_mode": 17,
+              "notional_pct": "95.566040",
+              "remaining_after_marked_cost_pct": "4.386177",
+              "reserved_pct": "97.521196",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.600994",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.986022",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "97.641210",
+              "remaining_after_marked_cost_pct": "2.358790",
+              "reserved_pct": "97.641210",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "97.856592",
+              "uniform_expected_slots": "30.000000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "7.778364",
+              "cost_bp_marked_units": "8.139150",
+              "effective_names": "29.985925",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "95.567270",
+              "remaining_after_marked_cost_pct": "4.354946",
+              "reserved_pct": "97.553537",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.603910",
+              "uniform_expected_slots": "30.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.778364",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "29.985925",
+              "fewer_units_than_preceding_mode": 16,
+              "notional_pct": "95.567270",
+              "remaining_after_marked_cost_pct": "4.384946",
+              "reserved_pct": "97.523537",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "95.603910",
+              "uniform_expected_slots": "30.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "29.991618",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "97.863480",
+              "remaining_after_marked_cost_pct": "2.136520",
+              "reserved_pct": "97.863480",
+              "slots_with_units": 30,
+              "uniform_expected_notional_pct": "97.535871",
+              "uniform_expected_slots": "30.000000"
+            }
+          }
+        }
+      },
+      "fewer_rows_than_slots": {},
+      "minimum_capital_cents": {
+        "amom_2020-04-30": {
+          "protect_fixed": 4535806,
+          "protect_zero_commission": 4532806,
+          "unit_only": 4441710
+        },
+        "amom_2020-07-31": {
+          "protect_fixed": 4383300,
+          "protect_zero_commission": 4380300,
+          "unit_only": 4292280
+        },
+        "amom_2020-10-30": {
+          "protect_fixed": 9298256,
+          "protect_zero_commission": 9295256,
+          "unit_only": 9108450
+        },
+        "amom_2021-01-29": {
+          "protect_fixed": 9818866,
+          "protect_zero_commission": 9815866,
+          "unit_only": 9618600
+        },
+        "mtum_2020-04-30": {
+          "protect_fixed": 4131954,
+          "protect_zero_commission": 4128954,
+          "unit_only": 4045980
+        },
+        "mtum_2020-07-31": {
+          "protect_fixed": 9691752,
+          "protect_zero_commission": 9688752,
+          "unit_only": 9494040
+        },
+        "mtum_2020-10-31": {
+          "protect_fixed": 9298256,
+          "protect_zero_commission": 9295256,
+          "unit_only": 9108450
+        },
+        "mtum_2021-01-31": {
+          "protect_fixed": 9818866,
+          "protect_zero_commission": 9815866,
+          "unit_only": 9618600
+        },
+        "pmom_2019-09-30": {
+          "protect_fixed": 3844290,
+          "protect_zero_commission": 3841290,
+          "unit_only": 3764100
+        },
+        "qmom_2020-09-30": {
+          "protect_fixed": 1659949,
+          "protect_zero_commission": 1656949,
+          "unit_only": 1623660
+        },
+        "spmo_2019-11-30": {
+          "protect_fixed": 920859,
+          "protect_zero_commission": 917859,
+          "unit_only": 899430
+        }
+      },
+      "summary": {
+        "1000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "9.759750",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "105.000000",
+              "median": "105.000000",
+              "min": "105.000000",
+              "n": 3
+            },
+            "effective_names": {
+              "max": "3.907818",
+              "median": "1.000000",
+              "min": "1.000000",
+              "n": 3
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "9.295000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "90.607402",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "9.577519",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "4.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "19.010515",
+              "median": "1.753920",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "7.500000",
+              "median": "0.720000",
+              "min": "0.000000",
+              "n": 11
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "0.464750",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 3
+            },
+            "effective_names": {
+              "max": "3.907818",
+              "median": "1.000000",
+              "min": "1.000000",
+              "n": 3
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "1.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "9.295000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "90.700352",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "9.482739",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "4.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "19.010515",
+              "median": "1.753920",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "7.500000",
+              "median": "0.720000",
+              "min": "0.000000",
+              "n": 11
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 3
+            },
+            "effective_names": {
+              "max": "3.907818",
+              "median": "1.969563",
+              "min": "1.000000",
+              "n": 3
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "9.295000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "90.705000",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "9.295000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "4.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "19.437574",
+              "median": "1.753920",
+              "min": "0.000000",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "7.500000",
+              "median": "0.720000",
+              "min": "0.000000",
+              "n": 11
+            }
+          }
+        },
+        "10000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "33.730110",
+              "median": "24.971470",
+              "min": "18.157895",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "45.886024",
+              "median": "42.390222",
+              "min": "40.856574",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.173969",
+              "median": "21.523919",
+              "min": "15.681116",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "1.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "75.300000",
+              "median": "59.429400",
+              "min": "41.579000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "58.230210",
+              "median": "40.320885",
+              "min": "24.392350",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "77.106599",
+              "median": "60.866508",
+              "min": "42.600405",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "22.000000",
+              "min": "16.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "84.120110",
+              "median": "64.632540",
+              "min": "48.271440",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "29.117647",
+              "median": "24.600000",
+              "min": "18.600000",
+              "n": 11
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "3.765000",
+              "median": "3.025900",
+              "min": "2.078950",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.173969",
+              "median": "21.541801",
+              "min": "15.699029",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "4.000000",
+              "median": "1.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "75.300000",
+              "median": "60.518000",
+              "min": "41.579000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "58.400210",
+              "median": "39.451741",
+              "min": "24.662350",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "76.836599",
+              "median": "61.757363",
+              "min": "42.430405",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "22.000000",
+              "min": "16.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "84.184235",
+              "median": "64.632540",
+              "min": "48.271440",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "29.117647",
+              "median": "24.600000",
+              "min": "18.600000",
+              "n": 11
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.173969",
+              "median": "21.568699",
+              "min": "15.699029",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "75.825100",
+              "median": "61.611700",
+              "min": "41.579000",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "58.421000",
+              "median": "38.388300",
+              "min": "24.174900",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "75.825100",
+              "median": "61.611700",
+              "min": "41.579000",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "22.000000",
+              "min": "16.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "86.154816",
+              "median": "67.139824",
+              "min": "51.229140",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "29.117647",
+              "median": "25.294118",
+              "min": "19.200000",
+              "n": 11
+            }
+          }
+        },
+        "100000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "7.843039",
+              "median": "7.723466",
+              "min": "7.555849",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "8.338267",
+              "median": "8.194386",
+              "min": "8.139150",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.985925",
+              "median": "29.954355",
+              "min": "29.452775",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "1.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "95.567270",
+              "median": "94.455410",
+              "min": "91.116980",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "8.807462",
+              "median": "5.467362",
+              "min": "4.354946",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "97.553537",
+              "median": "96.419601",
+              "min": "93.013719",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "96.429384",
+              "median": "94.684010",
+              "min": "92.785314",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "4.778364",
+              "median": "4.723466",
+              "min": "4.555849",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.985925",
+              "median": "29.953126",
+              "min": "29.452775",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "19.000000",
+              "median": "10.000000",
+              "min": "6.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "95.567270",
+              "median": "94.469330",
+              "min": "91.116980",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "8.837462",
+              "median": "5.483435",
+              "min": "4.384946",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "97.523537",
+              "median": "96.403167",
+              "min": "92.983719",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "96.444962",
+              "median": "94.733194",
+              "min": "92.785314",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "effective_names": {
+              "max": "29.991618",
+              "median": "29.945162",
+              "min": "29.431120",
+              "n": 11
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 11
+            },
+            "notional_pct": {
+              "max": "97.863480",
+              "median": "96.074580",
+              "min": "92.366740",
+              "n": 11
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "7.633260",
+              "median": "3.925420",
+              "min": "2.136520",
+              "n": 11
+            },
+            "reserved_pct": {
+              "max": "97.863480",
+              "median": "96.074580",
+              "min": "92.366740",
+              "n": 11
+            },
+            "slots_with_units": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            },
+            "uniform_expected_notional_pct": {
+              "max": "98.471495",
+              "median": "96.496226",
+              "min": "95.112816",
+              "n": 11
+            },
+            "uniform_expected_slots": {
+              "max": "30.000000",
+              "median": "30.000000",
+              "min": "30.000000",
+              "n": 11
+            }
+          }
+        }
+      },
+      "summary_minimum_cents": {
+        "protect_fixed": {
+          "max": "9818866.000000",
+          "median": "4535806.000000",
+          "min": "920859.000000",
+          "n": 11
+        },
+        "protect_zero_commission": {
+          "max": "9815866.000000",
+          "median": "4532806.000000",
+          "min": "917859.000000",
+          "n": 11
+        },
+        "unit_only": {
+          "max": "9618600.000000",
+          "median": "4441710.000000",
+          "min": "899430.000000",
+          "n": 11
+        }
+      },
+      "valid_reports": 11
+    },
+    "50": {
+      "cases": {
+        "1000": {
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "1.428000",
+              "cost_bp_marked_units": "105.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "1.360000",
+              "remaining_after_marked_cost_pct": "98.625720",
+              "reserved_pct": "1.400553",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "4.978629",
+              "uniform_expected_slots": "3.225806"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.068000",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "1.360000",
+              "remaining_after_marked_cost_pct": "98.639320",
+              "reserved_pct": "1.386693",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "4.978629",
+              "uniform_expected_slots": "3.225806"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "1.000000",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "1.360000",
+              "remaining_after_marked_cost_pct": "98.640000",
+              "reserved_pct": "1.360000",
+              "slots_with_units": 1,
+              "uniform_expected_notional_pct": "4.978629",
+              "uniform_expected_slots": "3.225806"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "2.904300",
+              "cost_bp_marked_units": "105.000000",
+              "effective_names": "1.842034",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "2.766000",
+              "remaining_after_marked_cost_pct": "97.204957",
+              "reserved_pct": "2.848600",
+              "slots_with_units": 2,
+              "uniform_expected_notional_pct": "8.245588",
+              "uniform_expected_slots": "5.514706"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.285000",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "2.994797",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "5.700000",
+              "remaining_after_marked_cost_pct": "94.297150",
+              "reserved_pct": "5.813906",
+              "slots_with_units": 3,
+              "uniform_expected_notional_pct": "10.044485",
+              "uniform_expected_slots": "6.250000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "2.994797",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "5.700000",
+              "remaining_after_marked_cost_pct": "94.300000",
+              "reserved_pct": "5.700000",
+              "slots_with_units": 3,
+              "uniform_expected_notional_pct": "11.504779",
+              "uniform_expected_slots": "6.985294"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.000000",
+              "uniform_expected_slots": "0.000000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.945500",
+              "uniform_expected_slots": "0.500000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.945500",
+              "uniform_expected_slots": "0.500000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": null,
+              "effective_names": null,
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "0.000000",
+              "remaining_after_marked_cost_pct": "100.000000",
+              "reserved_pct": "0.000000",
+              "slots_with_units": 0,
+              "uniform_expected_notional_pct": "0.945500",
+              "uniform_expected_slots": "0.500000"
+            }
+          }
+        },
+        "10000": {
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "29.029660",
+              "cost_bp_marked_units": "71.513603",
+              "effective_names": "26.303077",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "40.593200",
+              "remaining_after_marked_cost_pct": "59.116503",
+              "reserved_pct": "41.693301",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "40.804118",
+              "uniform_expected_slots": "27.450980"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.029660",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "26.303077",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "40.593200",
+              "remaining_after_marked_cost_pct": "59.386503",
+              "reserved_pct": "41.423301",
+              "slots_with_units": 27,
+              "uniform_expected_notional_pct": "40.804118",
+              "uniform_expected_slots": "27.450980"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "28.150881",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "44.583700",
+              "remaining_after_marked_cost_pct": "55.416300",
+              "reserved_pct": "44.583700",
+              "slots_with_units": 29,
+              "uniform_expected_notional_pct": "44.716373",
+              "uniform_expected_slots": "29.411765"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "21.482830",
+              "cost_bp_marked_units": "72.438614",
+              "effective_names": "19.423809",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.656600",
+              "remaining_after_marked_cost_pct": "70.128572",
+              "reserved_pct": "30.463524",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "29.656600",
+              "uniform_expected_slots": "20.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "1.482830",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "19.423809",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.656600",
+              "remaining_after_marked_cost_pct": "70.328572",
+              "reserved_pct": "30.263524",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "29.656600",
+              "uniform_expected_slots": "20.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "19.423809",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.656600",
+              "remaining_after_marked_cost_pct": "70.343400",
+              "reserved_pct": "29.656600",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "29.656600",
+              "uniform_expected_slots": "20.000000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "19.341480",
+              "cost_bp_marked_units": "72.090080",
+              "effective_names": "17.568839",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "26.829600",
+              "remaining_after_marked_cost_pct": "72.976985",
+              "reserved_pct": "27.558883",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "26.829600",
+              "uniform_expected_slots": "18.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "1.341480",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "17.568839",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "26.829600",
+              "remaining_after_marked_cost_pct": "73.156985",
+              "reserved_pct": "27.378883",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "26.829600",
+              "uniform_expected_slots": "18.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "19.412306",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "30.817500",
+              "remaining_after_marked_cost_pct": "69.182500",
+              "reserved_pct": "30.817500",
+              "slots_with_units": 20,
+              "uniform_expected_notional_pct": "30.817500",
+              "uniform_expected_slots": "20.000000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "30.293550",
+              "cost_bp_marked_units": "66.040745",
+              "effective_names": "27.562552",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "45.871000",
+              "remaining_after_marked_cost_pct": "53.826064",
+              "reserved_pct": "47.087892",
+              "slots_with_units": 28,
+              "uniform_expected_notional_pct": "59.382097",
+              "uniform_expected_slots": "37.096774"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.424010",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "28.559660",
+              "fewer_units_than_preceding_mode": 4,
+              "notional_pct": "48.480200",
+              "remaining_after_marked_cost_pct": "51.495560",
+              "reserved_pct": "49.470523",
+              "slots_with_units": 29,
+              "uniform_expected_notional_pct": "60.434194",
+              "uniform_expected_slots": "37.500000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "28.577490",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "50.201300",
+              "remaining_after_marked_cost_pct": "49.798700",
+              "reserved_pct": "50.201300",
+              "slots_with_units": 29,
+              "uniform_expected_notional_pct": "63.252097",
+              "uniform_expected_slots": "37.903226"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "19.420000",
+              "cost_bp_marked_units": "68.380282",
+              "effective_names": "17.649397",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "28.400000",
+              "remaining_after_marked_cost_pct": "71.405800",
+              "reserved_pct": "29.161083",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "40.241740",
+              "uniform_expected_slots": "26.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "1.420000",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "17.649397",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "28.400000",
+              "remaining_after_marked_cost_pct": "71.585800",
+              "reserved_pct": "28.981083",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "40.502740",
+              "uniform_expected_slots": "26.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "17.649397",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "28.400000",
+              "remaining_after_marked_cost_pct": "71.600000",
+              "reserved_pct": "28.400000",
+              "slots_with_units": 18,
+              "uniform_expected_notional_pct": "41.981260",
+              "uniform_expected_slots": "26.400000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "20.465420",
+              "cost_bp_marked_units": "69.827831",
+              "effective_names": "18.644265",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.308400",
+              "remaining_after_marked_cost_pct": "70.486946",
+              "reserved_pct": "30.097846",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "41.754360",
+              "uniform_expected_slots": "26.400000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "1.465420",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "18.644265",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.308400",
+              "remaining_after_marked_cost_pct": "70.676946",
+              "reserved_pct": "29.907846",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "41.754360",
+              "uniform_expected_slots": "26.400000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "18.644265",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "29.308400",
+              "remaining_after_marked_cost_pct": "70.691600",
+              "reserved_pct": "29.308400",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "43.727040",
+              "uniform_expected_slots": "27.200000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "20.514470",
+              "cost_bp_marked_units": "67.728215",
+              "effective_names": "18.692570",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "30.289400",
+              "remaining_after_marked_cost_pct": "69.505455",
+              "reserved_pct": "31.099047",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "39.055320",
+              "uniform_expected_slots": "24.800000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "1.514470",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "18.692570",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "30.289400",
+              "remaining_after_marked_cost_pct": "69.695455",
+              "reserved_pct": "30.909047",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "39.055320",
+              "uniform_expected_slots": "24.800000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "18.692570",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "30.289400",
+              "remaining_after_marked_cost_pct": "69.710600",
+              "reserved_pct": "30.289400",
+              "slots_with_units": 19,
+              "uniform_expected_notional_pct": "40.650480",
+              "uniform_expected_slots": "25.600000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "46.550685",
+              "cost_bp_marked_units": "65.268614",
+              "effective_names": "42.067865",
+              "fewer_units_than_preceding_mode": 2,
+              "notional_pct": "71.321700",
+              "remaining_after_marked_cost_pct": "28.212793",
+              "reserved_pct": "73.206070",
+              "slots_with_units": 43,
+              "uniform_expected_notional_pct": "78.738015",
+              "uniform_expected_slots": "46.691176"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "3.580755",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "42.032337",
+              "fewer_units_than_preceding_mode": 4,
+              "notional_pct": "71.615100",
+              "remaining_after_marked_cost_pct": "28.349092",
+              "reserved_pct": "73.075419",
+              "slots_with_units": 43,
+              "uniform_expected_notional_pct": "79.277978",
+              "uniform_expected_slots": "46.691176"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "43.135156",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "74.890700",
+              "remaining_after_marked_cost_pct": "25.109300",
+              "reserved_pct": "74.890700",
+              "slots_with_units": 44,
+              "uniform_expected_notional_pct": "81.492169",
+              "uniform_expected_slots": "47.058824"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "37.744485",
+              "cost_bp_marked_units": "68.365677",
+              "effective_names": "33.950247",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "55.209700",
+              "remaining_after_marked_cost_pct": "44.412855",
+              "reserved_pct": "56.688655",
+              "slots_with_units": 35,
+              "uniform_expected_notional_pct": "55.209700",
+              "uniform_expected_slots": "35.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.760485",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "33.950247",
+              "fewer_units_than_preceding_mode": 4,
+              "notional_pct": "55.209700",
+              "remaining_after_marked_cost_pct": "44.762695",
+              "reserved_pct": "56.338655",
+              "slots_with_units": 35,
+              "uniform_expected_notional_pct": "55.209700",
+              "uniform_expected_slots": "35.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "33.974333",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "57.419400",
+              "remaining_after_marked_cost_pct": "42.580600",
+              "reserved_pct": "57.419400",
+              "slots_with_units": 35,
+              "uniform_expected_notional_pct": "57.419400",
+              "uniform_expected_slots": "35.000000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "37.739955",
+              "cost_bp_marked_units": "68.869662",
+              "effective_names": "34.050132",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "54.799100",
+              "remaining_after_marked_cost_pct": "44.823500",
+              "reserved_pct": "56.270346",
+              "slots_with_units": 35,
+              "uniform_expected_notional_pct": "58.595800",
+              "uniform_expected_slots": "37.500000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "2.837690",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "35.006000",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "56.753800",
+              "remaining_after_marked_cost_pct": "43.217823",
+              "reserved_pct": "57.915043",
+              "slots_with_units": 36,
+              "uniform_expected_notional_pct": "59.768900",
+              "uniform_expected_slots": "38.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "34.995785",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "57.414400",
+              "remaining_after_marked_cost_pct": "42.585600",
+              "reserved_pct": "57.414400",
+              "slots_with_units": 36,
+              "uniform_expected_notional_pct": "60.099200",
+              "uniform_expected_slots": "38.000000"
+            }
+          }
+        },
+        "100000": {
+          "amom_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.589016",
+              "cost_bp_marked_units": "10.447790",
+              "effective_names": "49.637365",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "91.780330",
+              "remaining_after_marked_cost_pct": "8.123780",
+              "reserved_pct": "93.708926",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "91.893755",
+              "uniform_expected_slots": "50.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.589016",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "49.637365",
+              "fewer_units_than_preceding_mode": 17,
+              "notional_pct": "91.780330",
+              "remaining_after_marked_cost_pct": "8.173780",
+              "reserved_pct": "93.658926",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "91.893755",
+              "uniform_expected_slots": "50.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "49.651409",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "94.464720",
+              "remaining_after_marked_cost_pct": "5.535280",
+              "reserved_pct": "94.464720",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "94.525510",
+              "uniform_expected_slots": "50.000000"
+            }
+          },
+          "amom_2020-10-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.343476",
+              "cost_bp_marked_units": "10.513702",
+              "effective_names": "48.498735",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "88.869510",
+              "remaining_after_marked_cost_pct": "11.037055",
+              "reserved_pct": "90.738792",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "88.869510",
+              "uniform_expected_slots": "49.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.448918",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.494110",
+              "fewer_units_than_preceding_mode": 14,
+              "notional_pct": "88.978370",
+              "remaining_after_marked_cost_pct": "10.977141",
+              "reserved_pct": "90.800878",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "88.978370",
+              "uniform_expected_slots": "49.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.709336",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "92.011080",
+              "remaining_after_marked_cost_pct": "7.988920",
+              "reserved_pct": "92.011080",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "92.011080",
+              "uniform_expected_slots": "49.000000"
+            }
+          },
+          "amom_2021-01-29": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.322916",
+              "cost_bp_marked_units": "10.539332",
+              "effective_names": "48.543706",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "88.458320",
+              "remaining_after_marked_cost_pct": "11.448451",
+              "reserved_pct": "90.319393",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "88.458320",
+              "uniform_expected_slots": "49.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.422916",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.543706",
+              "fewer_units_than_preceding_mode": 13,
+              "notional_pct": "88.458320",
+              "remaining_after_marked_cost_pct": "11.497451",
+              "reserved_pct": "90.270393",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "88.458320",
+              "uniform_expected_slots": "49.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.491041",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "90.198530",
+              "remaining_after_marked_cost_pct": "9.801470",
+              "reserved_pct": "90.198530",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "90.198530",
+              "uniform_expected_slots": "49.000000"
+            }
+          },
+          "mtum_2020-04-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.589839",
+              "cost_bp_marked_units": "10.547931",
+              "effective_names": "49.643567",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "90.916780",
+              "remaining_after_marked_cost_pct": "8.987322",
+              "reserved_pct": "92.827105",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "93.726367",
+              "uniform_expected_slots": "50.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.545839",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "49.643567",
+              "fewer_units_than_preceding_mode": 15,
+              "notional_pct": "90.916780",
+              "remaining_after_marked_cost_pct": "9.037762",
+              "reserved_pct": "92.776665",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "93.739113",
+              "uniform_expected_slots": "50.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "49.640815",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "92.805220",
+              "remaining_after_marked_cost_pct": "7.194780",
+              "reserved_pct": "92.805220",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "95.697238",
+              "uniform_expected_slots": "50.000000"
+            }
+          },
+          "mtum_2020-07-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.349064",
+              "cost_bp_marked_units": "10.506776",
+              "effective_names": "48.733384",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "88.981280",
+              "remaining_after_marked_cost_pct": "10.925229",
+              "reserved_pct": "90.852899",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "91.664234",
+              "uniform_expected_slots": "49.600000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.449064",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.733384",
+              "fewer_units_than_preceding_mode": 9,
+              "notional_pct": "88.981280",
+              "remaining_after_marked_cost_pct": "10.974229",
+              "reserved_pct": "90.803899",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "91.664234",
+              "uniform_expected_slots": "49.600000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.725476",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "90.551610",
+              "remaining_after_marked_cost_pct": "9.448390",
+              "reserved_pct": "90.551610",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "93.423158",
+              "uniform_expected_slots": "49.600000"
+            }
+          },
+          "mtum_2020-10-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.387706",
+              "cost_bp_marked_units": "10.459359",
+              "effective_names": "48.770587",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "89.754120",
+              "remaining_after_marked_cost_pct": "10.152003",
+              "reserved_pct": "91.641253",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "92.222036",
+              "uniform_expected_slots": "49.600000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.493149",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.766509",
+              "fewer_units_than_preceding_mode": 9,
+              "notional_pct": "89.862980",
+              "remaining_after_marked_cost_pct": "10.092089",
+              "reserved_pct": "91.703339",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "92.265580",
+              "uniform_expected_slots": "49.600000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.789986",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "91.331440",
+              "remaining_after_marked_cost_pct": "8.668560",
+              "reserved_pct": "91.331440",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "93.799052",
+              "uniform_expected_slots": "49.600000"
+            }
+          },
+          "mtum_2021-01-31": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.341932",
+              "cost_bp_marked_units": "10.515619",
+              "effective_names": "48.734172",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "88.838630",
+              "remaining_after_marked_cost_pct": "11.067951",
+              "reserved_pct": "90.706946",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "91.220228",
+              "uniform_expected_slots": "49.600000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.441932",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.734172",
+              "fewer_units_than_preceding_mode": 7,
+              "notional_pct": "88.838630",
+              "remaining_after_marked_cost_pct": "11.116951",
+              "reserved_pct": "90.657946",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "91.220228",
+              "uniform_expected_slots": "49.600000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.708635",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "89.726910",
+              "remaining_after_marked_cost_pct": "10.273090",
+              "reserved_pct": "89.726910",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "92.553648",
+              "uniform_expected_slots": "49.600000"
+            }
+          },
+          "pmom_2019-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.694956",
+              "cost_bp_marked_units": "10.345797",
+              "effective_names": "49.663299",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "93.709130",
+              "remaining_after_marked_cost_pct": "6.193920",
+              "reserved_pct": "95.671622",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "95.328232",
+              "uniform_expected_slots": "50.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.687238",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "49.662207",
+              "fewer_units_than_preceding_mode": 30,
+              "notional_pct": "93.744760",
+              "remaining_after_marked_cost_pct": "6.208368",
+              "reserved_pct": "95.657885",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "95.349629",
+              "uniform_expected_slots": "50.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "49.636491",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "96.007130",
+              "remaining_after_marked_cost_pct": "3.992870",
+              "reserved_pct": "96.007130",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "97.513349",
+              "uniform_expected_slots": "50.000000"
+            }
+          },
+          "qmom_2020-09-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.414527",
+              "cost_bp_marked_units": "10.426925",
+              "effective_names": "48.690297",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "90.290540",
+              "remaining_after_marked_cost_pct": "9.615315",
+              "reserved_pct": "92.186946",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "90.290540",
+              "uniform_expected_slots": "49.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.514527",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "48.690297",
+              "fewer_units_than_preceding_mode": 26,
+              "notional_pct": "90.290540",
+              "remaining_after_marked_cost_pct": "9.664315",
+              "reserved_pct": "92.137946",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "90.290540",
+              "uniform_expected_slots": "49.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "48.680795",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "93.372780",
+              "remaining_after_marked_cost_pct": "6.627220",
+              "reserved_pct": "93.372780",
+              "slots_with_units": 49,
+              "uniform_expected_notional_pct": "93.372780",
+              "uniform_expected_slots": "49.000000"
+            }
+          },
+          "spmo_2019-11-30": {
+            "protect_fixed": {
+              "cost_bp_capital": "9.666143",
+              "cost_bp_marked_units": "10.357744",
+              "effective_names": "49.802573",
+              "fewer_units_than_preceding_mode": 1,
+              "notional_pct": "93.322860",
+              "remaining_after_marked_cost_pct": "6.580479",
+              "reserved_pct": "95.283173",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "93.946930",
+              "uniform_expected_slots": "50.000000"
+            },
+            "protect_zero_commission": {
+              "cost_bp_capital": "4.678390",
+              "cost_bp_marked_units": "5.000000",
+              "effective_names": "49.808023",
+              "fewer_units_than_preceding_mode": 14,
+              "notional_pct": "93.567800",
+              "remaining_after_marked_cost_pct": "6.385416",
+              "reserved_pct": "95.483128",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "94.069400",
+              "uniform_expected_slots": "50.000000"
+            },
+            "unit_only": {
+              "cost_bp_capital": "0.000000",
+              "cost_bp_marked_units": "0.000000",
+              "effective_names": "49.786326",
+              "fewer_units_than_preceding_mode": 0,
+              "notional_pct": "94.836840",
+              "remaining_after_marked_cost_pct": "5.163160",
+              "reserved_pct": "94.836840",
+              "slots_with_units": 50,
+              "uniform_expected_notional_pct": "95.478180",
+              "uniform_expected_slots": "50.000000"
+            }
+          }
+        }
+      },
+      "fewer_rows_than_slots": {
+        "amom_2020-04-30": 48
+      },
+      "minimum_capital_cents": {
+        "amom_2020-07-31": {
+          "protect_fixed": 7305499,
+          "protect_zero_commission": 7300499,
+          "unit_only": 7153800
+        },
+        "amom_2020-10-30": {
+          "protect_fixed": 15497093,
+          "protect_zero_commission": 15492093,
+          "unit_only": 15180750
+        },
+        "amom_2021-01-29": {
+          "protect_fixed": 16364776,
+          "protect_zero_commission": 16359776,
+          "unit_only": 16031000
+        },
+        "mtum_2020-04-30": {
+          "protect_fixed": 6886590,
+          "protect_zero_commission": 6881590,
+          "unit_only": 6743300
+        },
+        "mtum_2020-07-31": {
+          "protect_fixed": 16152920,
+          "protect_zero_commission": 16147920,
+          "unit_only": 15823400
+        },
+        "mtum_2020-10-31": {
+          "protect_fixed": 15497093,
+          "protect_zero_commission": 15492093,
+          "unit_only": 15180750
+        },
+        "mtum_2021-01-31": {
+          "protect_fixed": 16364776,
+          "protect_zero_commission": 16359776,
+          "unit_only": 16031000
+        },
+        "pmom_2019-09-30": {
+          "protect_fixed": 6407150,
+          "protect_zero_commission": 6402150,
+          "unit_only": 6273500
+        },
+        "qmom_2020-09-30": {
+          "protect_fixed": 16071530,
+          "protect_zero_commission": 16066530,
+          "unit_only": 15743650
+        },
+        "spmo_2019-11-30": {
+          "protect_fixed": 6015354,
+          "protect_zero_commission": 6010354,
+          "unit_only": 5889600
+        }
+      },
+      "summary": {
+        "1000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "2.904300",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "105.000000",
+              "median": "105.000000",
+              "min": "105.000000",
+              "n": 2
+            },
+            "effective_names": {
+              "max": "1.842034",
+              "median": "1.421017",
+              "min": "1.000000",
+              "n": 2
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "2.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "2.766000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "97.204957",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "2.848600",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "2.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "8.245588",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "5.514706",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "0.285000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 2
+            },
+            "effective_names": {
+              "max": "2.994797",
+              "median": "1.997398",
+              "min": "1.000000",
+              "n": 2
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "5.700000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "94.297150",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "5.813906",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "3.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "10.044485",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "6.250000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 2
+            },
+            "effective_names": {
+              "max": "2.994797",
+              "median": "1.997398",
+              "min": "1.000000",
+              "n": 2
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "5.700000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "100.000000",
+              "median": "100.000000",
+              "min": "94.300000",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "5.700000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "3.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "11.504779",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "6.985294",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            }
+          }
+        },
+        "10000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "46.550685",
+              "median": "25.256245",
+              "min": "19.341480",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "72.438614",
+              "median": "68.624972",
+              "min": "65.268614",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "42.067865",
+              "median": "22.863443",
+              "min": "17.568839",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "2.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "71.321700",
+              "median": "35.441300",
+              "min": "26.829600",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "72.976985",
+              "median": "64.310979",
+              "min": "28.212793",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "73.206070",
+              "median": "36.396174",
+              "min": "27.558883",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "43.000000",
+              "median": "23.500000",
+              "min": "18.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "78.738015",
+              "median": "41.279239",
+              "min": "26.829600",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "46.691176",
+              "median": "26.925490",
+              "min": "18.000000",
+              "n": 10
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "3.580755",
+              "median": "1.772065",
+              "min": "1.341480",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "42.032337",
+              "median": "22.863443",
+              "min": "17.568839",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "4.000000",
+              "median": "1.500000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "71.615100",
+              "median": "35.441300",
+              "min": "26.829600",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "73.156985",
+              "median": "64.540979",
+              "min": "28.349092",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "73.075419",
+              "median": "36.166174",
+              "min": "27.378883",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "43.000000",
+              "median": "23.500000",
+              "min": "18.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "79.277978",
+              "median": "41.279239",
+              "min": "26.829600",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "46.691176",
+              "median": "26.925490",
+              "min": "18.000000",
+              "n": 10
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "43.135156",
+              "median": "23.787345",
+              "min": "17.649397",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "74.890700",
+              "median": "37.700600",
+              "min": "28.400000",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "71.600000",
+              "median": "62.299400",
+              "min": "25.109300",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "74.890700",
+              "median": "37.700600",
+              "min": "28.400000",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "44.000000",
+              "median": "24.500000",
+              "min": "18.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "81.492169",
+              "median": "44.221706",
+              "min": "29.656600",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "47.058824",
+              "median": "28.305882",
+              "min": "20.000000",
+              "n": 10
+            }
+          }
+        },
+        "100000": {
+          "protect_fixed": {
+            "cost_bp_capital": {
+              "max": "9.694956",
+              "median": "9.401116",
+              "min": "9.322916",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "10.547931",
+              "median": "10.483068",
+              "min": "10.345797",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "49.802573",
+              "median": "48.752379",
+              "min": "48.498735",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "1.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "93.709130",
+              "median": "90.022330",
+              "min": "88.458320",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "11.448451",
+              "median": "9.883659",
+              "min": "6.193920",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "95.671622",
+              "median": "91.914100",
+              "min": "90.319393",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "50.000000",
+              "median": "49.000000",
+              "min": "49.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "95.328232",
+              "median": "91.778994",
+              "min": "88.458320",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "50.000000",
+              "median": "49.600000",
+              "min": "49.000000",
+              "n": 10
+            }
+          },
+          "protect_zero_commission": {
+            "cost_bp_capital": {
+              "max": "4.687238",
+              "median": "4.503838",
+              "min": "4.422916",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "5.000000",
+              "median": "5.000000",
+              "min": "5.000000",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "49.808023",
+              "median": "48.750340",
+              "min": "48.494110",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "30.000000",
+              "median": "14.000000",
+              "min": "7.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "93.744760",
+              "median": "90.076760",
+              "min": "88.458320",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "11.497451",
+              "median": "9.878202",
+              "min": "6.208368",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "95.657885",
+              "median": "91.920642",
+              "min": "90.270393",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "50.000000",
+              "median": "49.000000",
+              "min": "49.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "95.349629",
+              "median": "91.778994",
+              "min": "88.458320",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "50.000000",
+              "median": "49.600000",
+              "min": "49.000000",
+              "n": 10
+            }
+          },
+          "unit_only": {
+            "cost_bp_capital": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "cost_bp_marked_units": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "effective_names": {
+              "max": "49.786326",
+              "median": "48.757731",
+              "min": "48.491041",
+              "n": 10
+            },
+            "fewer_units_than_preceding_mode": {
+              "max": "0.000000",
+              "median": "0.000000",
+              "min": "0.000000",
+              "n": 10
+            },
+            "notional_pct": {
+              "max": "96.007130",
+              "median": "92.408150",
+              "min": "89.726910",
+              "n": 10
+            },
+            "remaining_after_marked_cost_pct": {
+              "max": "10.273090",
+              "median": "7.591850",
+              "min": "3.992870",
+              "n": 10
+            },
+            "reserved_pct": {
+              "max": "96.007130",
+              "median": "92.408150",
+              "min": "89.726910",
+              "n": 10
+            },
+            "slots_with_units": {
+              "max": "50.000000",
+              "median": "49.000000",
+              "min": "49.000000",
+              "n": 10
+            },
+            "uniform_expected_notional_pct": {
+              "max": "97.513349",
+              "median": "93.611105",
+              "min": "90.198530",
+              "n": 10
+            },
+            "uniform_expected_slots": {
+              "max": "50.000000",
+              "median": "49.600000",
+              "min": "49.000000",
+              "n": 10
+            }
+          }
+        }
+      },
+      "summary_minimum_cents": {
+        "protect_fixed": {
+          "max": "16364776.000000",
+          "median": "15497093.000000",
+          "min": "6015354.000000",
+          "n": 10
+        },
+        "protect_zero_commission": {
+          "max": "16359776.000000",
+          "median": "15492093.000000",
+          "min": "6010354.000000",
+          "n": 10
+        },
+        "unit_only": {
+          "max": "16031000.000000",
+          "median": "15180750.000000",
+          "min": "5889600.000000",
+          "n": 10
+        }
+      },
+      "valid_reports": 10
+    }
+  },
+  "cases_evaluated": 189,
+  "input_sha256": {
+    "momentum_amom_2020-04-30": "00b993256e9770001f396c880464a0ffbd178e247f641e6443655a4101d3d3a7",
+    "momentum_amom_2020-04-30_index": "9b684a04a785c54d80e418b8be9b1efa85a2b0d4607ad86374b85c21ec29620a",
+    "momentum_amom_2020-07-31": "c1db38467413449f7139f5c8571c969158648c1f4dfe12d457248221a598ebbc",
+    "momentum_amom_2020-07-31_index": "99bbf6cdbe4775c4cc71aedaf5e6f24fcc3c82db59c22918b24cbac941496efd",
+    "momentum_amom_2020-10-30": "a38559f9e46b5beaa95ff44ce3735a45264e878a37b5e98dc23c45a52485105d",
+    "momentum_amom_2020-10-30_index": "cf88f6314f2c51ed28ead72a188073770fde80dc28cb3436a7a4c9d09170dfe5",
+    "momentum_amom_2021-01-29": "a26f0bf596b0bcb4e764da2c962591a5db37c3e5982c0106fd3811fbb53bf683",
+    "momentum_amom_2021-01-29_index": "fe42d6080ac42d0ef0003045bd283a85da956876236a29a7e51325e611051a3b",
+    "momentum_mtum_2020-04-30": "44261f804c0703c370400a073d28fa1863f8101920127e8be7ea6c349ca9cbc2",
+    "momentum_mtum_2020-04-30_index": "8e55e49c5268adc65aa3523c19e4e1b0a0b4fd2314b157f792d28f5d581cdf95",
+    "momentum_mtum_2020-07-31": "89ee61ae90e7bc5ffa327f0a2fad00685f0cdb8e9dae831de025d93b504ec91d",
+    "momentum_mtum_2020-07-31_index": "a0f1432ac26f1c28d1a0ee479f7e9db5310a6b2465463ea57df9f3d21dfafc25",
+    "momentum_mtum_2020-10-31": "3d426f13e74424118a33b41613173e8a15d04c54ae6b4fb499d170404ac1620d",
+    "momentum_mtum_2020-10-31_index": "c6d40c7d2f6196e223ba84e66f43988b6b6eafd782215aa5c203040262744c7b",
+    "momentum_mtum_2021-01-31": "7b10951acc7043610a676f17bd885a272a8c9124ebd977cc3b11bf4aecae09b8",
+    "momentum_mtum_2021-01-31_index": "a476cf1227f2db1853e015edad3b71a8d2161fc2e46e5d8be2dc0faf7e8a383e",
+    "momentum_pmom_2019-09-30": "739b87afdb99cf170db1214d0f85ad6996bdebdac387ee0687555bab37ecf7fc",
+    "momentum_pmom_2019-09-30_index": "2bb40d7b6b6acd11bf17d28041693ebb06f4df216ffc537a4d94174d354d0bd6",
+    "momentum_qmom_2020-09-30": "6933ab11df6675976133cdbaa930955bdcb9db4d9f3ca914535aa9bbb3bb8e19",
+    "momentum_qmom_2020-09-30_index": "3960d2ed3bffd6cd9cd9dc0de4fd1ce3c07a2822023f3833170272e568cdfe4b",
+    "momentum_spmo_2019-11-30": "4ee84f11d7063bbcc61930d65cf5f10e02f97339fe7f986c3fb9f45e66852a2b",
+    "momentum_spmo_2019-11-30_index": "e24121b77ca06b17d7fc42a7204b5c401d4f4c349cf28493f235487605211a73"
+  },
+  "plan_sha256": "43ad576e80eedc04bec721dbd64105e659276e660d818d2bfe604c639932f28c",
+  "post_result_matched_reports": {
+    "1000": {
+      "lower_at_50": 3,
+      "matched": 10,
+      "median_30_pct": "0.000000",
+      "median_50_pct": "0.000000"
+    },
+    "10000": {
+      "lower_at_50": 10,
+      "matched": 10,
+      "median_30_pct": "56.612300",
+      "median_50_pct": "35.441300"
+    },
+    "100000": {
+      "lower_at_50": 10,
+      "matched": 10,
+      "median_30_pct": "94.258095",
+      "median_50_pct": "90.022330"
+    }
+  },
+  "scope": "Nominal EC/Long unit values in 11 retrospective disclosures. Per-slot arithmetic only. Not a portfolio selection, historical opportunity, broker fill, or investment outcome."
+}
