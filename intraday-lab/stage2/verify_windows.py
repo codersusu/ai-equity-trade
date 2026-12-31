@@ -76,26 +76,69 @@ def historical(root):
     print("2015 overlap and earlier clocks, portfolio and 18 tests verified")
 
 
-def recent(root):
+def vintage(root):
+    fields = read(root/"test/vintage_fields.csv")
+    orders = read(root/"test/vintage_orders.csv")
+    periods = [(7, 17, "2026-07-15", "2026-07-30", 12),
+               (17, 34, "2026-08-03", "2026-08-12", 8),
+               (34, 89, "2026-08-18", "2026-08-31", 10)]
+    assert len(fields) == 48 and len(orders) == 15
+    for frame, key in [(fields, "field"), (orders, "rule")]:
+        assert not frame.duplicated(["old", "new", key]).any()
+        agree(frame.older, frame.common+frame.older_only)
+        agree(frame.newer, frame.common+frame.newer_only)
+        assert frame[["common", "older_only", "newer_only"]].ge(0).all().all()
+    for v, w, start, stop, n in periods:
+        x = fields[fields.old.eq(v) & fields.new.eq(w)]
+        y = orders[orders.old.eq(v) & orders.new.eq(w)]
+        assert len(x) == 16 and len(y) == 5
+        assert x.days.nunique() == 1 and x.days.ge(y.days.iloc[0]).all()
+        assert y["first"].eq(start).all() and y["last"].eq(stop).all() and y.days.eq(n).all()
+        for col in ["size_input_change", "base_price_change", "volume_change"]:
+            assert y[col].between(0, y.common).all()
+        assert (x.both+x.left_lost+x.right_gain <= x.common).all()
+        assert (x.same+x.above_bp <= x.both).all()
+        assert x[["both", "left_lost", "right_gain", "same", "above_bp"]].ge(0).all().all()
+    print("Three overlaps verified, including alternative order counts")
+
+
+def recent(root, sample="later"):
     folder = root/"test"
-    refs = read(HOME/"later_inputs.csv")
-    assert len(refs) == 6 and refs.group.is_unique
+    refs = read(HOME/f"{sample}_inputs.csv")
+    assert len(refs) == 6
     assert refs.sha256.str.fullmatch("[0-9a-f]{64}").all()
     assert refs.reduced.str.fullmatch("[0-9a-f]{64}").all()
-    quality = read(folder/"later_quality.csv").iloc[0]
-    assert quality.crc_ok == 6559 and quality.tickers == 6556
-    assert 0 < quality.used <= quality.in_scope_rows <= quality.rows
-    t, s, d, m, o, coverage = [read(folder/("later_"+f)) for f in [
+    quality = read(folder/f"{sample}_quality.csv")
+    assert (quality.used.gt(0) & quality.used.le(quality.in_scope_rows)
+            & quality.in_scope_rows.le(quality.rows)).all()
+    t, s, d, m, o, coverage = [read(folder/(sample+"_"+f)) for f in [
         "trades.csv.gz", "summary.csv", "daily.csv.gz", "missed.csv", "orders.csv", "coverage.csv"]]
     keys = ["rule", "scenario"]
     order_key = ["rule", "date", "symbol"]
     assert s.rule.nunique() == 5 and s.scenario.nunique() == 8 and len(s) == 40
     assert set(s.rule) == {"X.65", "X.sec", "N.up", "N.down", "N.break"}
     assert not s.duplicated(keys).any() and not o.duplicated(order_key).any()
-    assert coverage.date.is_unique and len(coverage) == 78
+    if sample == "later":
+        assert refs.group.is_unique and len(quality) == 1
+        assert quality.crc_ok.iloc[0] == 6559 and quality.tickers.iloc[0] == 6556
+        start, stop, size, partial = "2026-09-01", "2026-12-22", 79, {"2026-11-27"}
+        expected = o.date.lt("2026-11-01")
+        assert expected.eq(o.quarter.eq("2026q2")).all()
+    else:
+        assert sample == "summer" and len(quality) == 3
+        assert refs.version.tolist() == [7, 7, 17, 17, 34, 34]
+        assert refs.part.tolist() == ["directory", "five"]*3
+        assert quality.version.tolist() == [7, 17, 34] and quality.crc_ok.tolist() == [6103, 6216, 6300]
+        agree(quality.panel_rows, quality.days*quality.tickers)
+        start, stop, size, partial = "2026-07-01", "2026-08-31", 43, set()
+        full = pd.bdate_range(start, stop).difference([pd.Timestamp("2026-07-03")])
+        assert list(coverage.date) == list(full.strftime("%Y-%m-%d"))
+        for frame in [o, coverage]:
+            expected = np.select([frame.date.le("2026-07-30"), frame.date.le("2026-08-12")], [7, 17], 34)
+            assert frame.version.eq(expected).all() and frame.quarter.eq("2026q1").all()
+        vintage(root)
+    assert coverage.date.is_unique and len(coverage) == size-len(partial)
     assert set(o.date).issubset(coverage.date)
-    expected = o.date.lt("2026-11-01")
-    assert expected.eq(o.quarter.eq("2026q2")).all()
     assert o.rule.str.startswith("N.").le(o.event.notna()).all()
     assert o.groupby(["rule", "date"]).size().max() <= 3
     for name in s.rule.unique():
@@ -111,9 +154,9 @@ def recent(root):
         rows = only(d).set_index("date").sort_index()
         sub = only(t)
         missing = only(m)
-        assert len(rows) == x.sessions == 79 and rows.index.is_unique
-        assert rows.index.min() == "2026-09-01" and rows.index.max() == "2026-12-22"
-        assert set(rows.index)-set(coverage.date) == {"2026-11-27"}
+        assert len(rows) == x.sessions == size and rows.index.is_unique
+        assert rows.index.min() == start and rows.index.max() == stop
+        assert set(rows.index)-set(coverage.date) == partial
         assert len(sub) == x.trades and len(missing) == x.missed and x.trades+x.missed == x.signals
         assert sub.outage.sum() == x.unresolved and sub.date.nunique() == x.active
         orders = pd.concat([g[order_key] for g in [sub, missing]])
@@ -133,7 +176,7 @@ def recent(root):
         agree(x.total_pct, (wealth[-1]-1)*100)
         for k, expect in [(1, x.ex_top_pct), (5, x.ex_five_pct)]:
             agree(100*((1+rows.ret.sort_values().iloc[:-k]).prod()-1), expect)
-    print("Later period dates, selection counts and 40 ledger paths verified")
+    print(sample, "dates, selection counts and 40 ledger paths verified")
 
 
 def documents(root, sample):
@@ -161,9 +204,10 @@ def documents(root, sample):
         dates = ["2014-12-31"]+dates
         assert len(info) == 1718
     else:
-        all_trades = read(folder/"later_trades.csv.gz")
+        all_trades = read(folder/f"{sample}_trades.csv.gz")
         trades = all_trades[all_trades.rule.str.startswith("N.") & all_trades.scenario.eq("base")]
-        dates = ["2026-08-31"]+sorted(read(folder/"later_daily.csv.gz").date.unique())
+        first = "2026-08-31" if sample == "later" else "2026-06-30"
+        dates = [first]+sorted(read(folder/f"{sample}_daily.csv.gz").date.unique())
     keys = ["rule", "date", "symbol"]
     check = info.merge(trades, on=keys, validate="1:1", suffixes=("", "_ref"))
     assert len(info) == len(check) == len(trades) and check.accession.eq(check.event).all()
@@ -566,12 +610,13 @@ def verify(root):
         raise RuntimeError("Run without -O")
     historical(root)
     recent(root)
+    recent(root, "summer")
     analogues(root)
     weekdays(root)
     transfers(root)
     cases(root)
     items(root)
-    for sample in ["primary", "later"]:
+    for sample in ["primary", "later", "summer"]:
         documents(root, sample)
     tape(root)
 

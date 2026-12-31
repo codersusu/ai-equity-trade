@@ -1,0 +1,3 @@
+rule,scenario,date,symbol,event,cik,qty,entry,reason
+X.sec,late,2026-07-10,FHI,,1056288,75,25,missing_entry
+X.sec,stress_late,2026-07-10,FHI,,1056288,75,25,missing_entry
