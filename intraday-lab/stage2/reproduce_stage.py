@@ -108,6 +108,10 @@ def supplements(root, download, workers, reuse_prints):
     execute("retail.py", "--out", root, *extra)
     execute("bridge.py", "--out", root, *extra)
     execute("small_orders.py", "--out", root, *extra)
+    execute("extension_data.py", "hourly", *extra)
+    execute("extension_data.py", "prints", "--workers", min(workers, 2),
+            *(["--resume"] if reuse_prints else []), *extra)
+    execute("extension.py", "--out", root)
     execute("finra_check.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     compare_files(root, OUT)

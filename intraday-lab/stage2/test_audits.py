@@ -14,6 +14,7 @@ from cost_check import bucket
 from small_orders import update_spread
 from size_attribution import stock_weights, breadth_weights
 from document_check import form4, financial
+from extension import breadth as hourly_breadth, FULL, UNIVERSE, pairs
 from finra_check import scan, first, HEADER, START, CLOSE
 from ledger import CAL, CASES, Plan, PrintPair, Observation
 from issuers import statement_availability, next_trade, eps_history
@@ -167,6 +168,20 @@ class EvidenceChecks(unittest.TestCase):
     def test_605_buckets(self):
         sizes = np.array([1, 99, 100, 499, 500, 1999, 2000, 4999, 5000, 9999, 10000])
         np.testing.assert_array_equal(bucket(sizes), [0, 0, 21, 21, 22, 22, 23, 23, 24, 24, 0])
+
+    def test_independent_signal_gaps(self):
+        frame = pd.DataFrame(.01, index=FULL, columns=UNIVERSE)
+        frame.loc[FULL[0], "IWM"] = np.nan
+        frame.loc[FULL[1], "IYT"] = np.nan
+        frame.loc[FULL[1], "XLF"] = .04
+        frame.loc[FULL[2], "SPY"] = -.01
+        choice, valid = hourly_breadth(frame, "IYT")
+        self.assertEqual(choice["B.12"][FULL[1]], "XLF")
+        self.assertNotIn(FULL[1], choice["B.fit"])
+        self.assertNotIn(FULL[2], choice["B.39"])
+        self.assertFalse(valid.iloc[0])
+        self.assertTrue(valid.iloc[1])
+        self.assertEqual(pairs(choice["B.3"], choice["B.12"], FULL[:3])["same_picks"], 0)
 
     def test_trf_print_ties_and_footer(self):
         stamps = [("09:46:05", 102.), ("09:46:05", 100.), ("09:46:12", 99.),
