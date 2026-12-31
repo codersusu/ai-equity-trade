@@ -22,6 +22,7 @@ from mechanisms import WINDOWS_USED, load_trades
 from panels import read_panel
 from pool_effect import read_net
 from scoring import OUT, publish
+from eps_precision import Precision
 from stats import compounds
 from stock_rules import (STOCKS, choose, day_records, decision, masks, observe_month,
                          prepare_month)
@@ -193,6 +194,7 @@ def run(root=OUT):
     updated = defaultdict(list)
     monthly, mapped, counts, extra = [], [], [], []
     prices = CrossCheck()
+    precision = Precision(src, main)
     slots, matched = industry_match.setup(main), []
     for m in MONTHS[1:]:
         pan = prepare_month(m, src)
@@ -203,6 +205,7 @@ def run(root=OUT):
         monthly.append(membership(m, pan))
         mapped.append(sample_evidence(pan, trades[trades.m == m]))
         prices.step(pan, m, mapped[-1])
+        precision.step(pan)
         matched.append(industry_match.observe(pan, slots, mapped[-1]))
         y = pan.info[pan.info.sec]
         counts.append(y[["i", "symbol", "known", "sp"]].assign(year=int(m[:4])))
@@ -222,6 +225,7 @@ def run(root=OUT):
     publish(pd.DataFrame(monthly), dest/"eligible_stocks.csv")
     publish(pd.concat(extra, ignore_index=True), dest/"recovered_eligibility.csv")
     prices.finish(root, main, read_net, correction_impact)
+    precision.finish(root, read_net, WINDOWS_USED)
     industry_match.report(matched, dest)
     impact = correction_impact(main, updated)
     publish(impact, dest/"filing_sensitivity.csv")

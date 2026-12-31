@@ -14,6 +14,8 @@ import midas_io
 from finra_check import START
 from validation_tape import evaluate
 from rank_effect import fixed_choices
+from account_attribution import minimum
+from eps_precision import ERROR, band, day_bound
 
 
 def wrap(name, payload):
@@ -78,6 +80,38 @@ class Coverage(unittest.TestCase):
                 exact = [trips[list(rows)].sum(axis=0) for rows in combinations(range(k), min(slots, k))]
                 np.testing.assert_array_equal(ranked, exact[0])
                 np.testing.assert_allclose(average, np.mean(exact, axis=0))
+
+    def test_score_envelope_both_signs(self):
+        rng = np.random.default_rng(20261230)
+        for n in range(6, 9):
+            old = rng.normal(0., .05, size=(1200, n))
+            v = np.std(old, axis=1, ddof=1)
+            change = v+rng.uniform(-.002, .002, size=len(old))
+            lo, hi = band(change, v)
+            for _ in range(10):
+                std = np.std(old + rng.uniform(-2*ERROR, 2*ERROR, old.shape), axis=1, ddof=1)
+                shifted = (change+rng.uniform(-2*ERROR, 2*ERROR, v.shape))/std
+                self.assertTrue((lo <= shifted).all() and (shifted <= hi).all())
+            self.assertTrue(np.isfinite(lo).any() and np.isneginf(lo).any())
+
+    def test_duplicate_eps_and_boundary(self):
+        day = pd.DataFrame(dict(symbol=list("AABCD"), score=[3., 2., 2., 1.2, 1.1],
+                              lo=[2.6, 1.95, 1.5, 1.17, 1.09], hi=[3.2, 2.2, 2.8, 1.25, 1.13]))
+        selected, bounds = day_bound(day)
+        self.assertEqual(selected, ("A", "B", "C"))
+        self.assertEqual(bounds["uncertain"], 0)
+        day.loc[4, "hi"] = 1.17
+        self.assertEqual(day_bound(day)[1]["possible_entry"], 1)
+        day.loc[3, "lo"] = -np.inf
+        self.assertEqual(day_bound(day)[1]["possible_loss"], 1)
+        lo, hi = band(.1, 0.)
+        self.assertTrue(lo < 1 and hi >= 1)
+
+    def test_minimum_and_cap_are_separate(self):
+        for q, price, variable, floor in [
+                (1, 23., .01, .22), (13, 30., .07, .93), (200, 30., 1., 0.),
+                (301, 20., 1.51, 0.), (500, .20, 1., 0.)]:
+            np.testing.assert_allclose(minimum(q, price), [variable, floor], atol=1e-10)
 
     def test_targeted_print_audit_does_not_change_fills(self):
         day = pd.Timestamp("2021-06-30")

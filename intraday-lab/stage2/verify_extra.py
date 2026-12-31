@@ -70,6 +70,23 @@ def study_period(root, w):
     primary = read(root/phase/"summary.csv")
     metrics = primary[primary.window.eq(w) & primary.scenario.eq("base")].set_index("rule")
     card = read(root/"test/scorecard.csv").set_index("rule").loc[metrics.index]
+    att = read(root/"test/account_attribution.csv")
+    f = att[att.window.eq(w)].set_index("rule").loc[metrics.index]
+    agree(f.original_pct, metrics.total_pct)
+    agree(f.orders, 2*metrics.trades)
+    agree(f.commission_usd, metrics.commission_usd)
+    agree(f.minimum_usd+f.per_share_usd, f.commission_usd)
+    agree(f.all_costs_usd, metrics.costs_usd)
+    # Nearly all study securities exceed 50 cents at execution. For those
+    # positions, the cent-rounded per-share amount equals ceil(q/2) cents.
+    independent = np.maximum(0., trades.commission-2*np.ceil(trades.qty/2)/100)
+    subtotal = independent.groupby(trades.rule).sum().reindex(f.index, fill_value=0.)
+    agree(subtotal, f.minimum_usd)
+    assert (f.without_minimum_pct >= f.original_pct-1e-8).all()
+    assert (f.without_minimum_pct <= f.without_commission_pct+1e-8).all()
+    eps = read(root/"test/eps_precision.csv").set_index("window")
+    agree(eps.at[w, "trades_planned"], metrics.at["N.eps", "signals"])
+    agree(eps.at[w, "original_pct"], metrics.at["N.eps", "total_pct"])
     key = "validation" if w == "validate" else w
     agree(metrics.total_pct, card[key+"_pct"])
     t = root/"test"
