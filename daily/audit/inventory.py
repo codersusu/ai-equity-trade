@@ -27,6 +27,7 @@ EXTRA = {
     "japan_transition": ("japan_transition",),
     "risk_refresh": ("risk_refresh",),
     "settlement_clock": ("settlement_clock",),
+    "sector_transition": ("sector_transition",),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -39,6 +40,7 @@ LINKS = {
     "continuity_register": ("continuity_register", "directory_sha256"),
     "settlement_clock": ("settlement_clock", "primary_sha256"),
     "sector_snapshot": ("sector_snapshot", "primary_sha256"),
+    "sector_transition": ("sector_transition", "primary_sha256"),
 }
 GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity", "reading_provenance")))
 

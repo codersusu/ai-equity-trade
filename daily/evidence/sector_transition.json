@@ -1,0 +1,960 @@
+{
+  "events": {
+    "XLC": {
+      "announced_change_after_close": "2018-09-21",
+      "formed": "2018-06-18",
+      "operations": "2018-06-19"
+    },
+    "XLFS_and_XLRE": {
+      "formed": "2015-10-07",
+      "operations": "2015-10-08"
+    },
+    "XLFS_exit": {
+      "announced_last_trading_day": "2016-11-14",
+      "approximate_cash_date_in_notice": "2016-11-22",
+      "approximate_sent_date_in_report": "2016-11-21",
+      "exchange_filing": "2016-11-29",
+      "halt_before_open": "2016-11-15"
+    }
+  },
+  "filings": {
+    "20151007": {
+      "accepted_et": "2015-10-07T14:36:09-04:00",
+      "accession": "0001193125-15-339288",
+      "filed": "2015-10-07",
+      "form": "8-A12B",
+      "report": null,
+      "use": "new series registration"
+    },
+    "20151008": {
+      "accepted_et": "2015-10-07T17:41:41-04:00",
+      "accession": "0001193125-15-339505",
+      "filed": "2015-10-08",
+      "form": "497",
+      "report": null,
+      "use": "prospectus"
+    },
+    "20151027": {
+      "accepted_et": "2015-10-27T11:41:00-04:00",
+      "accession": "0001193125-15-354307",
+      "filed": "2015-10-27",
+      "form": "497",
+      "report": null,
+      "use": "exhibit index only"
+    },
+    "20160324": {
+      "accepted_et": "2016-03-24T14:45:04-04:00",
+      "accession": "0001193125-16-516648",
+      "filed": "2016-03-24",
+      "form": "497",
+      "report": null,
+      "use": "additional information"
+    },
+    "20160608": {
+      "accepted_et": "2016-06-08T16:22:03-04:00",
+      "accession": "0001193125-16-616678",
+      "filed": "2016-06-08",
+      "form": "497",
+      "report": null,
+      "use": "preliminary policy change"
+    },
+    "20160629": {
+      "accepted_et": "2016-06-29T13:02:43-04:00",
+      "accession": "0001193125-16-636179",
+      "filed": "2016-06-29",
+      "form": "497",
+      "report": null,
+      "use": "exhibit index only"
+    },
+    "20160826": {
+      "accepted_et": "2016-08-26T17:07:58-04:00",
+      "accession": "0001193125-16-694048",
+      "filed": "2016-08-26",
+      "form": "N-Q",
+      "report": "2016-06-30",
+      "use": "schedule"
+    },
+    "20160902": {
+      "accepted_et": "2016-09-01T17:46:03-04:00",
+      "accession": "0001193125-16-699787",
+      "filed": "2016-09-02",
+      "form": "497",
+      "report": null,
+      "use": "updated policy change"
+    },
+    "20160926": {
+      "accepted_et": "2016-09-26T12:20:41-04:00",
+      "accession": "0001193125-16-719418",
+      "filed": "2016-09-26",
+      "form": "497",
+      "report": null,
+      "use": "exhibit index only"
+    },
+    "20161014": {
+      "accepted_et": "2016-10-14T16:13:55-04:00",
+      "accession": "0001193125-16-738686",
+      "filed": "2016-10-14",
+      "form": "497",
+      "report": null,
+      "use": "redemption notice"
+    },
+    "20161129": {
+      "accepted_et": "2016-11-29T14:00:29-05:00",
+      "accession": "0001143362-16-000475",
+      "filed": "2016-11-29",
+      "form": "25-NSE",
+      "report": null,
+      "use": "exchange removal filing"
+    },
+    "20161206": {
+      "accepted_et": "2016-12-06T17:15:00-05:00",
+      "accession": "0001193125-16-786454",
+      "filed": "2016-12-06",
+      "form": "N-CSR",
+      "report": "2016-09-30",
+      "use": "schedule"
+    },
+    "20180309": {
+      "accepted_et": "2018-03-08T17:40:00-05:00",
+      "accession": "0001193125-18-075424",
+      "filed": "2018-03-09",
+      "form": "497",
+      "report": null,
+      "use": "additional information"
+    },
+    "20180618": {
+      "accepted_et": "2018-06-18T12:50:20-04:00",
+      "accession": "0001193125-18-195371",
+      "filed": "2018-06-18",
+      "form": "8-A12B",
+      "report": null,
+      "use": "new series registration"
+    },
+    "20180619": {
+      "accepted_et": "2018-06-19T16:18:05-04:00",
+      "accession": "0001193125-18-196887",
+      "filed": "2018-06-19",
+      "form": "497",
+      "report": null,
+      "use": "sector changes"
+    },
+    "20180628": {
+      "accepted_et": "2018-06-28T16:23:12-04:00",
+      "accession": "0001193125-18-207651",
+      "filed": "2018-06-28",
+      "form": "497",
+      "report": null,
+      "use": "exhibit index only"
+    },
+    "20180828": {
+      "accepted_et": "2018-08-28T10:25:02-04:00",
+      "accession": "0001193125-18-259922",
+      "filed": "2018-08-28",
+      "form": "N-Q",
+      "report": "2018-06-30",
+      "use": "schedule"
+    },
+    "20180924": {
+      "accepted_et": "2018-09-21T17:45:07-04:00",
+      "accession": "0001193125-18-280145",
+      "filed": "2018-09-24",
+      "form": "497",
+      "report": null,
+      "use": "prospectus"
+    },
+    "20181004": {
+      "accepted_et": "2018-10-04T09:29:06-04:00",
+      "accession": "0001193125-18-292857",
+      "filed": "2018-10-04",
+      "form": "497",
+      "report": null,
+      "use": "exhibit index only"
+    },
+    "20181204": {
+      "accepted_et": "2018-12-04T15:02:07-05:00",
+      "accession": "0001193125-18-342039",
+      "filed": "2018-12-04",
+      "form": "N-CSR",
+      "report": "2018-09-30",
+      "use": "schedule"
+    }
+  },
+  "in_kind": {
+    "XLRE_per_XLF": "0.139146",
+    "broker_receipt": null,
+    "declared": "2016-09-16",
+    "ex_in_workbook": "2016-09-19",
+    "fractional_processing": null,
+    "paid_by_fund": "2016-09-22",
+    "record": "2016-09-21",
+    "same_numeral": true,
+    "spendable_cash": null,
+    "theoretical_units": {
+      "1": {
+        "entitlement": "0.139146",
+        "fraction": "0.139146",
+        "integer_part": 0
+      },
+      "10": {
+        "entitlement": "1.391460",
+        "fraction": "0.391460",
+        "integer_part": 1
+      },
+      "100": {
+        "entitlement": "13.914600",
+        "fraction": "0.914600",
+        "integer_part": 13
+      }
+    },
+    "workbook_column": "DIVIDEND ($)"
+  },
+  "primary_sha256": {
+    "spy_distributions": "cda51ef2c83cf024abc960ef072cdb7e4b452598d762bc793a99bd1a7c50e663"
+  },
+  "rules_sha256": "1d91e661fbe76e25f131c399695acb1d466ee8810e993cd4204990019d034139",
+  "schedules": {
+    "2016-06-30": {
+      "full_name": {
+        "different_key_cross_fund_line_pairs_with_intersecting_prices": 12,
+        "distinct": 507,
+        "funds": {
+          "XLB": {
+            "covered_pct": 0.0,
+            "lines": 27,
+            "shared": 0
+          },
+          "XLE": {
+            "covered_pct": 0.0,
+            "lines": 38,
+            "shared": 0
+          },
+          "XLF": {
+            "covered_pct": 100.0,
+            "lines": 92,
+            "shared": 92
+          },
+          "XLFS": {
+            "covered_pct": 100.0,
+            "lines": 64,
+            "shared": 64
+          },
+          "XLI": {
+            "covered_pct": 0.0,
+            "lines": 68,
+            "shared": 0
+          },
+          "XLK": {
+            "covered_pct": 0.0,
+            "lines": 73,
+            "shared": 0
+          },
+          "XLP": {
+            "covered_pct": 0.0,
+            "lines": 36,
+            "shared": 0
+          },
+          "XLRE": {
+            "covered_pct": 100.0,
+            "lines": 28,
+            "shared": 28
+          },
+          "XLU": {
+            "covered_pct": 0.0,
+            "lines": 30,
+            "shared": 0
+          },
+          "XLV": {
+            "covered_pct": 0.0,
+            "lines": 56,
+            "shared": 0
+          },
+          "XLY": {
+            "covered_pct": 0.0,
+            "lines": 87,
+            "shared": 0
+          }
+        },
+        "incompatible_shared_price_intervals": 6,
+        "lines": 599,
+        "multiple": 92,
+        "multiplicity": {
+          "1": 415,
+          "2": 92
+        },
+        "pairs": 55,
+        "positive_or_focal": {
+          "XLF/XLFS": {
+            "covered_pct": {
+              "XLF": 79.453382,
+              "XLFS": 100.0
+            },
+            "matched": 64,
+            "overlap_pct": 79.453382
+          },
+          "XLF/XLRE": {
+            "covered_pct": {
+              "XLF": 20.546618,
+              "XLRE": 100.0
+            },
+            "matched": 28,
+            "overlap_pct": 20.546618
+          },
+          "XLFS/XLRE": {
+            "covered_pct": {
+              "XLFS": 0.0,
+              "XLRE": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          }
+        },
+        "positive_pairs": 2,
+        "post_max_implied_gap_micro_usd": 787
+      },
+      "lag_calendar_days": 57,
+      "without_punctuation": "same metrics"
+    },
+    "2016-09-30": {
+      "full_name": {
+        "different_key_cross_fund_line_pairs_with_intersecting_prices": 3,
+        "distinct": 505,
+        "funds": {
+          "XLB": {
+            "covered_pct": 0.0,
+            "lines": 27,
+            "shared": 0
+          },
+          "XLE": {
+            "covered_pct": 0.0,
+            "lines": 36,
+            "shared": 0
+          },
+          "XLF": {
+            "covered_pct": 99.449943,
+            "lines": 64,
+            "shared": 63
+          },
+          "XLFS": {
+            "covered_pct": 99.450827,
+            "lines": 64,
+            "shared": 63
+          },
+          "XLI": {
+            "covered_pct": 0.0,
+            "lines": 67,
+            "shared": 0
+          },
+          "XLK": {
+            "covered_pct": 0.0,
+            "lines": 72,
+            "shared": 0
+          },
+          "XLP": {
+            "covered_pct": 0.0,
+            "lines": 36,
+            "shared": 0
+          },
+          "XLRE": {
+            "covered_pct": 0.0,
+            "lines": 28,
+            "shared": 0
+          },
+          "XLU": {
+            "covered_pct": 0.0,
+            "lines": 28,
+            "shared": 0
+          },
+          "XLV": {
+            "covered_pct": 0.0,
+            "lines": 59,
+            "shared": 0
+          },
+          "XLY": {
+            "covered_pct": 0.0,
+            "lines": 87,
+            "shared": 0
+          }
+        },
+        "incompatible_shared_price_intervals": 3,
+        "lines": 568,
+        "multiple": 63,
+        "multiplicity": {
+          "1": 442,
+          "2": 63
+        },
+        "pairs": 55,
+        "positive_or_focal": {
+          "XLF/XLFS": {
+            "covered_pct": {
+              "XLF": 99.449943,
+              "XLFS": 99.450827
+            },
+            "matched": 63,
+            "overlap_pct": 99.408804
+          },
+          "XLF/XLRE": {
+            "covered_pct": {
+              "XLF": 0.0,
+              "XLRE": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          },
+          "XLFS/XLRE": {
+            "covered_pct": {
+              "XLFS": 0.0,
+              "XLRE": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          }
+        },
+        "positive_pairs": 1,
+        "post_max_implied_gap_micro_usd": 72
+      },
+      "lag_calendar_days": 67,
+      "without_punctuation": {
+        "different_key_cross_fund_line_pairs_with_intersecting_prices": 2,
+        "distinct": 504,
+        "funds": {
+          "XLB": {
+            "covered_pct": 0.0,
+            "lines": 27,
+            "shared": 0
+          },
+          "XLE": {
+            "covered_pct": 0.0,
+            "lines": 36,
+            "shared": 0
+          },
+          "XLF": {
+            "covered_pct": 100.0,
+            "lines": 64,
+            "shared": 64
+          },
+          "XLFS": {
+            "covered_pct": 100.0,
+            "lines": 64,
+            "shared": 64
+          },
+          "XLI": {
+            "covered_pct": 0.0,
+            "lines": 67,
+            "shared": 0
+          },
+          "XLK": {
+            "covered_pct": 0.0,
+            "lines": 72,
+            "shared": 0
+          },
+          "XLP": {
+            "covered_pct": 0.0,
+            "lines": 36,
+            "shared": 0
+          },
+          "XLRE": {
+            "covered_pct": 0.0,
+            "lines": 28,
+            "shared": 0
+          },
+          "XLU": {
+            "covered_pct": 0.0,
+            "lines": 28,
+            "shared": 0
+          },
+          "XLV": {
+            "covered_pct": 0.0,
+            "lines": 59,
+            "shared": 0
+          },
+          "XLY": {
+            "covered_pct": 0.0,
+            "lines": 87,
+            "shared": 0
+          }
+        },
+        "incompatible_shared_price_intervals": 3,
+        "lines": 568,
+        "multiple": 64,
+        "multiplicity": {
+          "1": 440,
+          "2": 64
+        },
+        "pairs": 55,
+        "positive_or_focal": {
+          "XLF/XLFS": {
+            "covered_pct": {
+              "XLF": 100.0,
+              "XLFS": 100.0
+            },
+            "matched": 64,
+            "overlap_pct": 99.957977
+          },
+          "XLF/XLRE": {
+            "covered_pct": {
+              "XLF": 0.0,
+              "XLRE": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          },
+          "XLFS/XLRE": {
+            "covered_pct": {
+              "XLFS": 0.0,
+              "XLRE": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          }
+        },
+        "positive_pairs": 1,
+        "post_max_implied_gap_micro_usd": 72
+      }
+    },
+    "2018-06-30": {
+      "full_name": {
+        "different_key_cross_fund_line_pairs_with_intersecting_prices": 6,
+        "distinct": 505,
+        "funds": {
+          "XLB": {
+            "covered_pct": 0.0,
+            "lines": 24,
+            "shared": 0
+          },
+          "XLC": {
+            "covered_pct": 100.0,
+            "lines": 26,
+            "shared": 26
+          },
+          "XLE": {
+            "covered_pct": 0.0,
+            "lines": 31,
+            "shared": 0
+          },
+          "XLF": {
+            "covered_pct": 0.0,
+            "lines": 68,
+            "shared": 0
+          },
+          "XLI": {
+            "covered_pct": 0.0,
+            "lines": 70,
+            "shared": 0
+          },
+          "XLK": {
+            "covered_pct": 27.107187,
+            "lines": 75,
+            "shared": 10
+          },
+          "XLP": {
+            "covered_pct": 0.0,
+            "lines": 32,
+            "shared": 0
+          },
+          "XLRE": {
+            "covered_pct": 0.0,
+            "lines": 33,
+            "shared": 0
+          },
+          "XLU": {
+            "covered_pct": 0.0,
+            "lines": 29,
+            "shared": 0
+          },
+          "XLV": {
+            "covered_pct": 0.0,
+            "lines": 63,
+            "shared": 0
+          },
+          "XLY": {
+            "covered_pct": 23.387287,
+            "lines": 80,
+            "shared": 16
+          }
+        },
+        "incompatible_shared_price_intervals": 4,
+        "lines": 531,
+        "multiple": 26,
+        "multiplicity": {
+          "1": 479,
+          "2": 26
+        },
+        "pairs": 55,
+        "positive_or_focal": {
+          "XLC/XLK": {
+            "covered_pct": {
+              "XLC": 68.001623,
+              "XLK": 27.107187
+            },
+            "matched": 10,
+            "overlap_pct": 27.107187
+          },
+          "XLC/XLY": {
+            "covered_pct": {
+              "XLC": 31.998377,
+              "XLY": 23.387287
+            },
+            "matched": 16,
+            "overlap_pct": 20.878219
+          },
+          "XLK/XLY": {
+            "covered_pct": {
+              "XLK": 0.0,
+              "XLY": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          }
+        },
+        "positive_pairs": 2,
+        "post_max_implied_gap_micro_usd": 32
+      },
+      "lag_calendar_days": 59,
+      "without_punctuation": "same metrics"
+    },
+    "2018-09-30": {
+      "full_name": {
+        "different_key_cross_fund_line_pairs_with_intersecting_prices": 7,
+        "distinct": 506,
+        "funds": {
+          "XLB": {
+            "covered_pct": 0.0,
+            "lines": 24,
+            "shared": 0
+          },
+          "XLC": {
+            "covered_pct": 0.0,
+            "lines": 26,
+            "shared": 0
+          },
+          "XLE": {
+            "covered_pct": 0.0,
+            "lines": 31,
+            "shared": 0
+          },
+          "XLF": {
+            "covered_pct": 0.0,
+            "lines": 67,
+            "shared": 0
+          },
+          "XLI": {
+            "covered_pct": 0.0,
+            "lines": 71,
+            "shared": 0
+          },
+          "XLK": {
+            "covered_pct": 0.0,
+            "lines": 65,
+            "shared": 0
+          },
+          "XLP": {
+            "covered_pct": 0.0,
+            "lines": 32,
+            "shared": 0
+          },
+          "XLRE": {
+            "covered_pct": 0.0,
+            "lines": 32,
+            "shared": 0
+          },
+          "XLU": {
+            "covered_pct": 0.0,
+            "lines": 29,
+            "shared": 0
+          },
+          "XLV": {
+            "covered_pct": 0.0,
+            "lines": 64,
+            "shared": 0
+          },
+          "XLY": {
+            "covered_pct": 0.0,
+            "lines": 65,
+            "shared": 0
+          }
+        },
+        "incompatible_shared_price_intervals": 0,
+        "lines": 506,
+        "multiple": 0,
+        "multiplicity": {
+          "1": 506
+        },
+        "pairs": 55,
+        "positive_or_focal": {
+          "XLC/XLK": {
+            "covered_pct": {
+              "XLC": 0.0,
+              "XLK": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          },
+          "XLC/XLY": {
+            "covered_pct": {
+              "XLC": 0.0,
+              "XLY": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          },
+          "XLK/XLY": {
+            "covered_pct": {
+              "XLK": 0.0,
+              "XLY": 0.0
+            },
+            "matched": 0,
+            "overlap_pct": 0.0
+          }
+        },
+        "positive_pairs": 0,
+        "post_max_implied_gap_micro_usd": null
+      },
+      "lag_calendar_days": 65,
+      "without_punctuation": "same metrics"
+    }
+  },
+  "scope": "Four historical common-stock books. No between-date holdings, prices, executions, broker receipts or returns inferred.",
+  "sources": {
+    "20151007": {
+      "bytes": 13939,
+      "retrieved_utc": "2026-12-31T04:06:03.627092+00:00",
+      "sha256": "e00619429ef785c0cbf4335c68f83f11cdb2421bd6ff7680c96ad40f5145450a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515339288/d21711d8a12b.htm"
+    },
+    "20151007idx": {
+      "bytes": 6989,
+      "retrieved_utc": "2026-12-31T04:06:06.357882+00:00",
+      "sha256": "e945842d893178ad5679c39b773941f48f5ea36d4883d84d289cb8d9d9bf6624",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515339288/0001193125-15-339288-index.html"
+    },
+    "20151008": {
+      "bytes": 1710428,
+      "retrieved_utc": "2026-12-31T04:06:10.215753+00:00",
+      "sha256": "b857723116ea2cd3cba54efc4e279f3ebc458894af483166868fc47870afb275",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515339505/d79599d497.htm"
+    },
+    "20151008idx": {
+      "bytes": 28054,
+      "retrieved_utc": "2026-12-31T04:06:12.889662+00:00",
+      "sha256": "48e6d6056614328863e924b5671ed01864615778f7a07f4e6889952119e3bf7b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515339505/0001193125-15-339505-index.html"
+    },
+    "20151027": {
+      "bytes": 2754,
+      "retrieved_utc": "2026-12-31T04:06:15.427809+00:00",
+      "sha256": "cbd59d27d77f6d3b56d7b1fce18dfd4f12fcf980341b8f37ff11eaeea9c9ddd1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515354307/d79599d497.htm"
+    },
+    "20151027idx": {
+      "bytes": 23666,
+      "retrieved_utc": "2026-12-31T04:06:18.030768+00:00",
+      "sha256": "b50a4a9d0acd1afe25943c134e50bd216ead0e66a10a9e5f4a64e358a47508b6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312515354307/0001193125-15-354307-index.html"
+    },
+    "20160324": {
+      "bytes": 710467,
+      "retrieved_utc": "2026-12-31T04:06:20.762035+00:00",
+      "sha256": "6dd0be9fa06dcf16787a3ffe7d9b8c5481783702b85e94519df15bf9997f26b8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516516648/d166737d497.htm"
+    },
+    "20160324idx": {
+      "bytes": 20937,
+      "retrieved_utc": "2026-12-31T04:06:23.418798+00:00",
+      "sha256": "760804165dc5cf9bf7dcea28daf7154772108be861276ed05ca69aa19eed4a83",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516516648/0001193125-16-516648-index.html"
+    },
+    "20160608": {
+      "bytes": 6657,
+      "retrieved_utc": "2026-12-31T04:06:26.166740+00:00",
+      "sha256": "b78cb4b0ec954fb3a42c4118cecaa1e45d2109d262e28f5a985e3928fa04ba04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516616678/d206656d497.htm"
+    },
+    "20160608idx": {
+      "bytes": 9855,
+      "retrieved_utc": "2026-12-31T04:06:28.782298+00:00",
+      "sha256": "cab5c849cd7153fe803931398b4af674a355240bbe8d2c87d55c561b8c10ae3a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516616678/0001193125-16-616678-index.html"
+    },
+    "20160629": {
+      "bytes": 2835,
+      "retrieved_utc": "2026-12-31T04:06:31.394724+00:00",
+      "sha256": "d3601377f9b3813db36279320c5366f59bf7cff124fdcbfe897c748a3453f730",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516636179/d206656d497.htm"
+    },
+    "20160629idx": {
+      "bytes": 12995,
+      "retrieved_utc": "2026-12-31T04:06:34.068947+00:00",
+      "sha256": "9a7dffa310a0a11549021c0ccb08a7a4b850eddce66fbd9eb435bc76ee1972e4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516636179/0001193125-16-636179-index.html"
+    },
+    "20160826": {
+      "bytes": 868884,
+      "retrieved_utc": "2026-12-31T04:06:36.853001+00:00",
+      "sha256": "9cce83c4044c0a00ae264edb041681386e054b86a27f0f007017f87f73a1c4d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516694048/d206626dnq.htm"
+    },
+    "20160826idx": {
+      "bytes": 21432,
+      "retrieved_utc": "2026-12-31T04:06:39.516832+00:00",
+      "sha256": "0a2b3fd0b897fef7f1b790e44e77d90aac4584df383482dbbf67f18a0df95acb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516694048/0001193125-16-694048-index.html"
+    },
+    "20160902": {
+      "bytes": 6835,
+      "retrieved_utc": "2026-12-31T04:06:42.094073+00:00",
+      "sha256": "1ef09ae8b8fea5ee50d6491faa86b1229df3c92f4fb59684fa22a3189a958c5d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516699787/d246445d497.htm"
+    },
+    "20160902idx": {
+      "bytes": 9855,
+      "retrieved_utc": "2026-12-31T04:06:44.744774+00:00",
+      "sha256": "7122c359aeacf241ed39da6869d3d06da6bfc9bcf74a06191385a56c2d2deed4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516699787/0001193125-16-699787-index.html"
+    },
+    "20160926": {
+      "bytes": 2875,
+      "retrieved_utc": "2026-12-31T04:06:47.336725+00:00",
+      "sha256": "2e7f0096e6b50db1f51ee5806a466b664879370436510803c26cfc6df31a7d6d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516719418/d246445d497.htm"
+    },
+    "20160926idx": {
+      "bytes": 12995,
+      "retrieved_utc": "2026-12-31T04:06:49.982440+00:00",
+      "sha256": "9b57ef35ea46c4859c5784d940cea0d0a7d65c0381528bfcc858438a206de7c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516719418/0001193125-16-719418-index.html"
+    },
+    "20161014": {
+      "bytes": 4633,
+      "retrieved_utc": "2026-12-31T04:06:52.623332+00:00",
+      "sha256": "8a45d7cb3f1e1751b848d1d7ca8ac8fff819ae5dd8dbc31a33908bfe4d73b33c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516738686/d270636d497.htm"
+    },
+    "20161014idx": {
+      "bytes": 8682,
+      "retrieved_utc": "2026-12-31T04:06:55.279900+00:00",
+      "sha256": "79534edbd2923babc2ef7f21cabc4ba051bad1e8666bd19b5f8cc3a6bb875ecc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516738686/0001193125-16-738686-index.html"
+    },
+    "20161129": {
+      "bytes": 1012,
+      "retrieved_utc": "2026-12-31T04:06:57.830792+00:00",
+      "sha256": "ea8a5001ca85850bb8c516c76ecbb26f9c3b91a6f49f4f80a222bbce5c4e28a2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000114336216000475/primary_doc.xml"
+    },
+    "20161129idx": {
+      "bytes": 8913,
+      "retrieved_utc": "2026-12-31T04:07:00.485181+00:00",
+      "sha256": "8a8aee44cb888c9840aecfd558d1641626f9db9b27f4593e5cc5a5875a803fab",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000114336216000475/0001143362-16-000475-index.html"
+    },
+    "20161206": {
+      "bytes": 2484963,
+      "retrieved_utc": "2026-12-31T04:07:04.238801+00:00",
+      "sha256": "b0b5335f60a8db34260921d9fdc2c68cadc7736d96eb5c0fb070f9c9a8cdd1d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516786454/d235287dncsr.htm"
+    },
+    "20161206idx": {
+      "bytes": 30262,
+      "retrieved_utc": "2026-12-31T04:07:06.997487+00:00",
+      "sha256": "762bbd1678ea7d298e64c3558ff2e5025180a2e977191da624019120d6b6a6f0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312516786454/0001193125-16-786454-index.html"
+    },
+    "20180309": {
+      "bytes": 819737,
+      "retrieved_utc": "2026-12-31T04:07:09.961352+00:00",
+      "sha256": "e8241b6d563f9098fc4bb937b12753905b0bbdc501d5308180d0781b72355443",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518075424/d538830d497.htm"
+    },
+    "20180309idx": {
+      "bytes": 20072,
+      "retrieved_utc": "2026-12-31T04:07:12.579017+00:00",
+      "sha256": "e77e0cc2721c373156e111192843add53ffa3a3b00115dce88980e0bd763172d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518075424/0001193125-18-075424-index.html"
+    },
+    "20180618": {
+      "bytes": 16095,
+      "retrieved_utc": "2026-12-31T04:07:15.251342+00:00",
+      "sha256": "1844785f9b70f7baedcd8ff93b7336fff351b6df05152185ce176f0a4128fa2f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518195371/d609456d8a12b.htm"
+    },
+    "20180618idx": {
+      "bytes": 6990,
+      "retrieved_utc": "2026-12-31T04:07:17.829055+00:00",
+      "sha256": "ffcffd166987beba4bb4797e467cdf763f2338c5039b12a3ebd0601359b15182",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518195371/0001193125-18-195371-index.html"
+    },
+    "20180619": {
+      "bytes": 16893,
+      "retrieved_utc": "2026-12-31T04:07:20.250169+00:00",
+      "sha256": "ff4f355d0fe143dad79f7094ec7d7714cbea221b772dbbd7c5269259be6246d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518196887/d578872d497.htm"
+    },
+    "20180619idx": {
+      "bytes": 20604,
+      "retrieved_utc": "2026-12-31T04:07:22.906163+00:00",
+      "sha256": "497f1003b8df0830d812af95244fd0bdb9935a63a118d3edf8152eb9c2102a01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518196887/0001193125-18-196887-index.html"
+    },
+    "20180628": {
+      "bytes": 3267,
+      "retrieved_utc": "2026-12-31T04:07:25.459183+00:00",
+      "sha256": "a78820da638c4674f816f26272e950831de55c83a8e30321637a018220671072",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518207651/d578872d497.htm"
+    },
+    "20180628idx": {
+      "bytes": 22147,
+      "retrieved_utc": "2026-12-31T04:07:28.170644+00:00",
+      "sha256": "130c1dd7068e11bdfb1f078383aea112db3a9854da113d3f428e7550f47c609d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518207651/0001193125-18-207651-index.html"
+    },
+    "20180828": {
+      "bytes": 1883187,
+      "retrieved_utc": "2026-12-31T04:07:31.483033+00:00",
+      "sha256": "d3f644b0165a3e52b9070042beafe5a75f704a48a8106feac80c0b8147817387",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518259922/d594444dnq.htm"
+    },
+    "20180828idx": {
+      "bytes": 21452,
+      "retrieved_utc": "2026-12-31T04:07:34.051070+00:00",
+      "sha256": "c1352a71bd51a7fdcb2e429e0e99391e904a1264bfe8473467a7c41c6ad09eec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518259922/0001193125-18-259922-index.html"
+    },
+    "20180924": {
+      "bytes": 1370286,
+      "retrieved_utc": "2026-12-31T04:07:37.016490+00:00",
+      "sha256": "af03623a74e878209e6ffa973df2d6fa4fc9d8301298c567ff74a59e0eb96353",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518280145/d541977d497.htm"
+    },
+    "20180924idx": {
+      "bytes": 28148,
+      "retrieved_utc": "2026-12-31T04:07:39.667301+00:00",
+      "sha256": "58207518ca366200ed494830027321fa0a546b4c2d9cda39ff2a414915f43baa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518280145/0001193125-18-280145-index.html"
+    },
+    "20181004": {
+      "bytes": 3081,
+      "retrieved_utc": "2026-12-31T04:07:42.277853+00:00",
+      "sha256": "c486165e9501b5dff56bed1b3484ed83bd169c7a3c6891607b989d5579203fb5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518292857/d541977d497.htm"
+    },
+    "20181004idx": {
+      "bytes": 23748,
+      "retrieved_utc": "2026-12-31T04:07:44.925000+00:00",
+      "sha256": "8a811236223117111a0d4d93f13f4595792caa5ea246c5ea597cde1a17ed12d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518292857/0001193125-18-292857-index.html"
+    },
+    "20181204": {
+      "bytes": 4310831,
+      "retrieved_utc": "2026-12-31T04:07:49.530172+00:00",
+      "sha256": "40ef6b79d486c1c451c72c2932e7760dd81be012b21a50824f2a57582ac32ea4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518342039/d623019dncsr.htm"
+    },
+    "20181204idx": {
+      "bytes": 30235,
+      "retrieved_utc": "2026-12-31T04:07:52.204677+00:00",
+      "sha256": "478f56eee4c6ff903a94dc2d589b387163def6b17f5517bfce79e7ed391c7716",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312518342039/0001193125-18-342039-index.html"
+    }
+  },
+  "spec_sha256": "6e3dc7199dff9dc4f72a25dc29195f7c4a2df29427de7462d1fc09fc47375d68"
+}
