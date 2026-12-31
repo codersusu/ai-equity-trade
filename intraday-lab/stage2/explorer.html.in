@@ -78,7 +78,8 @@ tbody tr:hover td{background:#eff6f6}
 #singles summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
 #singles p{margin-top:7px}#singles select{width:auto;margin:9px 0 14px;display:inline}
 .audit{padding:18px 20px}
-.audit[hidden]{display:none}
+.audit[hidden],.audit [hidden]{display:none}
+#breadth{margin-top:22px}
 .audit summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
 .audit p{margin-top:8px;max-width:85ch}
 .audit .local{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 14px}
@@ -158,11 +159,18 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 </section>
 <details class="panel audit" id="rosters" hidden><summary>扩大候选池或先筛流动性，结果如何改变？</summary>
 <p class="note">补充检验。每行先在当天可用的名单内重新排名或分配席位，再以独立账户记账。前三列均为基准累计净收益率，后面的列取自这里选择的期间。</p>
-<div class="local"><label>规则<select id="rosterRule"></select></label><label>压力与成交明细的期间<select id="rosterPeriod"></select></label></div>
+<div class="local"><label>规则<select id="rosterRule"></select></label><label>压力与成交明细的期间<select id="rosterPeriod"></select></label><label id="feeWrap" hidden>基金每侧摩擦<select id="rosterFee"><option value="normal">按基金分档</option><option value="uniform">统一 3 bp，加压 8 bp</option></select></label></div>
 <p class="note" id="rosterNote" aria-live="polite"></p>
 <div class="hscroll" tabindex="0" aria-label="扩池比较，窄屏可横向滚动"><table id="poolResults">
 <thead><tr><th>名单</th><th>开发</th><th>验证</th><th>留出</th><th>加压</th><th>加压并延迟</th><th>基准去五日</th><th>往返</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
 <p class="note">“往返”和“未确认退出”使用基准费用。若往返为零，账户保留全部现金。事后新增的资产池不能进入主策略筛选。</p>
+<div id="breadth" hidden>
+<h3>同一天加更多备选，毛收益和成本各变了多少？</h3>
+<p class="note" id="breadthNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="每交易日盈亏分解，单位为基点"><table id="breadthResults">
+<thead><tr><th>名单</th><th>毛收益</th><th>费用</th><th>净收益</th><th>较核心</th><th>较池内随机</th></tr></thead><tbody></tbody></table></div>
+<p class="note">“抽”在每月备选里等概率抽取相应数量，加入核心后择强，对所有可能名单求期望。“较池内随机”比较同一可见名单中择强与等概率买一只的净收益差。没有计算的比较用横线表示。</p>
+</div>
 </details>
 <details class="panel audit" id="sizes" hidden><summary>同时遇上延迟、部分成交和较宽价差，账户规模有多大影响？</summary>
 <p class="note">每组仍用原先的三席位现金账户，09:50 买、15:57 卖。实际买入量再限制到当分钟成交量的 1%，卖出超过该比例额外扣 10 个基点。四种本金分别重算每次交易的整股数、费用和可用现金。</p>
@@ -428,14 +436,26 @@ function auditTables(){
   selector("rosterPeriod",periods,"test");
   function showPools(){
    const k=$("rosterRule").value,w=$("rosterPeriod").value;
+   const funds=!!db.uniform?.[k],flat=funds&&$("rosterFee").value==="uniform";
+   $("feeWrap").hidden=!funds;
+   const numbers=flat?db.uniform[k]:db.comparisons[k];
    $("rosterNote").textContent=k.length===1?"滚动名单按月重建，按此前交易额排序。首小时择强始终保留三只核心基金。换月与议息前的滚动组只买核心以外的基金。":"原池要求有充分的全天记录且日成交额中位数至少为 2,000 万美元。低成交额组也要求全天记录。只要求开盘历史时，仍须通过原有身份、价格和开盘量价条件。容量要求检查此前五分钟成交量的 1% 能否覆盖 9,000 美元的整股订单。";
    if(k==="C.public")$("rosterNote").textContent="在开盘突破候选中，保留前一完整交易日 16:00 至当天 09:15 有 7.01 或 8.01 披露、且没有 2.02 业绩披露的公司。按开盘放量倍数挑前三。此补测受已知赢家启发。";
-   tableBody("poolResults").innerHTML=Object.entries(db.comparisons[k]).map(([id,z])=>{
+   tableBody("poolResults").innerHTML=Object.entries(numbers).map(([id,z])=>{
     const r=z[w];
     return "<tr>"+html("td",rosters[id])+Object.keys(periods).map(p=>currency(z[p][0])).join("")+r.slice(1,4).map(currency).join("")+html("td",r[4])+html("td",r[5])+"</tr>";
    }).join("");
+   $("breadth").hidden=k!=="B"||!db.breadth?.[w];
+   if(!$("breadth").hidden){
+    const [active,days,rows]=db.breadth[w][flat?"flat3":"normal"];
+    const fmt=v=>html("td",(v>=.005?"+":"")+display(v),color(v));
+    const names={...rosters,draw9:"核心加抽 9 只",draw27:"核心加抽 27 只",draw36:"核心加抽 36 只"};
+    $("breadthNote").textContent=periods[w]+"，"+active+" 个信号日。每次固定可用资金 3 万美元，"+(flat?"统一每侧 3 bp":"按基金分档收费")+"，不复利。下表均为包含空仓在内的 "+days+" 个交易日的日均基点，1 bp 约合每天 3 美元。";
+    tableBody("breadthResults").innerHTML=Object.entries(rows).map(([id,r])=>"<tr>"+html("td",names[id])+fmt(r[0])+html("td",display(r[1]))+r.slice(2).map(fmt).join("")+"</tr>").join("");
+   }
   }
-  $("rosterRule").onchange=showPools;$("rosterPeriod").onchange=showPools;showPools();
+  for(const name of ["rosterRule","rosterPeriod","rosterFee"])$(name).onchange=showPools;
+  showPools();
  }
  if(db.sizes&&Object.keys(db.sizes).length){
   $("sizes").hidden=false;

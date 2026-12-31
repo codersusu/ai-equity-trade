@@ -62,7 +62,7 @@ def segment(name):
                 single=values(singles, SINGLE))
 
 
-def comparisons():
+def comparisons(tier="normal"):
     """Keep the post-selection experiments separate from primary admission."""
     folder = RESULTS/"test"
     outputs = {}
@@ -84,11 +84,13 @@ def comparisons():
 
     if published("rolling"):
         y = pd.read_csv(folder/"rolling_summary.csv")
-        y = y[y.tier.eq("normal")]
+        y = y[y.tier.eq(tier)]
         for name, keys in [("B", ["B.3", "B.39", "B.liquid", "B.all"]),
                            ("M", ["M.core", "M.alt3", "M.sector", "M.alt9"]),
                            ("F", ["F.core", "F.alt3", "F.sector", "F.alt9"])]:
             outputs[name] = {k: extract(y[y.rule.eq(k)]) for k in keys}
+    if tier != "normal":
+        return outputs
     if published("capacity") and published("rerank"):
         y = pd.concat([pd.read_csv(folder/f"{stem}_summary.csv") for stem in ("capacity", "rerank")])
         keys = "original member outside thin union opening capacity combined".split()
@@ -99,6 +101,28 @@ def comparisons():
         x = y[y.rule.eq("C.public")]
         outputs["C.public"] = {p: extract(x[x.pool.eq(p)]) for p in ("original", "thin", "union")}
     return outputs
+
+
+def breadth():
+    """Fixed-capital, same-date attribution. Keep it separate from compounded accounts."""
+    manifest = (HOME/"results.sha256").read_text()
+    if "  test/breadth_summary.csv\n" not in manifest:
+        return {}
+    source = pd.read_csv(RESULTS/"test"/"breadth_summary.csv")
+    keys = ("B.3", "draw9", "draw27", "draw36", "B.39", "B.liquid", "B.all")
+    result = {}
+    for (stage, tier), v in source.groupby(["window", "tier"]):
+        x = v.set_index("rule")
+        daily = x.day_net_bp
+        assert x.index.is_unique and len(x) == 11 and x.signals.nunique() == x.days.nunique() == 1
+        rows = {}
+        for name in keys:
+            row = x.loc[name]
+            alt = daily.get(name+".random", None)
+            rows[name] = [float(row.day_gross_bp), float(row.day_cost_bp), float(row.day_net_bp),
+                          float(row.day_net_bp-daily["B.3"]), None if alt is None else float(row.day_net_bp-alt)]
+        result.setdefault(stage, {})[tier] = [int(x.signals.iloc[0]), int(x.days.iloc[0]), rows]
+    return result
 
 
 def sensitivity():
@@ -216,6 +240,8 @@ def payload(upto=False):
     if not upto:
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
+        result["uniform"] = comparisons("uniform")
+        result["breadth"] = breadth()
         result["edges"] = sensitivity()
         result["grids"] = time_grids()
         if result["grids"]:
