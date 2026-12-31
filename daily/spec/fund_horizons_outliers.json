@@ -1,0 +1,12 @@
+{
+  "follows": "R1-published-fund-horizons",
+  "status": "After numerical aggregation, before retrieving case filings or looking up the funds. One 2020 ten-year observation is at 50.42%, the 2020 five-year maximum is 727%, both ten-year minima are below -90%, and similarly named comparator tags can disagree. Keep the 18 prespecified review roles and all summary numbers intact. These are post-observation diagnostic cases only.",
+  "extra_roles": [
+    "Both years: the minimum fund ten-year observation.",
+    "Both years: all representative five-year observations at or above 50%. There are two in total.",
+    "Both years: the extremes of the one-year S&P comparator figures. Also the extremes of the comparator ten-year figure if its full range exceeds 25 basis points."
+  ],
+  "cap": "At most 10 additional roles across the same two archives, not more than 28 roles in all. Resolve ties by ascending series ID, group repeated accessions. A failure stays in the record.",
+  "questions": "Do the tagged values agree with source filings? For each year's top three reported ten-year results and the bottom case, identify mandate, leverage or inverse exposure if disclosed and whether the performance record may predate the series. Document which reported risks make any 50% observation inappropriate as a diversified unlevered expectation. No formula to repair scale or choose a benchmark based on realized returns.",
+  "stop": "Do not replace, rank for investment, remove inconvenient observations, estimate risk from a later price path or add more periods, signals, cases or thresholds. Consult associated prospectuses and public mechanics only. No own return calculation beyond the prespecified consistency check of published figures."
+}
