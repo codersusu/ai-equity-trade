@@ -41,6 +41,7 @@
 {"url": "https://doi.org/10.2308/accr-10032", "kind": "doi_metadata", "metadata_url": "https://api.crossref.org/works/10.2308/accr-10032", "bytes": 18124, "sha256": "39a0015e2d5e259de66d9ae1328595d5c41c48ae87a36632f43199544774c838", "retrieved_utc": "2026-12-31T00:02:31+00:00"}
 {"url": "https://doi.org/10.2308/jfir-51329", "kind": "doi_metadata", "metadata_url": "https://api.crossref.org/works/10.2308/jfir-51329", "bytes": 11766, "sha256": "ae564532e246a740f87a75cb780dbeb814f59126396ed4bf57829a3b29374269", "retrieved_utc": "2026-12-31T00:02:28+00:00"}
 {"url": "https://doi.org/10.31235/osf.io/z7k3p", "kind": "doi_metadata", "metadata_url": "https://api.crossref.org/works/10.31235/osf.io/z7k3p", "bytes": 1984, "sha256": "2b8b5014e50290dd3e5efd460453080ea9d063d0dc61fc2362f852819b21a09f", "retrieved_utc": "2026-12-30T20:49:48+00:00"}
+{"url": "https://download.bls.gov/pub/time.series/cu/", "kind": "public_document", "bytes": 3743, "sha256": "453e1ebe24e2603ce3f91a46a2cbe6fc69e813d8ba96b78b251d1ff879e29d9c", "retrieved_utc": "2026-12-31T02:25:14+00:00"}
 {"url": "https://eodhd.com/financial-apis/delisted-stock-companies-data-2", "kind": "public_document", "bytes": 153601, "sha256": "93e529b16b8ee22bbd5fe11a00bf9c37adf710882b92c17b641eddf950f2cf4a", "retrieved_utc": "2026-12-30T20:05:37+00:00"}
 {"url": "https://eodhd.com/financial-apis/exchanges-api-list-of-tickers-and-trading-hours", "kind": "public_document", "bytes": 165770, "sha256": "d109f74da889ad41128a31a1171a12c0bcfd4d06fca93680eedbe3d21e5c7bc7", "retrieved_utc": "2026-12-30T20:04:39+00:00"}
 {"url": "https://eodhd.com/pricing", "kind": "public_document", "bytes": 328886, "sha256": "9d43773cd02a994880c18b64fc5d1ffd9538fc3ce11a31e97e66239ee7c92077", "retrieved_utc": "2026-12-30T20:03:06+00:00"}
@@ -59,6 +60,7 @@
 {"url": "https://fitrs.esma.europa.eu/fitrs/DLTECR_20190923_1of1.zip", "kind": "audit_input", "key": "fitrs_20190923"}
 {"url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20191130_E_1of1.zip", "kind": "audit_input", "key": "fitrs_20191130"}
 {"url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31", "kind": "audit_input", "key": "fred_bill"}
+{"url": "https://fred.stlouisfed.org/series/CPIAUCNS", "kind": "public_document", "bytes": 83281, "sha256": "78a2a5ccd0f9e63e8f7b7588e07de487064a613dd2b94c03e27af0009c044b85", "retrieved_utc": "2026-12-31T02:24:46+00:00"}
 {"url": "https://fred.stlouisfed.org/series/DTB3", "kind": "public_document", "bytes": 78524, "sha256": "c99d96eae57929a2643d4c246b3c61ab443066422766c4f154cd79618f183588", "retrieved_utc": "2026-12-30T20:03:11+00:00"}
 {"url": "https://github.com/OpenSourceAP/CrossSection/blob/9f053398c4995651d822e90d81526d0644c6f3e5/Docs/CRSP-v2-Migration.md", "kind": "git_revision", "commit": "9f053398c4995651d822e90d81526d0644c6f3e5"}
 {"url": "https://github.com/OpenSourceAP/CrossSection/blob/9f053398c4995651d822e90d81526d0644c6f3e5/Signals/pyCode/Predictors/Mom12m.py", "kind": "git_revision", "commit": "9f053398c4995651d822e90d81526d0644c6f3e5"}
@@ -97,6 +99,7 @@
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/b468185b9f24316ff0ba87c6cf557b4ecc8dfa9b", "kind": "git_revision", "commit": "b468185b9f24316ff0ba87c6cf557b4ecc8dfa9b"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/bc806e39ac0c84299cbeefb37141b58b904b5067", "kind": "git_revision", "commit": "bc806e39ac0c84299cbeefb37141b58b904b5067"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/c13836ea122d27d731aef4826c6d1bf221b7211b", "kind": "git_revision", "commit": "c13836ea122d27d731aef4826c6d1bf221b7211b"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/c1cc02bf845ce9307f9f3478fb1ba1ed6fb8fae0", "kind": "git_revision", "commit": "c1cc02bf845ce9307f9f3478fb1ba1ed6fb8fae0"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/c6c9ae67bf36b95acaf90b9ce6745d7bcc7b67ed", "kind": "git_revision", "commit": "c6c9ae67bf36b95acaf90b9ce6745d7bcc7b67ed"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/c8ecb4738444edaf34ebcd0f45c0708b58929fdb", "kind": "git_revision", "commit": "c8ecb4738444edaf34ebcd0f45c0708b58929fdb"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/d243d839581e5a7e75304621f561c9709ab5027d", "kind": "git_revision", "commit": "d243d839581e5a7e75304621f561c9709ab5027d"}
@@ -171,8 +174,14 @@
 {"url": "https://massive.com/docs/rest/stocks/corporate-actions/dividends", "kind": "public_document", "bytes": 1224841, "sha256": "4087d17749f6178618f6d39b99a5958beed29a110ca6c085da2873220fb42572", "retrieved_utc": "2026-12-30T20:03:01+00:00"}
 {"url": "https://massive.com/docs/rest/stocks/tickers/all-tickers", "kind": "public_document", "bytes": 1231220, "sha256": "371f000f010b4a2705fb46531084975554a630a46debcdc29ac954d920e6daa7", "retrieved_utc": "2026-12-30T20:02:57+00:00"}
 {"url": "https://massive.com/pricing", "kind": "public_document", "bytes": 293327, "sha256": "364fba1c5959160017b0195d52b43bf361e668a7e4e942378d40e640a103ec2c", "retrieved_utc": "2026-12-30T20:02:02+00:00"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202020%20Update/ftp/F-F_Research_Data_Factors_CSV.zip", "kind": "audit_input", "key": "ff_2020"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202021%20Update/ftp/F-F_Research_Data_Factors_CSV.zip", "kind": "audit_input", "key": "ff_2021"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202024%20Update/ftp/F-F_Research_Data_Factors_CSV.zip", "kind": "audit_input", "key": "ff_2024"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_Factors_CSV.zip", "kind": "audit_input", "key": "ff_2025"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html", "kind": "public_document", "bytes": 13131, "sha256": "652627a8c15071100bccfb88ce4f3829ed1a595b41cd952ba2b6bc2bfc8d152b", "retrieved_utc": "2026-12-30T20:01:53+00:00"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_3developed.html", "kind": "public_document", "bytes": 70148, "sha256": "76d71a41fb8210cfaaa2b75a12f25b5200efcb95c6e5783d05ccf44e175e69d4", "retrieved_utc": "2026-12-31T02:24:52+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_developed_mom.html", "kind": "public_document", "bytes": 68156, "sha256": "e8f2ee22bf59a08a2d6e8b499d7c984607c988e2a6d635054e1c7bc055c9de83", "retrieved_utc": "2026-12-30T20:01:54+00:00"}
+{"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html", "kind": "public_document", "bytes": 17014, "sha256": "c47f2501fa3a5a762fc6a73b5e84eb378933eed02dcc969b6c53f2ee2af7785d", "retrieved_utc": "2026-12-31T02:24:48+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html", "kind": "public_document", "bytes": 18977, "sha256": "147ed35c5957128428ecc3942dfab8ba08d8b9823868442084e5cec134a7ff07", "retrieved_utc": "2026-12-30T20:04:31+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_developed.html", "kind": "public_document", "bytes": 67723, "sha256": "42c72fee83d17a3c364d67523923ec9ca89e2fd97425e2960ad5dd5d3654ec17", "retrieved_utc": "2026-12-30T22:54:24+00:00"}
 {"url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html", "kind": "public_document", "bytes": 246586, "sha256": "94625eb857a0615be01c91a9e96e09be748130b0845e3d28a2640335299947c0", "retrieved_utc": "2026-12-30T20:01:52+00:00"}
@@ -248,6 +257,8 @@
 {"url": "https://www.bankofcanada.ca/terms/", "kind": "public_document", "bytes": 150935, "sha256": "ce4400958ecbf764f82f6b8a3eb3b8830c5699b2a6844403c6369cada0daf59c", "retrieved_utc": "2026-12-30T23:20:50+00:00"}
 {"url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2019-11-25&end_date=2019-12-03", "kind": "audit_input", "key": "boc_cad_week"}
 {"url": "https://www.bauer.uh.edu/rsusmel/phd/jegadeesh-titman93.pdf", "kind": "public_document", "bytes": 622934, "sha256": "ed02251ff8152b78cf52d4285cd344eb42b1b19a4d64fd9bf01d24eba1a34155", "retrieved_utc": "2026-12-30T20:02:06+00:00"}
+{"url": "https://www.bls.gov/bls/linksite.htm", "kind": "public_document", "bytes": 46844, "sha256": "4083120d2f633012b0822a57d324a69a35a9dfa2ae02b74376efea9234f6f835", "retrieved_utc": "2026-12-31T02:24:48+00:00"}
+{"url": "https://www.bls.gov/cpi/questions-and-answers.htm", "kind": "public_document", "bytes": 135011, "sha256": "65da0ab5acd20f0c2045834002c5087b622c6975f608ef7a0fc59fb92d7036f3", "retrieved_utc": "2026-12-31T02:25:15+00:00"}
 {"url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html", "kind": "public_document", "bytes": 397019, "sha256": "323637ad2515804b0d2c9de9c4bfa3e6dc3cce96f9c1b0194c22c249632ea0d5", "retrieved_utc": "2026-12-30T22:31:47+00:00"}
 {"url": "https://www.cds.ca/solutions/cds-key-initiatives/t-1", "kind": "public_document", "bytes": 59258, "sha256": "5884aef8d84631d0d05c23f8fa09f8a1444bb19d195bb5702a3b112076652bb3", "retrieved_utc": "2026-12-30T20:08:45+00:00"}
 {"url": "https://www.crsp.org/research/crsp-us-stock-databases/", "kind": "public_document", "bytes": 2666697, "sha256": "7e17bd3cc88fe49fc9531c685bf1ce5e13783c58131b5de4c41699b463f9df5e", "retrieved_utc": "2026-12-30T20:02:04+00:00"}

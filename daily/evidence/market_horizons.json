@@ -1,0 +1,1905 @@
+{
+  "common": {
+    "Asia_Pacific_ex_Japan": {
+      "disjoint_120": {
+        "below_bill_product": 0,
+        "best_nominal_return_months": [
+          200101,
+          201012
+        ],
+        "different_nominal_excess_sign": 0,
+        "different_nominal_real_sign": 0,
+        "equal_bill_product": 0,
+        "n": 2,
+        "nominal_annual_pct_min_median_max": [
+          11.627175,
+          12.774389,
+          13.921602
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 0,
+        "nominal_loss": 0,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          8.732812,
+          10.027421,
+          11.32203
+        ],
+        "real_flat": 0,
+        "real_loss": 0,
+        "worst_nominal_return_months": [
+          199101,
+          200012
+        ]
+      },
+      "months_12": {
+        "below_bill_product": 81,
+        "best_nominal_return_months": [
+          200903,
+          201002
+        ],
+        "different_nominal_excess_sign": 11,
+        "different_nominal_real_sign": 8,
+        "equal_bill_product": 0,
+        "n": 241,
+        "nominal_annual_pct_min_median_max": [
+          -54.963608,
+          16.987745,
+          94.680578
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 21,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 8,
+        "nominal_loss": 70,
+        "nominal_loss_real_gain": 0,
+        "real_annual_pct_min_median_max": [
+          -56.551723,
+          13.804992,
+          90.595484
+        ],
+        "real_flat": 0,
+        "real_loss": 78,
+        "worst_nominal_return_months": [
+          200711,
+          200810
+        ]
+      },
+      "months_120": {
+        "below_bill_product": 3,
+        "best_nominal_return_months": [
+          199809,
+          200808
+        ],
+        "different_nominal_excess_sign": 3,
+        "different_nominal_real_sign": 0,
+        "equal_bill_product": 0,
+        "n": 133,
+        "nominal_annual_pct_min_median_max": [
+          3.684364,
+          8.317636,
+          16.6069
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 0,
+        "nominal_loss": 0,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          1.282983,
+          5.554454,
+          13.236906
+        ],
+        "real_flat": 0,
+        "real_loss": 0,
+        "worst_nominal_return_months": [
+          199401,
+          200312
+        ]
+      },
+      "nominal": {
+        "december": {
+          "at_least_20pct_below_peak": 5,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 36,
+            "elapsed_months_to_trough": 12,
+            "loss_pct": 51.356526,
+            "peak": 200712,
+            "recovered": 201012,
+            "trough": 200812
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 48,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 27.101583,
+            "peak": 199912,
+            "recovered": 200312,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 64,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 41,
+            "elapsed_months_to_trough": 16,
+            "loss_pct": 60.048299,
+            "peak": 200710,
+            "recovered": 201103,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 75,
+            "elapsed_months_to_trough": 13,
+            "loss_pct": 49.985272,
+            "peak": 199707,
+            "recovered": 200310,
+            "trough": 199808
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 8.691773
+      },
+      "real": {
+        "december": {
+          "at_least_20pct_below_peak": 5,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 36,
+            "elapsed_months_to_trough": 12,
+            "loss_pct": 51.400952,
+            "peak": 200712,
+            "recovered": 201012,
+            "trough": 200812
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 48,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 32.179085,
+            "peak": 199912,
+            "recovered": 200312,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 85,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 50,
+            "elapsed_months_to_trough": 16,
+            "loss_pct": 60.661527,
+            "peak": 200710,
+            "recovered": null,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 78,
+            "elapsed_months_to_trough": 13,
+            "loss_pct": 50.872926,
+            "peak": 199707,
+            "recovered": 200401,
+            "trough": 199808
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 9.260575
+      },
+      "return_months": 252
+    },
+    "Europe": {
+      "disjoint_120": {
+        "below_bill_product": 0,
+        "best_nominal_return_months": [
+          199101,
+          200012
+        ],
+        "different_nominal_excess_sign": 0,
+        "different_nominal_real_sign": 0,
+        "equal_bill_product": 0,
+        "n": 2,
+        "nominal_annual_pct_min_median_max": [
+          5.172748,
+          8.698558,
+          12.224368
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 0,
+        "nominal_loss": 0,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          2.772815,
+          6.043668,
+          9.314521
+        ],
+        "real_flat": 0,
+        "real_loss": 0,
+        "worst_nominal_return_months": [
+          200101,
+          201012
+        ]
+      },
+      "months_12": {
+        "below_bill_product": 79,
+        "best_nominal_return_months": [
+          200303,
+          200402
+        ],
+        "different_nominal_excess_sign": 10,
+        "different_nominal_real_sign": 6,
+        "equal_bill_product": 0,
+        "n": 241,
+        "nominal_annual_pct_min_median_max": [
+          -52.870254,
+          14.361131,
+          61.456272
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 5,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 6,
+        "nominal_loss": 69,
+        "nominal_loss_real_gain": 0,
+        "real_annual_pct_min_median_max": [
+          -52.981308,
+          11.388905,
+          58.768225
+        ],
+        "real_flat": 0,
+        "real_loss": 75,
+        "worst_nominal_return_months": [
+          200803,
+          200902
+        ]
+      },
+      "months_120": {
+        "below_bill_product": 10,
+        "best_nominal_return_months": [
+          199705,
+          200704
+        ],
+        "different_nominal_excess_sign": 10,
+        "different_nominal_real_sign": 8,
+        "equal_bill_product": 0,
+        "n": 133,
+        "nominal_annual_pct_min_median_max": [
+          0.130622,
+          8.511896,
+          12.507029
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 8,
+        "nominal_loss": 0,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          -2.386385,
+          5.885075,
+          9.676808
+        ],
+        "real_flat": 0,
+        "real_loss": 8,
+        "worst_nominal_return_months": [
+          199903,
+          200902
+        ]
+      },
+      "nominal": {
+        "december": {
+          "at_least_20pct_below_peak": 6,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 48,
+            "elapsed_months_to_trough": 12,
+            "loss_pct": 45.854506,
+            "peak": 200712,
+            "recovered": null,
+            "trough": 200812
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 60,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 38.194732,
+            "peak": 199912,
+            "recovered": 200412,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 69,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 50,
+            "elapsed_months_to_trough": 16,
+            "loss_pct": 58.966836,
+            "peak": 200710,
+            "recovered": null,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 56,
+            "elapsed_months_to_trough": 30,
+            "loss_pct": 44.550476,
+            "peak": 200003,
+            "recovered": 200411,
+            "trough": 200209
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 13.11233
+      },
+      "real": {
+        "december": {
+          "at_least_20pct_below_peak": 6,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 48,
+            "elapsed_months_to_trough": 12,
+            "loss_pct": 45.903957,
+            "peak": 200712,
+            "recovered": null,
+            "trough": 200812
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 72,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 42.499577,
+            "peak": 199912,
+            "recovered": 200512,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 79,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 50,
+            "elapsed_months_to_trough": 16,
+            "loss_pct": 59.596663,
+            "peak": 200710,
+            "recovered": null,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 68,
+            "elapsed_months_to_trough": 33,
+            "loss_pct": 48.292716,
+            "peak": 199912,
+            "recovered": 200508,
+            "trough": 200209
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 13.692706
+      },
+      "return_months": 252
+    },
+    "Japan": {
+      "disjoint_120": {
+        "below_bill_product": 2,
+        "best_nominal_return_months": [
+          200101,
+          201012
+        ],
+        "different_nominal_excess_sign": 1,
+        "different_nominal_real_sign": 1,
+        "equal_bill_product": 0,
+        "n": 2,
+        "nominal_annual_pct_min_median_max": [
+          -0.492398,
+          0.631284,
+          1.754966
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 1,
+        "nominal_loss": 1,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          -3.072514,
+          -1.819746,
+          -0.566977
+        ],
+        "real_flat": 0,
+        "real_loss": 2,
+        "worst_nominal_return_months": [
+          199101,
+          200012
+        ]
+      },
+      "months_12": {
+        "below_bill_product": 134,
+        "best_nominal_return_months": [
+          199810,
+          199909
+        ],
+        "different_nominal_excess_sign": 14,
+        "different_nominal_real_sign": 12,
+        "equal_bill_product": 0,
+        "n": 241,
+        "nominal_annual_pct_min_median_max": [
+          -39.050709,
+          0.006547,
+          90.109629
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 14,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 12,
+        "nominal_loss": 120,
+        "nominal_loss_real_gain": 0,
+        "real_annual_pct_min_median_max": [
+          -40.780257,
+          -2.897425,
+          85.24083
+        ],
+        "real_flat": 0,
+        "real_loss": 132,
+        "worst_nominal_return_months": [
+          200004,
+          200103
+        ]
+      },
+      "months_120": {
+        "below_bill_product": 107,
+        "best_nominal_return_months": [
+          199806,
+          200805
+        ],
+        "different_nominal_excess_sign": 30,
+        "different_nominal_real_sign": 29,
+        "equal_bill_product": 0,
+        "n": 133,
+        "nominal_annual_pct_min_median_max": [
+          -6.297199,
+          -0.791462,
+          5.865107
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 29,
+        "nominal_loss": 77,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 2,
+          "real_zero": 2
+        },
+        "real_annual_pct_min_median_max": [
+          -8.528565,
+          -3.264233,
+          2.883569
+        ],
+        "real_flat": 0,
+        "real_loss": 106,
+        "worst_nominal_return_months": [
+          199306,
+          200305
+        ]
+      },
+      "nominal": {
+        "december": {
+          "at_least_20pct_below_peak": 12,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 56.08028,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 56.08028,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 144,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 39,
+            "loss_pct": 58.096215,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200303
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 39,
+            "loss_pct": 58.096215,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200303
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 2.015935
+      },
+      "real": {
+        "december": {
+          "at_least_20pct_below_peak": 16,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 59.139365,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 59.139365,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 193,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 210,
+            "elapsed_months_to_trough": 105,
+            "loss_pct": 64.679751,
+            "peak": 199406,
+            "recovered": null,
+            "trough": 200303
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 210,
+            "elapsed_months_to_trough": 105,
+            "loss_pct": 64.679751,
+            "peak": 199406,
+            "recovered": null,
+            "trough": 200303
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 5.540386
+      },
+      "return_months": 252
+    },
+    "US": {
+      "disjoint_120": {
+        "below_bill_product": 0,
+        "best_nominal_return_months": [
+          199101,
+          200012
+        ],
+        "different_nominal_excess_sign": 0,
+        "different_nominal_real_sign": 0,
+        "equal_bill_product": 0,
+        "n": 2,
+        "nominal_annual_pct_min_median_max": [
+          2.486943,
+          9.880385,
+          17.273827
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 0,
+        "nominal_loss": 0,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 0,
+          "real_zero": 0
+        },
+        "real_annual_pct_min_median_max": [
+          0.148298,
+          7.190676,
+          14.233053
+        ],
+        "real_flat": 0,
+        "real_loss": 0,
+        "worst_nominal_return_months": [
+          200101,
+          201012
+        ]
+      },
+      "months_12": {
+        "below_bill_product": 61,
+        "best_nominal_return_months": [
+          200903,
+          201002
+        ],
+        "different_nominal_excess_sign": 8,
+        "different_nominal_real_sign": 7,
+        "equal_bill_product": 0,
+        "n": 241,
+        "nominal_annual_pct_min_median_max": [
+          -42.567386,
+          13.605367,
+          55.610181
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 2,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 7,
+        "nominal_loss": 53,
+        "nominal_loss_real_gain": 0,
+        "real_annual_pct_min_median_max": [
+          -42.702717,
+          10.523717,
+          52.344923
+        ],
+        "real_flat": 0,
+        "real_loss": 60,
+        "worst_nominal_return_months": [
+          200803,
+          200902
+        ]
+      },
+      "months_120": {
+        "below_bill_product": 26,
+        "best_nominal_return_months": [
+          199101,
+          200012
+        ],
+        "different_nominal_excess_sign": 10,
+        "different_nominal_real_sign": 11,
+        "equal_bill_product": 0,
+        "n": 133,
+        "nominal_annual_pct_min_median_max": [
+          -2.522486,
+          8.639374,
+          17.273827
+        ],
+        "nominal_annualized_ge_100": 0,
+        "nominal_annualized_ge_50": 0,
+        "nominal_flat": 0,
+        "nominal_gain_real_loss": 11,
+        "nominal_loss": 16,
+        "nominal_loss_real_gain": 0,
+        "one_bp_stress_boundary_counts": {
+          "nominal_annualized_50": 0,
+          "nominal_zero": 2,
+          "real_zero": 1
+        },
+        "real_annual_pct_min_median_max": [
+          -4.972801,
+          6.016735,
+          14.233053
+        ],
+        "real_flat": 0,
+        "real_loss": 27,
+        "worst_nominal_return_months": [
+          199903,
+          200902
+        ]
+      },
+      "nominal": {
+        "december": {
+          "at_least_20pct_below_peak": 3,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 84,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 38.090022,
+            "peak": 199912,
+            "recovered": 200612,
+            "trough": 200212
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 84,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 38.090022,
+            "peak": 199912,
+            "recovered": 200612,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 60,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 50,
+            "elapsed_months_to_trough": 16,
+            "loss_pct": 50.311707,
+            "peak": 200710,
+            "recovered": null,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 73,
+            "elapsed_months_to_trough": 25,
+            "loss_pct": 44.994684,
+            "peak": 200008,
+            "recovered": 200609,
+            "trough": 200209
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 12.221685
+      },
+      "real": {
+        "december": {
+          "at_least_20pct_below_peak": 5,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 42.40216,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "endpoints_after_start": 21,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 144,
+            "elapsed_months_to_trough": 36,
+            "loss_pct": 42.40216,
+            "peak": 199912,
+            "recovered": null,
+            "trough": 200212
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly": {
+          "at_least_20pct_below_peak": 89,
+          "deepest": {
+            "elapsed_months_to_recovery_or_end": 141,
+            "elapsed_months_to_trough": 107,
+            "loss_pct": 52.055607,
+            "peak": 200003,
+            "recovered": null,
+            "trough": 200902
+          },
+          "endpoints_after_start": 252,
+          "longest_observed": {
+            "elapsed_months_to_recovery_or_end": 141,
+            "elapsed_months_to_trough": 107,
+            "loss_pct": 52.055607,
+            "peak": 200003,
+            "recovered": null,
+            "trough": 200902
+          },
+          "unrecovered_at_end": true
+        },
+        "monthly_minus_december_loss_pp": 9.653447
+      },
+      "return_months": 252
+    }
+  },
+  "cpi_equal_months": 1027,
+  "market_sha256": {
+    "ff_2020": "c0c3726daab4ea744924791243013fac97db9ac8b4c4abb1ef89613bd281e145",
+    "ff_2021": "81c676f216c5844bef2b9db8055a4f6bd988ca177d273026ab726a6152acb083",
+    "ff_2024": "0b04328f5d25a6037281de3d7778ebd3932aebffba6fd4eb3fdfec44d4ba5a06",
+    "ff_2025": "b70e34975273b2bb267236fc59679a3252cbae3dc4c8bec8d44ea14a3d9ce17e",
+    "pub_mom_Asia_Pacific_ex_Japan_market": "82ca45aa38a741300d34ef4692e774c0f52f9623979219b6ee65b6a0f72d143a",
+    "pub_mom_Europe_market": "a8615ddb136af22e47608f1f01249cc369878b2d6f3556427fa63e05d6ca782f",
+    "pub_mom_Japan_market": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7",
+    "pub_mom_US_market": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba"
+  },
+  "scope": "Published regional USD market aggregates, retrospective dollars and US purchasing power. Not investable prices, strategies or probability estimates.",
+  "simultaneous": {
+    "nominal": {
+      "longest_consecutive_all_four": 15,
+      "months_by_number_down_at_least_20pct": [
+        104,
+        54,
+        38,
+        17,
+        39
+      ]
+    },
+    "real": {
+      "longest_consecutive_all_four": 30,
+      "months_by_number_down_at_least_20pct": [
+        58,
+        68,
+        55,
+        16,
+        55
+      ]
+    }
+  },
+  "sources": {
+    "cpi_fred": {
+      "bytes": 18853,
+      "retrieved_utc": "2026-12-31T02:25:56+00:00",
+      "sha256": "f84aeb5676744a4a65464694dc46c0865634b955e30f4aa4c9592dcab31607d5",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS&cosd=1926-06-01&coed=2011-12-01"
+    },
+    "cpi_us": {
+      "bytes": 2695807,
+      "retrieved_utc": "2026-12-31T02:25:54+00:00",
+      "sha256": "27e367de511c91f930f6d6cf21c8e97dc5c46588e827a4da77951f57a455f007",
+      "url": "https://download.bls.gov/pub/time.series/cu/cu.data.1.AllItems"
+    }
+  },
+  "spec_sha256": "f3fa4be69236c3f3e286efb2945a75cdc0375a6a5413c0712c22f9c6261d7911",
+  "us_long": {
+    "disjoint_120": {
+      "below_bill_product": 1,
+      "best_nominal_return_months": [
+        197607,
+        198606
+      ],
+      "different_nominal_excess_sign": 1,
+      "different_nominal_real_sign": 1,
+      "equal_bill_product": 0,
+      "n": 8,
+      "nominal_annual_pct_min_median_max": [
+        4.948873,
+        9.573406,
+        16.075179
+      ],
+      "nominal_annualized_ge_100": 0,
+      "nominal_annualized_ge_50": 0,
+      "nominal_flat": 0,
+      "nominal_gain_real_loss": 1,
+      "nominal_loss": 0,
+      "nominal_loss_real_gain": 0,
+      "one_bp_stress_boundary_counts": {
+        "nominal_annualized_50": 0,
+        "nominal_zero": 0,
+        "real_zero": 0
+      },
+      "real_annual_pct_min_median_max": [
+        -0.589286,
+        7.870765,
+        10.289225
+      ],
+      "real_flat": 0,
+      "real_loss": 1,
+      "worst_nominal_return_months": [
+        192607,
+        193606
+      ]
+    },
+    "months_12": {
+      "below_bill_product": 322,
+      "best_nominal_return_months": [
+        193207,
+        193306
+      ],
+      "different_nominal_excess_sign": 53,
+      "different_nominal_real_sign": 65,
+      "equal_bill_product": 0,
+      "n": 1015,
+      "nominal_annual_pct_min_median_max": [
+        -65.739745,
+        13.481605,
+        156.401204
+      ],
+      "nominal_annualized_ge_100": 3,
+      "nominal_annualized_ge_50": 23,
+      "nominal_flat": 0,
+      "nominal_gain_real_loss": 60,
+      "nominal_loss": 269,
+      "nominal_loss_real_gain": 5,
+      "real_annual_pct_min_median_max": [
+        -61.961041,
+        9.291678,
+        174.571368
+      ],
+      "real_flat": 0,
+      "real_loss": 324,
+      "worst_nominal_return_months": [
+        193107,
+        193206
+      ]
+    },
+    "months_120": {
+      "below_bill_product": 146,
+      "best_nominal_return_months": [
+        194906,
+        195905
+      ],
+      "different_nominal_excess_sign": 96,
+      "different_nominal_real_sign": 122,
+      "equal_bill_product": 0,
+      "n": 907,
+      "nominal_annual_pct_min_median_max": [
+        -5.413528,
+        10.975649,
+        20.476139
+      ],
+      "nominal_annualized_ge_100": 0,
+      "nominal_annualized_ge_50": 0,
+      "nominal_flat": 0,
+      "nominal_gain_real_loss": 103,
+      "nominal_loss": 50,
+      "nominal_loss_real_gain": 19,
+      "one_bp_stress_boundary_counts": {
+        "nominal_annualized_50": 0,
+        "nominal_zero": 3,
+        "real_zero": 10
+      },
+      "real_annual_pct_min_median_max": [
+        -4.972801,
+        7.549566,
+        18.118776
+      ],
+      "real_flat": 0,
+      "real_loss": 134,
+      "worst_nominal_return_months": [
+        192909,
+        193908
+      ]
+    },
+    "nominal": {
+      "december": {
+        "at_least_20pct_below_peak": 13,
+        "deepest": {
+          "elapsed_months_to_recovery_or_end": 180,
+          "elapsed_months_to_trough": 48,
+          "loss_pct": 68.826117,
+          "peak": 192812,
+          "recovered": 194312,
+          "trough": 193212
+        },
+        "endpoints_after_start": 86,
+        "longest_observed": {
+          "elapsed_months_to_recovery_or_end": 180,
+          "elapsed_months_to_trough": 48,
+          "loss_pct": 68.826117,
+          "peak": 192812,
+          "recovered": 194312,
+          "trough": 193212
+        },
+        "unrecovered_at_end": true
+      },
+      "monthly": {
+        "at_least_20pct_below_peak": 264,
+        "deepest": {
+          "elapsed_months_to_recovery_or_end": 185,
+          "elapsed_months_to_trough": 34,
+          "loss_pct": 83.652247,
+          "peak": 192908,
+          "recovered": 194501,
+          "trough": 193206
+        },
+        "endpoints_after_start": 1026,
+        "longest_observed": {
+          "elapsed_months_to_recovery_or_end": 185,
+          "elapsed_months_to_trough": 34,
+          "loss_pct": 83.652247,
+          "peak": 192908,
+          "recovered": 194501,
+          "trough": 193206
+        },
+        "unrecovered_at_end": true
+      },
+      "monthly_minus_december_loss_pp": 14.82613
+    },
+    "real": {
+      "december": {
+        "at_least_20pct_below_peak": 26,
+        "deepest": {
+          "elapsed_months_to_recovery_or_end": 96,
+          "elapsed_months_to_trough": 36,
+          "loss_pct": 60.027035,
+          "peak": 192812,
+          "recovered": 193612,
+          "trough": 193112
+        },
+        "endpoints_after_start": 86,
+        "longest_observed": {
+          "elapsed_months_to_recovery_or_end": 144,
+          "elapsed_months_to_trough": 36,
+          "loss_pct": 42.40216,
+          "peak": 199912,
+          "recovered": null,
+          "trough": 200212
+        },
+        "unrecovered_at_end": true
+      },
+      "monthly": {
+        "at_least_20pct_below_peak": 390,
+        "deepest": {
+          "elapsed_months_to_recovery_or_end": 186,
+          "elapsed_months_to_trough": 34,
+          "loss_pct": 79.204696,
+          "peak": 192908,
+          "recovered": 194502,
+          "trough": 193206
+        },
+        "endpoints_after_start": 1026,
+        "longest_observed": {
+          "elapsed_months_to_recovery_or_end": 186,
+          "elapsed_months_to_trough": 34,
+          "loss_pct": 79.204696,
+          "peak": 192908,
+          "recovered": 194502,
+          "trough": 193206
+        },
+        "unrecovered_at_end": true
+      },
+      "monthly_minus_december_loss_pp": 19.177661
+    },
+    "return_months": 1026
+  },
+  "us_vintage": {
+    "ff_2020": {
+      "changed_120_month_signs": {
+        "nominal": 1,
+        "real": 0
+      },
+      "months_with_different_market": 608,
+      "months_with_different_rf": 7,
+      "repeated": {
+        "disjoint_120": {
+          "below_bill_product": 1,
+          "best_nominal_return_months": [
+            197607,
+            198606
+          ],
+          "different_nominal_excess_sign": 1,
+          "different_nominal_real_sign": 1,
+          "equal_bill_product": 0,
+          "n": 8,
+          "nominal_annual_pct_min_median_max": [
+            4.956081,
+            9.610668,
+            16.026544
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 1,
+          "nominal_loss": 0,
+          "nominal_loss_real_gain": 0,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 0,
+            "real_zero": 0
+          },
+          "real_annual_pct_min_median_max": [
+            -0.59148,
+            7.876703,
+            10.299309
+          ],
+          "real_flat": 0,
+          "real_loss": 1,
+          "worst_nominal_return_months": [
+            192607,
+            193606
+          ]
+        },
+        "months_12": {
+          "below_bill_product": 321,
+          "best_nominal_return_months": [
+            193207,
+            193306
+          ],
+          "different_nominal_excess_sign": 53,
+          "different_nominal_real_sign": 65,
+          "equal_bill_product": 0,
+          "n": 1015,
+          "nominal_annual_pct_min_median_max": [
+            -65.835743,
+            13.467902,
+            157.487756
+          ],
+          "nominal_annualized_ge_100": 3,
+          "nominal_annualized_ge_50": 23,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 60,
+          "nominal_loss": 268,
+          "nominal_loss_real_gain": 5,
+          "real_annual_pct_min_median_max": [
+            -62.067627,
+            9.28109,
+            175.73492
+          ],
+          "real_flat": 0,
+          "real_loss": 323,
+          "worst_nominal_return_months": [
+            193107,
+            193206
+          ]
+        },
+        "months_120": {
+          "below_bill_product": 146,
+          "best_nominal_return_months": [
+            194906,
+            195905
+          ],
+          "different_nominal_excess_sign": 95,
+          "different_nominal_real_sign": 121,
+          "equal_bill_product": 0,
+          "n": 907,
+          "nominal_annual_pct_min_median_max": [
+            -5.356652,
+            10.985619,
+            20.478439
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 102,
+          "nominal_loss": 51,
+          "nominal_loss_real_gain": 19,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 4,
+            "real_zero": 10
+          },
+          "real_annual_pct_min_median_max": [
+            -5.016929,
+            7.560333,
+            18.121031
+          ],
+          "real_flat": 0,
+          "real_loss": 134,
+          "worst_nominal_return_months": [
+            192909,
+            193908
+          ]
+        },
+        "nominal": {
+          "december": {
+            "at_least_20pct_below_peak": 13,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 264,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 14.783375
+        },
+        "real": {
+          "december": {
+            "at_least_20pct_below_peak": 26,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 96,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 60.247199,
+              "peak": 192812,
+              "recovered": 193612,
+              "trough": 193112
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 144,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 42.571982,
+              "peak": 199912,
+              "recovered": null,
+              "trough": 200212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 389,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 19.037094
+        },
+        "return_months": 1026
+      }
+    },
+    "ff_2021": {
+      "changed_120_month_signs": {
+        "nominal": 1,
+        "real": 0
+      },
+      "months_with_different_market": 609,
+      "months_with_different_rf": 7,
+      "repeated": {
+        "disjoint_120": {
+          "below_bill_product": 1,
+          "best_nominal_return_months": [
+            197607,
+            198606
+          ],
+          "different_nominal_excess_sign": 1,
+          "different_nominal_real_sign": 1,
+          "equal_bill_product": 0,
+          "n": 8,
+          "nominal_annual_pct_min_median_max": [
+            4.956081,
+            9.610668,
+            16.026544
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 1,
+          "nominal_loss": 0,
+          "nominal_loss_real_gain": 0,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 0,
+            "real_zero": 0
+          },
+          "real_annual_pct_min_median_max": [
+            -0.592485,
+            7.876703,
+            10.299309
+          ],
+          "real_flat": 0,
+          "real_loss": 1,
+          "worst_nominal_return_months": [
+            192607,
+            193606
+          ]
+        },
+        "months_12": {
+          "below_bill_product": 321,
+          "best_nominal_return_months": [
+            193207,
+            193306
+          ],
+          "different_nominal_excess_sign": 53,
+          "different_nominal_real_sign": 65,
+          "equal_bill_product": 0,
+          "n": 1015,
+          "nominal_annual_pct_min_median_max": [
+            -65.835743,
+            13.467902,
+            157.487756
+          ],
+          "nominal_annualized_ge_100": 3,
+          "nominal_annualized_ge_50": 23,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 60,
+          "nominal_loss": 268,
+          "nominal_loss_real_gain": 5,
+          "real_annual_pct_min_median_max": [
+            -62.067627,
+            9.28109,
+            175.73492
+          ],
+          "real_flat": 0,
+          "real_loss": 323,
+          "worst_nominal_return_months": [
+            193107,
+            193206
+          ]
+        },
+        "months_120": {
+          "below_bill_product": 146,
+          "best_nominal_return_months": [
+            194906,
+            195905
+          ],
+          "different_nominal_excess_sign": 95,
+          "different_nominal_real_sign": 121,
+          "equal_bill_product": 0,
+          "n": 907,
+          "nominal_annual_pct_min_median_max": [
+            -5.356652,
+            10.985619,
+            20.478439
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 102,
+          "nominal_loss": 51,
+          "nominal_loss_real_gain": 19,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 4,
+            "real_zero": 10
+          },
+          "real_annual_pct_min_median_max": [
+            -5.017863,
+            7.560333,
+            18.121031
+          ],
+          "real_flat": 0,
+          "real_loss": 134,
+          "worst_nominal_return_months": [
+            192909,
+            193908
+          ]
+        },
+        "nominal": {
+          "december": {
+            "at_least_20pct_below_peak": 13,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 264,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 14.783375
+        },
+        "real": {
+          "december": {
+            "at_least_20pct_below_peak": 26,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 96,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 60.247199,
+              "peak": 192812,
+              "recovered": 193612,
+              "trough": 193112
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 144,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 42.577625,
+              "peak": 199912,
+              "recovered": null,
+              "trough": 200212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 389,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 19.037094
+        },
+        "return_months": 1026
+      }
+    },
+    "ff_2024": {
+      "changed_120_month_signs": {
+        "nominal": 1,
+        "real": 0
+      },
+      "months_with_different_market": 610,
+      "months_with_different_rf": 7,
+      "repeated": {
+        "disjoint_120": {
+          "below_bill_product": 1,
+          "best_nominal_return_months": [
+            197607,
+            198606
+          ],
+          "different_nominal_excess_sign": 1,
+          "different_nominal_real_sign": 1,
+          "equal_bill_product": 0,
+          "n": 8,
+          "nominal_annual_pct_min_median_max": [
+            4.956081,
+            9.610668,
+            16.026544
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 1,
+          "nominal_loss": 0,
+          "nominal_loss_real_gain": 0,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 0,
+            "real_zero": 0
+          },
+          "real_annual_pct_min_median_max": [
+            -0.592485,
+            7.876703,
+            10.299309
+          ],
+          "real_flat": 0,
+          "real_loss": 1,
+          "worst_nominal_return_months": [
+            192607,
+            193606
+          ]
+        },
+        "months_12": {
+          "below_bill_product": 321,
+          "best_nominal_return_months": [
+            193207,
+            193306
+          ],
+          "different_nominal_excess_sign": 53,
+          "different_nominal_real_sign": 65,
+          "equal_bill_product": 0,
+          "n": 1015,
+          "nominal_annual_pct_min_median_max": [
+            -65.835743,
+            13.467902,
+            157.487756
+          ],
+          "nominal_annualized_ge_100": 3,
+          "nominal_annualized_ge_50": 23,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 60,
+          "nominal_loss": 268,
+          "nominal_loss_real_gain": 5,
+          "real_annual_pct_min_median_max": [
+            -62.067627,
+            9.28109,
+            175.73492
+          ],
+          "real_flat": 0,
+          "real_loss": 323,
+          "worst_nominal_return_months": [
+            193107,
+            193206
+          ]
+        },
+        "months_120": {
+          "below_bill_product": 146,
+          "best_nominal_return_months": [
+            194906,
+            195905
+          ],
+          "different_nominal_excess_sign": 95,
+          "different_nominal_real_sign": 121,
+          "equal_bill_product": 0,
+          "n": 907,
+          "nominal_annual_pct_min_median_max": [
+            -5.356652,
+            10.985619,
+            20.478439
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 102,
+          "nominal_loss": 51,
+          "nominal_loss_real_gain": 19,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 4,
+            "real_zero": 10
+          },
+          "real_annual_pct_min_median_max": [
+            -5.017863,
+            7.560333,
+            18.121031
+          ],
+          "real_flat": 0,
+          "real_loss": 134,
+          "worst_nominal_return_months": [
+            192909,
+            193908
+          ]
+        },
+        "nominal": {
+          "december": {
+            "at_least_20pct_below_peak": 13,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.923254,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 264,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 184,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.706629,
+              "peak": 192908,
+              "recovered": 194412,
+              "trough": 193206
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 14.783375
+        },
+        "real": {
+          "december": {
+            "at_least_20pct_below_peak": 26,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 96,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 60.247199,
+              "peak": 192812,
+              "recovered": 193612,
+              "trough": 193112
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 144,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 42.577625,
+              "peak": 199912,
+              "recovered": null,
+              "trough": 200212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 389,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 33,
+              "loss_pct": 79.284293,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193205
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 19.037094
+        },
+        "return_months": 1026
+      }
+    },
+    "ff_2025": {
+      "changed_120_month_signs": {
+        "nominal": 0,
+        "real": 0
+      },
+      "months_with_different_market": 7,
+      "months_with_different_rf": 0,
+      "repeated": {
+        "disjoint_120": {
+          "below_bill_product": 1,
+          "best_nominal_return_months": [
+            197607,
+            198606
+          ],
+          "different_nominal_excess_sign": 1,
+          "different_nominal_real_sign": 1,
+          "equal_bill_product": 0,
+          "n": 8,
+          "nominal_annual_pct_min_median_max": [
+            4.948873,
+            9.573406,
+            16.078778
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 1,
+          "nominal_loss": 0,
+          "nominal_loss_real_gain": 0,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 0,
+            "real_zero": 0
+          },
+          "real_annual_pct_min_median_max": [
+            -0.587223,
+            7.870765,
+            10.289225
+          ],
+          "real_flat": 0,
+          "real_loss": 1,
+          "worst_nominal_return_months": [
+            192607,
+            193606
+          ]
+        },
+        "months_12": {
+          "below_bill_product": 322,
+          "best_nominal_return_months": [
+            193207,
+            193306
+          ],
+          "different_nominal_excess_sign": 53,
+          "different_nominal_real_sign": 65,
+          "equal_bill_product": 0,
+          "n": 1015,
+          "nominal_annual_pct_min_median_max": [
+            -65.739745,
+            13.481605,
+            156.401204
+          ],
+          "nominal_annualized_ge_100": 3,
+          "nominal_annualized_ge_50": 23,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 60,
+          "nominal_loss": 269,
+          "nominal_loss_real_gain": 5,
+          "real_annual_pct_min_median_max": [
+            -61.961041,
+            9.291678,
+            174.571368
+          ],
+          "real_flat": 0,
+          "real_loss": 324,
+          "worst_nominal_return_months": [
+            193107,
+            193206
+          ]
+        },
+        "months_120": {
+          "below_bill_product": 146,
+          "best_nominal_return_months": [
+            194906,
+            195905
+          ],
+          "different_nominal_excess_sign": 96,
+          "different_nominal_real_sign": 122,
+          "equal_bill_product": 0,
+          "n": 907,
+          "nominal_annual_pct_min_median_max": [
+            -5.413528,
+            10.975649,
+            20.476139
+          ],
+          "nominal_annualized_ge_100": 0,
+          "nominal_annualized_ge_50": 0,
+          "nominal_flat": 0,
+          "nominal_gain_real_loss": 103,
+          "nominal_loss": 50,
+          "nominal_loss_real_gain": 19,
+          "one_bp_stress_boundary_counts": {
+            "nominal_annualized_50": 0,
+            "nominal_zero": 3,
+            "real_zero": 10
+          },
+          "real_annual_pct_min_median_max": [
+            -4.972801,
+            7.549566,
+            18.118776
+          ],
+          "real_flat": 0,
+          "real_loss": 134,
+          "worst_nominal_return_months": [
+            192909,
+            193908
+          ]
+        },
+        "nominal": {
+          "december": {
+            "at_least_20pct_below_peak": 13,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.826117,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 180,
+              "elapsed_months_to_trough": 48,
+              "loss_pct": 68.826117,
+              "peak": 192812,
+              "recovered": 194312,
+              "trough": 193212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 264,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 185,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.652247,
+              "peak": 192908,
+              "recovered": 194501,
+              "trough": 193206
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 185,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 83.652247,
+              "peak": 192908,
+              "recovered": 194501,
+              "trough": 193206
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 14.82613
+        },
+        "real": {
+          "december": {
+            "at_least_20pct_below_peak": 26,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 96,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 60.027035,
+              "peak": 192812,
+              "recovered": 193612,
+              "trough": 193112
+            },
+            "endpoints_after_start": 86,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 144,
+              "elapsed_months_to_trough": 36,
+              "loss_pct": 42.40216,
+              "peak": 199912,
+              "recovered": null,
+              "trough": 200212
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly": {
+            "at_least_20pct_below_peak": 390,
+            "deepest": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 79.204696,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193206
+            },
+            "endpoints_after_start": 1026,
+            "longest_observed": {
+              "elapsed_months_to_recovery_or_end": 186,
+              "elapsed_months_to_trough": 34,
+              "loss_pct": 79.204696,
+              "peak": 192908,
+              "recovered": 194502,
+              "trough": 193206
+            },
+            "unrecovered_at_end": true
+          },
+          "monthly_minus_december_loss_pp": 19.177661
+        },
+        "return_months": 1026
+      }
+    }
+  }
+}

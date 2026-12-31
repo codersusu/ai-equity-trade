@@ -8,7 +8,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。637 个输入，806,807,273 字节。另有 [178 个公告实验对象](#公告阅读实验单独留存的-178-个输入)、[21 个持仓核对对象](#加拿大与美国持仓复核的独立清单)、[95 个招募书核对对象](#基金历史回报的两个披露年度)与[404 个退市核对输入](#退市文件的类别与时钟)。[11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。637 个输入，806,807,273 字节。另有 [178 个公告实验对象](#公告阅读实验单独留存的-178-个输入)、[21 个持仓核对对象](#加拿大与美国持仓复核的独立清单)、[95 个招募书核对对象](#基金历史回报的两个披露年度)、[404 个退市核对输入](#退市文件的类别与时钟)与[2 个物价指数输入](#市场长期亏损与购买力)。[11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -41,6 +41,14 @@
 | 亚太除日本 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip) |
 
 原文件会更新，保留指纹，禁止用来还原当时可见信号。用欧、日、亚太除日本的美元合计组合时，汇兑与当地收益可能交织。国际规模组按当地市值总额划分，大盘覆盖约 90% 市值。美国使用 NYSE 市值中位数分组。动量断点分别基于地区大股票和 NYSE 股票过去 2–12 个月收益的第 30 和 70 百分位。两者都与拟议 B0 可交易池不同。
+
+### 市场长期亏损与购买力
+
+[预定范围](spec/market_horizons.json)与[汇总结果](RESULTS.md#账户回本时购买力也回来了吗)。市场数据使用上表四份三因子月表和美国 [2020](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202020%20Update/ftp/F-F_Research_Data_Factors_CSV.zip)、[2021](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202021%20Update/ftp/F-F_Research_Data_Factors_CSV.zip)、[2024](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202024%20Update/ftp/F-F_Research_Data_Factors_CSV.zip)、[2025](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_Factors_CSV.zip) 年档案。[美国定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html)和[国际定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_3developed.html)都用各自的 `Mkt-RF + RF`，保留每月两个字段的原始精度。[资料库许可和定义变化](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)允许发布学术式汇总，禁止再分发原始序列。2025 年起美国月收益改用 CIZ，分红再投资时点和复合方式改变。新的历史数据不能当作过去已经可见的数据。
+
+- **购买力。** 美国劳工统计局 [CPI-U 全部项目](https://download.bls.gov/pub/time.series/cu/) `CUUR0000SA0`，美国城市平均、未经季调、1982–1984 为 100。忽略年均 `M13`。与圣路易斯联储 [FRED CPIAUCNS](https://fred.stlouisfed.org/series/CPIAUCNS) 经另一个通道复取的 1926 年 6 月至 2011 年 12 月 1,027 个数字逐个吻合。二者源头相同。[BLS 口径](https://www.bls.gov/cpi/questions-and-answers.htm)代表消费篮子，不代表具体投资人的通胀。[使用说明](https://www.bls.gov/bls/linksite.htm)与[两个原件的指纹](evidence/market_horizons.json)单列。只用于事后购买力核算。
+- **日期和数值。** [解析](audit/market_inputs.py)到 2011 年 12 月即停止读取市场回报。前一月为起点。`h` 个月名义倍率为每月市场总倍率乘积，实际倍率另乘起点 CPI 除以终点 CPI。此处按完整月数年化，指数 `12/h`。比较名义、实际和短票的大小用整数基点和千分位 CPI 交叉相乘。滚动起点每次移一个月，非重叠敏感性从首月起每次移十年。原始两个字段各取半个基点向同一方向扰动，逐月重复，检查结果是否可能跨越边界。没有建立概率分布。
+- **回撤。** 各序列独立确定前高，持平也算恢复。最深谷底若并列取第一次，高点若相等取谷前最近一次。按峰至恢复的日历月数统计，期末仍未恢复时给出持续时间下限。年末抽样不改变年内复合收益，只改变看见的高低点。没有将研究序列当作可交易资产或把月度风险当作每日风险。
 
 ### 毛利和资产的提取范围
 
