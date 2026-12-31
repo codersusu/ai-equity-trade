@@ -266,6 +266,33 @@ URLS = {
         f"spy_prospectus_index_{k}": filing_index(884394, a)
         for k, (a, _) in SPY_PROSPECTUSES.items()
     },
+    # ESMA Registers. Public XML, processed only into the aggregate diagnostics in europe.py.
+    **{
+        f"firds_{day}_{part}": f"https://firds.esma.europa.eu/firds/FULINS_E_{day}_0{part}of02.zip"
+        for day in ("20191130", "20191207")
+        for part in (1, 2)
+    },
+    **{
+        f"fitrs_{day}": f"https://fitrs.esma.europa.eu/fitrs/FULECR_{day}_E_1of1.zip"
+        for day in (
+            "20190302",
+            "20190330",
+            "20190406",
+            "20190615",
+            "20190622",
+            "20190706",
+            "20190921",
+            "20190928",
+            "20191130",
+            "20191207",
+            "20200328",
+        )
+    },
+    **{
+        f"fitrs_{day}": f"https://fitrs.esma.europa.eu/fitrs/DLTECR_{day}_1of1.zip"
+        for day in ("20190621", "20190923")
+    },
+    "saris_2019q4": "https://registers.esma.europa.eu/solr/esma_registers_saris_new/select?q=type_s%3Aparent&fq=effectiveFrom%3A%5B2019-10-01T00%3A00%3A00Z%20TO%202019-12-31T23%3A59%3A59.999Z%5D&wt=xml&rows=500&start=0&sort=id%20asc",
     "apple_actions": "https://investor.apple.com/dividend-history/default.aspx",
     "bill": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv",
     "fred_bill": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2019-01-01&coed=2019-12-31",
@@ -444,7 +471,13 @@ def read_public(url: str, file, limit: int) -> None:
     if host in {"www.sec.gov", "data.sec.gov"}:
         ua = os.environ.get("SEC_USER_AGENT") or UA
         time.sleep(1.05)  # serialized, also between the two SEC hosts
-    elif host in {"www.treasurydirect.gov", "api.fiscaldata.treasury.gov"}:
+    elif host in {
+        "www.treasurydirect.gov",
+        "api.fiscaldata.treasury.gov",
+        "firds.esma.europa.eu",
+        "fitrs.esma.europa.eu",
+        "registers.esma.europa.eu",
+    }:
         time.sleep(1.05)
     request = Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
     with urlopen(request, timeout=100) as response:

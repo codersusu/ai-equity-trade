@@ -631,6 +631,614 @@
         }
       }
     },
+    "european_registers": {
+      "exploratory_revision_dates": {
+        "adjacent_snapshots": {
+          "2019-03-02 to 2019-03-30": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 214
+          },
+          "2019-03-30 to 2019-04-06": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 214
+          },
+          "2019-04-06 to 2019-06-15": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 2,
+            "shared": 212
+          },
+          "2019-06-15 to 2019-06-22": {
+            "added": 0,
+            "different_first_three_fields": 206,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-06-22 to 2019-07-06": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-07-06 to 2019-09-21": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-09-21 to 2019-09-28": {
+            "added": 0,
+            "different_first_three_fields": 212,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-09-28 to 2019-11-30": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-11-30 to 2019-12-07": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 212
+          },
+          "2019-12-07 to 2020-03-28": {
+            "added": 0,
+            "different_first_three_fields": 0,
+            "lost": 0,
+            "shared": 212
+          }
+        },
+        "announcement_dates": {
+          "2019-06-21": {
+            "changed_also_in_delta": 206,
+            "changed_liquid": 0,
+            "changed_liquidity_mic_including_missing": 0,
+            "changed_turnover": 206,
+            "common": 212,
+            "comparable_turnover": 212,
+            "delta_different_from_next_full_first_three_fields": 0,
+            "increased_turnover": 206,
+            "matched_delta": 206,
+            "only_in_delta": 0
+          },
+          "2019-09-23": {
+            "changed_also_in_delta": 212,
+            "changed_liquid": 1,
+            "changed_liquidity_mic_including_missing": 0,
+            "changed_turnover": 212,
+            "common": 212,
+            "comparable_turnover": 212,
+            "delta_different_from_next_full_first_three_fields": 0,
+            "increased_turnover": 133,
+            "matched_delta": 212,
+            "only_in_delta": 0
+          }
+        },
+        "supplemental_inputs": {
+          "2019-04-06": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 214,
+            "rows": 41399
+          },
+          "2019-06-15": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 212,
+            "rows": 41599
+          },
+          "2019-06-21": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": true,
+            "in_cohort": 206,
+            "rows": 26063
+          },
+          "2019-06-22": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 212,
+            "rows": 42601
+          },
+          "2019-07-06": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 212,
+            "rows": 42633
+          },
+          "2019-09-21": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 212,
+            "rows": 43090
+          },
+          "2019-09-23": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": true,
+            "in_cohort": 212,
+            "rows": 26914
+          },
+          "2019-09-28": {
+            "ambiguous_in_cohort_excluded": 0,
+            "delta": false,
+            "in_cohort": 212,
+            "rows": 43182
+          }
+        }
+      },
+      "file_creation_utc": {
+        "DLTECR_20190621_1of1": "2019-06-21T15:51:07.205Z",
+        "DLTECR_20190923_1of1": "2019-09-23T17:10:47.283Z",
+        "FULECR_20190302_E_1of1": "2019-03-02T15:59:14.771Z",
+        "FULECR_20190330_E_1of1": "2019-03-30T14:00:02.765Z",
+        "FULECR_20190406_E_1of1": "2019-04-06T13:00:00.970Z",
+        "FULECR_20190615_E_1of1": "2019-06-15T13:00:01.690Z",
+        "FULECR_20190622_E_1of1": "2019-06-22T13:00:01.672Z",
+        "FULECR_20190706_E_1of1": "2019-07-06T13:00:03.381Z",
+        "FULECR_20190921_E_1of1": "2019-09-21T05:50:44.774Z",
+        "FULECR_20190928_E_1of1": "2019-09-28T09:14:09.147Z",
+        "FULECR_20191130_E_1of1": "2019-11-30T14:00:04.715Z",
+        "FULECR_20191207_E_1of1": "2019-12-07T14:00:06.468Z",
+        "FULECR_20200328_E_1of1": "2020-03-28T14:00:02.175Z",
+        "FULINS_E_20191130_01of02": "2019-11-30T05:26:08.705Z",
+        "FULINS_E_20191130_02of02": "2019-11-30T05:27:03.311Z",
+        "FULINS_E_20191207_01of02": "2019-12-07T05:20:17.462Z",
+        "FULINS_E_20191207_02of02": "2019-12-07T05:21:05.301Z"
+      },
+      "firds": {
+        "2019-11-30": {
+          "cfi_first_two": {
+            "EC": 30,
+            "ED": 11116,
+            "EF": 42,
+            "EL": 389,
+            "EM": 1473,
+            "EP": 2336,
+            "ES": 182691,
+            "EY": 521328
+          },
+          "isins": 280486,
+          "issuer_ids": 16059,
+          "markets": 213,
+          "pairs": 719405,
+          "parts": [
+            500000,
+            219405
+          ],
+          "pre_1970_admission": 58,
+          "termination_present": 500801
+        },
+        "2019-12-07": {
+          "cfi_first_two": {
+            "EC": 31,
+            "ED": 11115,
+            "EF": 48,
+            "EL": 389,
+            "EM": 1467,
+            "EP": 2337,
+            "ES": 182700,
+            "EY": 526345
+          },
+          "isins": 281740,
+          "issuer_ids": 16086,
+          "markets": 212,
+          "pairs": 724432,
+          "parts": [
+            500000,
+            224432
+          ],
+          "pre_1970_admission": 57,
+          "termination_present": 505971
+        }
+      },
+      "fitrs": {
+        "all_isins": 24551,
+        "ambiguous_keys_excluded": 0,
+        "by_method": {
+          "ESTM": 3092,
+          "FFWK": 2711,
+          "YEAR": 37869
+        },
+        "funds": {
+          "EWG": {
+            "eur_daily_turnover_min_median_max": [
+              "22440496.76",
+              "146858357.30",
+              "1087677117.18"
+            ],
+            "instrument_type": {
+              "SHRS": 53
+            },
+            "isins_with_any_record": 54,
+            "liquid_in_annual_file": 53,
+            "liquidity_market_mics": {
+              "XETA": 53
+            },
+            "nonmissing_amounts": 53,
+            "rows_all_periods": 107,
+            "year_2018": 53
+          },
+          "EWQ": {
+            "eur_daily_turnover_min_median_max": [
+              "15730791.85",
+              "128309412.08",
+              "1174323925.73"
+            ],
+            "instrument_type": {
+              "DPRS": 1,
+              "SHRS": 71
+            },
+            "isins_with_any_record": 72,
+            "liquid_in_annual_file": 72,
+            "liquidity_market_mics": {
+              "MTAA": 1,
+              "XAMS": 1,
+              "XPAR": 70
+            },
+            "nonmissing_amounts": 72,
+            "rows_all_periods": 144,
+            "year_2018": 72
+          },
+          "EWU": {
+            "eur_daily_turnover_min_median_max": [
+              "24498027.11",
+              "230744587.43",
+              "205101943455.72"
+            ],
+            "instrument_type": {
+              "SHRS": 87
+            },
+            "isins_with_any_record": 92,
+            "liquid_in_annual_file": 86,
+            "liquidity_market_mics": {
+              "XAMS": 1,
+              "XLON": 86
+            },
+            "nonmissing_amounts": 87,
+            "rows_all_periods": 178,
+            "year_2018": 87
+          }
+        },
+        "missing_amount_year_2018": 1,
+        "missing_market_year_2018": 185,
+        "year_2018": 22658
+      },
+      "matched_to_earlier_snapshot": {
+        "EWG": {
+          "different_prefix": 3,
+          "isin_rows": 56,
+          "matches_min_median_max": [
+            21,
+            51.0,
+            57
+          ],
+          "matching_any": 56,
+          "mics": {
+            "XETA": {
+              "date_span_includes_friday": 56,
+              "hits": 56,
+              "notional_codes": {
+                "DEM": 6,
+                "EUR": 50
+              },
+              "notional_not_fund_row_currency": 6,
+              "same_as_reference_mic": 3
+            },
+            "XETR": {
+              "date_span_includes_friday": 0,
+              "hits": 0,
+              "notional_codes": {},
+              "notional_not_fund_row_currency": 0,
+              "same_as_reference_mic": 0
+            },
+            "XETU": {
+              "date_span_includes_friday": 56,
+              "hits": 56,
+              "notional_codes": {
+                "DEM": 6,
+                "EUR": 50
+              },
+              "notional_not_fund_row_currency": 6,
+              "same_as_reference_mic": 0
+            }
+          },
+          "multiple_admission_dates": 56,
+          "multiple_mics": 56,
+          "total_matched_rows": 2847
+        },
+        "EWQ": {
+          "different_prefix": 4,
+          "isin_rows": 72,
+          "matches_min_median_max": [
+            40,
+            47.0,
+            53
+          ],
+          "matching_any": 72,
+          "mics": {
+            "XPAR": {
+              "date_span_includes_friday": 71,
+              "hits": 71,
+              "notional_codes": {
+                "EUR": 71
+              },
+              "notional_not_fund_row_currency": 0,
+              "same_as_reference_mic": 70
+            }
+          },
+          "multiple_admission_dates": 72,
+          "multiple_mics": 72,
+          "total_matched_rows": 3428
+        },
+        "EWU": {
+          "different_prefix": 7,
+          "isin_rows": 93,
+          "matches_min_median_max": [
+            30,
+            40,
+            53
+          ],
+          "matching_any": 93,
+          "mics": {
+            "XLON": {
+              "date_span_includes_friday": 93,
+              "hits": 93,
+              "notional_codes": {
+                "EUR": 18,
+                "GBP": 75
+              },
+              "notional_not_fund_row_currency": 18,
+              "same_as_reference_mic": 54
+            }
+          },
+          "multiple_admission_dates": 93,
+          "multiple_mics": 93,
+          "total_matched_rows": 3744
+        }
+      },
+      "plan_sha256": "5a19028b30b658fac255d8c145868086b5afaf90522ed18fc7bf50b508a6e5c2",
+      "repeated_2018_statistics": {
+        "2019-03-02": {
+          "ambiguous_keys_excluded": 2,
+          "amount_for_largest_november_observation": "80606637.0677",
+          "fields": {
+            "daily_turnover": {
+              "comparable": 212,
+              "different": 212
+            },
+            "instrument_type": {
+              "comparable": 0,
+              "different": 0
+            },
+            "liquid": {
+              "comparable": 212,
+              "different": 1
+            },
+            "liquidity_market": {
+              "comparable": 212,
+              "different": 0
+            }
+          },
+          "file_rows": 36949,
+          "funds_affected_by_duplicate_key_isins": 0,
+          "matched_in_both": 212,
+          "matching_2018_year": 214,
+          "november_over_this_amount": {
+            "above_one": 212,
+            "above_two": 29,
+            "defined": 212,
+            "min_median_max": [
+              "1.230517",
+              "1.538300",
+              "2544.479598"
+            ]
+          },
+          "only_in_this_file": 2,
+          "rows_with_ambiguous_keys": 4,
+          "year_records_2018_nonrepeated": 18680
+        },
+        "2019-03-30": {
+          "ambiguous_keys_excluded": 0,
+          "amount_for_largest_november_observation": "80606637.0677",
+          "fields": {
+            "daily_turnover": {
+              "comparable": 212,
+              "different": 212
+            },
+            "instrument_type": {
+              "comparable": 0,
+              "different": 0
+            },
+            "liquid": {
+              "comparable": 212,
+              "different": 1
+            },
+            "liquidity_market": {
+              "comparable": 212,
+              "different": 0
+            }
+          },
+          "file_rows": 41340,
+          "funds_affected_by_duplicate_key_isins": 0,
+          "matched_in_both": 212,
+          "matching_2018_year": 214,
+          "november_over_this_amount": {
+            "above_one": 212,
+            "above_two": 29,
+            "defined": 212,
+            "min_median_max": [
+              "1.230517",
+              "1.538300",
+              "2544.479598"
+            ]
+          },
+          "only_in_this_file": 2,
+          "rows_with_ambiguous_keys": 0,
+          "year_records_2018_nonrepeated": 21916
+        },
+        "2019-11-30": {
+          "ambiguous_keys_excluded": 0,
+          "amount_for_largest_november_observation": "205101943455.72086",
+          "fields": {
+            "daily_turnover": {
+              "comparable": 212,
+              "different": 0
+            },
+            "instrument_type": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquid": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquidity_market": {
+              "comparable": 212,
+              "different": 0
+            }
+          },
+          "file_rows": 43672,
+          "funds_affected_by_duplicate_key_isins": 0,
+          "matched_in_both": 212,
+          "matching_2018_year": 212,
+          "november_over_this_amount": {
+            "above_one": 0,
+            "above_two": 0,
+            "defined": 212,
+            "min_median_max": [
+              "1.000000",
+              "1.000000",
+              "1.000000"
+            ]
+          },
+          "only_in_this_file": 0,
+          "rows_with_ambiguous_keys": 0,
+          "year_records_2018_nonrepeated": 22658
+        },
+        "2019-12-07": {
+          "ambiguous_keys_excluded": 0,
+          "amount_for_largest_november_observation": "205101943455.72086",
+          "fields": {
+            "daily_turnover": {
+              "comparable": 212,
+              "different": 0
+            },
+            "instrument_type": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquid": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquidity_market": {
+              "comparable": 212,
+              "different": 0
+            }
+          },
+          "file_rows": 28556,
+          "funds_affected_by_duplicate_key_isins": 0,
+          "matched_in_both": 212,
+          "matching_2018_year": 212,
+          "november_over_this_amount": {
+            "above_one": 0,
+            "above_two": 0,
+            "defined": 212,
+            "min_median_max": [
+              "1.000000",
+              "1.000000",
+              "1.000000"
+            ]
+          },
+          "only_in_this_file": 0,
+          "rows_with_ambiguous_keys": 0,
+          "year_records_2018_nonrepeated": 22660
+        },
+        "2020-03-28": {
+          "ambiguous_keys_excluded": 0,
+          "amount_for_largest_november_observation": "205101943455.72086",
+          "fields": {
+            "daily_turnover": {
+              "comparable": 212,
+              "different": 0
+            },
+            "instrument_type": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquid": {
+              "comparable": 212,
+              "different": 0
+            },
+            "liquidity_market": {
+              "comparable": 212,
+              "different": 0
+            }
+          },
+          "file_rows": 65735,
+          "funds_affected_by_duplicate_key_isins": 0,
+          "matched_in_both": 212,
+          "matching_2018_year": 212,
+          "november_over_this_amount": {
+            "above_one": 0,
+            "above_two": 0,
+            "defined": 212,
+            "min_median_max": [
+              "1.000000",
+              "1.000000",
+              "1.000000"
+            ]
+          },
+          "only_in_this_file": 0,
+          "rows_with_ambiguous_keys": 0,
+          "year_records_2018_nonrepeated": 20346
+        }
+      },
+      "saris": {
+        "action_types": {
+          "Lifting of a suspension": 9,
+          "Removal": 39,
+          "Suspension": 57
+        },
+        "actions": 105,
+        "all_index_timestamps_differ_from_effective_day": true,
+        "categories": {
+          "Removal": 39,
+          "Suspension": 66
+        },
+        "distinct_pairs_also_in_earlier_e_file": 56,
+        "multi_venue_rows": 5,
+        "primary_ids": 91,
+        "suspensions_without_end": 1,
+        "unique_fund_ids_in_primary": 0,
+        "unique_instrument_venue": 106
+      },
+      "source": "ESMA Registers and SEC. All counts and comparisons transformed by the project.",
+      "week_apart": {
+        "added": {
+          "admission_before_earlier_snapshot": 1153,
+          "also_published_later": 1153,
+          "pairs": 18975
+        },
+        "changed_by_field_including_publication": {
+          "admission": 39,
+          "cfi": 416,
+          "issuer": 20,
+          "notional": 3190,
+          "published_from": 138447,
+          "reference": 114,
+          "termination": 765
+        },
+        "common_pairs_with_selected_content_change": 4441,
+        "lost": 13948
+      }
+    },
     "exit_terms": {
       "filing_clock": {
         "celgene": {
@@ -8361,6 +8969,108 @@
       "sha256": "b70e34975273b2bb267236fc59679a3252cbae3dc4c8bec8d44ea14a3d9ce17e",
       "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_Factors_CSV.zip"
     },
+    "firds_20191130_1": {
+      "bytes": 8914562,
+      "retrieved_utc": "2026-12-30T23:46:15+00:00",
+      "sha256": "34c32fce92afd01b79eb7d10629495f79c8a51edc5b6e6b43ff67f5774999dfe",
+      "url": "https://firds.esma.europa.eu/firds/FULINS_E_20191130_01of02.zip"
+    },
+    "firds_20191130_2": {
+      "bytes": 3800082,
+      "retrieved_utc": "2026-12-30T23:46:18+00:00",
+      "sha256": "96b5bfb0983bece2ba154c076e37b847bc8bd093a428d567dd92a301e865c78f",
+      "url": "https://firds.esma.europa.eu/firds/FULINS_E_20191130_02of02.zip"
+    },
+    "firds_20191207_1": {
+      "bytes": 8928574,
+      "retrieved_utc": "2026-12-30T23:46:25+00:00",
+      "sha256": "dd94d129bf597f5d5e83fbf03747bae02a527a0c34f25846f728e215a51b8980",
+      "url": "https://firds.esma.europa.eu/firds/FULINS_E_20191207_01of02.zip"
+    },
+    "firds_20191207_2": {
+      "bytes": 3903616,
+      "retrieved_utc": "2026-12-30T23:46:28+00:00",
+      "sha256": "b50b77a63e2a98a6777231b452dfa876dd4e894b2d3bcc41eea6ab77e880da86",
+      "url": "https://firds.esma.europa.eu/firds/FULINS_E_20191207_02of02.zip"
+    },
+    "fitrs_20190302": {
+      "bytes": 1730795,
+      "retrieved_utc": "2026-12-30T23:50:40+00:00",
+      "sha256": "502f7f6684a3c925149dc0f628eaa7484f35a3109c7ca4289f8cdeef049511ff",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190302_E_1of1.zip"
+    },
+    "fitrs_20190330": {
+      "bytes": 1980787,
+      "retrieved_utc": "2026-12-30T23:50:43+00:00",
+      "sha256": "8402b136ca639b6df0a817bcd8a2019664eebab348dadacf27d34ec066186082",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190330_E_1of1.zip"
+    },
+    "fitrs_20190406": {
+      "bytes": 1992757,
+      "retrieved_utc": "2026-12-30T23:54:08+00:00",
+      "sha256": "493582bd5a3e4dcdb1d7ab3c3e0c2303eb82b442f3e4c099544234a3895c4814",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190406_E_1of1.zip"
+    },
+    "fitrs_20190615": {
+      "bytes": 2001252,
+      "retrieved_utc": "2026-12-30T23:54:10+00:00",
+      "sha256": "803240f042255e0093096458ddfe91cb5005642e67f86f0cdd899ba3f47c9de4",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190615_E_1of1.zip"
+    },
+    "fitrs_20190621": {
+      "bytes": 1200703,
+      "retrieved_utc": "2026-12-30T23:54:20+00:00",
+      "sha256": "c0db7cd3d76c010500494dc3a4f76a2fb1d7a015b39ad715fad562d169e105cf",
+      "url": "https://fitrs.esma.europa.eu/fitrs/DLTECR_20190621_1of1.zip"
+    },
+    "fitrs_20190622": {
+      "bytes": 2044858,
+      "retrieved_utc": "2026-12-30T23:54:12+00:00",
+      "sha256": "a3a6a135bf5f4ab1498ea000799766e349878ff41b7cccde0fa6174ecca72ac1",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190622_E_1of1.zip"
+    },
+    "fitrs_20190706": {
+      "bytes": 2054289,
+      "retrieved_utc": "2026-12-30T23:54:14+00:00",
+      "sha256": "44250c6dcc1096ab1ef41619f89d4823dc8d5b27982ce9ad89919043bc499992",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190706_E_1of1.zip"
+    },
+    "fitrs_20190921": {
+      "bytes": 2096689,
+      "retrieved_utc": "2026-12-30T23:54:16+00:00",
+      "sha256": "2b6f8f7c4d88eb9f50c98baa8094f29d6104bef40ada776bfcbe59f90bf0296a",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190921_E_1of1.zip"
+    },
+    "fitrs_20190923": {
+      "bytes": 1245357,
+      "retrieved_utc": "2026-12-30T23:54:22+00:00",
+      "sha256": "8b71ac3ff92be6f08233e85eccd7196f5ef86767081b3fed371c853e83a9db8a",
+      "url": "https://fitrs.esma.europa.eu/fitrs/DLTECR_20190923_1of1.zip"
+    },
+    "fitrs_20190928": {
+      "bytes": 2118495,
+      "retrieved_utc": "2026-12-30T23:54:19+00:00",
+      "sha256": "ce57ca1d1c27fb69e1282a0270e68dd86af33d8af27cc37f05ba96a127229227",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20190928_E_1of1.zip"
+    },
+    "fitrs_20191130": {
+      "bytes": 2156321,
+      "retrieved_utc": "2026-12-30T23:46:33+00:00",
+      "sha256": "cd1cc476d5b6126caf9eba8bd8c432eca9323e2eca55b10da0c1b27402c5c0f6",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20191130_E_1of1.zip"
+    },
+    "fitrs_20191207": {
+      "bytes": 1400859,
+      "retrieved_utc": "2026-12-30T23:50:44+00:00",
+      "sha256": "4eca1a83abec808541015269fb629bcad74416344498e1a613bf2c79cc1e0f34",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20191207_E_1of1.zip"
+    },
+    "fitrs_20200328": {
+      "bytes": 2769261,
+      "retrieved_utc": "2026-12-30T23:50:47+00:00",
+      "sha256": "640dfb41df3e8f7b524a71ae12b4b27dc180da0ad96b17e7a8ed1e00649961b0",
+      "url": "https://fitrs.esma.europa.eu/fitrs/FULECR_20200328_E_1of1.zip"
+    },
     "form13_blackrock_cover": {
       "bytes": 9080,
       "retrieved_utc": "2026-12-30T21:02:57+00:00",
@@ -9386,6 +10096,12 @@
       "retrieved_utc": "2026-12-30T20:13:28+00:00",
       "sha256": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
       "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv"
+    },
+    "saris_2019q4": {
+      "bytes": 147893,
+      "retrieved_utc": "2026-12-30T23:46:35+00:00",
+      "sha256": "768ee4148bca8fb31b185edd50818b58ef21d03671e968fe83095026846f9548",
+      "url": "https://registers.esma.europa.eu/solr/esma_registers_saris_new/select?q=type_s%3Aparent&fq=effectiveFrom%3A%5B2019-10-01T00%3A00%3A00Z%20TO%202019-12-31T23%3A59%3A59.999Z%5D&wt=xml&rows=500&start=0&sort=id%20asc"
     },
     "series_2019": {
       "bytes": 8464523,
