@@ -1,0 +1,984 @@
+{
+  "anchor_hashes": {
+    "bars_aapl": "a6f609711a1f550252f95a4edfaa5ac2c6dd75ca9a1fbbb417e853d1516831fe",
+    "bars_qqq": "09de2fda712d1d54f74b4bd2215c7df8787b7e2643b79c0c2ab531d188a5c056",
+    "bars_spy": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+    "boc_cad_week": "d6cd9c8626f7e70dbed878013d5a18c3722d6cd9959b4ac1a4977a43719a0a97",
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "form13_blackrock_cover": "bdc3c4d529ec9151e20a22581df312190161fe6b23e6f53f2e6227681842a1d2",
+    "form13_blackrock_table": "7c9f36e158a7de8b342f160db96acd10e17e4653c4a7c8f0c2d0a1695bd1b60c",
+    "form13_jpmorgan_cover": "408ec6c5f0764619ec6f829938689c47e4fb8d4eb0a157d75525b2ec0cf5d13e",
+    "form13_jpmorgan_table": "a27db93c49135c8a96bb072487f8db1dd6b08fd9d6ce185e161b454b91355f24",
+    "intl_ewc": "abe58516ad43dc725ed3c2aec92211d56a3c5ef3d80d8c57e3898f19a41edaa5"
+  },
+  "checks": {
+    "annual": {
+      "accepted_et": "2020-02-07T11:51:24-05:00",
+      "annual_accession": "0001193125-20-027782",
+      "funds": {
+        "0001145549-20-011320": {
+          "apple": {
+            "filed_balance_ns": "112266330.54",
+            "filed_usd": "301199154.2",
+            "filed_usd_per_schedule_share_minus_close": "0.00",
+            "filed_weight_pct": "1.6141707163",
+            "schedule_shares": 1025708,
+            "schedule_usd": 301199154,
+            "schedule_usd_per_share_minus_close": "-1.9E-7",
+            "weight_within_precision": true
+          },
+          "balance_equals_printed_shares": 0,
+          "equities_paired": 40,
+          "equity_cost_printed_usd": 13427230773,
+          "explicit_name_aliases": 6,
+          "market_value_equal": 1,
+          "market_value_max_abs_difference_usd": "0.6",
+          "market_value_within_half_dollar": 38,
+          "name": "Parnassus Core Equity Fund",
+          "sum_balance": "13427230773.53",
+          "sum_balance_minus_printed_cost": "0.53",
+          "sum_filed_value_minus_printed_equities_usd": "0.18",
+          "weights_within_print_precision": 40
+        },
+        "0001145549-20-011324": {
+          "apple": {
+            "filed_balance_ns": "14793030",
+            "filed_usd": "29365000",
+            "filed_usd_per_schedule_share_minus_close": "0.00",
+            "filed_weight_pct": "0.7643181703",
+            "schedule_shares": 100000,
+            "schedule_usd": 29365000,
+            "schedule_usd_per_share_minus_close": "0E-8",
+            "weight_within_precision": true
+          },
+          "balance_equals_printed_shares": 0,
+          "equities_paired": 29,
+          "equity_cost_printed_usd": 2621656730,
+          "explicit_name_aliases": 6,
+          "market_value_equal": 29,
+          "market_value_max_abs_difference_usd": "0",
+          "market_value_within_half_dollar": 29,
+          "name": "Parnassus Endeavor Fund",
+          "sum_balance": "2621656730.19",
+          "sum_balance_minus_printed_cost": "0.19",
+          "sum_filed_value_minus_printed_equities_usd": "0",
+          "weights_within_print_precision": 29
+        }
+      },
+      "pinned_close_usd": "293.65",
+      "schedule_date": "2019-12-31"
+    },
+    "both_identifiers": {
+      "CAD": {
+        "all": {
+          "abs_over_bp": {
+            "100": 0,
+            "25": 1,
+            "5": 1
+          },
+          "median_abs_bp": "0.3764",
+          "median_signed_bp": "-0.0005",
+          "n": 3,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "at_least_three": {
+          "abs_over_bp": {
+            "100": 0,
+            "25": 1,
+            "5": 1
+          },
+          "median_abs_bp": "0.3764",
+          "median_signed_bp": "-0.0005",
+          "n": 3,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "coverage_by_registrants": {
+          "1": 3,
+          "3": 3
+        },
+        "filing_instrument_pairs": 35,
+        "local_currency": {
+          "abs_over_bp": {
+            "100": 0,
+            "25": 1,
+            "5": 1
+          },
+          "median_abs_bp": "0.0000",
+          "median_signed_bp": "0.0000",
+          "n": 3
+        },
+        "registrants": 17,
+        "reports": 20
+      },
+      "USD": {
+        "all": {
+          "abs_over_bp": {
+            "100": 0,
+            "25": 0,
+            "5": 0
+          },
+          "median_abs_bp": null,
+          "median_signed_bp": null,
+          "n": 0,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "at_least_three": {
+          "abs_over_bp": {
+            "100": 0,
+            "25": 0,
+            "5": 0
+          },
+          "median_abs_bp": null,
+          "median_signed_bp": null,
+          "n": 0,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "coverage_by_registrants": {
+          "1": 0,
+          "3": 0
+        },
+        "filing_instrument_pairs": 0,
+        "registrants": 0,
+        "reports": 0
+      },
+      "issue_partition": {
+        "CAD": 3,
+        "no_mark": 83
+      },
+      "same_security_at_least_three_each": {
+        "abs_over_bp": {
+          "100": 0,
+          "25": 0,
+          "5": 0
+        },
+        "median_abs_bp": null,
+        "median_signed_bp": null,
+        "n": 0,
+        "one_share_classification_changes": {
+          "1000": 0,
+          "10000": 0,
+          "100000": 0
+        }
+      },
+      "usd_versus_cad_on_same_security": {
+        "abs_over_bp": {
+          "100": 0,
+          "25": 0,
+          "5": 0
+        },
+        "median_abs_bp": null,
+        "median_signed_bp": null,
+        "n": 0,
+        "one_share_classification_changes": {
+          "1000": 0,
+          "10000": 0,
+          "100000": 0
+        }
+      }
+    },
+    "cad_issue_cases": {
+      "max_CAD": {
+        "accessions": {
+          "CAD": "0001145549-20-002204"
+        },
+        "ewc_label": "Amaya Inc",
+        "median_deviation_bp": "128.42774"
+      },
+      "max_USD": {
+        "accessions": {
+          "USD": "0001145549-20-001923"
+        },
+        "ewc_label": "Cameco Corp",
+        "median_deviation_bp": "153.97728"
+      },
+      "max_pair": {
+        "accessions": {
+          "CAD": "0001752724-20-011484",
+          "USD": "0001145549-20-001923"
+        },
+        "ewc_label": "Cameco Corp",
+        "median_deviation_bp": "153.96837"
+      }
+    },
+    "cad_rate_diagnostic": {
+      "boc_cad_per_usd": "1.3289",
+      "diagnostic_normalized_local_currency": {
+        "abs_over_bp": {
+          "100": 1,
+          "25": 9,
+          "5": 12
+        },
+        "median_abs_bp": "0.0001",
+        "median_signed_bp": "0.0000",
+        "n": 86
+      },
+      "orientations_within_1_percent": {
+        "ambiguous": {
+          "distinct_rates": 0,
+          "filings": 0,
+          "issues": 0,
+          "n": 0,
+          "registrants": 0
+        },
+        "direct": {
+          "distinct_rates": 6,
+          "filings": 149,
+          "issues": 86,
+          "n": 1224,
+          "registrants": 58
+        },
+        "inverse": {
+          "distinct_rates": 2,
+          "filings": 7,
+          "issues": 67,
+          "n": 78,
+          "registrants": 4
+        },
+        "missing": {
+          "distinct_rates": 0,
+          "filings": 0,
+          "issues": 0,
+          "n": 0,
+          "registrants": 0
+        },
+        "neither": {
+          "distinct_rates": 1,
+          "filings": 4,
+          "issues": 4,
+          "n": 5,
+          "registrants": 3
+        }
+      },
+      "rate_below_one_divide": {
+        "abs_over_bp": {
+          "100": 2,
+          "25": 39,
+          "5": 65
+        },
+        "median_abs_bp": "24.5091",
+        "median_signed_bp": "8.8343",
+        "n": 78
+      },
+      "rate_below_one_multiply": {
+        "abs_over_bp": {
+          "100": 78,
+          "25": 78,
+          "5": 78
+        },
+        "median_abs_bp": "4327.2826",
+        "median_signed_bp": "-4327.2826",
+        "n": 78
+      }
+    },
+    "canada": {
+      "CAD": {
+        "all": {
+          "abs_over_bp": {
+            "100": 1,
+            "25": 9,
+            "5": 12
+          },
+          "median_abs_bp": "0.3763",
+          "median_signed_bp": "0.0000",
+          "n": 86,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "at_least_three": {
+          "abs_over_bp": {
+            "100": 1,
+            "25": 8,
+            "5": 11
+          },
+          "median_abs_bp": "0.3763",
+          "median_signed_bp": "0.0000",
+          "n": 84,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "coverage_by_registrants": {
+          "1": 86,
+          "3": 84
+        },
+        "filing_instrument_pairs": 1307,
+        "local_currency": {
+          "abs_over_bp": {
+            "100": 1,
+            "25": 5,
+            "5": 10
+          },
+          "median_abs_bp": "0.0001",
+          "median_signed_bp": "0.0000",
+          "n": 86
+        },
+        "registrants": 65,
+        "reports": 160
+      },
+      "USD": {
+        "all": {
+          "abs_over_bp": {
+            "100": 2,
+            "25": 24,
+            "5": 38
+          },
+          "median_abs_bp": "32.7705",
+          "median_signed_bp": "30.8794",
+          "n": 41,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "at_least_three": {
+          "abs_over_bp": {
+            "100": 2,
+            "25": 19,
+            "5": 26
+          },
+          "median_abs_bp": "41.5415",
+          "median_signed_bp": "33.0119",
+          "n": 28,
+          "one_share_classification_changes": {
+            "1000": 0,
+            "10000": 0,
+            "100000": 0
+          }
+        },
+        "coverage_by_registrants": {
+          "1": 41,
+          "3": 28
+        },
+        "filing_instrument_pairs": 235,
+        "registrants": 62,
+        "reports": 141
+      },
+      "issue_partition": {
+        "CAD": 45,
+        "CAD/USD": 41
+      },
+      "same_security_at_least_three_each": {
+        "abs_over_bp": {
+          "100": 1,
+          "25": 16,
+          "5": 23
+        },
+        "median_abs_bp": "31.1097",
+        "median_signed_bp": "24.7787",
+        "n": 28,
+        "one_share_classification_changes": {
+          "1000": 0,
+          "10000": 0,
+          "100000": 0
+        }
+      },
+      "usd_versus_cad_on_same_security": {
+        "abs_over_bp": {
+          "100": 1,
+          "25": 19,
+          "5": 33
+        },
+        "median_abs_bp": "24.0794",
+        "median_signed_bp": "19.7256",
+        "n": 41,
+        "one_share_classification_changes": {
+          "1000": 0,
+          "10000": 0,
+          "100000": 0
+        }
+      }
+    },
+    "listing_review_top_three": [
+      "Royal Bank of Canada",
+      "Toronto-Dominion Bank/The",
+      "Enbridge Inc"
+    ],
+    "quarter": {
+      "additional_rows_in_same_group": {
+        "canada": 0,
+        "dual_key": 0,
+        "us": 14
+      },
+      "ca_cad_reported_fx": {
+        "ge_one": 1229,
+        "lt_one": 78
+      },
+      "ca_identity_before_holding_screen_including_anchor": {
+        "both": 53,
+        "isin_only": 1958
+      },
+      "ca_secondary_only_issues_before_holding_screen": 0,
+      "candidate_methods": {
+        "id_match": 16792,
+        "secondary_match": 2336
+      },
+      "candidate_row_partition": {
+        "canada": {
+          "currency": 1,
+          "different_date": 14765,
+          "fair_value": 113,
+          "ineligible_report": 20,
+          "issuer": 143,
+          "restriction": 7,
+          "same_registrant": 183,
+          "side": 22,
+          "used": 1542
+        },
+        "us": {
+          "different_date": 56,
+          "fair_value": 1,
+          "ineligible_report": 53,
+          "side": 37,
+          "used": 1663
+        }
+      },
+      "candidate_rows": 18606,
+      "ewc_anchors": 86,
+      "ewc_with_secondary_key": 3,
+      "ewc_xml_equal": 86,
+      "form_partition": {
+        "amended": 178,
+        "different_report_date": 286,
+        "eligible": 10248,
+        "nonunique_original": 6,
+        "unknown_cik_or_series": 542
+      },
+      "holding_rows": 4355921,
+      "identifier_rows": 5371741,
+      "report_date_and_type": {
+        "2019-09-30_NPORT-P/A": 95,
+        "2019-10-31_NPORT-P/A": 25,
+        "2019-11-29_NPORT-P": 284,
+        "2019-11-30_NPORT-P": 1798,
+        "2019-11-30_NPORT-P/A": 3,
+        "2019-12-31_NPORT-P": 5870,
+        "2019-12-31_NPORT-P/A": 46,
+        "2020-01-31_NPORT-P": 3128,
+        "2020-01-31_NPORT-P/A": 9,
+        "2020-02-29_NPORT-P": 2
+      },
+      "total_filings": 11260,
+      "us_included_categories": {
+        "aapl_EC_CORP": 1474,
+        "aapl_EC_OTHER": 54,
+        "qqq_EC_RF": 19,
+        "qqq_OTHER_CORP": 1,
+        "qqq_OTHER_RF": 2,
+        "spy_EC_RF": 87,
+        "spy_OTHER_CORP": 1,
+        "spy_OTHER_RF": 25
+      }
+    },
+    "source_filings": {
+      "0000869392-20-000126": {
+        "accepted_et": "2020-01-27T10:29:36-05:00",
+        "checked_combinations": 2,
+        "cik": 1005942,
+        "filed": "2020-01-27",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_spy"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {
+          "max_spy": {
+            "currency": "USD",
+            "vs_close_bp": "0.000000",
+            "xml_issuer": "SPDR S AND P 500 ETF TRUST"
+          }
+        },
+        "series": "S000024760"
+      },
+      "0000869392-20-000140": {
+        "accepted_et": "2020-01-27T10:35:18-05:00",
+        "checked_combinations": 4,
+        "cik": 932101,
+        "filed": "2020-01-27",
+        "low_fx_rate_combinations": 4,
+        "purposes": [
+          "cad_low_rate"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {},
+        "series": "S000003850"
+      },
+      "0001145549-20-001923": {
+        "accepted_et": "2020-01-23T11:36:17-05:00",
+        "checked_combinations": 2,
+        "cik": 795264,
+        "filed": "2020-01-23",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_USD",
+          "max_pair"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {
+          "max_USD": {
+            "currency": "USD",
+            "xml_issuer": "Cameco Corp"
+          },
+          "max_pair": {
+            "currency": "USD",
+            "xml_issuer": "Cameco Corp"
+          }
+        },
+        "series": "S000021538"
+      },
+      "0001145549-20-002204": {
+        "accepted_et": "2020-01-27T09:41:32-05:00",
+        "checked_combinations": 3,
+        "cik": 1352280,
+        "filed": "2020-01-27",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_CAD"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {
+          "max_CAD": {
+            "currency": "CAD",
+            "xml_issuer": "STARS GROUP INC"
+          }
+        },
+        "series": "S000061338"
+      },
+      "0001145549-20-011320": {
+        "accepted_et": "2020-02-28T13:50:35-05:00",
+        "checked_combinations": 1,
+        "cik": 866256,
+        "filed": "2020-02-28",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "us_over_25bp"
+        ],
+        "report_date": "2019-12-31",
+        "representatives": {
+          "us_over_25bp": {
+            "currency": "USD",
+            "vs_close_bp": "-9908.636187",
+            "xml_issuer": "Apple Inc."
+          }
+        },
+        "series": "S000000856"
+      },
+      "0001145549-20-011324": {
+        "accepted_et": "2020-02-28T13:50:55-05:00",
+        "checked_combinations": 1,
+        "cik": 747546,
+        "filed": "2020-02-28",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_aapl",
+          "us_over_25bp"
+        ],
+        "report_date": "2019-12-31",
+        "representatives": {
+          "max_aapl": {
+            "currency": "USD",
+            "vs_close_bp": "-9932.400597",
+            "xml_issuer": "Apple Inc."
+          },
+          "us_over_25bp": {
+            "currency": "USD",
+            "vs_close_bp": "-9932.400597",
+            "xml_issuer": "Apple Inc."
+          }
+        },
+        "series": "S000000855"
+      },
+      "0001741773-20-000415": {
+        "accepted_et": "2020-02-27T16:45:12-05:00",
+        "checked_combinations": 2,
+        "cik": 277751,
+        "filed": "2020-02-27",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_qqq"
+        ],
+        "report_date": "2019-12-31",
+        "representatives": {
+          "max_qqq": {
+            "currency": "USD",
+            "vs_close_bp": "-0.001449",
+            "xml_issuer": "Invesco QQQ Trust Series 1"
+          }
+        },
+        "series": "S000049766"
+      },
+      "0001752724-20-011484": {
+        "accepted_et": "2020-01-24T16:42:24-05:00",
+        "checked_combinations": 31,
+        "cik": 1454889,
+        "filed": "2020-01-24",
+        "low_fx_rate_combinations": 0,
+        "purposes": [
+          "max_pair"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {
+          "max_pair": {
+            "currency": "CAD",
+            "xml_issuer": "Cameco Corp"
+          }
+        },
+        "series": "S000026638"
+      },
+      "0001752724-20-016925": {
+        "accepted_et": "2020-01-29T16:00:13-05:00",
+        "checked_combinations": 4,
+        "cik": 52848,
+        "filed": "2020-01-29",
+        "low_fx_rate_combinations": 4,
+        "purposes": [
+          "cad_low_rate"
+        ],
+        "report_date": "2019-11-30",
+        "representatives": {},
+        "series": "S000059218"
+      }
+    },
+    "us": {
+      "2019-11-30_aapl": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 232,
+          "within_bp_inclusive": {
+            "25": 232,
+            "5": 232
+          },
+          "within_one_cent": 232
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 91,
+          "within_bp_inclusive": {
+            "25": 91,
+            "5": 91
+          },
+          "within_one_cent": 91
+        }
+      },
+      "2019-11-30_qqq": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 4,
+          "within_bp_inclusive": {
+            "25": 4,
+            "5": 4
+          },
+          "within_one_cent": 4
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 2,
+          "within_bp_inclusive": {
+            "25": 2,
+            "5": 2
+          },
+          "within_one_cent": 2
+        }
+      },
+      "2019-11-30_spy": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 5,
+          "within_bp_inclusive": {
+            "25": 5,
+            "5": 5
+          },
+          "within_one_cent": 5
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 5,
+          "within_bp_inclusive": {
+            "25": 5,
+            "5": 5
+          },
+          "within_one_cent": 5
+        }
+      },
+      "2019-12-31_aapl": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 845,
+          "within_bp_inclusive": {
+            "25": 843,
+            "5": 843
+          },
+          "within_one_cent": 843
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 278,
+          "within_bp_inclusive": {
+            "25": 276,
+            "5": 276
+          },
+          "within_one_cent": 276
+        }
+      },
+      "2019-12-31_qqq": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 11,
+          "within_bp_inclusive": {
+            "25": 11,
+            "5": 11
+          },
+          "within_one_cent": 11
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 8,
+          "within_bp_inclusive": {
+            "25": 8,
+            "5": 8
+          },
+          "within_one_cent": 8
+        }
+      },
+      "2019-12-31_spy": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 76,
+          "within_bp_inclusive": {
+            "25": 76,
+            "5": 76
+          },
+          "within_one_cent": 76
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 43,
+          "within_bp_inclusive": {
+            "25": 43,
+            "5": 43
+          },
+          "within_one_cent": 43
+        }
+      },
+      "2020-01-31_aapl": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 437,
+          "within_bp_inclusive": {
+            "25": 437,
+            "5": 437
+          },
+          "within_one_cent": 437
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 149,
+          "within_bp_inclusive": {
+            "25": 149,
+            "5": 149
+          },
+          "within_one_cent": 149
+        }
+      },
+      "2020-01-31_qqq": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 7,
+          "within_bp_inclusive": {
+            "25": 7,
+            "5": 7
+          },
+          "within_one_cent": 7
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 5,
+          "within_bp_inclusive": {
+            "25": 5,
+            "5": 5
+          },
+          "within_one_cent": 5
+        }
+      },
+      "2020-01-31_spy": {
+        "filings": {
+          "median_abs_bp": "0.0000",
+          "n": 32,
+          "within_bp_inclusive": {
+            "25": 32,
+            "5": 32
+          },
+          "within_one_cent": 32
+        },
+        "registrants": {
+          "median_abs_bp": "0.0000",
+          "n": 21,
+          "within_bp_inclusive": {
+            "25": 21,
+            "5": 21
+          },
+          "within_one_cent": 21
+        }
+      }
+    },
+    "us_reference_sessions": {
+      "2019-11-30": "2019-11-29",
+      "2019-12-31": "2019-12-31",
+      "2020-01-31": "2020-01-31"
+    }
+  },
+  "sources": {
+    "0000869392-20-000126_index": {
+      "bytes": 9263,
+      "retrieved_utc": "2026-12-31T00:59:10+00:00",
+      "sha256": "d2d0d3f2c8c1f749833ede2068d281f415a1260862af7889dab8948cd3d0b17e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005942/000086939220000126/0000869392-20-000126-index.html"
+    },
+    "0000869392-20-000126_xml": {
+      "bytes": 635803,
+      "retrieved_utc": "2026-12-31T00:59:12+00:00",
+      "sha256": "faf31234b9b0eba55ee07f655d3a0d764867ca41015a9c34620653e3a7cf540d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005942/000086939220000126/primary_doc.xml"
+    },
+    "0000869392-20-000140_index": {
+      "bytes": 10786,
+      "retrieved_utc": "2026-12-31T00:59:13+00:00",
+      "sha256": "b4343ca84ad99f0e295790be99d7d1918a27cc60e51ffdd88b8ff63dc6286cf3",
+      "url": "https://www.sec.gov/Archives/edgar/data/932101/000086939220000140/0000869392-20-000140-index.html"
+    },
+    "0000869392-20-000140_xml": {
+      "bytes": 188886,
+      "retrieved_utc": "2026-12-31T00:59:15+00:00",
+      "sha256": "e40e120b9b53e050608f28c32a2067720ba06112c6fe013d30a5cf2b510d0126",
+      "url": "https://www.sec.gov/Archives/edgar/data/932101/000086939220000140/primary_doc.xml"
+    },
+    "0001145549-20-001923_index": {
+      "bytes": 8996,
+      "retrieved_utc": "2026-12-31T00:59:16+00:00",
+      "sha256": "51f00febe3d1e643accfcf94c4d0466b9c6caa35bc474ced87b6303ddc1cdbeb",
+      "url": "https://www.sec.gov/Archives/edgar/data/795264/000114554920001923/0001145549-20-001923-index.html"
+    },
+    "0001145549-20-001923_xml": {
+      "bytes": 89603,
+      "retrieved_utc": "2026-12-31T00:59:18+00:00",
+      "sha256": "afe1818f4d93cbec27227228360f3f49e13f941623aaf0e6242bb1847e2d43a4",
+      "url": "https://www.sec.gov/Archives/edgar/data/795264/000114554920001923/primary_doc.xml"
+    },
+    "0001145549-20-002204_index": {
+      "bytes": 11159,
+      "retrieved_utc": "2026-12-31T00:59:19+00:00",
+      "sha256": "514bd1224369c902113c53e01bc820e009e088027eddebdd84aa93f25fe2a436",
+      "url": "https://www.sec.gov/Archives/edgar/data/1352280/000114554920002204/0001145549-20-002204-index.html"
+    },
+    "0001145549-20-002204_xml": {
+      "bytes": 122477,
+      "retrieved_utc": "2026-12-31T00:59:21+00:00",
+      "sha256": "88077caeb50e0dcb435f631398f7eb8dc9891861fa41f7eafb29eaf857e846fb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1352280/000114554920002204/primary_doc.xml"
+    },
+    "0001145549-20-011320_index": {
+      "bytes": 9220,
+      "retrieved_utc": "2026-12-31T00:59:23+00:00",
+      "sha256": "2bf4411962b16170db2b6b8a9465a1bf487252d8ee01aecc4d130d2b686eaf10",
+      "url": "https://www.sec.gov/Archives/edgar/data/866256/000114554920011320/0001145549-20-011320-index.html"
+    },
+    "0001145549-20-011320_xml": {
+      "bytes": 49209,
+      "retrieved_utc": "2026-12-31T00:59:24+00:00",
+      "sha256": "414bc43bb43e40e340a1f1490236f921ca4d0fc2453ac6295593de96b74d1821",
+      "url": "https://www.sec.gov/Archives/edgar/data/866256/000114554920011320/primary_doc.xml"
+    },
+    "0001145549-20-011324_index": {
+      "bytes": 9210,
+      "retrieved_utc": "2026-12-31T00:59:26+00:00",
+      "sha256": "415ea9ab96ee5fe7f9a575ac3d665466e8b34d036f78355dbb474463bdd51142",
+      "url": "https://www.sec.gov/Archives/edgar/data/747546/000114554920011324/0001145549-20-011324-index.html"
+    },
+    "0001145549-20-011324_xml": {
+      "bytes": 35479,
+      "retrieved_utc": "2026-12-31T00:59:27+00:00",
+      "sha256": "b098a0d9a052fa38fe57344bab5352930a9b14441b51ab6f152304244245368a",
+      "url": "https://www.sec.gov/Archives/edgar/data/747546/000114554920011324/primary_doc.xml"
+    },
+    "0001741773-20-000415_index": {
+      "bytes": 10498,
+      "retrieved_utc": "2026-12-31T00:59:29+00:00",
+      "sha256": "6837b2e924c01427efda4c1fcedd85581785a1fcd107d796e6c5b34689efd29b",
+      "url": "https://www.sec.gov/Archives/edgar/data/277751/000174177320000415/0001741773-20-000415-index.html"
+    },
+    "0001741773-20-000415_xml": {
+      "bytes": 563851,
+      "retrieved_utc": "2026-12-31T00:59:30+00:00",
+      "sha256": "5cd1d1cce54aed6e919ff86a99ec88b9e17e8dcc853a01ae5a68679069fc0ef6",
+      "url": "https://www.sec.gov/Archives/edgar/data/277751/000174177320000415/primary_doc.xml"
+    },
+    "0001752724-20-011484_index": {
+      "bytes": 9333,
+      "retrieved_utc": "2026-12-31T00:59:32+00:00",
+      "sha256": "9d9730daff84075724f22e70a51377446d82343195e351e7a17dd8fab980b50d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1454889/000175272420011484/0001752724-20-011484-index.html"
+    },
+    "0001752724-20-011484_xml": {
+      "bytes": 1931352,
+      "retrieved_utc": "2026-12-31T00:59:34+00:00",
+      "sha256": "2e40d2319893c270a506d65c828b65e1028c0f4612080ec703ff4b7424b14057",
+      "url": "https://www.sec.gov/Archives/edgar/data/1454889/000175272420011484/primary_doc.xml"
+    },
+    "0001752724-20-016925_index": {
+      "bytes": 9638,
+      "retrieved_utc": "2026-12-31T00:59:35+00:00",
+      "sha256": "f14d2aa264d49c8adb5a7e8ff61ecc548689ceab640d3825b220b41af4337a15",
+      "url": "https://www.sec.gov/Archives/edgar/data/52848/000175272420016925/0001752724-20-016925-index.html"
+    },
+    "0001752724-20-016925_xml": {
+      "bytes": 576767,
+      "retrieved_utc": "2026-12-31T00:59:37+00:00",
+      "sha256": "dc9f9b1e49b0726cce9d006dcde0ce6539ae91285efd3d8a81f18d220243be2b",
+      "url": "https://www.sec.gov/Archives/edgar/data/52848/000175272420016925/primary_doc.xml"
+    },
+    "bulk": {
+      "bytes": 340462382,
+      "retrieved_utc": "2026-12-31T00:55:58+00:00",
+      "sha256": "4763fe2a71c67bd95934d8a961b88d29d0726e8ee7d1d0f57de9bddb2b087dbd",
+      "url": "https://www.sec.gov/files/dera/data/form-n-port-data-sets/2020q1_nport.zip"
+    },
+    "parn_combined": {
+      "bytes": 2083891,
+      "retrieved_utc": "2026-12-31T01:04:15+00:00",
+      "sha256": "7ff2945a46aec83710b3f19aa392c2b6db3aa60b30f40a0ad4d0ffa69c5098f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/747546/000119312520027782/d732372dncsr.htm"
+    },
+    "parn_idx": {
+      "bytes": 25407,
+      "retrieved_utc": "2026-12-31T01:04:16+00:00",
+      "sha256": "0f935b31a23dbe6545c3dca5feee6832df88f8db2b3096106e6b9d0497dd37d7",
+      "url": "https://www.sec.gov/Archives/edgar/data/747546/000119312520027782/0001193125-20-027782-index.html"
+    }
+  },
+  "spec_digests": {
+    "nport_balance.json": "9e2ea0fbbb66437c2b02565b77eb5f33db709d2240f08ed5ab4c044aa133aeea",
+    "nport_currency.json": "5cb782c37c9d44e46995d8d1bbf66462d29f52e6fcb620801077c439d358d62e",
+    "nport_currency_followup.json": "60234775bd1b878f506c36d069fd376bd97b3da2d59b896e38dc42df307ce694"
+  }
+}
