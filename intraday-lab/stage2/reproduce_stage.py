@@ -73,6 +73,10 @@ def prepare(download, workers, full):
         if full:
             execute("market_quality.py")
     verify_cache(full)
+    if full:
+        # When starting empty, share a monthly raw download between the
+        # standard reducer and the earlier-registered ETF eligibility list.
+        execute("dynamic_io.py", "--prime", "--workers", min(workers, 2), *extra)
     execute("bars.py", "--workers", workers, *extra)
 
 
@@ -105,6 +109,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("daily_check.py", *extra)
     execute("midas_io.py", *extra)
     execute("midas.py", "--out", root)
+    execute("dynamic_pool.py", "--out", root, *extra)
+    execute("dynamic.py", "--out", root)
     execute("validation_tape.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     for program in ("historical", "member_audit", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
@@ -147,6 +153,7 @@ def supplements(root, download, workers, reuse_prints):
     compare_files(OUT/"validate", root/"validate")
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
+    execute("verify_dynamic.py", "--out", root)
 
 
 def budget():
@@ -179,7 +186,8 @@ def budget():
     full = {
         "stock daily archive": json.loads((HOME/"stock_daily_input.json").read_text())["bytes"],
         "MIDAS & old Rule 605": amount("midas_inputs.csv")+amount("quality_inputs.csv"),
-        "fund reports": amount("fund_inputs.csv")+amount("manager_inputs.csv"),
+        "fund reports and annual registers": (amount("fund_inputs.csv")+amount("manager_inputs.csv")
+                                             +amount("class_inputs.csv")),
         "phase 1 price & execution checks": sum(int(r["reference_bytes"]) for r in rows("../inputs.csv")
                                                if r["used_for"] != "world"),
         "hourly JSON (estimate) & rates": 13603899+13776,
@@ -223,6 +231,7 @@ def main():
         execute("verify_stage.py")
         execute("verify_extra.py")
         execute("verify_windows.py")
+        execute("verify_dynamic.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")

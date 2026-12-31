@@ -30,12 +30,17 @@ PIN = HOME/"rolling_inputs.csv"
 FOLDER = CACHE/"rolling"
 ENTRIES = (5, 9, 61, 65)
 EXITS = (260, 262, 385, 386, 387, 388)
+ALL_MONTHS = bars.MONTHS
 
 
 def names():
     roster = pd.read_csv(ROSTER, keep_default_na=False)
-    return {m: sorted(set(t.symbol) | set(EQUITY))
-            for m, t in roster[roster.decision.eq("eligible")].groupby("month")}
+    current = {m: sorted(set(t.symbol) | set(EQUITY))
+               for m, t in roster[roster.decision.eq("eligible")].groupby("month")}
+    assert sorted(current) == PERIODS
+    # The original decision hashes included December 2014 warm-up
+    # clocks, although no account traded before January 2015.
+    return {ALL_MONTHS[0]: sorted(EQUITY), **current}
 
 
 def reduce_ticks(table, symbols, cal):
@@ -116,10 +121,10 @@ def verify_month(m, basket):
     return table
 
 
-def run(download=False, workers=1, prime=False, only="all", first=PERIODS[0], last=PERIODS[-1]):
+def run(download=False, workers=1, prime=False, only="all", first=ALL_MONTHS[0], last=ALL_MONTHS[-1]):
     FOLDER.mkdir(parents=True, exist_ok=True)
     basket = names()
-    assert sorted(basket) == PERIODS
+    assert sorted(basket) == ALL_MONTHS
     def included(r):
         m = r["file"][5:12]
         if not (r["file"].startswith("finn-") and first <= m <= last):
@@ -162,7 +167,7 @@ def run(download=False, workers=1, prime=False, only="all", first=PERIODS[0], la
     if PIN.exists():
         ref = pd.read_csv(PIN)
         pd.testing.assert_frame_equal(results, ref[ref.month.isin(months)].reset_index(drop=True))
-    elif months == PERIODS:
+    elif months == ALL_MONTHS:
         publish(results, FOLDER/PIN.name)
     print("Verified", len(months), "months,", results.days.sum(), "daily records", flush=True)
 
@@ -173,6 +178,6 @@ if __name__ == "__main__":
     cli.add_argument("--download", action="store_true")
     cli.add_argument("--prime", action="store_true")
     cli.add_argument("--only", choices=["all", "local", "remote"], default="all")
-    cli.add_argument("--first", choices=PERIODS, default=PERIODS[0])
-    cli.add_argument("--last", choices=PERIODS, default=PERIODS[-1])
+    cli.add_argument("--first", choices=ALL_MONTHS, default=ALL_MONTHS[0])
+    cli.add_argument("--last", choices=ALL_MONTHS, default=ALL_MONTHS[-1])
     run(**vars(cli.parse_args()))

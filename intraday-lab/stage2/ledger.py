@@ -138,7 +138,7 @@ def replay(observations, slots, which, case="base"):
     return replay_days(observations, slots, case, CAL.dates, window_days(which), due(case == "historical"))
 
 
-def replay_days(observations, slots, case, dates, select, settle_idx):
+def replay_days(observations, slots, case, dates, select, settle_idx, *, uniform_tier=None):
     """Same cash calculation on an explicit sequence of exchange days."""
     if case not in CASES:
         raise ValueError(case)
@@ -181,7 +181,9 @@ def replay_days(observations, slots, case, dates, select, settle_idx):
             assert bought < p.exit+(2 if delayed else 0) <= pair.sold <= 390
             assert pair.buy > 0 and pair.sell > 0 and pair.buy_volume > 0
             assert pair.sold == 390 or pair.sell_volume > 0
-            category = ETF_CLASS.get(p.symbol, "stock")
+            # The post-study ETF comparison may explicitly equalize the
+            # spread/impact tier. The original account always uses its map.
+            category = ETF_CLASS.get(p.symbol, "stock") if uniform_tier is None else uniform_tier
             debit, credit, fees = costs(q, pair, case, category)
             if debit > slice_cash:
                 miss.append((day, p.symbol, p.entry, "budget"))
