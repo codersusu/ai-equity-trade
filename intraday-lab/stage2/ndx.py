@@ -251,6 +251,6 @@ def run(root=OUT, check=False):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--out", type=Path, default=OUT)
+    cli.add_argument("--out", dest="root", type=Path, default=OUT)
     cli.add_argument("--check", action="store_true")
     run(**vars(cli.parse_args()))
