@@ -8,7 +8,7 @@ from pypdf import PdfReader
 
 from audit.sources import ROOT
 
-REVISION = "2fcb6417692f106f58215602858baeaace3a1883"
+REVISION = "8ffa962f42f9d54f9b1fb2a79c34473a18f55c7d"
 PREFIX = f"https://github.com/codersusu/ai-equity-trade/blob/{REVISION}/daily/"
 
 

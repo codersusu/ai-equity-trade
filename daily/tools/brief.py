@@ -38,7 +38,7 @@ from reportlab.pdfgen import canvas
 
 base = Path(__file__).resolve().parents[1]
 # This is a fixed report. Future work does not move its source references.
-sha = "2fcb6417692f106f58215602858baeaace3a1883"
+sha = "8ffa962f42f9d54f9b1fb2a79c34473a18f55c7d"
 GIT = "https://github.com/codersusu/ai-equity-trade"
 font_root = Path("/usr/share/fonts")
 
@@ -4810,7 +4810,7 @@ def main():
     from audit.interest import examples
 
     # UTC timestamp of the referenced research commit.
-    os.environ["SOURCE_DATE_EPOCH"] = "1798701626"
+    os.environ["SOURCE_DATE_EPOCH"] = "1798702434"
     stream = BytesIO()
     with TemporaryDirectory() as work:
         setup_fonts(Path(work))
