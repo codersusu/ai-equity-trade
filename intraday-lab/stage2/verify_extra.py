@@ -625,6 +625,46 @@ def check_direct_quotes(root):
     print("Verified sample clocks, cohort denominators and national quote diagnostics")
 
 
+def check_conditional_quotes(root):
+    folder = root/"test"
+    first = read(folder/"summer_coverage.csv").iloc[:2]
+    assert first.date.tolist() == ["2026-07-01", "2026-07-02"]
+    df = read(folder/"nbbo_events.csv")
+    key = ["pool", "seconds", "signal"]
+    assert len(df) == 3*2*4*8 and not df.duplicated(key+["when"]).any()
+    assert set(df.when) == {"20260701", "20260702", "both"} and set(df.seconds) == {0, 1, 5, 15}
+    assert set(df.pool) == {"original", "thin"}
+    assert set(df.signal) == {"eligible", "filing", "shock", "N.up", "N.down", "N.break", "X.sec", "X.top3"}
+    cols = ["pairs", "sized", "planned", "quoted", "buy_ok", "sell_ok", "both_ok", "small",
+            "irregular", "above_base", "above_stress", "age_60", "within_base", "within_stress"]
+    by_day = df[df.when.ne("both")].groupby(key)[cols].sum()
+    combined = df[df.when.eq("both")].set_index(key)[cols].sort_index()
+    pd.testing.assert_frame_equal(by_day, combined)
+    assert df[cols].ge(0.).all().all()
+    assert df.groupby(["when", "pool", "signal"])[["pairs", "planned"]].nunique().eq(1).all().all()
+    for r in df.itertuples():
+        assert r.sized <= min(r.quoted, r.planned) <= max(r.quoted, r.planned) <= r.pairs
+        assert r.both_ok <= min(r.buy_ok, r.sell_ok) <= max(r.buy_ok, r.sell_ok) <= r.sized
+        assert r.above_stress <= r.above_base <= r.sized
+        assert r.within_base <= r.within_stress <= r.both_ok
+        assert r.within_base+r.above_base <= r.sized and r.within_stress+r.above_stress <= r.sized
+        if r.sized and not r.seconds:
+            assert 0 < r.total_bp_p50 <= r.total_bp_p90
+        if not r.sized:
+            assert np.isnan(r.total_bp_p50)
+    for (date, pool), t in df[df.seconds.eq(0) & df.when.ne("both")].groupby(["when", "pool"]):
+        counts = t.set_index("signal").pairs
+        assert counts["N.up"]+counts["N.down"] <= min(counts.filing, counts.shock)
+        assert counts["N.break"] <= min(counts["X.sec"], counts.filing)
+        assert counts["X.top3"] == min(counts["X.sec"], 3)
+        if pool == "original":
+            row = first[first.date.str.replace("-", "").eq(date)].iloc[0]
+            assert counts.eligible == row.eligible_total and counts.filing == row.eligible
+            for label in ["N.up", "N.down", "N.break", "X.sec"]:
+                assert counts[label] == row[label]
+    print("Conditional quote screens and signal denominators verified")
+
+
 def check_inventory(root):
     f = root/"test"
     keys = ["source_row", "side", "symbol"]
@@ -733,6 +773,7 @@ def verify(root):
     check_missing_exits(root)
     check_venues(root)
     check_direct_quotes(root)
+    check_conditional_quotes(root)
     check_inventory(root)
     check_managers(root)
 

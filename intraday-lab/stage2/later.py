@@ -100,7 +100,8 @@ def identities(day_ids, quarter, events, grid, cal=CAL):
     s = roster.get_indexer(g.symbol)
     d = np.searchsorted(day_ids, g.i)
     g["cik"] = np.where(s >= 0, known[d, s], 0)
-    g["large"] = (s >= 0) & mask[d, s] & g.liquidity.ge(20e6)
+    g["issuer_ok"] = (s >= 0) & mask[d, s]
+    g["large"] = g.issuer_ok & g.liquidity.ge(20e6)
     g["sec"] = g.ready & g.large & g.dv15.ge(500000.)
     g["quarter"] = quarter
     y = selected[selected.sic.gt(0) & selected.symbol.ne("")].sort_values(

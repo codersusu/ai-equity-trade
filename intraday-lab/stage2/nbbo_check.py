@@ -86,7 +86,7 @@ def build_grid(raw, names, day):
     return screen(quotes)
 
 
-def pair(grid, which, names, base, delay, dollars, limit):
+def pair(grid, which, names, base, delay, dollars, limit, *, planned=None):
     left, right = CLOCK[which]
     sub = grid[grid.symbol.isin(names)]
     def snap(clock, after):
@@ -96,7 +96,12 @@ def pair(grid, which, names, base, delay, dollars, limit):
     buy, sell = snap(left, delay), snap(right, delay)
     assert entry.index.equals(buy.index) and entry.index.equals(sell.index)
     linked = entry.mid.notna() & leave.mid.notna() & buy.mid.notna() & sell.mid.notna()
-    amount = np.floor(dollars/entry.mid)
+    if planned is None:
+        amount = np.floor(dollars/entry.mid)
+    else:
+        if not planned.index.is_unique or not planned.index.equals(entry.index):
+            raise ValueError("Missing or repeated order")
+        amount = planned
     good = linked & amount.ge(1)
     result = pd.DataFrame(index=entry.index)
     result["eligible"] = linked

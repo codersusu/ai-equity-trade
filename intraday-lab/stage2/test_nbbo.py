@@ -91,6 +91,14 @@ class DirectSpread(unittest.TestCase):
         self.assertTrue(values(0).above_base)
         self.assertTrue(values(0).buy_ok)
         self.assertFalse(values(0).both_ok)
+        planned = pd.Series([30], index=pd.MultiIndex.from_tuples([("20260701", "XYZ")],
+                                                                 names=["day", "symbol"]))
+        smaller = pair(grid, "M", ["XYZ"], 7., 0, 5000., 12., planned=planned).iloc[0]
+        self.assertEqual(smaller.shares, 30)
+        self.assertTrue(smaller.both_ok)
+        self.assertAlmostEqual(smaller.total_bp, values(0).total_bp)
+        with self.assertRaises(ValueError):
+            pair(grid, "M", ["XYZ"], 7., 0, 5000., 12., planned=planned.iloc[:0])
         self.assertAlmostEqual(values(1).total_bp, 17.5, places=7)
         self.assertTrue(values(1).above_stress)
         self.assertTrue(np.isnan(values(5).total_bp))
