@@ -1,0 +1,3338 @@
+{
+  "calendar_sha256": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+  "cases": {
+    "A03": {
+      "accepted_et": "2016-07-27T16:10:35-04:00",
+      "characters": 2518,
+      "grammar_answer": true,
+      "reference": {
+        "accepted_et": "2016-08-02T16:47:33-04:00",
+        "accession": "0000704051-16-000179",
+        "end": "2016-06-30",
+        "filed": "2016-08-02",
+        "fiscal_quarter": "Q1",
+        "segmented_values": 1,
+        "status": "segmented_only"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "A04": {
+      "accepted_et": "2016-07-27T07:43:56-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3649,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2016-07-27T11:25:17-04:00",
+        "accession": "0001193125-16-659444",
+        "end": "2016-06-30",
+        "filed": "2016-07-27",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.64"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "A05": {
+      "accepted_et": "2016-07-27T17:13:03-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3144,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-09"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-15"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-09"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-15"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 6,
+      "reference": {
+        "accepted_et": "2016-08-08T16:49:57-04:00",
+        "accession": "0001462120-16-000038",
+        "end": "2016-06-30",
+        "filed": "2016-08-08",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.00"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "A07": {
+      "accepted_et": "2016-07-27T17:09:40-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3642,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-16"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-22"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-16"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-22"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2016-08-15T11:29:32-04:00",
+        "accession": "0001144204-16-119135",
+        "end": "2016-06-30",
+        "filed": "2016-08-15",
+        "fiscal_quarter": "Q3",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.97"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "A08": {
+      "accepted_et": "2016-07-27T07:58:03-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "abstain",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_other"
+      },
+      "characters": 2856,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2016-07-27T10:58:24-04:00",
+        "accession": "0000950123-16-018552",
+        "end": "2016-06-30",
+        "filed": "2016-07-27",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.75"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "A11": {
+      "accepted_et": "2016-07-26T17:35:34-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "abstain",
+        "fallback": "abstain",
+        "grammar": "abstain",
+        "proximity": "abstain"
+      },
+      "characters": 2858,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-01"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-01"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2016-07-29T14:53:38-04:00",
+        "accession": "0000866368-16-000045",
+        "end": "2016-06-30",
+        "filed": "2016-07-29",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.58"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "A12": {
+      "accepted_et": "2016-07-27T16:35:41-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3267,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-10"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-15"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-08-10"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-09-01"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-15"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 5,
+      "reference": {
+        "accepted_et": "2016-08-09T16:37:46-04:00",
+        "accession": "0001628280-16-018815",
+        "end": "2016-07-01",
+        "filed": "2016-08-09",
+        "fiscal_quarter": "Q3",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-02",
+        "status": "labelled",
+        "value": "1.04"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "A15": {
+      "accepted_et": "2016-07-27T10:44:03-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "wrong_other",
+        "fallback": "wrong_other",
+        "grammar": "wrong_other",
+        "proximity": "correct"
+      },
+      "characters": 3081,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-07-28",
+              "2016-07-28"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-01",
+              "2016-08-01"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2016-07-27T12:12:56-04:00",
+        "accession": "0000085961-16-000146",
+        "end": "2016-06-30",
+        "filed": "2016-07-27",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "1.38"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "B03": {
+      "accepted_et": "2016-08-03T16:31:55-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 1871,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2016-08-03T15:11:26-04:00",
+        "accession": "0001373835-16-000019",
+        "end": "2016-06-30",
+        "filed": "2016-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "joint",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "0.21"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "B07": {
+      "accepted_et": "2016-08-03T16:05:27-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 505,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-08"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-08"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2016-08-05T16:06:05-04:00",
+        "accession": "0001564590-16-022978",
+        "end": "2016-06-30",
+        "filed": "2016-08-05",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "joint",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "-0.30"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "B10": {
+      "accepted_et": "2016-08-03T16:40:24-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_sign",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_sign"
+      },
+      "characters": 1453,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-05"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-05"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2016-08-04T16:41:12-04:00",
+        "accession": "0000101778-16-000079",
+        "end": "2016-06-30",
+        "filed": "2016-08-04",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "-0.20"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "B11": {
+      "accepted_et": "2016-08-03T16:11:57-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 2589,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2016-08-03T17:12:47-04:00",
+        "accession": "0000937556-16-000337",
+        "end": "2016-07-02",
+        "filed": "2016-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-03",
+        "status": "labelled",
+        "value": "0.57"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "B12": {
+      "accepted_et": "2016-08-02T17:47:08-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_sign",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 2153,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2016-08-03T16:05:04-04:00",
+        "accession": "0001437749-16-036297",
+        "end": "2016-06-30",
+        "filed": "2016-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "joint",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "-0.65"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "B14": {
+      "accepted_et": "2016-08-03T06:36:34-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_sign",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3642,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-04"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2016-08-03T16:48:47-04:00",
+        "accession": "0000048039-16-000127",
+        "end": "2016-06-30",
+        "filed": "2016-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "-2.33"
+      },
+      "same_citation": true,
+      "season": 2016
+    },
+    "B15": {
+      "accepted_et": "2016-08-03T16:30:28-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "abstain",
+        "proximity": "correct"
+      },
+      "characters": 716,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-05"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2016-08-04",
+              "2016-08-05"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2016-09-01",
+              "2016-09-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2016-08-08",
+              "2016-08-08"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2016-08-04T16:32:13-04:00",
+        "accession": "0001437749-16-036478",
+        "end": "2016-06-30",
+        "filed": "2016-08-04",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2016-04-01",
+        "status": "labelled",
+        "value": "4.62"
+      },
+      "same_citation": false,
+      "season": 2016
+    },
+    "C01": {
+      "accepted_et": "2018-07-26T06:58:20-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "abstain",
+        "fallback": "abstain",
+        "grammar": "abstain",
+        "proximity": "wrong_other"
+      },
+      "characters": 3649,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2018-07-26T10:15:20-04:00",
+        "accession": "0001047122-18-000201",
+        "end": "2018-07-01",
+        "filed": "2018-07-26",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 1,
+        "source_tag": "diluted",
+        "start": "2018-04-02",
+        "status": "labelled",
+        "value": "2.78"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "C02": {
+      "accepted_et": "2018-07-26T06:55:41-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "abstain",
+        "proximity": "wrong_other"
+      },
+      "characters": 3597,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2018-07-26T07:01:17-04:00",
+        "accession": "0001558370-18-005735",
+        "end": "2018-06-30",
+        "filed": "2018-07-26",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 2,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.54"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "C03": {
+      "accepted_et": "2018-07-26T08:23:38-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 1233,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2018-07-26T08:26:50-04:00",
+        "accession": "0001166928-18-000072",
+        "end": "2018-06-30",
+        "filed": "2018-07-26",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.41"
+      },
+      "same_citation": true,
+      "season": 2018
+    },
+    "C06": {
+      "accepted_et": "2018-07-26T16:05:39-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 2897,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-08-02"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-09-04"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-08-02"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-09-04"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 4,
+      "reference": {
+        "accepted_et": "2018-08-01T11:01:26-04:00",
+        "accession": "0001171843-18-005600",
+        "end": "2018-06-30",
+        "filed": "2018-08-01",
+        "fiscal_quarter": "Q3",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.13"
+      },
+      "same_citation": true,
+      "season": 2018
+    },
+    "C07": {
+      "accepted_et": "2018-07-26T06:01:47-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_other"
+      },
+      "characters": 1512,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-27"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2018-07-26T14:54:32-04:00",
+        "accession": "0000086115-18-000064",
+        "end": "2018-06-30",
+        "filed": "2018-07-26",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "-1.21"
+      },
+      "same_citation": true,
+      "season": 2018
+    },
+    "C08": {
+      "accepted_et": "2018-07-25T18:15:21-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 3244,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-09-04"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-09-04"
+            ],
+            "order": "8k_first"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 4,
+      "reference": {
+        "accepted_et": "2018-08-03T17:10:11-04:00",
+        "accession": "0000946673-18-000023",
+        "end": "2018-06-30",
+        "filed": "2018-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "1.00"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "C16": {
+      "accepted_et": "2018-07-26T07:16:49-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "wrong_other",
+        "fallback": "wrong_other",
+        "grammar": "wrong_other",
+        "proximity": "wrong_other"
+      },
+      "characters": 3656,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-30"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-07-27",
+              "2018-07-30"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-08-01",
+              "2018-08-01"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-07-30",
+              "2018-07-30"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 0,
+      "reference": {
+        "accepted_et": "2018-07-26T21:10:21-04:00",
+        "accession": "0001434621-18-000032",
+        "end": "2018-06-30",
+        "filed": "2018-07-27",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "3.01"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D03": {
+      "accepted_et": "2018-08-01T18:22:28-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "correct"
+      },
+      "characters": 1833,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 2,
+      "reference": {
+        "accepted_et": "2018-08-03T14:06:05-04:00",
+        "accession": "0001694028-18-000018",
+        "end": "2018-06-30",
+        "filed": "2018-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.71"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D04": {
+      "accepted_et": "2018-08-02T16:06:34-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "correct",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_other"
+      },
+      "characters": 1441,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-06"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2018-08-03T16:06:19-04:00",
+        "accession": "0000804753-18-000033",
+        "end": "2018-06-30",
+        "filed": "2018-08-03",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.51"
+      },
+      "same_citation": true,
+      "season": 2018
+    },
+    "D05": {
+      "accepted_et": "2018-08-02T07:15:09-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "abstain",
+        "fallback": "abstain",
+        "grammar": "abstain",
+        "proximity": "wrong_other"
+      },
+      "characters": 3091,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 1,
+      "reference": {
+        "accepted_et": "2018-08-02T11:58:20-04:00",
+        "accession": "0001564590-18-018766",
+        "end": "2018-06-30",
+        "filed": "2018-08-02",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.49"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D06": {
+      "accepted_et": "2018-08-02T07:15:12-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "abstain",
+        "fallback": "abstain",
+        "grammar": "abstain",
+        "proximity": "abstain"
+      },
+      "characters": 0,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-07"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-13"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-07"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-13"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 0,
+      "reference": {
+        "accepted_et": "2018-08-06T16:07:46-04:00",
+        "accession": "0001411494-18-000035",
+        "end": "2018-06-30",
+        "filed": "2018-08-06",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "both",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.25"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D08": {
+      "accepted_et": "2018-08-02T16:12:07-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "correct",
+        "contextual": "wrong_sign",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_other"
+      },
+      "characters": 3324,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2018-08-02T16:15:31-04:00",
+        "accession": "0000031347-18-000022",
+        "end": "2018-06-30",
+        "filed": "2018-08-02",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "joint",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "-0.27"
+      },
+      "same_citation": true,
+      "season": 2018
+    },
+    "D09": {
+      "accepted_et": "2018-08-02T09:16:16-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "abstain",
+        "fallback": "abstain",
+        "grammar": "abstain",
+        "proximity": "abstain"
+      },
+      "characters": 1000,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 0,
+      "reference": {
+        "accepted_et": "2018-08-02T09:07:31-04:00",
+        "accession": "0001366340-18-000042",
+        "end": "2018-06-30",
+        "filed": "2018-08-02",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.24"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D12": {
+      "accepted_et": "2018-08-02T11:24:25-04:00",
+      "answers": {
+        "assistant": "abstain",
+        "confirmed": "abstain",
+        "contextual": "wrong_other",
+        "fallback": "correct",
+        "grammar": "correct",
+        "proximity": "wrong_other"
+      },
+      "characters": 1564,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-07"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-13"
+            ],
+            "order": "8k_first"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-07"
+            ],
+            "order": "8k_first"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-13"
+            ],
+            "order": "8k_first"
+          }
+        }
+      },
+      "grammar_answer": true,
+      "matches_in_text": 3,
+      "reference": {
+        "accepted_et": "2018-08-06T16:33:36-04:00",
+        "accession": "0001069533-18-000035",
+        "end": "2018-06-30",
+        "filed": "2018-08-06",
+        "fiscal_quarter": "Q3",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-01",
+        "status": "labelled",
+        "value": "0.14"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D15": {
+      "accepted_et": "2018-08-02T16:16:00-04:00",
+      "characters": 2430,
+      "grammar_answer": false,
+      "reference": {
+        "accepted_et": "2018-08-03T10:43:48-04:00",
+        "accession": "0001047469-18-005396",
+        "end": "2018-06-30",
+        "filed": "2018-08-03",
+        "reason": "no unique filing instance",
+        "status": "unsupported_index"
+      },
+      "same_citation": false,
+      "season": 2018
+    },
+    "D16": {
+      "accepted_et": "2018-08-02T06:47:04-04:00",
+      "answers": {
+        "assistant": "correct",
+        "confirmed": "abstain",
+        "contextual": "wrong_sign",
+        "fallback": "correct",
+        "grammar": "abstain",
+        "proximity": "wrong_sign"
+      },
+      "characters": 2545,
+      "clock": {
+        "0": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        },
+        "60": {
+          "daily": {
+            "first_dates": [
+              "2018-08-03",
+              "2018-08-03"
+            ],
+            "order": "tie"
+          },
+          "month_end": {
+            "first_dates": [
+              "2018-09-04",
+              "2018-09-04"
+            ],
+            "order": "tie"
+          },
+          "week_end": {
+            "first_dates": [
+              "2018-08-06",
+              "2018-08-06"
+            ],
+            "order": "tie"
+          }
+        }
+      },
+      "grammar_answer": false,
+      "matches_in_text": 4,
+      "reference": {
+        "accepted_et": "2018-08-02T16:35:39-04:00",
+        "accession": "0001579684-18-000009",
+        "end": "2018-07-01",
+        "filed": "2018-08-02",
+        "fiscal_quarter": "Q2",
+        "segmented_values": 0,
+        "source_tag": "diluted",
+        "start": "2018-04-02",
+        "status": "labelled",
+        "value": "0.20"
+      },
+      "same_citation": false,
+      "season": 2018
+    }
+  },
+  "picks_sha256": "a22265dc8a7ed630680d0ffbaf199a23c0667a5411376dd5820ff81fafbc2d46",
+  "scope": "Two new Q2 cohorts. Counts of correct signed values, not verified positions. Logical assistant requests, not observed API charges. Potential lead vs 10-Q only. No prices or trading.",
+  "sources": {
+    "A03_10q": {
+      "bytes": 12771,
+      "retrieved_utc": "2026-12-31T07:07:01+00:00",
+      "sha256": "ef83ee3468241d6da5d7a2cd79a02d271ee9db83064172135ead110bf88e90d4",
+      "url": "https://www.sec.gov/Archives/edgar/data/704051/000070405116000179/0000704051-16-000179-index.html"
+    },
+    "A03_instance": {
+      "bytes": 4930977,
+      "retrieved_utc": "2026-12-31T07:07:05+00:00",
+      "sha256": "8dc5c348e711ae90d2f4ae532fd1af07b25c66ce12d909c7c0a56fb6c1398f35",
+      "url": "https://www.sec.gov/Archives/edgar/data/704051/000070405116000179/lm-20160630.xml"
+    },
+    "A04_10q": {
+      "bytes": 12681,
+      "retrieved_utc": "2026-12-31T07:07:08+00:00",
+      "sha256": "fb1cc8d70fb0d371c9a04bc0cfd44fad5d4c7cf807c4442b6d2b4d3f80ac2f3c",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516659444/0001193125-16-659444-index.html"
+    },
+    "A04_instance": {
+      "bytes": 2322860,
+      "retrieved_utc": "2026-12-31T07:07:11+00:00",
+      "sha256": "32696558f26aec41454feb61e9355aeb328dc897cfb8da319ba302ca607116eb",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516659444/wm-20160630.xml"
+    },
+    "A05_10q": {
+      "bytes": 12109,
+      "retrieved_utc": "2026-12-31T07:07:14+00:00",
+      "sha256": "13927dd87b8932fb80a35303773921e4a36f9de89480430ec9e23a9dbc29be9b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1462120/000146212016000038/0001462120-16-000038-index.html"
+    },
+    "A05_instance": {
+      "bytes": 5535448,
+      "retrieved_utc": "2026-12-31T07:07:18+00:00",
+      "sha256": "bd1ea1a7587170392e6b79da3bfa2a2a040912e9b19358d4d3b5bae21f06db0f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1462120/000146212016000038/lob-20160630.xml"
+    },
+    "A07_10q": {
+      "bytes": 11760,
+      "retrieved_utc": "2026-12-31T07:07:21+00:00",
+      "sha256": "4e41a93ee56e254c35bc971b7194ed6bacc853755aaf5a8dc6b0317464cd5a5e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435508/000114420416119135/0001144204-16-119135-index.html"
+    },
+    "A07_instance": {
+      "bytes": 5327537,
+      "retrieved_utc": "2026-12-31T07:07:26+00:00",
+      "sha256": "634c5fa55ee45d74dded8463430faac4adf8cdaaf4093a3005f7020ba233b5cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435508/000114420416119135/fsfg-20160630.xml"
+    },
+    "A08_10q": {
+      "bytes": 11663,
+      "retrieved_utc": "2026-12-31T07:07:29+00:00",
+      "sha256": "3b703be648d9870a5c0eb15001a55ff37aca18199862278e29904a82b1ff453d",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000095012316018552/0000950123-16-018552-index.html"
+    },
+    "A08_instance": {
+      "bytes": 4583415,
+      "retrieved_utc": "2026-12-31T07:07:33+00:00",
+      "sha256": "c2813bc4ab5d1d6ce8a99114565944244a54f22800c6e64f1ceb625680990401",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000095012316018552/gt-20160630.xml"
+    },
+    "A11_10q": {
+      "bytes": 11643,
+      "retrieved_utc": "2026-12-31T07:07:35+00:00",
+      "sha256": "1e8c33b0ee398e8481f0c98ee2f9bdfaeda9dd35fb0d1a54c42ba1d45769fbb9",
+      "url": "https://www.sec.gov/Archives/edgar/data/866368/000086636816000045/0000866368-16-000045-index.html"
+    },
+    "A11_instance": {
+      "bytes": 874541,
+      "retrieved_utc": "2026-12-31T07:07:38+00:00",
+      "sha256": "c67ac131b1d14b65c82a8ddcc001b544a122f076c9b1cd94f89cc65c445d3593",
+      "url": "https://www.sec.gov/Archives/edgar/data/866368/000086636816000045/psb-20160630.xml"
+    },
+    "A12_10q": {
+      "bytes": 12832,
+      "retrieved_utc": "2026-12-31T07:07:41+00:00",
+      "sha256": "ec466c1f75d46b6bc7c3f9ce2c65cf70b2d8430a4116e778110396f263477698",
+      "url": "https://www.sec.gov/Archives/edgar/data/203527/000162828016018815/0001628280-16-018815-index.html"
+    },
+    "A12_instance": {
+      "bytes": 2325359,
+      "retrieved_utc": "2026-12-31T07:07:45+00:00",
+      "sha256": "eb818c7464504631e7155e03a90e1a82e42c0af8cbc769d471175f1b18e7df51",
+      "url": "https://www.sec.gov/Archives/edgar/data/203527/000162828016018815/var-20160701.xml"
+    },
+    "A15_10q": {
+      "bytes": 14082,
+      "retrieved_utc": "2026-12-31T07:07:47+00:00",
+      "sha256": "954dc16348fca5375c11172da0e413a158b8ed51de6cb6f34667be4aa4c8c846",
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596116000146/0000085961-16-000146-index.html"
+    },
+    "A15_instance": {
+      "bytes": 1904200,
+      "retrieved_utc": "2026-12-31T07:07:51+00:00",
+      "sha256": "fe455df4bee32eafc2f3c4fbc50df9372122a59145e0a3c5e38c2f86010be2b9",
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596116000146/r-20160630.xml"
+    },
+    "B03_10q": {
+      "bytes": 12768,
+      "retrieved_utc": "2026-12-31T07:07:53+00:00",
+      "sha256": "19c35d8d5c725ff42ed399ece2da0264d6d5915ac975366dcc60b530981a67f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373835/000137383516000019/0001373835-16-000019-index.html"
+    },
+    "B03_instance": {
+      "bytes": 4427927,
+      "retrieved_utc": "2026-12-31T07:07:58+00:00",
+      "sha256": "b8b00cc2ec61f233463dcbb5fbd245f134da1984afa8728660cd4bbe1e543783",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373835/000137383516000019/se-20160630.xml"
+    },
+    "B07_10q": {
+      "bytes": 11800,
+      "retrieved_utc": "2026-12-31T07:08:01+00:00",
+      "sha256": "170c439194368281c383c5ebb62c6697cf550c71aaeae3afab4db333767f72b2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1383701/000156459016022978/0001564590-16-022978-index.html"
+    },
+    "B07_instance": {
+      "bytes": 630783,
+      "retrieved_utc": "2026-12-31T07:08:04+00:00",
+      "sha256": "0238b644b69a88432e1ac1fe559a96f73318cc6b1f5117db6d3a3bb2ac3700f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1383701/000156459016022978/cnat-20160630.xml"
+    },
+    "B10_10q": {
+      "bytes": 12803,
+      "retrieved_utc": "2026-12-31T07:08:06+00:00",
+      "sha256": "de873fcf41030f8f31f2055c1480452758edd35f564582c040ea7f2620e4e59f",
+      "url": "https://www.sec.gov/Archives/edgar/data/101778/000010177816000079/0000101778-16-000079-index.html"
+    },
+    "B10_instance": {
+      "bytes": 2131850,
+      "retrieved_utc": "2026-12-31T07:08:10+00:00",
+      "sha256": "9da8478c88cc054f4b2679f19b9139a3037ce25d9fffba545bfb67ad3915fd3f",
+      "url": "https://www.sec.gov/Archives/edgar/data/101778/000010177816000079/mro-20160630.xml"
+    },
+    "B11_10q": {
+      "bytes": 13214,
+      "retrieved_utc": "2026-12-31T07:08:12+00:00",
+      "sha256": "2f2c6ea6a1ee2d8ea74aea9c352d9fcb2eb22d83424a05efb29cf3edf3271a21",
+      "url": "https://www.sec.gov/Archives/edgar/data/937556/000093755616000337/0000937556-16-000337-index.html"
+    },
+    "B11_instance": {
+      "bytes": 1566584,
+      "retrieved_utc": "2026-12-31T07:08:15+00:00",
+      "sha256": "9bfb1979563dfb781470f4fc4a15d5169054b9412a5cbf98132a01244d549d31",
+      "url": "https://www.sec.gov/Archives/edgar/data/937556/000093755616000337/masi-20160702.xml"
+    },
+    "B12_10q": {
+      "bytes": 12876,
+      "retrieved_utc": "2026-12-31T07:08:18+00:00",
+      "sha256": "94536cd35e11f37813710d15a70ec81621a76d48d53c1e8739bec1e21bddced5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774916036297/0001437749-16-036297-index.html"
+    },
+    "B12_instance": {
+      "bytes": 785607,
+      "retrieved_utc": "2026-12-31T07:08:21+00:00",
+      "sha256": "5ea99b554b77093dcfab54383e9b462c69e6546cdd584058e93cf76210a8a4b5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774916036297/nwpx-20160630.xml"
+    },
+    "B14_10q": {
+      "bytes": 11841,
+      "retrieved_utc": "2026-12-31T07:08:24+00:00",
+      "sha256": "9b12dd332d01088e53f579413113631d2a080e7090d6765bd47f6b33b8312c3b",
+      "url": "https://www.sec.gov/Archives/edgar/data/48039/000004803916000127/0000048039-16-000127-index.html"
+    },
+    "B14_instance": {
+      "bytes": 4916909,
+      "retrieved_utc": "2026-12-31T07:08:28+00:00",
+      "sha256": "3c648364d5c19ef69e8c39c476c3aabf7beaf3dde90b8eff9b2e308d1a35cc7f",
+      "url": "https://www.sec.gov/Archives/edgar/data/48039/000004803916000127/hfc-20160630.xml"
+    },
+    "B15_10q": {
+      "bytes": 11208,
+      "retrieved_utc": "2026-12-31T07:08:31+00:00",
+      "sha256": "1e62f1f5cfd830f4e46dd66539e62729d3e06ca8a21e19a1af33a37f4614e55c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1632127/000143774916036478/0001437749-16-036478-index.html"
+    },
+    "B15_instance": {
+      "bytes": 819161,
+      "retrieved_utc": "2026-12-31T07:08:35+00:00",
+      "sha256": "616f265bb1c2fa31e13834075cfadd7926a863b352dc7aae3a7de34eff713eb6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1632127/000143774916036478/cabo-20160630.xml"
+    },
+    "C01_10q": {
+      "bytes": 12562,
+      "retrieved_utc": "2026-12-31T07:08:38+00:00",
+      "sha256": "08d2872313c9c334cecc54f05c6769e3733c88d1080c4e075c3ff120c4981d8c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047122/000104712218000201/0001047122-18-000201-index.html"
+    },
+    "C01_instance": {
+      "bytes": 5135973,
+      "retrieved_utc": "2026-12-31T07:08:42+00:00",
+      "sha256": "35384582e8cc87c7909c6c59c6bbdc006cf449b4874dd19cc518f26d69c4b0c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047122/000104712218000201/rtn-07012018x10q_htm.xml"
+    },
+    "C02_10q": {
+      "bytes": 12651,
+      "retrieved_utc": "2026-12-31T07:08:45+00:00",
+      "sha256": "bba8cc41e55f50d075063505699db478ea13104649d87f71b43df37c7fea9217",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000155837018005735/0001558370-18-005735-index.html"
+    },
+    "C02_instance": {
+      "bytes": 13429229,
+      "retrieved_utc": "2026-12-31T07:08:52+00:00",
+      "sha256": "7f59d7f0eb15ff255e23b37a3a6ebe725910d5f402a7fff3a925c282ffc176f3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000155837018005735/nem-20180630.xml"
+    },
+    "C03_10q": {
+      "bytes": 11794,
+      "retrieved_utc": "2026-12-31T07:08:55+00:00",
+      "sha256": "5aab99c9fb01707a3de42a3508f24a32337eca2ccf0e53e8b83ae0b53d9d08a6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166928/000116692818000072/0001166928-18-000072-index.html"
+    },
+    "C03_instance": {
+      "bytes": 3910510,
+      "retrieved_utc": "2026-12-31T07:08:59+00:00",
+      "sha256": "27ee20c8785c472aa5c035b2de66d9022ab405c1d468637d3ebfcff1038f955e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166928/000116692818000072/wtba-20180630.xml"
+    },
+    "C06_10q": {
+      "bytes": 11333,
+      "retrieved_utc": "2026-12-31T07:09:03+00:00",
+      "sha256": "5fff8498483e07c6e3c768f158ece9dcb9a54165c0d35daa2e2157bb1c574eb0",
+      "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184318005600/0001171843-18-005600-index.html"
+    },
+    "C06_instance": {
+      "bytes": 313599,
+      "retrieved_utc": "2026-12-31T07:09:06+00:00",
+      "sha256": "e523f10cf57628c60b5f1239f2b2d8c6b002083de98d1b14f5acffb16cbac0cf",
+      "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184318005600/clfd-20180630.xml"
+    },
+    "C07_10q": {
+      "bytes": 11834,
+      "retrieved_utc": "2026-12-31T07:09:09+00:00",
+      "sha256": "6bcbc9c37276edc495717c90e05408950a82e343cea1670a7a81cd66847a6236",
+      "url": "https://www.sec.gov/Archives/edgar/data/86115/000008611518000064/0000086115-18-000064-index.html"
+    },
+    "C07_instance": {
+      "bytes": 662680,
+      "retrieved_utc": "2026-12-31T07:09:12+00:00",
+      "sha256": "4dd821bf708c2748e6a27c20986354457ee17c640bbe89971e148b2192f51f7e",
+      "url": "https://www.sec.gov/Archives/edgar/data/86115/000008611518000064/sfe-20180630.xml"
+    },
+    "C08_10q": {
+      "bytes": 11426,
+      "retrieved_utc": "2026-12-31T07:09:14+00:00",
+      "sha256": "83987b144a5cef5a11abef88e286635fc9f72d87f6d7eb22991499a26c0497f9",
+      "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667318000023/0000946673-18-000023-index.html"
+    },
+    "C08_instance": {
+      "bytes": 6337614,
+      "retrieved_utc": "2026-12-31T07:09:20+00:00",
+      "sha256": "65099e9a635931b5b5d62a20301a4dca95188a7b82b56de10f3b5a905a1c3937",
+      "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667318000023/banr-20180630.xml"
+    },
+    "C16_10q": {
+      "bytes": 12432,
+      "retrieved_utc": "2026-12-31T07:09:22+00:00",
+      "sha256": "efc92a0bba520e5a7912ea7095685ac582f06f66adad4a819bd84f3c35bbfb0d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434621/000143462118000032/0001434621-18-000032-index.html"
+    },
+    "C16_instance": {
+      "bytes": 1870103,
+      "retrieved_utc": "2026-12-31T07:09:26+00:00",
+      "sha256": "afbe405e752f45ebabd64b616d2cfb019109d1826c132ea7a15b6d843ca527c4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434621/000143462118000032/tree-20180630.xml"
+    },
+    "D03_10q": {
+      "bytes": 11976,
+      "retrieved_utc": "2026-12-31T07:09:28+00:00",
+      "sha256": "72ee6346e84807646456d6cfc79c5f298640e7258ae624dd582155cf09b05640",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402818000018/0001694028-18-000018-index.html"
+    },
+    "D03_instance": {
+      "bytes": 709029,
+      "retrieved_utc": "2026-12-31T07:09:31+00:00",
+      "sha256": "8d46deb0ea44342fb015434e52f4fd91db73c2f87cd8a6c61e62c1f0a67eff96",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402818000018/lbrt-20180630.xml"
+    },
+    "D04_10q": {
+      "bytes": 12279,
+      "retrieved_utc": "2026-12-31T07:09:34+00:00",
+      "sha256": "9eff54e5b6fcbc4e563c1379833090c8c204c58a25c072d51636f07454dbf5e8",
+      "url": "https://www.sec.gov/Archives/edgar/data/804753/000080475318000033/0000804753-18-000033-index.html"
+    },
+    "D04_instance": {
+      "bytes": 1783617,
+      "retrieved_utc": "2026-12-31T07:09:37+00:00",
+      "sha256": "d26fc3672679e430bcbdf4fe3f636466778dd0e95216128e87c5fc55cf5d08c6",
+      "url": "https://www.sec.gov/Archives/edgar/data/804753/000080475318000033/cern-20180630.xml"
+    },
+    "D05_10q": {
+      "bytes": 12346,
+      "retrieved_utc": "2026-12-31T07:09:40+00:00",
+      "sha256": "503369525b0812696b441dc5dd790a0f03fa66caa4a525211bdf04c87f118bd7",
+      "url": "https://www.sec.gov/Archives/edgar/data/313927/000156459018018766/0001564590-18-018766-index.html"
+    },
+    "D05_instance": {
+      "bytes": 2715815,
+      "retrieved_utc": "2026-12-31T07:09:43+00:00",
+      "sha256": "d17a302dcb7b5ae732d43aa8a8207e62271db6d8ac2b4388205013cb3f3569a5",
+      "url": "https://www.sec.gov/Archives/edgar/data/313927/000156459018018766/chd-20180630.xml"
+    },
+    "D06_10q": {
+      "bytes": 16663,
+      "retrieved_utc": "2026-12-31T07:09:46+00:00",
+      "sha256": "924270f3a66dd90afaa16b95a226138d6e59729047cde313df2ee9a9f93ee9a2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000141149418000035/0001411494-18-000035-index.html"
+    },
+    "D06_instance": {
+      "bytes": 5409206,
+      "retrieved_utc": "2026-12-31T07:09:51+00:00",
+      "sha256": "667f9511b36e75554ffd42ab782b5227861db1dc5799a4545d62f3cea80de3d8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000141149418000035/apo-20180630.xml"
+    },
+    "D08_10q": {
+      "bytes": 11442,
+      "retrieved_utc": "2026-12-31T07:09:54+00:00",
+      "sha256": "33e8ea12e656481ad8ac8eefa32c3ad91c97ec0dff8ab5ccad95bd6b8afff7f0",
+      "url": "https://www.sec.gov/Archives/edgar/data/31347/000003134718000022/0000031347-18-000022-index.html"
+    },
+    "D08_instance": {
+      "bytes": 841003,
+      "retrieved_utc": "2026-12-31T07:09:57+00:00",
+      "sha256": "0bf65b98c9df92fd7e6d4b57b0d8129374643de4995087b1eca909b1be00c8fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/31347/000003134718000022/elon-20180630.xml"
+    },
+    "D09_10q": {
+      "bytes": 11907,
+      "retrieved_utc": "2026-12-31T07:10:00+00:00",
+      "sha256": "61a7035d048869fab5f66910d5dcfe11f01d93d37e7a0547eb007b6b91e69f82",
+      "url": "https://www.sec.gov/Archives/edgar/data/1366340/000136634018000042/0001366340-18-000042-index.html"
+    },
+    "D09_instance": {
+      "bytes": 840079,
+      "retrieved_utc": "2026-12-31T07:10:03+00:00",
+      "sha256": "a85d116b9aa0319174ad0f0a78a8ce40b5d9a61984c78a86c90470231695d175",
+      "url": "https://www.sec.gov/Archives/edgar/data/1366340/000136634018000042/fnjn-20180630.xml"
+    },
+    "D12_10q": {
+      "bytes": 11793,
+      "retrieved_utc": "2026-12-31T07:10:05+00:00",
+      "sha256": "04d969f658ea5fa2ecb343d69b8efc1b471ba492ca47868b0bbe32bca62e14be",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069533/000106953318000035/0001069533-18-000035-index.html"
+    },
+    "D12_instance": {
+      "bytes": 1030970,
+      "retrieved_utc": "2026-12-31T07:10:08+00:00",
+      "sha256": "575dc9f42adba891d9e9b107f9157997d1f3f4ccfbaef6f3bb8ee253a4c81cbd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069533/000106953318000035/rgco-20180630.xml"
+    },
+    "D15_10q": {
+      "bytes": 8481,
+      "retrieved_utc": "2026-12-31T07:10:11+00:00",
+      "sha256": "087110706c6d733b8dbcd2b992485a273b138bacdcb48ab97218253c3dbadc31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396440/000104746918005396/0001047469-18-005396-index.html"
+    },
+    "D16_10q": {
+      "bytes": 12042,
+      "retrieved_utc": "2026-12-31T07:10:14+00:00",
+      "sha256": "adaefb3210924edf0e1b0cd390e6a093004bc4497ab76e42a249f2e3961289c7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968418000009/0001579684-18-000009-index.html"
+    },
+    "D16_instance": {
+      "bytes": 1103539,
+      "retrieved_utc": "2026-12-31T07:10:17+00:00",
+      "sha256": "e28a77e532fbffbdc0328a63dbb7272842c2748cbd2171bbc022a65c26e32f0c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968418000009/newm-20180701.xml"
+    }
+  },
+  "summary": {
+    "all": {
+      "methods": {
+        "assistant": {
+          "abstain": 9,
+          "answered": 20,
+          "correct": 20,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "confirmed": {
+          "abstain": 16,
+          "answered": 13,
+          "correct": 13,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "contextual": {
+          "abstain": 6,
+          "answered": 23,
+          "correct": 10,
+          "wrong_other": 8,
+          "wrong_sign": 5
+        },
+        "fallback": {
+          "abstain": 5,
+          "answered": 24,
+          "correct": 22,
+          "wrong_other": 2,
+          "wrong_sign": 0
+        },
+        "grammar": {
+          "abstain": 8,
+          "answered": 21,
+          "correct": 19,
+          "wrong_other": 2,
+          "wrong_sign": 0
+        },
+        "proximity": {
+          "abstain": 3,
+          "answered": 26,
+          "correct": 15,
+          "wrong_other": 9,
+          "wrong_sign": 2
+        }
+      },
+      "n": 29
+    },
+    "by_season": {
+      "2016": {
+        "methods": {
+          "assistant": {
+            "abstain": 3,
+            "answered": 11,
+            "correct": 11,
+            "wrong_other": 0,
+            "wrong_sign": 0
+          },
+          "confirmed": {
+            "abstain": 6,
+            "answered": 8,
+            "correct": 8,
+            "wrong_other": 0,
+            "wrong_sign": 0
+          },
+          "contextual": {
+            "abstain": 2,
+            "answered": 12,
+            "correct": 6,
+            "wrong_other": 3,
+            "wrong_sign": 3
+          },
+          "fallback": {
+            "abstain": 1,
+            "answered": 13,
+            "correct": 12,
+            "wrong_other": 1,
+            "wrong_sign": 0
+          },
+          "grammar": {
+            "abstain": 2,
+            "answered": 12,
+            "correct": 11,
+            "wrong_other": 1,
+            "wrong_sign": 0
+          },
+          "proximity": {
+            "abstain": 1,
+            "answered": 13,
+            "correct": 11,
+            "wrong_other": 1,
+            "wrong_sign": 1
+          }
+        },
+        "n": 14
+      },
+      "2018": {
+        "methods": {
+          "assistant": {
+            "abstain": 6,
+            "answered": 9,
+            "correct": 9,
+            "wrong_other": 0,
+            "wrong_sign": 0
+          },
+          "confirmed": {
+            "abstain": 10,
+            "answered": 5,
+            "correct": 5,
+            "wrong_other": 0,
+            "wrong_sign": 0
+          },
+          "contextual": {
+            "abstain": 4,
+            "answered": 11,
+            "correct": 4,
+            "wrong_other": 5,
+            "wrong_sign": 2
+          },
+          "fallback": {
+            "abstain": 4,
+            "answered": 11,
+            "correct": 10,
+            "wrong_other": 1,
+            "wrong_sign": 0
+          },
+          "grammar": {
+            "abstain": 6,
+            "answered": 9,
+            "correct": 8,
+            "wrong_other": 1,
+            "wrong_sign": 0
+          },
+          "proximity": {
+            "abstain": 2,
+            "answered": 13,
+            "correct": 4,
+            "wrong_other": 8,
+            "wrong_sign": 1
+          }
+        },
+        "n": 15
+      }
+    },
+    "costs_including_unlabelled": {
+      "assistant": {
+        "logical_calls": 31,
+        "masked_characters": 74960
+      },
+      "confirmed": {
+        "logical_calls": 22,
+        "masked_characters": 55074
+      },
+      "contextual": {
+        "logical_calls": 0,
+        "masked_characters": 0
+      },
+      "fallback": {
+        "logical_calls": 9,
+        "masked_characters": 19886
+      },
+      "grammar": {
+        "logical_calls": 0,
+        "masked_characters": 0
+      },
+      "proximity": {
+        "logical_calls": 0,
+        "masked_characters": 0
+      }
+    },
+    "eligible": 31,
+    "fallback_vs_assistant": {
+      "changed_wrong_choice": 0,
+      "error_avoided": 0,
+      "new_error": 2,
+      "right_gained": 2,
+      "right_lost": 0
+    },
+    "joint_only": {
+      "methods": {
+        "assistant": {
+          "abstain": 1,
+          "answered": 3,
+          "correct": 3,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "confirmed": {
+          "abstain": 1,
+          "answered": 3,
+          "correct": 3,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "contextual": {
+          "abstain": 0,
+          "answered": 4,
+          "correct": 1,
+          "wrong_other": 1,
+          "wrong_sign": 2
+        },
+        "fallback": {
+          "abstain": 0,
+          "answered": 4,
+          "correct": 4,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "grammar": {
+          "abstain": 0,
+          "answered": 4,
+          "correct": 4,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "proximity": {
+          "abstain": 0,
+          "answered": 4,
+          "correct": 3,
+          "wrong_other": 1,
+          "wrong_sign": 0
+        }
+      },
+      "n": 4
+    },
+    "loss": {
+      "methods": {
+        "assistant": {
+          "abstain": 1,
+          "answered": 5,
+          "correct": 5,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "confirmed": {
+          "abstain": 1,
+          "answered": 5,
+          "correct": 5,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "contextual": {
+          "abstain": 0,
+          "answered": 6,
+          "correct": 1,
+          "wrong_other": 1,
+          "wrong_sign": 4
+        },
+        "fallback": {
+          "abstain": 0,
+          "answered": 6,
+          "correct": 6,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "grammar": {
+          "abstain": 0,
+          "answered": 6,
+          "correct": 6,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "proximity": {
+          "abstain": 0,
+          "answered": 6,
+          "correct": 3,
+          "wrong_other": 2,
+          "wrong_sign": 1
+        }
+      },
+      "n": 6
+    },
+    "no_matching_magnitude": 3,
+    "nonloss": {
+      "methods": {
+        "assistant": {
+          "abstain": 8,
+          "answered": 15,
+          "correct": 15,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "confirmed": {
+          "abstain": 15,
+          "answered": 8,
+          "correct": 8,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "contextual": {
+          "abstain": 6,
+          "answered": 17,
+          "correct": 9,
+          "wrong_other": 7,
+          "wrong_sign": 1
+        },
+        "fallback": {
+          "abstain": 5,
+          "answered": 18,
+          "correct": 16,
+          "wrong_other": 2,
+          "wrong_sign": 0
+        },
+        "grammar": {
+          "abstain": 8,
+          "answered": 15,
+          "correct": 13,
+          "wrong_other": 2,
+          "wrong_sign": 0
+        },
+        "proximity": {
+          "abstain": 3,
+          "answered": 20,
+          "correct": 12,
+          "wrong_other": 7,
+          "wrong_sign": 1
+        }
+      },
+      "n": 23
+    },
+    "reference_status": {
+      "labelled": 29,
+      "segmented_only": 1,
+      "unsupported_index": 1
+    },
+    "repeated_magnitudes": 20,
+    "shifted_end": {
+      "methods": {
+        "assistant": {
+          "abstain": 1,
+          "answered": 3,
+          "correct": 3,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "confirmed": {
+          "abstain": 4,
+          "answered": 0,
+          "correct": 0,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "contextual": {
+          "abstain": 1,
+          "answered": 3,
+          "correct": 2,
+          "wrong_other": 0,
+          "wrong_sign": 1
+        },
+        "fallback": {
+          "abstain": 1,
+          "answered": 3,
+          "correct": 3,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "grammar": {
+          "abstain": 2,
+          "answered": 2,
+          "correct": 2,
+          "wrong_other": 0,
+          "wrong_sign": 0
+        },
+        "proximity": {
+          "abstain": 0,
+          "answered": 4,
+          "correct": 2,
+          "wrong_other": 1,
+          "wrong_sign": 1
+        }
+      },
+      "n": 4
+    },
+    "timing": {
+      "0": {
+        "daily": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 11,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 5,
+                "answered": 9,
+                "correct": 9,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 9,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 8,
+                "wrong_other": 3,
+                "wrong_sign": 1
+              },
+              "fallback": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 11,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 3,
+                "answered": 11,
+                "correct": 10,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 8,
+                "wrong_other": 3,
+                "wrong_sign": 1
+              }
+            },
+            "n": 14
+          },
+          "fixed_only": 2,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 14,
+            "tie": 15,
+            "unknown": 0
+          }
+        },
+        "month_end": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 5,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 2,
+                "answered": 3,
+                "correct": 3,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 4,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "fallback": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              }
+            },
+            "n": 5
+          },
+          "fixed_only": 0,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 5,
+            "tie": 24,
+            "unknown": 0
+          }
+        },
+        "week_end": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 6,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 2,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 4,
+                "answered": 3,
+                "correct": 3,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 4,
+                "wrong_other": 2,
+                "wrong_sign": 0
+              },
+              "fallback": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 6,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 6,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 5,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              }
+            },
+            "n": 7
+          },
+          "fixed_only": 1,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 7,
+            "tie": 22,
+            "unknown": 0
+          }
+        }
+      },
+      "60": {
+        "daily": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 11,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 5,
+                "answered": 9,
+                "correct": 9,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 9,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 8,
+                "wrong_other": 3,
+                "wrong_sign": 1
+              },
+              "fallback": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 11,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 3,
+                "answered": 11,
+                "correct": 10,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 2,
+                "answered": 12,
+                "correct": 8,
+                "wrong_other": 3,
+                "wrong_sign": 1
+              }
+            },
+            "n": 14
+          },
+          "fixed_only": 2,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 14,
+            "tie": 15,
+            "unknown": 0
+          }
+        },
+        "month_end": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 5,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 2,
+                "answered": 3,
+                "correct": 3,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 4,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              },
+              "fallback": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 0,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              }
+            },
+            "n": 5
+          },
+          "fixed_only": 0,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 5,
+            "tie": 24,
+            "unknown": 0
+          }
+        },
+        "week_end": {
+          "assistant_only": 0,
+          "correct_by_any_fixed": 6,
+          "eligible_early": {
+            "methods": {
+              "assistant": {
+                "abstain": 2,
+                "answered": 5,
+                "correct": 5,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "confirmed": {
+                "abstain": 4,
+                "answered": 3,
+                "correct": 3,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "contextual": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 4,
+                "wrong_other": 2,
+                "wrong_sign": 0
+              },
+              "fallback": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 6,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "grammar": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 6,
+                "wrong_other": 0,
+                "wrong_sign": 0
+              },
+              "proximity": {
+                "abstain": 1,
+                "answered": 6,
+                "correct": 5,
+                "wrong_other": 1,
+                "wrong_sign": 0
+              }
+            },
+            "n": 7
+          },
+          "fixed_only": 1,
+          "order": {
+            "10q_first": 0,
+            "8k_first": 7,
+            "tie": 22,
+            "unknown": 0
+          }
+        }
+      }
+    }
+  }
+}

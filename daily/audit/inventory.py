@@ -19,6 +19,7 @@ CACHE = ROOT / ".cache"
 EXTRA = {
     "main": ("round1",),
     "replication": ("replication_sample", "replication_results"),
+    "reading_routes": ("route_sample", "route_results"),
     "reading": ("reading_sample", "reading_results", "reading_clock", "reading_crosscheck"),
     "fund_marks": ("fund_marks",),
     "fund_horizons": ("fund_horizons",),
@@ -48,6 +49,7 @@ LINKS = {
     "etf_scale": ("etf_scale", "primary_sha256"),
     "panel_coverage": ("panel_coverage", "primary_sha256"),
     "limit_clock": ("limit_clock", "primary_sha256"),
+    "distribution_budget": ("distribution_budget", "primary_sha256"),
     "basket_activity": ("basket_activity", "primary_sha256"),
     "asset_growth": ("asset_growth", "primary_sha256"),
     "asset_dates": ("asset_dates", "primary_sha256"),
@@ -100,6 +102,8 @@ def shared(name):
         hashes = {"cal_XNYS": read("reading_clock")["calendar_sha256"]}
     elif name == "replication":
         hashes = {"cal_XNYS": read("replication_results")["calendar_sha256"]}
+    elif name == "reading_routes":
+        hashes = {"cal_XNYS": read("route_results")["calendar_sha256"]}
     elif name in LINKS:
         source, key = LINKS[name]
         hashes = read(source)[key]

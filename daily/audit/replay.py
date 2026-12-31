@@ -25,6 +25,7 @@ TASKS = {
         ("audit.protocols",),
         ("audit.attribution",),
         ("audit.interest",),
+        ("audit.fixed_fee",),
         ("audit.cash_fixture",),
         ("audit.asof_fixture",),
         ("audit.references",),
@@ -32,6 +33,7 @@ TASKS = {
     **{key: ((f"audit.{key}",),) for key in inventory.GROUPS},
     "main": (("audit", "--frozen", "--strict"),),
     "reading": (("audit.reading_score",), ("audit.reading_clock",), ("audit.reading_crosscheck",)),
+    "reading_routes": (("audit.reading_routes",), ("audit.route_support",)),
     "basket_budget": (
         ("audit.basket_budget",),
         ("audit.basket_rounding",),

@@ -1,0 +1,460 @@
+{
+  "all_eligible_positions": 51,
+  "cases": {
+    "A04": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "A05": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "A07": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "A08": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "abstain",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value"
+    },
+    "A11": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "abstain",
+      "fallback": "abstain",
+      "grammar": "abstain",
+      "proximity": "abstain"
+    },
+    "A12": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "A15": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "wrong_value",
+      "fallback": "wrong_value",
+      "grammar": "wrong_value",
+      "proximity": "exact_metric"
+    },
+    "B03": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "B07": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "B10": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value_at_supported_location",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value_at_supported_location"
+    },
+    "B11": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "B12": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value_at_supported_location",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "B14": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "B15": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "abstain",
+      "proximity": "supported_exact"
+    },
+    "C01": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "abstain",
+      "fallback": "abstain",
+      "grammar": "abstain",
+      "proximity": "wrong_value"
+    },
+    "C02": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "abstain",
+      "proximity": "wrong_value"
+    },
+    "C03": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "C06": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "C07": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value"
+    },
+    "C08": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "C16": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "wrong_value",
+      "fallback": "wrong_value",
+      "grammar": "wrong_value",
+      "proximity": "wrong_value"
+    },
+    "D03": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "supported_exact"
+    },
+    "D04": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "supported_exact",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value"
+    },
+    "D05": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "abstain",
+      "fallback": "abstain",
+      "grammar": "abstain",
+      "proximity": "wrong_value"
+    },
+    "D06": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "abstain",
+      "fallback": "abstain",
+      "grammar": "abstain",
+      "proximity": "abstain"
+    },
+    "D08": {
+      "assistant": "supported_exact",
+      "confirmed": "supported_exact",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value"
+    },
+    "D09": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "abstain",
+      "fallback": "abstain",
+      "grammar": "abstain",
+      "proximity": "abstain"
+    },
+    "D12": {
+      "assistant": "abstain",
+      "confirmed": "abstain",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "supported_exact",
+      "proximity": "wrong_value"
+    },
+    "D16": {
+      "assistant": "supported_exact",
+      "confirmed": "abstain",
+      "contextual": "wrong_value",
+      "fallback": "supported_exact",
+      "grammar": "abstain",
+      "proximity": "wrong_value"
+    }
+  },
+  "classification": {
+    "metric": 11,
+    "period": 10,
+    "supported_prose": 19,
+    "supported_table": 11
+  },
+  "clock": {
+    "0": {
+      "daily": {
+        "early": {
+          "any_fixed": 11,
+          "assistant_only": 0,
+          "cases": 14,
+          "fixed_only": 2,
+          "supported_exact": {
+            "assistant": 9,
+            "confirmed": 5,
+            "contextual": 8,
+            "fallback": 11,
+            "grammar": 10,
+            "proximity": 8
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 11,
+          "assistant_only": 0,
+          "cases": 14,
+          "fixed_only": 2,
+          "supported_exact": {
+            "assistant": 9,
+            "confirmed": 5,
+            "contextual": 8,
+            "fallback": 11,
+            "grammar": 10,
+            "proximity": 8
+          }
+        }
+      },
+      "month_end": {
+        "early": {
+          "any_fixed": 5,
+          "assistant_only": 0,
+          "cases": 5,
+          "fixed_only": 0,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 5,
+            "grammar": 5,
+            "proximity": 5
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 5,
+          "assistant_only": 0,
+          "cases": 5,
+          "fixed_only": 0,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 5,
+            "grammar": 5,
+            "proximity": 5
+          }
+        }
+      },
+      "week_end": {
+        "early": {
+          "any_fixed": 6,
+          "assistant_only": 0,
+          "cases": 7,
+          "fixed_only": 1,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 6,
+            "grammar": 6,
+            "proximity": 5
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 6,
+          "assistant_only": 0,
+          "cases": 7,
+          "fixed_only": 1,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 6,
+            "grammar": 6,
+            "proximity": 5
+          }
+        }
+      }
+    },
+    "60": {
+      "daily": {
+        "early": {
+          "any_fixed": 11,
+          "assistant_only": 0,
+          "cases": 14,
+          "fixed_only": 2,
+          "supported_exact": {
+            "assistant": 9,
+            "confirmed": 5,
+            "contextual": 8,
+            "fallback": 11,
+            "grammar": 10,
+            "proximity": 8
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 11,
+          "assistant_only": 0,
+          "cases": 14,
+          "fixed_only": 2,
+          "supported_exact": {
+            "assistant": 9,
+            "confirmed": 5,
+            "contextual": 8,
+            "fallback": 11,
+            "grammar": 10,
+            "proximity": 8
+          }
+        }
+      },
+      "month_end": {
+        "early": {
+          "any_fixed": 5,
+          "assistant_only": 0,
+          "cases": 5,
+          "fixed_only": 0,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 5,
+            "grammar": 5,
+            "proximity": 5
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 5,
+          "assistant_only": 0,
+          "cases": 5,
+          "fixed_only": 0,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 5,
+            "grammar": 5,
+            "proximity": 5
+          }
+        }
+      },
+      "week_end": {
+        "early": {
+          "any_fixed": 6,
+          "assistant_only": 0,
+          "cases": 7,
+          "fixed_only": 1,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 6,
+            "grammar": 6,
+            "proximity": 5
+          }
+        },
+        "order_changes": 0,
+        "pointers_moved_by_strict_cut": 0,
+        "strict_early": {
+          "any_fixed": 6,
+          "assistant_only": 0,
+          "cases": 7,
+          "fixed_only": 1,
+          "supported_exact": {
+            "assistant": 5,
+            "confirmed": 3,
+            "contextual": 4,
+            "fallback": 6,
+            "grammar": 6,
+            "proximity": 5
+          }
+        }
+      }
+    }
+  },
+  "labelled": {
+    "any_fixed": 20,
+    "assistant_only": 2,
+    "cases": 29,
+    "fixed_only": 2,
+    "supported_exact": {
+      "assistant": 20,
+      "confirmed": 13,
+      "contextual": 10,
+      "fallback": 22,
+      "grammar": 19,
+      "proximity": 14
+    }
+  },
+  "labelled_positions": 48,
+  "notes_sha256": "8aa90b7ed2e83941b0e8633521f0220eccee97ca5d7a71f73633e0717b803876",
+  "plan_sha256": "84fd27ec2db40d9a15c29f6fbd41e67b79ec47aeb18eb0579c8d5e98026bf88b",
+  "scope": "All selected tokens reviewed by the same assistant after commitments but before 10-Q matching. Location is a judgment. No forecasts, orders or inference about the population.",
+  "scores_sha256": "cfdf99dd9f978efd42b12914e016f9c17291473033f2c00c403d34610b410a05"
+}

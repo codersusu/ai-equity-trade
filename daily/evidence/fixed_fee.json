@@ -1,0 +1,579 @@
+{
+  "annual_gross_factors": {
+    "bad_first": [
+      "0.60",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.80"
+    ],
+    "bad_last": [
+      "1.80",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "0.60"
+    ],
+    "flat": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "steady": [
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08",
+      "1.08"
+    ]
+  },
+  "spec_sha256": "14e2ba76477b4034ee68f21060fa852d54ebbee3879d824dbda16de97e77d109",
+  "synthetic": {
+    "bad_first": {
+      "1000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "1999.00462710",
+        "relative_2pct_max_annual_usd": "15.89747666",
+        "relative_2pct_min_start_for_299_usd": "18808.01629356",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1999.00462710",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": "131.32800000",
+            "no_edge_blocked_year": 3,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "68.58042728",
+            "required_relative_growth_pct": "63.99098668"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": "300.60000000",
+            "no_edge_blocked_year": 2,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "169.97763978",
+            "required_relative_growth_pct": "158.60264095"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": "73.50672637",
+            "no_edge_blocked_year": 8,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "15.51453351",
+            "required_relative_growth_pct": "14.47629224"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1401.30224360",
+            "required_pre_fee_cagr_difference_pp": "3.87569162",
+            "required_relative_growth_pct": "3.61632817"
+          }
+        }
+      },
+      "10000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "19990.04627104",
+        "relative_2pct_max_annual_usd": "158.97476657",
+        "relative_2pct_min_start_for_299_usd": "18808.01629356",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "19990.04627104",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "12671.54025870",
+            "required_pre_fee_cagr_difference_pp": "4.13078615",
+            "required_relative_growth_pct": "3.85435163"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "7776.21851130",
+            "required_pre_fee_cagr_difference_pp": "7.14334951",
+            "required_relative_growth_pct": "6.66531256"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "17566.86200609",
+            "required_pre_fee_cagr_difference_pp": "1.32114017",
+            "required_relative_growth_pct": "1.23272873"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "19392.34388754",
+            "required_pre_fee_cagr_difference_pp": "0.32582693",
+            "required_relative_growth_pct": "0.30402241"
+          }
+        }
+      },
+      "100000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "199900.46271044",
+        "relative_2pct_max_annual_usd": "1589.74766575",
+        "relative_2pct_min_start_for_299_usd": "18808.01629356",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "199900.46271044",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "192581.95669809",
+            "required_pre_fee_cagr_difference_pp": "0.39435034",
+            "required_relative_growth_pct": "0.36796020"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "187686.63495070",
+            "required_pre_fee_cagr_difference_pp": "0.66036382",
+            "required_relative_growth_pct": "0.61617190"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "197477.27844548",
+            "required_pre_fee_cagr_difference_pp": "0.13013041",
+            "required_relative_growth_pct": "0.12142201"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "199302.76032694",
+            "required_pre_fee_cagr_difference_pp": "0.03209724",
+            "required_relative_growth_pct": "0.02994927"
+          }
+        }
+      }
+    },
+    "bad_last": {
+      "1000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "1999.00462710",
+        "relative_2pct_max_annual_usd": "40.52098242",
+        "relative_2pct_min_start_for_299_usd": "7378.89315891",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1999.00462710",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": "261.55128269",
+            "no_edge_blocked_year": 6,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "21.72612647",
+            "required_relative_growth_pct": "20.27220192"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": "435.02400000",
+            "no_edge_blocked_year": 3,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "52.76704075",
+            "required_relative_growth_pct": "49.23584084"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1059.34223340",
+            "required_pre_fee_cagr_difference_pp": "5.56217503",
+            "required_relative_growth_pct": "5.18995116"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1401.30224360",
+            "required_pre_fee_cagr_difference_pp": "3.87569162",
+            "required_relative_growth_pct": "3.61632817"
+          }
+        }
+      },
+      "10000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "19990.04627104",
+        "relative_2pct_max_annual_usd": "405.20982424",
+        "relative_2pct_min_start_for_299_usd": "7378.89315891",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "19990.04627104",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "17152.07601126",
+            "required_pre_fee_cagr_difference_pp": "1.56528785",
+            "required_relative_growth_pct": "1.46053791"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "15253.76814518",
+            "required_pre_fee_cagr_difference_pp": "2.66424038",
+            "required_relative_growth_pct": "2.48594792"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "19050.38387734",
+            "required_pre_fee_cagr_difference_pp": "0.50846236",
+            "required_relative_growth_pct": "0.47443577"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "19392.34388754",
+            "required_pre_fee_cagr_difference_pp": "0.32582693",
+            "required_relative_growth_pct": "0.30402241"
+          }
+        }
+      },
+      "100000": {
+        "reference_cagr_pct": "7.17201099",
+        "reference_terminal_usd": "199900.46271044",
+        "relative_2pct_max_annual_usd": "4052.09824239",
+        "relative_2pct_min_start_for_299_usd": "7378.89315891",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "199900.46271044",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "197062.49245066",
+            "required_pre_fee_cagr_difference_pp": "0.15257497",
+            "required_relative_growth_pct": "0.14236457"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "195164.18458458",
+            "required_pre_fee_cagr_difference_pp": "0.25510767",
+            "required_relative_growth_pct": "0.23803572"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "198960.80031673",
+            "required_pre_fee_cagr_difference_pp": "0.05042417",
+            "required_relative_growth_pct": "0.04704976"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "199302.76032694",
+            "required_pre_fee_cagr_difference_pp": "0.03209724",
+            "required_relative_growth_pct": "0.02994927"
+          }
+        }
+      }
+    },
+    "flat": {
+      "1000": {
+        "reference_cagr_pct": "0.00000000",
+        "reference_terminal_usd": "1000.00000000",
+        "relative_2pct_max_annual_usd": "19.60784314",
+        "relative_2pct_min_start_for_299_usd": "15249.00000000",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1000.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": "103.00000000",
+            "no_edge_blocked_year": 4,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "42.65335235",
+            "required_relative_growth_pct": "42.65335235"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": "2.00000000",
+            "no_edge_blocked_year": 3,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "99.60079840",
+            "required_relative_growth_pct": "99.60079840"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "10.00000000",
+            "required_pre_fee_cagr_difference_pp": "10.98779134",
+            "required_relative_growth_pct": "10.98779134"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "701.00000000",
+            "required_pre_fee_cagr_difference_pp": "3.61632817",
+            "required_relative_growth_pct": "3.61632817"
+          }
+        }
+      },
+      "10000": {
+        "reference_cagr_pct": "0.00000000",
+        "reference_terminal_usd": "10000.00000000",
+        "relative_2pct_max_annual_usd": "196.07843137",
+        "relative_2pct_min_start_for_299_usd": "15249.00000000",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "10000.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "7010.00000000",
+            "required_pre_fee_cagr_difference_pp": "3.08215648",
+            "required_relative_growth_pct": "3.08215648"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "5010.00000000",
+            "required_pre_fee_cagr_difference_pp": "5.25207873",
+            "required_relative_growth_pct": "5.25207873"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "9010.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.99989900",
+            "required_relative_growth_pct": "0.99989900"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "9701.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.30402241",
+            "required_relative_growth_pct": "0.30402241"
+          }
+        }
+      },
+      "100000": {
+        "reference_cagr_pct": "0.00000000",
+        "reference_terminal_usd": "100000.00000000",
+        "relative_2pct_max_annual_usd": "1960.78431373",
+        "relative_2pct_min_start_for_299_usd": "15249.00000000",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "100000.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "97010.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.29989669",
+            "required_relative_growth_pct": "0.29989669"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "95010.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.50150250",
+            "required_relative_growth_pct": "0.50150250"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "99010.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.09909811",
+            "required_relative_growth_pct": "0.09909811"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "99701.00000000",
+            "required_pre_fee_cagr_difference_pp": "0.02994927",
+            "required_relative_growth_pct": "0.02994927"
+          }
+        }
+      }
+    },
+    "steady": {
+      "1000": {
+        "reference_cagr_pct": "8.00000000",
+        "reference_terminal_usd": "2158.92499727",
+        "relative_2pct_max_annual_usd": "26.72362733",
+        "relative_2pct_min_start_for_299_usd": "11188.60087046",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "2158.92499727",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": "211.38451200",
+            "no_edge_blocked_year": 4,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "36.55024427",
+            "required_relative_growth_pct": "33.84281877"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": "45.44640000",
+            "no_edge_blocked_year": 3,
+            "no_edge_terminal_usd": null,
+            "required_pre_fee_cagr_difference_pp": "91.82847910",
+            "required_relative_growth_pct": "85.02636954"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "610.02173842",
+            "required_pre_fee_cagr_difference_pp": "8.79103551",
+            "required_relative_growth_pct": "8.13984769"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "1513.40642309",
+            "required_pre_fee_cagr_difference_pp": "3.90563442",
+            "required_relative_growth_pct": "3.61632817"
+          }
+        }
+      },
+      "10000": {
+        "reference_cagr_pct": "8.00000000",
+        "reference_terminal_usd": "21589.24997273",
+        "relative_2pct_max_annual_usd": "267.23627329",
+        "relative_2pct_min_start_for_299_usd": "11188.60087046",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "21589.24997273",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "16911.24922124",
+            "required_pre_fee_cagr_difference_pp": "2.42621980",
+            "required_relative_growth_pct": "2.24649981"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "13782.15172860",
+            "required_pre_fee_cagr_difference_pp": "4.15203966",
+            "required_relative_growth_pct": "3.84448116"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "20040.34671387",
+            "required_pre_fee_cagr_difference_pp": "0.78401400",
+            "required_relative_growth_pct": "0.72593889"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "20943.73139854",
+            "required_pre_fee_cagr_difference_pp": "0.32834421",
+            "required_relative_growth_pct": "0.30402241"
+          }
+        }
+      },
+      "100000": {
+        "reference_cagr_pct": "8.00000000",
+        "reference_terminal_usd": "215892.49972728",
+        "relative_2pct_max_annual_usd": "2672.36273294",
+        "relative_2pct_min_start_for_299_usd": "11188.60087046",
+        "scenarios": {
+          "annual0": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "215892.49972728",
+            "required_pre_fee_cagr_difference_pp": "0.00000000",
+            "required_relative_growth_pct": "0.00000000"
+          },
+          "annual299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "211214.49897579",
+            "required_pre_fee_cagr_difference_pp": "0.23484572",
+            "required_relative_growth_pct": "0.21744974"
+          },
+          "annual499": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "208085.40148315",
+            "required_pre_fee_cagr_difference_pp": "0.39286512",
+            "required_relative_growth_pct": "0.36376400"
+          },
+          "annual99": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "214343.59646842",
+            "required_pre_fee_cagr_difference_pp": "0.07757439",
+            "required_relative_growth_pct": "0.07182814"
+          },
+          "once299": {
+            "no_edge_balance_before_block_usd": null,
+            "no_edge_blocked_year": null,
+            "no_edge_terminal_usd": "215246.98115309",
+            "required_pre_fee_cagr_difference_pp": "0.03234522",
+            "required_relative_growth_pct": "0.02994927"
+          }
+        }
+      }
+    }
+  }
+}

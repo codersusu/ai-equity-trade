@@ -92,15 +92,16 @@ class InventoryTests(TestCase):
     def test_frozen_groups_include_their_shared_dependencies(self):
         with TemporaryDirectory() as empty:
             report = i.inventory({name: i.group(name) for name in i.GROUPS}, Path(empty))
-        self.assertEqual(report["union"]["unique_files"], 2390)
-        self.assertEqual(report["union"]["bytes"], 3430101961)
-        self.assertEqual(report["distinct_urls"], 2403)
+        self.assertEqual(report["union"]["unique_files"], 2548)
+        self.assertEqual(report["union"]["bytes"], 3538770944)
+        self.assertEqual(report["distinct_urls"], 2561)
         self.assertEqual(
             {k: v["unique_files"] for k, v in report["groups"].items()},
             {
                 "main": 626,
                 "reading": 179,
                 "replication": 245,
+                "reading_routes": 159,
                 "reading_provenance": 72,
                 "fund_marks": 31,
                 "fund_horizons": 95,
@@ -119,6 +120,7 @@ class InventoryTests(TestCase):
                 "etf_scale": 43,
                 "panel_coverage": 53,
                 "limit_clock": 6,
+                "distribution_budget": 4,
                 "basket_activity": 45,
                 "asset_growth": 4,
                 "asset_dates": 125,
@@ -135,4 +137,4 @@ class InventoryTests(TestCase):
             },
         )
         self.assertEqual(len(i.group("main")), 637)
-        self.assertEqual(sum(len(i.group(k)) - len(i.shared(k)) for k in i.EXTRA), 2451)
+        self.assertEqual(sum(len(i.group(k)) - len(i.shared(k)) for k in i.EXTRA), 2609)
