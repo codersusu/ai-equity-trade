@@ -386,6 +386,16 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 - **利息与外汇。** [IBKR 利息](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)示例中，美元首 10,000 不计息，净资产低于 100,000 还会按比例影响适用利率。当前规则不回填过去。基线闲置现金按零，另比真实分层计息与可购买的短债。后者需要最小面额、买入、到期、结算和再投资。[SOFR](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates)和 DTB3 只能作为参照。[示例外汇费表](https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php)的低档手动换汇有最低费用，自动换汇通常含约 0.03% 调整，二者分开建模。
 - **借券与杠杆推迟。** [Reg SHO](https://www.sec.gov/investor/pubs/regsho.htm)的 locate、逐日借券可用量、[借费和抵押金](https://www.interactivebrokers.com/en/pricing/short-sale-cost.php)、召回、强制回补、股息补偿、保证金变化及隔夜缺口须独立验证。卖空成交量、存量空头头寸和[交割失败](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)都不能代替当时的可借库存。[每日重置杠杆基金](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec)也不能用现货累计收益乘倍数代替。
 
+### 分层利息的复核口径
+
+按[美国 IBKR 利息页](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)美国 Pro 美元档和[计算页](https://www.interactivebrokers.com/en/pricing/pricing-calculations-int.php)核价，仅作假设示例。选单一证券账户，美元、可计息、无融资与卖空抵押、无其他账户分区、不参加存款划转计划。3.64% 为所查费率页的门槛以上示例。[计算程序](audit/interest.py)分别复核该页标注 2026-12-11、Greenwich 地区的三例余额。当净值与现金分别为 2 万与 5 千、8 万与 2 万、32 万与 8 万美元时，以现金为分母的混合年利率依次为 0%、1.456%、3.185%，全部吻合。没有查询用户账户。
+
+1. 令 `N` 为账户美元净值、`C` 为期末已交收的计息口径现金。此范围的日计提额为 `max(C−10,000,0) × r × min(N/100,000,1) / 360`，每档取至近一美分。刚好半美分时官方示例不足以确认舍入方向，代码停止。美元存款划转计划所列分母为 365，未并入。币种门槛、保证金和不同主体要另核。
+2. 成交日至交收期间，计息余额、可以买入的资金和可提取现金分别处理。按计算页，买方计息到交收，卖方从交收起才有资格。日计提会影响交易余额，未计入已交收现金，月结时冲回计提并转正式余额，金额可能修订。费率页写次月第三个工作日过账。须按账户核实过账与可用时钟，保守方案只动用已入账、可用且未预留的钱。
+3. **两处文件内的冲突。** 费率页尾段的简例直接对 10,000 美元计算 383 美元，和同页零息首档不相容。它也没有采用本次所见的 3.64%。保留分层表与可交叉检查的对照，排除该简例。计算页下方仍用美股 T+2 说明交收时间，不能用它确定今日的周期。历史交收另依据规则日期和[日历验证](#卖出到买入的日期检验)。
+
+[固定余额试算](RESULTS.md#平均现金一样为什么利息会不同)用于判别收益归因。日净值、利率、门槛和账户所属主体都须按实际日期另取。没有可靠历史费表时，无息敏感性不能冒充已还原的客户净收益。
+
 ### 早期股数与开盘规则的证据
 
 [委托大小核查](RESULTS.md#一万美元的开盘委托有多大)只用前一日价格估算预算。标准单位、最小下单量、能否进入竞价、是否参与定价和能否按开盘价成交分别留证。一个符号可以在多个交易中心交易。非主场的首笔成交不自动成为主场开盘价。
