@@ -1,0 +1,171 @@
+source_row,side,symbol,flow_date,company,before,after,link_fund,link_period,position,title,review
+0,add,VRT,2026-03-20,Vertiv,2025-12-31,2026-03-31,IVV,2026-03-31,167,"Vertiv Holdings Co., Class A",title
+0,drop,MTCH,2026-03-20,Match Group,2025-12-31,2026-03-31,IVV,2025-12-31,290,"Match Group, Inc.",title
+1,add,LITE,2026-03-20,Lumentum,2025-12-31,2026-03-31,IVV,2026-03-31,110,"Lumentum Holdings, Inc.",title
+1,drop,MOH,2026-03-20,Molina Healthcare,2025-12-31,2026-03-31,IVV,2025-12-31,302,"Molina Healthcare, Inc.",title
+2,add,COHR,2026-03-20,Coherent Corp.,2025-12-31,2026-03-31,IVV,2026-03-31,147,Coherent Corp.,title
+2,drop,LW,2026-03-20,Lamb Weston,2025-12-31,2026-03-31,IVV,2025-12-31,269,"Lamb Weston Holdings, Inc.",title
+3,add,SATS,2026-03-20,EchoStar,2025-12-31,2026-03-31,IVV,2026-03-31,353,"EchoStar Corp., Class A",title
+3,drop,PAYC,2026-03-20,Paycom,2025-12-31,2026-03-31,IVV,2025-12-31,349,"Paycom Software, Inc.",title
+4,add,CIEN,2026-02-06,Ciena,2025-12-31,2026-03-31,IVV,2026-03-31,280,Ciena Corp.,title
+5,add,CRH,2025-12-19,CRH,2025-09-30,2025-12-31,IVV,2025-12-31,486,CRH plc,title
+5,drop,LKQ,2025-12-19,LKQ Corporation,2025-09-30,2025-12-31,IVV,2025-09-30,122,LKQ Corp.,title
+6,add,CVNA,2025-12-19,Carvana,2025-09-30,2025-12-31,IVV,2025-12-31,93,"Carvana Co., Class A",title
+6,drop,SOLS,2025-12-19,Solstice Advanced Materials,2025-09-30,2025-12-31,IJR,2025-12-31,509,Solstice Advanced Materials Inc,spinoff_IJR_only
+7,add,FIX,2025-12-19,Comfort Systems USA,2025-09-30,2025-12-31,IVV,2025-12-31,114,"Comfort Systems USA, Inc.",title
+7,drop,MHK,2025-12-19,Mohawk Industries,2025-09-30,2025-12-31,IVV,2025-09-30,296,"Mohawk Industries, Inc.",title
+8,add,ARES,2025-12-10,Ares Management,2025-09-30,2025-12-31,IVV,2025-12-31,40,"Ares Management Corp., Class A",title
+9,add,SNDK,2025-11-26,Sandisk,2025-09-30,2025-12-31,IVV,2025-12-31,389,Sandisk Corp.,title
+10,drop,EMN,2025-11-03,Eastman Chemical Co.,2025-09-30,2025-12-31,IVV,2025-09-30,483,Eastman Chemical Co.,title
+12,drop,KMX,2025-10-30,CarMax,2025-09-30,2025-12-31,IVV,2025-09-30,158,"CarMax, Inc.",title
+14,add,EME,2025-09-19,Emcor,2025-06-30,2025-09-30,IVV,2025-09-30,485,"EMCOR Group, Inc.",title
+14,drop,ENPH,2025-09-19,Enphase Energy,2025-06-30,2025-09-30,IVV,2025-06-30,155,"Enphase Energy, Inc.",title
+15,add,HOOD,2025-09-19,Robinhood Markets,2025-06-30,2025-09-30,IVV,2025-09-30,29,"Robinhood Markets, Inc., Class A",title
+15,drop,CZR,2025-09-19,Caesars Entertainment,2025-06-30,2025-09-30,IVV,2025-06-30,379,"Caesars Entertainment, Inc.",title
+16,add,APP,2025-09-19,AppLovin,2025-06-30,2025-09-30,IVV,2025-09-30,339,"AppLovin Corp., Class A",title
+16,drop,MKTX,2025-09-19,MarketAxess,2025-06-30,2025-09-30,IVV,2025-06-30,179,"MarketAxess Holdings, Inc.",title
+17,add,IBKR,2025-08-27,Interactive Brokers,2025-06-30,2025-09-30,IVV,2025-09-30,22,"Interactive Brokers Group, Inc., Class A",title
+18,add,XYZ,2025-07-22,"Block, Inc.",2025-06-30,2025-09-30,IVV,2025-09-30,498,"Block, Inc., Class A",title
+19,add,TTD,2025-07-17,The Trade Desk,2025-06-30,2025-09-30,IVV,2025-09-30,141,"Trade Desk, Inc. (The), Class A",title
+20,add,DDOG,2025-07-08,Datadog,2025-06-30,2025-09-30,IVV,2025-09-30,212,"Datadog, Inc., Class A",title
+21,add,COIN,2025-05-16,Coinbase,2025-03-31,2025-06-30,IVV,2025-06-30,363,"Coinbase Global, Inc., Class A",title
+22,add,DASH,2025-03-21,DoorDash,2024-12-31,2025-03-31,IVV,2025-03-31,78,"DoorDash, Inc., Class A",title
+22,drop,BWA,2025-03-21,BorgWarner,2024-12-31,2025-03-31,IVV,2024-12-31,465,"BorgWarner, Inc.",title
+23,add,TKO,2025-03-21,TKO Group Holdings,2024-12-31,2025-03-31,IVV,2025-03-31,206,"TKO Group Holdings, Inc., Class A",title
+23,drop,TFX,2025-03-21,Teleflex,2024-12-31,2025-03-31,IVV,2024-12-31,110,"Teleflex, Inc.",title
+24,add,WSM,2025-03-21,"Williams-Sonoma, Inc.",2024-12-31,2025-03-31,IVV,2025-03-31,196,"Williams-Sonoma, Inc.",title
+24,drop,CE,2025-03-21,Celanese,2024-12-31,2025-03-31,IVV,2024-12-31,188,Celanese Corp.,title
+25,add,EXE,2025-03-21,Expand Energy,2024-12-31,2025-03-31,IVV,2025-03-31,77,Expand Energy Corp.,title
+25,drop,FMC,2025-03-21,FMC Corporation,2024-12-31,2025-03-31,IVV,2024-12-31,470,FMC Corp.,title
+26,add,APO,2024-12-20,Apollo Global Management,2024-09-30,2024-12-31,IVV,2024-12-31,278,"Apollo Global Management, Inc.",title
+26,drop,QRVO,2024-12-20,Qorvo,2024-09-30,2024-12-31,IVV,2024-09-30,425,"Qorvo, Inc.",title
+27,add,WDAY,2024-12-20,"Workday, Inc.",2024-09-30,2024-12-31,IVV,2024-12-31,494,"Workday, Inc., Class A",title
+27,drop,AMTM,2024-12-20,Amentum,2024-09-30,2024-12-31,IVV,2024-09-30,116,"Amentum Holdings, Inc.",title
+28,add,LII,2024-12-20,Lennox International,2024-09-30,2024-12-31,IVV,2024-12-31,168,"Lennox International, Inc.",title
+29,add,TPL,2024-11-25,Texas Pacific Land Corporation,2024-09-30,2024-12-31,IVV,2024-12-31,81,Texas Pacific Land Corp.,title
+30,drop,BBWI,2024-09-30,Bath & Body Works,2024-06-30,2024-09-30,IVV,2024-06-30,462,"Bath & Body Works, Inc.",quarter_end
+32,add,PLTR,2024-09-20,Palantir Technologies,2024-06-30,2024-09-30,IVV,2024-09-30,234,"Palantir Technologies, Inc., Class A",title
+32,drop,AAL,2024-09-20,American Airlines Group,2024-06-30,2024-09-30,IVV,2024-06-30,303,"American Airlines Group, Inc.",title
+33,add,DELL,2024-09-20,Dell Technologies,2024-06-30,2024-09-30,IVV,2024-09-30,468,"Dell Technologies, Inc., Class C",title
+33,drop,ETSY,2024-09-20,Etsy,2024-06-30,2024-09-30,IVV,2024-06-30,413,"Etsy, Inc.",title
+34,add,ERIE,2024-09-20,Erie Indemnity,2024-06-30,2024-09-30,IVV,2024-09-30,308,"Erie Indemnity Co., Class A",title
+34,drop,BIO,2024-09-20,Bio-Rad Laboratories,2024-06-30,2024-09-30,IVV,2024-06-30,173,"Bio-Rad Laboratories, Inc., Class A",title
+35,add,KKR,2024-06-21,KKR,2024-03-31,2024-06-30,IVV,2024-06-30,133,"KKR & Co., Inc.",title
+35,drop,RHI,2024-06-21,Robert Half International,2024-03-31,2024-06-30,IVV,2024-03-31,231,"Robert Half, Inc.",title
+36,add,CRWD,2024-06-21,CrowdStrike,2024-03-31,2024-06-30,IVV,2024-06-30,23,"Crowdstrike Holdings, Inc., Class A",title
+36,drop,CMA,2024-06-21,Comerica,2024-03-31,2024-06-30,IVV,2024-03-31,140,"Comerica, Inc.",title
+37,add,GDDY,2024-06-21,GoDaddy,2024-03-31,2024-06-30,IVV,2024-06-30,238,"GoDaddy, Inc., Class A",title
+37,drop,ILMN,2024-06-21,Illumina,2024-03-31,2024-06-30,IVV,2024-03-31,139,"Illumina, Inc.",title
+38,add,VST,2024-05-07,Vistra,2024-03-31,2024-06-30,IVV,2024-06-30,320,Vistra Corp.,title
+39,drop,XRAY,2024-04-02,Dentsply International,2024-03-31,2024-06-30,IVV,2024-03-31,147,"Dentsply Sirona, Inc.",Dentsply_Sirona
+40,drop,VFC,2024-04-02,VF Corporation,2024-03-31,2024-06-30,IVV,2024-03-31,225,VF Corp.,title
+43,add,SMCI,2024-03-15,Supermicro,2023-12-31,2024-03-31,IVV,2024-03-31,234,"Super Micro Computer, Inc.",title
+43,drop,WHR,2024-03-15,Whirlpool Corporation,2023-12-31,2024-03-31,IVV,2023-12-31,212,Whirlpool Corp.,title
+44,add,DECK,2024-03-15,Deckers Brands,2023-12-31,2024-03-31,IVV,2024-03-31,50,Deckers Outdoor Corp.,Deckers_Outdoor
+44,drop,ZION,2024-03-15,Zions Bancorporation,2023-12-31,2024-03-31,IVV,2023-12-31,20,Zions Bancorp NA,title
+45,add,UBER,2023-12-15,Uber,2023-09-30,2023-12-31,IVV,2023-12-31,90,"Uber Technologies, Inc.",title
+45,drop,SEE,2023-12-15,Sealed Air,2023-09-30,2023-12-31,IVV,2023-09-30,413,Sealed Air Corp.,title
+46,add,JBL,2023-12-15,Jabil,2023-09-30,2023-12-31,IVV,2023-12-31,37,"Jabil, Inc.",title
+46,drop,ALK,2023-12-15,Alaska Air Group,2023-09-30,2023-12-31,IVV,2023-09-30,209,"Alaska Air Group, Inc.",title
+47,add,BLDR,2023-12-15,Builders FirstSource,2023-09-30,2023-12-31,IVV,2023-12-31,176,"Builders FirstSource, Inc.",title
+47,drop,SEDG,2023-12-15,SolarEdge,2023-09-30,2023-12-31,IVV,2023-09-30,361,"SolarEdge Technologies, Inc.",title
+48,add,HUBB,2023-10-17,Hubbell,2023-09-30,2023-12-31,IVV,2023-12-31,355,"Hubbell, Inc.",title
+48,drop,OGN,2023-10-17,Organon & Co.,2023-09-30,2023-12-31,IVV,2023-09-30,321,Organon & Co.,title
+49,add,LULU,2023-10-17,Lululemon Athletica,2023-09-30,2023-12-31,IVV,2023-12-31,111,"Lululemon Athletica, Inc.",title
+50,drop,DXC,2023-10-02,DXC Technology,2023-09-30,2023-12-31,IVV,2023-09-30,372,DXC Technology Co.,title
+52,add,BX,2023-09-15,Blackstone,2023-06-30,2023-09-30,IVV,2023-09-30,246,"Blackstone, Inc., Class A",title
+52,drop,LNC,2023-09-15,Lincoln National Corporation,2023-06-30,2023-09-30,IVV,2023-06-30,148,Lincoln National Corp.,title
+53,add,ABNB,2023-09-15,Airbnb,2023-06-30,2023-09-30,IVV,2023-09-30,184,"Airbnb, Inc., Class A",title
+53,drop,NWL,2023-09-15,Newell Brands,2023-06-30,2023-09-30,IVV,2023-06-30,179,"Newell Brands, Inc.",title
+54,add,KVUE,2023-08-24,Kenvue,2023-06-30,2023-09-30,IVV,2023-09-30,348,"Kenvue, Inc.",title
+54,drop,AAP,2023-08-24,Advance Auto Parts,2023-06-30,2023-09-30,IVV,2023-06-30,141,"Advance Auto Parts, Inc.",title
+55,add,PANW,2023-06-16,Palo Alto Networks,2023-03-31,2023-06-30,IVV,2023-06-30,500,"Palo Alto Networks, Inc.",title
+55,drop,DISH,2023-06-16,DISH Network,2023-03-31,2023-06-30,IVV,2023-03-31,90,"DISH Network Corp., Class A",title
+56,add,AXON,2023-05-03,Axon Enterprise,2023-03-31,2023-06-30,IVV,2023-06-30,188,"Axon Enterprise, Inc.",title
+57,add,FICO,2023-03-17,Fair Isaac,2022-12-31,2023-03-31,IVV,2023-03-31,83,Fair Isaac Corp.,title
+57,drop,LUMN,2023-03-17,Lumen Technologies,2022-12-31,2023-03-31,IVV,2022-12-31,242,"Lumen Technologies, Inc.",title
+58,add,BG,2023-03-14,Bunge Global,2022-12-31,2023-03-31,IVV,2023-03-31,64,Bunge Ltd.,title
+59,add,PODD,2023-03-14,Insulet,2022-12-31,2023-03-31,IVV,2023-03-31,305,Insulet Corp.,title
+60,drop,VNO,2023-01-04,Vornado Realty Trust,2022-12-31,2023-03-31,IVV,2022-12-31,409,Vornado Realty Trust,title
+62,add,STLD,2022-12-21,Steel Dynamics,2022-09-30,2022-12-31,IVV,2022-12-31,118,"Steel Dynamics, Inc.",title
+63,add,FSLR,2022-12-16,First Solar,2022-09-30,2022-12-31,IVV,2022-12-31,156,"First Solar, Inc.",title
+64,drop,MBC,2022-12-16,MasterBrand,2022-09-30,2022-12-31,IJR,2022-12-31,601,Masterbrand Inc,spinoff_IJR_only
+66,add,ACGL,2022-10-31,Arch Capital Group,2022-09-30,2022-12-31,IVV,2022-12-31,235,Arch Capital Group Ltd.,title
+67,add,TRGP,2022-10-11,Targa Resources,2022-09-30,2022-12-31,IVV,2022-12-31,461,Targa Resources Corp.,title
+68,add,PCG,2022-09-30,PG&E,2022-06-30,2022-09-30,IVV,2022-12-31,35,PG&E Corp.,quarter_end_later_ID
+69,add,EQT,2022-09-30,EQT Corporation,2022-06-30,2022-09-30,IVV,2022-12-31,288,EQT Corp.,quarter_end_later_ID
+70,add,CSGP,2022-09-16,CoStar Group,2022-06-30,2022-09-30,IVV,2022-09-30,32,"CoStar Group, Inc.",title
+70,drop,PVH,2022-09-16,PVH,2022-06-30,2022-09-30,IVV,2022-06-30,428,PVH Corp,title
+71,add,INVH,2022-09-16,Invitation Homes,2022-06-30,2022-09-30,IVV,2022-09-30,234,"Invitation Homes, Inc.",title
+71,drop,PENN,2022-09-16,Penn National Gaming,2022-06-30,2022-09-30,IVV,2022-06-30,11,Penn National Gaming Inc,title
+72,drop,UA,2022-06-17,Under Armour,2022-03-31,2022-06-30,IVV,2022-03-31,102,Under Armour Inc,March_2022_class_price
+73,add,KDP,2022-06-17,Keurig Dr Pepper,2022-03-31,2022-06-30,IVV,2022-06-30,467,Keurig Dr Pepper Inc,title
+73,drop,UAA,2022-06-17,Under Armour (Class A),2022-03-31,2022-06-30,IVV,2022-03-31,117,Under Armour Inc,March_2022_class_price
+74,add,ON,2022-06-17,ON Semiconductor,2022-03-31,2022-06-30,IVV,2022-06-30,411,ON Semiconductor Corp,title
+74,drop,IPGP,2022-06-17,IPG Photonics,2022-03-31,2022-06-30,IVV,2022-03-31,293,IPG Photonics Corp,title
+75,add,VICI,2022-06-07,Vici Properties,2022-03-31,2022-06-30,IVV,2022-06-30,382,VICI Properties Inc,title
+78,add,CPT,2022-04-01,Camden Property Trust,2022-03-31,2022-06-30,IVV,2022-06-30,299,Camden Property Trust,title
+79,add,MOH,2022-03-01,Molina Healthcare,2021-12-31,2022-03-31,IVV,2022-03-31,358,Molina Healthcare Inc,title
+80,add,NDSN,2022-02-14,Nordson Corporation,2021-12-31,2022-03-31,IVV,2022-03-31,4,Nordson Corp,title
+83,add,SBNY,2021-12-17,Signature Bank,2021-09-30,2021-12-31,IVV,2021-12-31,442,Signature Bank/New York NY,title
+83,drop,LEG,2021-12-17,Leggett & Platt,2021-09-30,2021-12-31,IVV,2021-09-30,425,Leggett & Platt Inc,title
+85,add,SEDG,2021-12-17,SolarEdge,2021-09-30,2021-12-31,IVV,2021-12-31,291,SolarEdge Technologies Inc,title
+85,drop,HBI,2021-12-17,Hanesbrands,2021-09-30,2021-12-31,IVV,2021-09-30,133,Hanesbrands Inc,title
+86,add,FDS,2021-12-17,FactSet,2021-09-30,2021-12-31,IVV,2021-12-31,331,FactSet Research Systems Inc,title
+86,drop,WU,2021-12-17,Western Union,2021-09-30,2021-12-31,IVV,2021-09-30,86,Western Union Co/The,title
+87,add,EPAM,2021-12-13,EPAM Systems,2021-09-30,2021-12-31,IVV,2021-12-31,5,EPAM Systems Inc,title
+88,add,MTCH,2021-09-17,Match Group,2021-06-30,2021-09-30,IVV,2021-09-30,317,Match Group Inc,title
+88,drop,PRGO,2021-09-17,Perrigo,2021-06-30,2021-09-30,IVV,2021-06-30,268,Perrigo Co PLC,title
+89,add,CDAY,2021-09-17,Ceridian,2021-06-30,2021-09-30,IVV,2021-09-30,229,Ceridian HCM Holding Inc,title
+89,drop,UNM,2021-09-17,Unum,2021-06-30,2021-09-30,IVV,2021-06-30,296,Unum Group,title
+90,add,BRO,2021-09-17,Brown & Brown,2021-06-30,2021-09-30,IVV,2021-09-30,364,Brown & Brown Inc,title
+90,drop,NOV,2021-09-17,National Oilwell Varco,2021-06-30,2021-09-30,IVV,2021-06-30,186,NOV Inc,renamed_NOV
+91,add,TECH,2021-08-27,Bio-Techne,2021-06-30,2021-09-30,IVV,2021-09-30,354,Bio-Techne Corp,title
+92,add,MRNA,2021-07-20,Moderna,2021-06-30,2021-09-30,IVV,2021-09-30,204,Moderna Inc,title
+93,drop,HFC,2021-06-03,HollyFrontier,2021-03-31,2021-06-30,IVV,2021-03-31,298,HollyFrontier Corp,title
+95,add,CRL,2021-05-13,Charles River Laboratories,2021-03-31,2021-06-30,IVV,2021-06-30,4,Charles River Laboratories International Inc,title
+96,add,PTC,2021-04-19,PTC,2021-03-31,2021-06-30,IVV,2021-06-30,396,PTC Inc,title
+97,add,NXPI,2021-03-19,NXP,2020-12-31,2021-03-31,IVV,2021-03-31,167,NXP Semiconductors NV,title
+97,drop,FLS,2021-03-19,Flowserve,2020-12-31,2021-03-31,IVV,2020-12-31,257,Flowserve Corp,title
+98,add,PENN,2021-03-19,Penn National Gaming,2020-12-31,2021-03-31,IVV,2021-03-31,8,Penn National Gaming Inc,title
+98,drop,SLG,2021-03-19,SL Green Realty,2020-12-31,2021-03-31,IVV,2020-12-31,208,SL Green Realty Corp,title
+99,add,GNRC,2021-03-19,Generac Holdings,2020-12-31,2021-03-31,IVV,2021-03-31,176,Generac Holdings Inc,title
+99,drop,XRX,2021-03-19,Xerox,2020-12-31,2021-03-31,IVV,2020-12-31,314,Xerox Holdings Corp,title
+100,add,CZR,2021-03-19,Caesars Entertainment,2020-12-31,2021-03-31,IVV,2021-03-31,106,Caesars Entertainment Inc,title
+100,drop,VNT,2021-03-19,Vontier,2020-12-31,2021-03-31,IVV,2020-12-31,165,Vontier Corp,title
+101,add,MPWR,2021-02-11,Monolithic Power Systems,2020-12-31,2021-03-31,IVV,2021-03-31,405,Monolithic Power Systems Inc,title
+102,add,TRMB,2021-01-20,Trimble,2020-12-31,2021-03-31,IVV,2021-03-31,216,Trimble Inc,title
+103,add,ENPH,2021-01-06,Enphase Energy,2020-12-31,2021-03-31,IVV,2021-03-31,136,Enphase Energy Inc,title
+104,add,TSLA,2020-12-18,Tesla,2020-09-30,2020-12-31,IVV,2020-12-31,298,Tesla Inc,title
+107,add,POOL,2020-10-06,Pool Corporation,2020-09-30,2020-12-31,IVV,2020-12-31,37,Pool Corp,title
+108,add,ETSY,2020-09-18,Etsy,2020-06-30,2020-09-30,IVV,2020-09-30,359,Etsy Inc,title
+108,drop,HRB,2020-09-18,H&R Block,2020-06-30,2020-09-30,IVV,2020-06-30,136,H&R Block Inc,title
+109,add,TER,2020-09-18,Teradyne,2020-06-30,2020-09-30,IVV,2020-09-30,101,Teradyne Inc,title
+109,drop,COTY,2020-09-18,Coty,2020-06-30,2020-09-30,IVV,2020-06-30,205,Coty Inc,title
+110,add,CTLT,2020-09-18,Catalent,2020-06-30,2020-09-30,IVV,2020-09-30,443,Catalent Inc,title
+110,drop,KSS,2020-09-18,Kohl's,2020-06-30,2020-09-30,IVV,2020-06-30,225,Kohl's Corp,title
+111,add,BIO,2020-06-19,Bio-Rad Laboratories,2020-03-31,2020-06-30,IVV,2020-06-30,158,Bio-Rad Laboratories Inc,title
+111,drop,ADS,2020-06-19,Alliance Data Systems,2020-03-31,2020-06-30,IVV,2020-03-31,172,Alliance Data Systems Corp,title
+112,add,TDY,2020-06-19,Teledyne,2020-03-31,2020-06-30,IVV,2020-06-30,397,Teledyne Technologies Inc,title
+112,drop,HOG,2020-06-19,Harley-Davidson,2020-03-31,2020-06-30,IVV,2020-03-31,268,Harley-Davidson Inc,title
+113,add,TYL,2020-06-19,Tyler Technologies,2020-03-31,2020-06-30,IVV,2020-06-30,128,Tyler Technologies Inc,title
+113,drop,JWN,2020-06-19,Nordstrom,2020-03-31,2020-06-30,IVV,2020-03-31,97,Nordstrom Inc,title
+114,add,WST,2020-05-21,West Pharmaceutical Services,2020-03-31,2020-06-30,IVV,2020-06-30,66,West Pharmaceutical Services Inc,title
+114,drop,HP,2020-05-21,Helmerich & Payne,2020-03-31,2020-06-30,IVV,2020-03-31,425,Helmerich & Payne Inc,title
+115,add,DPZ,2020-05-11,Domino's Pizza,2020-03-31,2020-06-30,IVV,2020-06-30,375,Domino's Pizza Inc,title
+115,drop,CPRI,2020-05-11,Capri Holdings,2020-03-31,2020-06-30,IVV,2020-03-31,377,Capri Holdings Ltd,title
+116,add,DXCM,2020-05-11,Dexcom,2020-03-31,2020-06-30,IVV,2020-06-30,149,DexCom Inc,title
+117,drop,M,2020-04-03,Macy's,2020-03-31,2020-06-30,IVV,2020-03-31,134,Macy's Inc,title
+122,drop,XEC,2020-03-02,Cimarex Energy,2019-12-31,2020-03-31,IVV,2019-12-31,432,Cimarex Energy Co,title
+123,add,PAYC,2020-01-27,Paycom,2019-12-31,2020-03-31,IVV,2020-03-31,253,Paycom Software Inc,title
+124,add,LYV,2019-12-20,Live Nation Entertainment,2019-09-30,2019-12-31,IVV,2019-12-31,126,Live Nation Entertainment Inc,title
+124,drop,AMG,2019-12-20,Affiliated Managers Group,2019-09-30,2019-12-31,IVV,2019-09-30,119,Affiliated Managers Group Inc,title
+125,add,ZBRA,2019-12-20,Zebra Technologies,2019-09-30,2019-12-31,IVV,2019-12-31,493,Zebra Technologies Corp,title
+125,drop,TRIP,2019-12-20,TripAdvisor,2019-09-30,2019-12-31,IVV,2019-09-30,487,TripAdvisor Inc,title
+126,add,STE,2019-12-20,Steris,2019-09-30,2019-12-31,IVV,2019-12-31,395,STERIS PLC,title
+126,drop,MAC,2019-12-20,Macerich,2019-09-30,2019-12-31,IVV,2019-09-30,79,Macerich Co/The,title
+127,add,ODFL,2019-12-06,Old Dominion Freight Line,2019-09-30,2019-12-31,IVV,2019-12-31,492,Old Dominion Freight Line Inc,title
+128,add,WRB,2019-12-04,W. R. Berkley Corporation,2019-09-30,2019-12-31,IVV,2019-12-31,393,WR Berkley Corp,title
+129,add,NOW,2019-11-20,ServiceNow,2019-09-30,2019-12-31,IVV,2019-12-31,41,ServiceNow Inc,title
+130,add,LVS,2019-10-02,Las Vegas Sands,2019-09-30,2019-12-31,IVV,2019-12-31,12,Las Vegas Sands Corp,title
+130,drop,NKTR,2019-10-02,Nektar Therapeutics,2019-09-30,2019-12-31,IVV,2019-09-30,414,Nektar Therapeutics,title
