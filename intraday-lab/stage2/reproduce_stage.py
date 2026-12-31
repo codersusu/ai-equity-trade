@@ -78,6 +78,8 @@ def prepare(download, workers, full):
         # standard reducer and the earlier-registered ETF eligibility list.
         execute("dynamic_io.py", "--prime", "--workers", min(workers, 2), *extra)
     execute("bars.py", "--workers", workers, *extra)
+    if full:
+        execute("resolution_io.py", *extra)
 
 
 def compare_files(folder, reference):

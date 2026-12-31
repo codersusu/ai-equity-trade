@@ -2,8 +2,8 @@
 
 The published ordinal eligibility file restricts storage only. Before
 any trading simulation the dated history must independently reproduce it.
---prime allows a cold full build to read each monthly download for both
-the main experiment and this diagnostic without retaining the raw file.
+--prime allows a cold full build to share each download with the main
+experiment and the five-minute diagnostic without retaining the raw file.
 """
 import argparse
 from collections import Counter
@@ -121,7 +121,8 @@ def verify_month(m, basket):
     return table
 
 
-def run(download=False, workers=1, prime=False, only="all", first=ALL_MONTHS[0], last=ALL_MONTHS[-1]):
+def run(download=False, workers=1, prime=False, only="all", first=ALL_MONTHS[0], last=ALL_MONTHS[-1],
+        also_resolution=False):
     FOLDER.mkdir(parents=True, exist_ok=True)
     basket = names()
     assert sorted(basket) == ALL_MONTHS
@@ -149,6 +150,10 @@ def run(download=False, workers=1, prime=False, only="all", first=ALL_MONTHS[0],
             try:
                 if prime and not (bars.MONTHLY/(m+".json")).exists():
                     bars.month_job(r, source)
+                if prime or also_resolution:
+                    import resolution_io as res
+                    if m in res.MONTHS and not res.valid(m):
+                        res.extract(r, source)
                 table, info = extract(m, source, basket[m])
                 target = FOLDER/(m+".parquet")
                 table.to_parquet(target, index=False, compression="zstd")
@@ -177,6 +182,7 @@ if __name__ == "__main__":
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--download", action="store_true")
     cli.add_argument("--prime", action="store_true")
+    cli.add_argument("--also-resolution", action="store_true")
     cli.add_argument("--only", choices=["all", "local", "remote"], default="all")
     cli.add_argument("--first", choices=ALL_MONTHS, default=ALL_MONTHS[0])
     cli.add_argument("--last", choices=ALL_MONTHS, default=ALL_MONTHS[-1])
