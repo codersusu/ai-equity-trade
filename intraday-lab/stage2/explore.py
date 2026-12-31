@@ -165,6 +165,23 @@ def time_grids():
     return data
 
 
+def roster_changes():
+    """Conditional counts overlap. A lost rank is distinct from a missing baseline."""
+    manifest = (HOME/"results.sha256").read_text()
+    if "  test/grid_failures.csv\n" not in manifest:
+        return {}
+    source = pd.read_csv(RESULTS/"test"/"grid_failures.csv")
+    data = {}
+    for (name, pool), t in source.groupby(["rule", "pool"]):
+        x = t.set_index("signal")
+        before, after = x.loc[1], x.loc[5]
+        assert before.common == after.common
+        data.setdefault(name, {})[pool] = [int(n) for n in (
+            before.plans-before.common, before["rank"], after.plans-after.common,
+            after.opening_history, after.daily_history)]
+    return data
+
+
 def stock_reports():
     """Linked evidence for the original one-minute orders in each clock comparison."""
     manifest = (HOME/"results.sha256").read_text()
@@ -246,6 +263,7 @@ def payload(upto=False):
         result["grids"] = time_grids()
         if result["grids"]:
             result["stockReports"] = stock_reports()
+            result["gridChanges"] = roster_changes()
         result["sizes"] = retail_sizes()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")

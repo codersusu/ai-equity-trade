@@ -184,6 +184,7 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <p class="note">前四行是同一份留出期行情。第一项是信号用的分钟数，第二项是成交时钟。1 分钟在 09:46 买入，5 分钟在 09:50 买入，均计划在 15:55 卖出。后两行来自 2026 年另一数据源，均为五分钟。每行独立投入 3 万美元。</p>
 <div class="local"><label>规则<select id="gridRule"></select></label><label>候选名单<select id="gridRoster"></select></label></div>
 <p class="note" id="gridNote" aria-live="polite"></p>
+<p class="note" id="gridChanges" hidden></p>
 <div class="hscroll" tabindex="0" aria-label="不同数据粒度与成交时钟，窄屏可横向滚动"><table id="gridResults">
 <thead><tr><th>信号和成交</th><th>基准累计</th><th>往返</th><th>加压并延迟</th><th>去五日</th><th>去首位公司</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
 <p class="note">去首位公司指去掉对日收益正贡献合计最多的发行人，不补仓。去五日和去首位公司分别按基准账户计算。五分钟信号对历史成交频率的要求更宽，可能换掉大部分候选。</p>
@@ -482,6 +483,14 @@ function auditTables(){
    const k=$("gridRule").value,p=$("gridRoster").value;
    const rows=db.grids[k][p],x=rows[2];
    $("gridNote").textContent="同一留出期，1 分钟信号有 "+x[6]+" 笔计划，改用 5 分钟信号后有 "+x[7]+" 笔，其中 "+x[5]+" 笔选中了同一天的同一只股票。";
+   const changes=db.gridChanges?.[k]?.[p];
+   $("gridChanges").hidden=!changes;
+   if(changes){
+    const [lost,rank,added,open,daily]=changes;
+    const removed=lost?"原名单减少 "+lost+" 笔，其中 "+rank+" 笔仍合格但跌出前三。":"原名单没有少单。";
+    const extra=added?"新增 "+added+" 笔，其中 "+open+" 笔缺少原要求的历史开盘记录，"+daily+" 笔缺少全天记录。两项可重叠。":"没有新增。";
+    $("gridChanges").textContent=removed+extra;
+   }
    tableBody("gridResults").innerHTML=rows.map((r,i)=>{
     return "<tr>"+html("td",names[i])+currency(r[0])+html("td",r[1])+r.slice(2,5).map(currency).join("")+html("td",r[8])+"</tr>";
    }).join("");
