@@ -135,20 +135,23 @@ MISSED = "date symbol entry_min reason".split()
 
 
 def replay(observations, slots, which, case="base"):
+    return replay_days(observations, slots, case, CAL.dates, window_days(which), due(case == "historical"))
+
+
+def replay_days(observations, slots, case, dates, select, settle_idx):
+    """Same cash calculation on an explicit sequence of exchange days."""
     if case not in CASES:
         raise ValueError(case)
-    select = window_days(which)
     scheduled = defaultdict(list)
     for x in observations:
         if select[0] <= x.plan.day <= select[-1]:
             scheduled[x.plan.day].append(x)
-    settle_idx = due(case == "historical")
     cash = equity = 10_000. if case == "10k" else 30_000.
     pending = defaultdict(float)
     trade, days, miss = [], [], []
     delayed = case in {"late", "stress_late"}
     for i in select:
-        day = CAL.dates[i]
+        day = dates[i]
         cash += pending.pop(i, 0.)
         assert abs(equity-cash-sum(pending.values())) < 1e-5
         opening_cash = cash

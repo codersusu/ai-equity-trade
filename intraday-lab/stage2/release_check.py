@@ -40,7 +40,7 @@ def primary(root):
     trades = []
     for w in ["develop", "validate", "test"]:
         folder = "test" if w == "test" else "validate"
-        t = pd.read_csv(root/folder/w/"trades.csv.gz", keep_default_na=False, dtype={"event": str})
+        t = pd.read_csv(root/folder/w/"trades.csv.gz", keep_default_na=False, dtype={"event": str}, low_memory=False)
         trades.append(t[t.rule.eq("N.up")])
     ids = pd.read_csv(root/"test/stock_links.csv.gz", keep_default_na=False)
     on = ["rule", "symbol", "date", "window"]

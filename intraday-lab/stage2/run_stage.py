@@ -59,7 +59,8 @@ def evaluate_window(scope, which, main, single, peers, groups):
     full = pd.concat(ledgers, ignore_index=True)
     full.to_parquet(private/f"{which}_ledger.parquet", compression="zstd", index=False)
     for k in ["trades", "missed"]:
-        combined = pd.concat(out[k], ignore_index=True)
+        # Empty per-rule miss frames need not participate in dtype inference.
+        combined = pd.concat([frame for frame in out[k] if len(frame)] or out[k][:1], ignore_index=True)
         publish(combined, folder/f"{k}.csv.gz", precision="%.12g")
     for k in ["regimes", "concentration"]:
         publish(pd.DataFrame(out[k]), folder/f"{k}.csv.gz")

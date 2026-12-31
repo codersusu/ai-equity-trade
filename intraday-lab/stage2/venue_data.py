@@ -144,12 +144,12 @@ def extract(raw, center, selected):
     return table, dict(rows=count, matches=len(events), minutes=len(table))
 
 
-def locations(file):
-    return FOLDER/(file+".parquet"), FOLDER/(file+".csv")
+def locations(file, folder=FOLDER):
+    return folder/(file+".parquet"), folder/(file+".csv")
 
 
-def reduce_file(r, selected, download, resume):
-    target, mark = locations(r.file)
+def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN, original_source=PARENT/"print_inputs.csv"):
+    target, mark = locations(r.file, folder)
     panel = sha256("\n".join(selected.key).encode()).hexdigest()
     if resume and target.exists() and mark.exists():
         a = pd.read_csv(mark)
@@ -169,10 +169,10 @@ def reduce_file(r, selected, download, resume):
         digest = sha256(raw.getbuffer()).hexdigest()
     else:
         raise FileNotFoundError(f"No public file {r.file}, use --download")
-    if PIN.exists() and pd.read_csv(PIN).set_index("file").at[r.file, "sha256"] != digest:
+    if pin.exists() and pd.read_csv(pin).set_index("file").at[r.file, "sha256"] != digest:
         raise ValueError(f"{r.file}: raw archive changed")
     if r.center == "N":
-        original = pd.read_csv(PARENT/"print_inputs.csv").set_index("file")
+        original = pd.read_csv(original_source).set_index("file")
         assert original.at[r.file, "sha256"] == digest
     print("verified bytes", r.file, round(time.monotonic()-start, 1), flush=True)
     try:
