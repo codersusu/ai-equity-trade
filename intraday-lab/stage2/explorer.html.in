@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; font-src 'none'; base-uri 'none'; form-action 'none'">
+<title>日内交易 · 策略复核表</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152e3b;--muted:#4b606a;--hair:#d1dcdf;--paper:#fff;--bg:#f4f6f5;--pos:#006858;--neg:#9e3b21;--sea:#e3f2ef;--royal:#375887}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.6 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1190px,96%);margin:0 auto 34px}
+a{color:var(--pos);text-underline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3vw,34px);line-height:1.35;letter-spacing:.02em}
+h2{font-size:20px;line-height:1.45}h3{font-size:16px}
+header{padding:27px 2px 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.meta{color:var(--pos);font-size:13px;font-weight:600;letter-spacing:.105em;margin-bottom:6px}
+.note,small,footer,summary{font-size:13.5px;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding-top:6px}
+nav button,.tab,select{font:inherit;min-height:42px}
+button,input,select{cursor:pointer;color:inherit}
+button,select{border:1px solid var(--hair);border-radius:6px;background:white;padding:7px 13px}
+button{font:inherit;font-weight:500}button:hover,select:hover{border-color:var(--pos)}
+:focus-visible{outline:3px solid #4773ab;outline-offset:3px}
+nav button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.panel{margin:0 0 15px;border:1px solid var(--hair);background:var(--paper);border-radius:12px}
+.filters{display:grid;grid-template-columns:1fr 1.65fr 1.2fr 1.35fr;gap:14px;padding:14px 19px}
+label{color:var(--muted);font-size:13px;font-weight:500;min-width:0}
+select{display:block;color:var(--ink);font-weight:500;font-size:15px;width:100%;margin-top:4px;padding-left:9px;white-space:nowrap;text-overflow:ellipsis}
+#stageBlurb{padding:0 19px 13px}
+.viz{padding:20px 21px 14px}
+.lead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+#rationale{margin-top:5px;max-width:83ch}
+#members summary{cursor:pointer;color:var(--pos);font-weight:600;line-height:2.2}
+#members p{padding:0 0 7px;font-size:14px;max-width:84ch;overflow-wrap:anywhere}
+.statline{display:grid;grid-template-columns:repeat(5,1fr);margin:19px 0 16px;padding:13px 0;border-block:1px solid var(--hair)}
+.statline span{display:block;font-size:13px;color:var(--muted)}
+.statline strong{font-family:Arial,sans-serif;font-size:clamp(20px,2.4vw,27px);line-height:1.5;font-weight:600}
+.statline>div{padding-left:20px;border-left:1px solid var(--hair)}
+.statline>div:first-child{padding-left:0;border-left:none}
+.positive{color:var(--pos)}.negative{color:var(--neg)}
+.detail{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(265px,1fr);gap:30px}
+#compare{width:100%;font-size:14px;min-height:36px;margin-top:0}
+.plotHead{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.plotHead label{display:flex;align-items:center;gap:9px;white-space:nowrap}
+#legend{display:flex;flex-wrap:wrap;gap:4px 18px;margin:9px 0 0;font-size:13px}
+#legend span::before{display:inline-block;width:25px;content:"";vertical-align:middle;border-top:3px solid;margin-right:6px}
+#legend span+span::before{border-top-style:dashed;border-width:2px}
+.primary{color:var(--pos)}.peer{color:var(--royal)}
+svg{width:100%;height:auto;display:block;touch-action:pan-y}
+svg text{font-family:Arial,sans-serif;fill:var(--muted);font-size:12px}
+#month{display:block;width:100%;margin:2px 0 5px;accent-color:var(--pos)}
+#readout{min-height:28px;display:flex;flex-wrap:wrap;gap:2px 15px;font-size:14px}
+.side{padding-left:22px;border-left:1px solid var(--hair)}
+#steps{display:grid;grid-template-columns:1fr auto;gap:5px 16px;margin:10px 0 14px}
+#steps dt{color:var(--muted)}dd{margin:0;text-align:right;font-weight:500}
+#annual{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 15px}
+#annual div{min-width:59px}
+#annual b{display:block;font:600 16px/1.45 Arial,sans-serif}
+#gate{padding-top:10px;border-top:1px solid var(--hair);font-size:14px}
+#gate b{display:block;line-height:1.7}
+#gate p{color:var(--muted);margin:4px 0}
+#gate summary{cursor:pointer;font-weight:600}
+.explain{color:var(--muted);padding:11px 0 0;font-size:13.5px}
+.tableHead{padding:18px 20px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.tableHead p{margin-top:3px}.tableHead label{font-size:14px}.tableHead select{width:auto;display:inline;margin:0 0 0 7px;font-size:14px;min-height:38px}
+.hscroll{width:100%;overflow-x:auto;border-radius:0 0 12px 12px}
+table{width:100%;border-collapse:separate;border-spacing:0;font:14.5px/1.5 Arial,"Noto Sans CJK SC",sans-serif;text-align:right;white-space:nowrap}
+th,td{padding:10px 14px;vertical-align:middle;border-top:1px solid #e1e8e9}
+th{color:var(--muted);font-size:13.5px;font-weight:500;background:#f2f6f6}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;padding-left:20px;font-weight:600;background:white}
+th:first-child{background:#f2f6f6}
+#accounts thead th:nth-child(2),#accounts tbody td:nth-child(2){text-align:left}
+tbody tr[aria-selected=true] td{background:var(--sea)}
+tbody tr:hover td{background:#eff6f6}
+#accounts td button{font:600 15px/1.3 Arial,sans-serif;border:none;background:none;text-decoration:underline;text-underline-offset:4px;color:var(--pos);padding:0;text-align:left}
+#accounts tbody tr{cursor:pointer}
+#singles{padding:19px 20px}
+#singles summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
+#singles p{margin-top:7px}#singles select{width:auto;margin:9px 0 14px;display:inline}
+#source{border-top:1px solid var(--hair);padding:12px 0 0}#source p{margin:5px 0}
+footer a{display:inline-block;margin:7px 22px 0 0}
+@media(max-width:860px){.filters{grid-template-columns:1fr 1.7fr}.detail{grid-template-columns:1fr;gap:20px}.side{border:none;border-top:1px solid var(--hair);padding:15px 0 0}.statline>div{padding-left:10px}}
+@media(max-width:600px){h1{font-size:clamp(19px,5.25vw,24px);text-wrap:balance}main{width:95%}header{padding:16px 3px 14px}nav{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}nav button{padding:5px 3px;font-size:13px;min-height:44px;line-height:1.28;text-wrap:balance}.viz,#singles,.tableHead{padding:15px 13px}
+.filters{padding:11px 13px;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:8px}
+#pickRule,#pickFamily{grid-column:span 2}
+select{min-height:44px;padding-left:6px;font-size:15px}
+#stageBlurb{padding:0 13px 11px}.statline{grid-template-columns:repeat(6,1fr);row-gap:14px}
+.statline>div{grid-column:span 2;padding-left:5px}.statline>div:nth-child(n+4){grid-column:span 3}
+.statline>div:nth-child(4){padding-left:0;border-left:0}.statline span{font-size:12px}.statline strong{font-size:19px}
+.plotHead label{width:100%}#compare{min-height:43px}#month{height:28px}
+th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
+#accounts td button{min-height:33px}#source{padding:10px 4px 0}
+}
+@media print{body{background:white}main{width:100%}.filters,nav,#month,#compare,#singles{display:none}.panel{break-inside:avoid}.detail{display:block}.hscroll{overflow:visible}table{font-size:10px}th,td{padding:5px}}
+</style></head>
+<body><main>
+<header>
+<div><div class="meta">INTRADAY LAB　/　<span id="version"></span></div>
+<h1>换个资产池，日内交易还赚钱吗？</h1></div>
+<nav id="tabs" aria-label="历史区间"></nav>
+</header>
+<section class="panel" aria-label="查看设置">
+<div class="filters">
+<label id="pickFamily">研究方向<select id="family"></select></label>
+<label id="pickRule">策略和资产池<select id="rule"></select></label>
+<label>成交情景<select id="cost"></select></label>
+<label>账户表排序<select id="sort"><option value="order">按研究分组</option><option value="total_pct">累计收益较高</option><option value="sharpe">夏普较高</option><option value="max_dd_pct">回撤较小</option><option value="active">交易天数较多</option></select></label>
+</div>
+<p class="note" id="stageBlurb"></p>
+</section>
+<section class="panel viz" id="focus" aria-labelledby="heading">
+<div class="lead"><h2 id="heading"></h2><span class="note" id="dates"></span></div>
+<p class="note" id="rationale"></p>
+<details id="members"><summary>查看资产池和下单方式</summary><p id="universe"></p></details>
+<div class="statline" id="stats"></div>
+<div class="detail">
+<div><div class="plotHead"><h3>月末累计收益</h3><label>对照<select id="compare"></select></label></div>
+<div id="legend"></div>
+<svg id="chart" role="img" aria-label="月末累计收益率"></svg>
+<label for="month" id="readout"></label><input id="month" type="range" min="0" value="0" aria-label="选择月末或期初">
+<p class="note" id="chartNote"></p>
+</div>
+<div class="side">
+<h3>账户明细</h3><dl id="steps"></dl>
+<h3>分年收益</h3><div id="annual"></div>
+<div id="gate"></div>
+</div></div>
+<p class="explain" id="caseNotes"></p>
+</section>
+<section class="panel" aria-labelledby="tableTitle">
+<div class="tableHead"><div><h2 id="tableTitle"></h2><p class="note">选一行查看账户。去五日指移除五个最赚钱交易日的贡献，其他日的收益保留。</p></div><button id="all">显示全部账户</button></div>
+<div class="hscroll" tabindex="0" aria-label="账户结果表，窄屏可横向滚动"><table id="accounts">
+<thead><tr><th>编号</th><th>规则与资产池</th><th>累计</th><th>年化</th><th>夏普</th><th>最大回撤</th><th>活跃日</th><th>往返</th><th>去五日</th></tr></thead><tbody></tbody></table></div>
+</section>
+<details class="panel" id="singles"><summary>四种规则分别应用到 39 只 ETF 的结果</summary>
+<p class="note">这里有 156 个单标的对照。均按各自 3 万美元基准账户核算，不随上方成本选项改变。训练期按净夏普选一只，名单跨期固定。单标的结果不能事后替换主账户。</p>
+<label>选择规则　<select id="singleRule"><option value="B">三只指数同涨后直接买这一只</option><option value="M">换月</option><option value="V">波动带</option><option value="F">议息前</option></select></label>
+<div class="hscroll" tabindex="0" aria-label="单标的复核结果，窄屏可横向滚动"><table id="assets"><thead><tr><th>基金</th><th>训练期选中</th><th>开发累计</th><th>验证累计</th><th id="lastAsset">留出累计</th><th>本期年化</th><th>本期夏普</th><th>本期活跃日</th><th>本期去五日</th></tr></thead><tbody></tbody></table></div>
+</details>
+<footer id="source">
+<p>税前、只做多、不使用杠杆，收盘前退出。每个账户按相同本金独立起算，现金未计利息。除注明外，收益计入佣金、规费和模型估算的买卖价差与滑点。年化按 252 个交易日复利，夏普以零增量回报为基准。各账户不可相加。</p>
+<p>分钟线不能还原历史买卖盘、排队和实际成交。部分日历和标的已在较早的研究中出现。历史留出不能替代前瞻模拟。此页只读，数据内嵌，无账户连接或下单功能。</p>
+<a href="https://github.com/codersusu/ai-equity-trade/tree/@@REVISION@@/intraday-lab/stage2" rel="noopener noreferrer" target="_blank">打开 GitHub 研究记录</a>
+<a href="https://github.com/codersusu/ai-equity-trade/blob/@@REVISION@@/intraday-lab/stage2/PLAN.md" rel="noopener noreferrer" target="_blank">查阅信号、费用和筛选规则</a>
+</footer></main>
+<script type="application/json" id="research">@@DATA@@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("research").textContent), stages=Object.keys(db.views), ids=Object.keys(db.rules), costs=Object.keys(db.scenarios);
+let period=stages.at(-1), chosen="B.3", follow=true, compare="stress", chartBox;
+const groups={"all":"全部研究方向","B":"首小时共振择强","X":"个股放量突破","M":"换月效应","V":"动态波动带","F":"议息前漂移","N":"公司披露","P":"指数与股债再平衡","H":"重要信息日"};
+const starts={develop:"2015–19",validate:"2020–22",test:"2023–26 Q1"};
+const raw={B:"B.3",X:"X.65",M:"M.QQQ",F:"F.SPY",V:"V.SPY"};
+const descriptions={
+ B:"SPY、QQQ、IWM 首小时都上涨，买候选池内同期涨幅最大的一只。10:31 入场，15:56 退出。",
+ X:"开盘前 5 分钟上涨，15 分钟末价突破前 5 分钟高点，盘初成交额至少为历史中位数的两倍。按相对成交额买前三只，09:46 至 15:55。",
+ M:"月末最后一个和月初前三个实际交易日，在正常时长交易日 09:35 买入，15:55 卖出。",
+ V:"每半小时检查是否同时超过历史波动带上界和成交量加权均价。首次满足后一分钟买入，首次不满足后一分钟退出，最迟 15:55。",
+ F:"定期议息日 09:35 买入，13:50 离场，避开声明后的直接跳变。",
+ "N.up":"前夜至 09:15 有 8-K 第 2.02 项披露，开盘跳空上涨 2% 至 20%，盘初放量并走强，09:46 买入，15:55 退出。",
+ "N.down":"同样要求隔夜业绩披露，低开 2% 至 20% 后盘初放量反弹。09:46 买入，15:55 退出。",
+ "N.break":"只在有隔夜业绩披露的股票间做放量突破。09:46 买入，15:55 退出。",
+ "N.eps":"季报正式披露后，用单季稀释每股收益同比变化除以历史变化的标准差。至少 1 倍才考虑，09:46 至 15:55。",
+ "N.buy":"董事或高管提交 Form 4 直接买入申报，金额至少 10 万美元。下一交易日 09:46 至 15:55，不能排除私下交易。",
+ "P.add":"核实变更公告后，在调入标普 500 前的调仓日 15:01 至 15:55 买调入股。不假设成交在收盘竞价。",
+ "P.drop":"对公告明确转入标普 400 或 600 的调出股，在指数变动生效日 09:35 买入，15:55 退出。",
+ "P.end":"月末最后交易日，如果截至上一交易日 SPY 本月回报落后 TLT 至少 2 个百分点，15:01 至 15:55 做多 SPY。",
+ "H.bls":"CPI 或非农公布日，09:44 末 SPY 和 TLT 均高于除息前收，QQQ 开盘后上涨，09:46 至 15:55 买 QQQ。",
+ "H.fed":"美联储定期议息日，三只核心 ETF 在声明后同步上涨，14:16 至 15:55 买 QQQ。",
+ "H.panic":"SPY 前一日下跌至少 2%，今日前 15 分钟三只核心 ETF 都上涨，09:46 至 15:55 买 SPY。"
+};
+const notes={base:"每侧价差及滑点合计按资产类别取 1、2、3 或 4 bp。每股佣金 0.005 美元，每单通常至少 1 美元，另计规费。",
+stress:"核心指数、行业与风格、细分产业与海外、个股每侧摩擦分别加到 3、6、8、10 bp，佣金和规费保留。",
+late:"保持决策与仓位规则，买入晚 4 分钟，卖出晚 2 分钟。使用基准费用。",
+stress_late:"入场晚 4 分钟，退出晚 2 分钟，同时采用加压后的单侧成本。",
+zero_commission:"仅免除佣金，保留价差、滑点、规费和退出中断罚金。",
+free:"取消佣金、规费、价差和滑点。仍保留资金、容量与退出中断罚金。",
+"10k":"将本金从 3 万降至 1 万美元，重新计算整数股、佣金与结算。",
+historical:"按当时的 T+3、T+2、T+1 结算规则近似重放。其余情景统一按现行 T+1。",
+half:"成交股数向下取整为原请求的一半，最低佣金照收。",
+partial:"实际买入量不超过当分钟成交量的 1%。卖出超出当分钟成交量的 1% 再扣 10 bp。这是成交压力测试。",
+outage5:"当日无法确认退出时，使用最后可见价再罚至少 50 bp，至少记亏 5%。并未模拟隔夜跳空的全部风险。",
+stock15:"将个股每侧摩擦提高到 15 bp，基金费用保留基准值。"};
+function opts(el,map,selected){
+ el.replaceChildren();
+ for(const [k,v] of Object.entries(map)){const o=document.createElement("option");o.value=k;o.textContent=v;el.append(o)}
+ if(Object.hasOwn(map,selected))el.value=selected;
+}
+const ruleName=k=>k+"　"+db.rules[k];
+const display=x=>x==null?"—":(Math.abs(x)<.005?0:x).toFixed(2).replace("-","−");
+const pct=x=>x==null?"—":(x>=.005?"+":"")+display(x)+"%";
+const color=x=>x>0?"positive":x<0?"negative":"";
+const cash=x=>(Math.abs(x)<.005?0:x).toLocaleString("zh-CN",{maximumFractionDigits:2,minimumFractionDigits:2}).replace("-","−");
+const shortP=x=>x<.0001?"< 0.0001":Number(x.toFixed(4)).toString();
+const slot=(k,s)=>ids.indexOf(k)*costs.length+costs.indexOf(s);
+const current=()=>db.views[period];
+const scenario=()=>$("cost").value;
+const stats=k=>current().metrics[k+"/"+scenario()];
+const filtered=()=>ids.filter(x=>$("family").value==="all"||x.startsWith($("family").value+"."));
+const html=(tag,s,cls="")=>"<"+tag+' class="'+cls+'">'+s+"</"+tag+">";
+const tableBody=id=>$(id).querySelector("tbody");
+function syncOptions(){
+ const names=filtered();
+ if(!names.includes(chosen))chosen=names[0];
+ opts($("rule"),Object.fromEntries(names.map(k=>[k,ruleName(k)])),chosen);
+}
+function anchor(){
+ const other=raw[chosen[0]];
+ const same=scenario();
+ const ref={};
+ if(same!=="base")ref.base="本策略基准";
+ if(same!=="stress")ref.stress="本策略加压";
+ if(other&&other!==chosen)ref.original=other+" 同成本";
+ if(follow)compare=ref.original?"original":same==="base"?"stress":"base";
+ if(!Object.hasOwn(ref,compare))compare=Object.keys(ref)[0];
+ opts($("compare"),ref,compare);
+ return compare==="original"?[other,same]:[chosen,compare];
+}
+function draw(){
+ const view=current(), alt=anchor(), mainIndex=slot(chosen,scenario()), refIndex=slot(...alt);
+ const first=[0,...view.monthly[mainIndex]], second=[0,...view.monthly[refIndex]];
+ const all=[...first,...second], n=first.length-1, box=$("chart");
+ const w=Math.max(225,Math.floor(box.getBoundingClientRect().width)), h=w<390?205:237;
+ const hi=Math.max(...all), lo=Math.min(...all);
+ const rough=(hi-lo||1)/4.3, exponent=Math.pow(10,Math.floor(Math.log10(rough)));
+ const step=[1,2,2.5,5,10].find(d=>d*exponent>=rough)*exponent;
+ const floor=Math.floor(lo/step)*step, ceil=lo===hi?floor+step:Math.ceil(hi/step)*step;
+ const rr=w-12, ll=w<390?52:58;
+ const xx=i=>ll+i*(rr-ll)/n;
+ const yy=y=>h-29-(h-48)*(y-floor)/(ceil-floor);
+ box.setAttribute("viewBox","0 0 "+w+" "+h);
+ box.setAttribute("aria-label",chosen+" 与 "+alt[0]+" 的月末累计收益率，至 "+view.end+" 分别为 "+pct(first[n])+" 和 "+pct(second[n]));
+ const axis=(x,y,t,a)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'">'+t+"</text>";
+ let svg="";
+ for(let j=0;j<=Math.round((ceil-floor)/step);j++){
+  const t=floor+j*step, y=yy(t);
+  svg+='<path d="M'+ll+" "+y+" H"+rr+'" stroke="'+(Math.abs(t)<1e-8?"#8ca2ac":"#dee6e6")+'"/>';
+  svg+=axis(ll-8,y+4,Number(t.toFixed(4)).toString().replace("-","−")+"%","end");
+ }
+ const parts=w<385?2:w<580?3:5;
+ for(let j=0;j<=parts;j++){
+  const i=Math.round(j*n/parts);
+  svg+=axis(xx(i),h-5,i?view.labels[i-1]:"起点",i===0?"start":i===n?"end":"middle");
+ }
+ function curve(data,ink,style){return '<polyline fill="none" stroke="'+ink+'" stroke-width="2.35" stroke-linejoin="round" '+style+' points="'+data.map((v,i)=>xx(i)+","+yy(v)).join(" ")+'"/>'}
+ svg+=curve(second,"#375887",'stroke-dasharray="6 4"')+curve(first,"#006858","");
+ box.innerHTML=svg+'<g id="markers"></g>';
+ $("legend").innerHTML=html("span",chosen+" · "+db.scenarios[scenario()],"primary")+html("span",alt[0]+" · "+db.scenarios[alt[1]],"peer");
+ chartBox={first,second,xx,yy,n,ll,rr,h,w};
+ const slider=$("month");slider.max=n;
+ if(+slider.value>n||slider.dataset.period!==period){slider.value=n;slider.dataset.period=period}
+ cursor();
+ $("chartNote").textContent="拖动滑块查看任意月末。曲线按月末取值，最大回撤和夏普按日末净值计算。";
+}
+function cursor(){
+ const {first,second,xx,yy,h}=chartBox, i=+$("month").value, x=xx(i);
+ const lab=i?current().labels[i-1]:"期初";
+ $("markers").innerHTML='<path d="M'+x+" 13 V"+(h-29)+'" stroke="#90a5ae" stroke-dasharray="3 3"/>'+
+  [second,first].map((s,k)=>'<circle cx="'+x+'" cy="'+yy(s[i])+'" r="'+(k?4:5)+'" fill="'+(k?"#006858":"#375887")+'"/>').join("");
+ $("readout").innerHTML=html("b",lab)+html("span","所选 "+pct(first[i]),"primary")+html("span","对照 "+pct(second[i]),"peer");
+ $("month").setAttribute("aria-valuetext",$("readout").innerText);
+}
+function universe(id){
+ const [family,key]=id.split("."), group=db.pools, slot=" 已结算现金按预留位置均分，每份使用 90%，未用份额保持现金。";
+ const sec="历史申报确定代码和行业，近期日内成交额中位数至少 2,000 万美元。盘初 15 分钟成交额至少 50 万美元。";
+ const top=" 每日最多买三只，单只预算为已结算现金的 30%。";
+ if(family==="B"&&key!=="fit"){
+  const all=["core","sector","style","industry","overseas"].flatMap(k=>group[k]);
+  return "候选池为 "+all.slice(0,Number(key)).join("、")+"。每天只买一只，使用已结算现金的 90%。";
+ }
+ if("BMVF".includes(family)){
+  if(group[key])return "固定成员为 "+group[key].join("、")+"。"+slot;
+  return "只买 "+(key==="fit"?db.fits[id]:key)+"，预算为已结算现金的 90%。";
+ }
+ if(family==="X")return ({"65":"第一阶段的固定 65 股，存在幸存者偏差。",sp:"按当日标普 500 历史名单选股，历史开盘成交额只统计在池日期。","100":"按此前的日成交额，从当日标普 500 取流动性最好的 100 只，另有流动性和开盘成交额下限。",sec:sec,ex:sec+"排除当日标普 500 成分股。"}[key])+" 按盘初 15 分钟成交额相对过去 20 个完整交易日中位数排序。"+top;
+ if(family==="N")return sec+(key==="eps"?"按标准化的季度每股收益变化排序。":key==="buy"?"按单笔合格申报的金额排序。":"按相对成交额排序。")+top;
+ if(family==="P"&&key!=="end")return "只取提前查到公告且通过价格、流动性筛选的股票，按此前日成交额中位数排序。"+top;
+ return "只买 "+(family==="P"||key==="panic"?"SPY":"QQQ")+"，使用已结算现金的 90%。";
+}
+function selection(){
+ const d=stats(chosen), v=current(), c=scenario();
+ $("heading").textContent=ruleName(chosen);
+ $("dates").textContent=v.start+" 至 "+v.end+"　"+v.sessions+" 个交易日";
+ let reason=descriptions[chosen]||descriptions[chosen[0]];
+ if(chosen==="B.fit")reason="三只核心指数基金首小时都上涨时，直接买入在开发期选出的 "+db.fits[chosen]+"。10:31 至 15:56。";
+ if(chosen.endsWith(".fit"))reason+=" 按 2015–2019 年净夏普从 39 只基金中选出，后续不换。";
+ $("rationale").textContent=reason;
+ $("universe").textContent=universe(chosen)+" 股数向下取整，订单上限按已结束的最近五分钟成交量的 1% 计算，09:35 入场时用前四分钟。";
+ $("stats").innerHTML=[["累计收益",pct(d.total_pct),color(d.total_pct)],["年化收益",pct(d.cagr_pct),color(d.cagr_pct)],["最大回撤",pct(d.max_dd_pct),""],["夏普比率",display(d.sharpe),""],["净盈亏（美元）",cash(d.net_usd),color(d.net_usd)]].map(x=>html("div",html("span",x[0])+html("strong",x[1],x[2]))).join("");
+ const entries=[["活跃日 / 往返笔数",d.active+" / "+d.trades],["未买入 / 未确认退出",d.missed+" / "+d.unresolved],["交易摩擦合计（美元）",cash(d.costs_usd)],["去掉最好五日",pct(d.ex_five_pct)],["去掉最好一年",pct(d.ex_year_pct)]];
+ $("steps").innerHTML=entries.map(x=>html("dt",x[0])+html("dd",x[1])).join("");
+ const annual=v.yearly[slot(chosen,c)];
+ $("annual").innerHTML=v.years.map((y,i)=>html("div",html("small",y+(y==="2026"?" Q1":""))+html("b",pct(annual[i]),color(annual[i])))).join("");
+ const note=$("gate");note.replaceChildren();
+ if(db.admission){
+  const g=db.admission[chosen];
+  const b=document.createElement("b"); b.textContent=g.passed?"达到历史初筛条件":"未达到模拟门槛";note.append(b);
+  const a=document.createElement("p");a.textContent="按原留出检验，Holm 校正 p "+(g.holm<.0001?"":"= ")+shortP(g.holm)+(g.failed.length?"。未通过"+g.failed.join("、")+"。":"。");note.append(a);
+  const detail=document.createElement("details");
+  detail.innerHTML="<summary>查看固定门槛</summary><p>验证盈利，留出至少交易 30 天，净年化不低于 3%，夏普不低于 1，42 项 Holm 校正 p 小于 0.05，三个完整年份中至少两年盈利。成本加压、延迟、两者并用、剔除最好五日和最佳年后均盈利。各情景没有无法确认的退出。切换查看情景不改变原判断。</p>";
+  note.append(detail);
+ }else note.textContent="本次预览仅含开发和验证数据。";
+ $("caseNotes").textContent=db.scenarios[c]+"　"+notes[c]+" 1 bp 等于 0.01%。";
+ draw();
+}
+function table(){
+ const names=filtered(), sort=$("sort").value;
+ if(sort!=="order")names.sort((a,b)=>(stats(b)[sort]??-Infinity)-(stats(a)[sort]??-Infinity));
+ $("tableTitle").textContent=current().name+"期 · "+db.scenarios[scenario()]+" · "+names.length+" 个账户";
+ $("all").hidden=names.length===ids.length;
+ const body=tableBody("accounts");body.replaceChildren();
+ for(const k of names){
+  const d=stats(k), row=document.createElement("tr");row.setAttribute("aria-selected",k===chosen);
+  const first=document.createElement("td"), button=document.createElement("button");
+  button.textContent=k;button.setAttribute("aria-label","查看 "+ruleName(k));first.append(button);row.append(first);
+  for(const [text,cls] of [[db.rules[k],""],[pct(d.total_pct),color(d.total_pct)],[pct(d.cagr_pct),color(d.cagr_pct)],[display(d.sharpe),""],[pct(d.max_dd_pct),""],[d.active,""],[d.trades,""],[pct(d.ex_five_pct),color(d.ex_five_pct)]]){
+   const cell=document.createElement("td");cell.className=cls;cell.textContent=text;row.append(cell);
+  }
+  row.addEventListener("click",()=>{chosen=k;$("rule").value=k;follow=true;selection();table();$("focus").scrollIntoView({block:"start"});$("heading").tabIndex=-1;$("heading").focus({preventScroll:true})});
+  body.append(row);
+ }
+}
+function funds(){
+ const s=$("singleRule").value, f=current().single;
+ const names=Object.keys(f).filter(k=>k.startsWith(s+".")).sort();
+ tableBody("assets").innerHTML=names.map(k=>{
+  const id=k.split(".")[1], a=f[k], selected=db.fits[s+".fit"]===id;
+  return "<tr>"+html("td",id)+html("td",selected?"是":"—","primary")+["develop","validate","test"].map(stage=>{const x=db.views[stage]?.single[k].total_pct;return html("td",pct(x),color(x))}).join("")+html("td",pct(a.cagr_pct),color(a.cagr_pct))+html("td",display(a.sharpe))+html("td",a.active)+html("td",pct(a.ex_five_pct),color(a.ex_five_pct))+"</tr>"
+ }).join("");
+}
+function repaint(){
+ for(const btn of $("tabs").children)btn.setAttribute("aria-pressed",btn.dataset.key===period);
+ const v=current(), cost=scenario();
+ const wins=ids.filter(k=>stats(k).total_pct>0).length;
+ $("stageBlurb").textContent=v.name+"期按"+db.scenarios[cost]+"估算，全部 42 个账户中 "+wins+" 个累计盈利。各账户独立使用 "+(cost==="10k"?"1":"3")+" 万美元。"+(period==="test"?"历史留出与第一阶段的部分日期重合。":period==="validate"?"先固定训练名单，再查看这三年。":"此段用于选择训练标的。");
+ selection();table();funds();
+}
+$("version").textContent=db.version;
+opts($("family"),groups,"all");syncOptions();opts($("cost"),db.scenarios,"base");
+for(const s of stages){
+ const btn=document.createElement("button");btn.dataset.key=s;btn.textContent=db.views[s].name+" "+starts[s];
+ btn.onclick=()=>{period=s;repaint()};$("tabs").append(btn);
+}
+$("all").onclick=()=>{$("family").value="all";syncOptions();table()};
+$("family").onchange=()=>{syncOptions();follow=true;repaint()};
+$("rule").onchange=()=>{chosen=$("rule").value;follow=true;repaint()};
+$("cost").onchange=()=>{follow=true;repaint()};
+$("sort").onchange=table;
+$("compare").onchange=()=>{follow=false;compare=$("compare").value;draw()};
+$("singleRule").onchange=funds;
+$("month").oninput=cursor;
+$("chart").onpointermove=ev=>{
+ const {w,ll,rr,n}=chartBox;const rect=$("chart").getBoundingClientRect();
+ const x=(ev.clientX-rect.left)*w/rect.width;
+ $("month").value=Math.min(n,Math.max(0,Math.round((x-ll)/(rr-ll)*n)));cursor()
+};
+repaint();
+new ResizeObserver(()=>draw()).observe($("chart").parentElement);
+</script>
+</body></html>
