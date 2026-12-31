@@ -16,6 +16,7 @@ from ledger import CAL, ETF_CLASS, PrintPair, costs, slots_for
 from panels import read_panel
 from pools import EQUITY, GROUPS
 from scoring import OUT, publish
+from venue_control import measurements
 import venue_data as source
 
 KEYS = ["date", "symbol", "minute"]
@@ -258,9 +259,10 @@ def run(root=OUT):
     changes, restore = review(orders, union, False)
     _, calendar = review(orders, union, True)
     stage = root/"test"
+    extra = measurements(wide, DATES, detail)
     for key, table in dict(coverage=evidence, signals=comparisons, summary=summaries, orders=restore,
-                           by_month=calendar, funds=detail, replacements=changes).items():
-        filename = "venues_"+key+(".csv.gz" if key in ("funds", "replacements") else ".csv")
+                           by_month=calendar, funds=detail, replacements=changes, **extra).items():
+        filename = "venues_"+key+(".csv.gz" if key in ("funds", "replacements", "previous", "paired") else ".csv")
         publish(table, stage/filename, precision="%.12g")
     print("Combined and checked", len(wide), "minute marks across", len(source.MONTHS), "months")
 

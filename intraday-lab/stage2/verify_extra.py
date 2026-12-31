@@ -540,6 +540,81 @@ def check_venues(root):
     print("Verified four-facility coverage, prices and eligible matched subsets")
 
 
+def check_venue_controls(root):
+    """Rebuild the prior-weekday contrasts only from released event records."""
+    f = root/"test"
+    funds = read(f/"venues_funds.csv.gz")
+    events = funds[funds.rule.isin(["M.QQQ", "B.3", "B.12", "B.30", "B.39"]) &
+                   funds.timing.eq("pooled") & funds.signal.isin(["pooled", "calendar"])].copy()
+    keys = ["rule", "date", "symbol"]
+    expected = events[events.period.eq("extension")].set_index(keys)
+    pairs = read(f/"venues_paired.csv.gz").set_index(keys)
+    history = read(f/"venues_previous.csv.gz")
+    assert pairs.index.is_unique and pairs.index.equals(expected.sort_index().index)
+    assert len(history) == len(pairs)*5 and not history.duplicated(keys+["weeks"]).any()
+    assert set(history.weeks) == set(range(5))
+    for col in ["gross_bp", "net_bp", "stress_bp"]:
+        agree(pairs[col], expected.loc[pairs.index, col])
+    assert (pd.to_datetime(history.date)-pd.to_datetime(history.reference)).dt.days.eq(7*history.weeks).all()
+    signals = {rule: set(g.date) for rule, g in events.groupby("rule")}
+    assert all(signals[s] == signals["B.3"] for s in ["B.12", "B.30", "B.39"])
+    # Full-day exclusions during March-November 2026, including the short Friday.
+    closed = {"2026-"+d for d in ["04-03", "05-25", "06-19", "07-03", "09-07", "11-26", "11-27"]}
+    assert history.reference.min() >= "2026-03-01" and history.date.max() <= "2026-11-30"
+    assert history.state.eq("closed").equals(history.reference.isin(closed))
+    for r in history.itertuples():
+        if r.weeks == 0:
+            assert r.state in ("signal", "missing") and r.reference in signals[r.rule]
+        elif r.reference in signals[r.rule]:
+            assert r.state == "triggered"
+        elif r.state != "closed":
+            assert r.state in ("quiet", "incomplete", "missing")
+            if r.rule == "M.QQQ":
+                assert r.state != "incomplete"
+        if r.state in ("signal", "quiet"):
+            assert np.isfinite(r.asset_bp+r.spy_bp)
+        if r.state == "missing":
+            assert not np.isfinite(r.asset_bp+r.spy_bp)
+        if r.symbol == "SPY":
+            agree(r.asset_bp, r.spy_bp)
+    for key, t in history.groupby(keys):
+        x = pairs.loc[key]
+        today = t[t.weeks.eq(0)].iloc[0]
+        prior = t[t.state.eq("quiet")]
+        agree([x.gross_bp, x.spy_bp, x.prior_bp, x.prior_spy_bp],
+              [today.asset_bp, today.spy_bp, prior.asset_bp.mean(), prior.spy_bp.mean()])
+        assert x.references == len(prior)
+        ok = len(prior) >= 2 and np.isfinite(x.net_bp+x.stress_bp+x.spy_bp)
+        assert bool(x.matched) == ok
+        market = today.spy_bp-prior.spy_bp.mean() if ok else np.nan
+        agree(x.market_bp, market)
+        for variant in ["gross", "net", "stress"]:
+            raw = (x[variant+"_bp"]-prior.asset_bp).mean() if ok else np.nan
+            agree([x[variant+"_timing_bp"], x[variant+"_adjusted_bp"]], [raw, raw-market])
+    summary = read(f/"venues_weekday.csv").set_index(["rule", "month"])
+    data = pairs.reset_index()
+    data["month"] = data.date.str[:7]
+    assert len(summary) == data.groupby(["rule", "month"]).ngroups+data.rule.nunique()
+    assert summary.index.is_unique
+    for (name, month), x in summary.iterrows():
+        full = data[data.rule.eq(name)]
+        if month != "overall":
+            full = full[full.month.eq(month)]
+        z = full[full.matched.eq(1)]
+        assert x.events == len(full) and x.matched == len(z)
+        agree([x.signal_net_bp, x.prior_bp, x.spy_change_bp, x.unmatched_net_bp],
+              [z.net_bp.mean(), z.prior_bp.mean(), z.market_bp.mean(),
+               full.loc[full.matched.eq(0), "net_bp"].mean()])
+        for col in [c for c in z.columns if c.endswith(("_timing_bp", "_adjusted_bp"))]:
+            agree(x[col], z[col].mean())
+        for col in ["net_bp", "net_adjusted_bp"]:
+            trimmed = z[col].sort_values().iloc[:-1]
+            remaining = [z.loc[z.month.ne(m), col].mean() for m in set(z.month)]
+            agree([x["ex_best_"+col], x["omit_month_min_"+col], x["omit_month_max_"+col]],
+                  [trimmed.mean(), min(remaining, default=np.nan), max(remaining, default=np.nan)])
+    print("Verified", len(pairs), "extension events against previous weekdays")
+
+
 def check_historical_members(root):
     f = root/"test"
     pop = read(f/"member_cells.csv.gz")
@@ -906,6 +981,7 @@ def verify(root):
     check_index(root)
     check_missing_exits(root)
     check_venues(root)
+    check_venue_controls(root)
     check_direct_quotes(root)
     check_conditional_quotes(root)
     check_trade_refs(root)
