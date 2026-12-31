@@ -40,11 +40,14 @@ def sample(root):
     return s
 
 
-def links(blob, cik, accession):
+def links(blob, cik, accession, *, earnings=True):
     html = blob.decode("utf-8", errors="replace")
     prefix = f"/Archives/edgar/data/{cik}/{accession.replace('-', '')}/"
     items = sorted(set(re.findall(r"\bItem\s+(\d+\.\d+):", as_text(blob))))
-    assert "2.02" in items
+    if earnings:
+        assert "2.02" in items
+    else:
+        assert set(items).intersection({"2.02", "7.01", "8.01"})
     result = []
     for row in re.findall(r"<tr\b.*?</tr>", html, flags=re.S | re.I):
         match = re.search(r'<a href="(?:/ix\?doc=)?(/Archives/edgar/data/[^"]+?)"', row)
