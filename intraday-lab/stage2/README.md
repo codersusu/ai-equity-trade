@@ -43,6 +43,19 @@
 
 [留出明细](results/test/summary.csv) · [逐日路径](results/test/test/daily.csv.gz) · [成交账本](results/test/test/trades.csv.gz) · [未成交](results/test/test/missed.csv.gz) · [置信区间](results/test/test/inference.csv) · [准入逐项判断](results/test/test/admission.csv)
 
+**允许各策略一起涨跌，结论会改变吗？** 原有 Holm 校正对相关性没有要求。另按每次相同的日期抽样，让持仓重叠、同时涨跌的策略保留相关性。以 20 日为一组重复两万次，42 个主账户中 N.up 的单侧 p 值从单项 0.0297 变为逐步校正后的 0.504。按 5 日或 60 日改算分别为 0.594、0.384。29 项换池或换标的比较单独成组，20 日口径最小的校正 p 值为 0.926。两组没有一项的双侧 95% 同时区间完全高于零。
+
+| 813 个交易日的日均净收益或同日差额 | 均值，bp | 组内同时区间，bp |
+|---|---:|---:|
+| 高开延续 N.up | +7.28 | −4.93 至 +19.49 |
+| 三只择强 B.3 | +2.84 | −2.75 至 +8.44 |
+| 换月 QQQ | +1.74 | −1.87 至 +5.36 |
+| 择强 12 只减 3 只 | −2.77 | −5.38 至 −0.16 |
+| 择强 39 只减 3 只 | −4.31 | −8.86 至 +0.23 |
+| 申报股突破减原 65 股突破 | −6.68 | −27.39 至 +14.03 |
+
+**可以排除多大的改善？** 对这批固定 ETF，扩大到 39 只后，区间上端接近零。个股比较的区间很宽，说明这段数据对它的约束弱得多。这里看的是含空仓日的日均算术收益，不能用来推算复利区间。三种组长的 [213 个单项检验值与原结果逐项一致](results/test/joint_inference.csv)。同时区间按原两组分别计算，不覆盖看到留出结果后才提出的其他试验。稀疏交易、极端盈亏集中或市场变化可能影响实际覆盖率。[方法与文献见登记第 42 节](PLAN.md)
+
 **把历史再向前推三年。** 在看到主结果后，用 2012–2014 年另做了 [18 项回溯](results/test/earlier_summary.csv)。当时 B.3 为 −3.34%，换月 QQQ 为 −6.99%，N.up 为 +5.43%，N.break 每年都亏。仅 4 项在基准下为正，压力下全部亏损。股票身份延迟一周没有明显改变这三条公告策略。早期电子申报和基金分钟记录覆盖有限，这是外部核查，不能用作新的事前检验。
 
 ## 扩池与择股分别贡献了什么
@@ -471,7 +484,7 @@ python reproduce_stage.py
 python -m unittest -q
 ```
 
-[主核算器](verify_stage.py)、[补充核算器](verify_extra.py)、[历史窗口和公告对照](verify_windows.py)、[滚动 ETF](verify_dynamic.py)、[扩池与排名](verify_breadth.py)、[公告股扩池](verify_pools.py)、[信号阈值](verify_edges.py)、[下单容量](verify_capacity.py)、[实际可见时间边界](verify_availability.py)、[五分钟与一分钟](verify_resolution.py)、[筛选条件变化](verify_grid.py)、[其他披露](verify_material.py)、[连续持仓与申报](verify_episodes.py)、[低成交额成交与执行质量](verify_turnover.py)、[纳斯达克年调](verify_ndx.py)、[日线成交额](verify_dollar.py)、[资金规模和联合压力](verify_joint.py)、[东京和多伦多](verify_pacific.py)及[日期与核价](verify_records.py)分别核对发布数据。按[发布清单](results.sha256)比对文件，复算训练赢家、现金账户、统计区间、连续路径、准入、29 项差额、名单、费用和成交核查。区块抽样按每个日期被重复抽到的次数计权。它们能检出账目和统计错误，不能证明原始行情真实。快速查看可用 `python verify_stage.py --fast` 跳过重复抽样。
+[主核算器](verify_stage.py)、[补充核算器](verify_extra.py)、[历史窗口和公告对照](verify_windows.py)、[滚动 ETF](verify_dynamic.py)、[扩池与排名](verify_breadth.py)、[成组检验与同时区间](verify_joint_inference.py)、[公告股扩池](verify_pools.py)、[信号阈值](verify_edges.py)、[下单容量](verify_capacity.py)、[实际可见时间边界](verify_availability.py)、[五分钟与一分钟](verify_resolution.py)、[筛选条件变化](verify_grid.py)、[其他披露](verify_material.py)、[连续持仓与申报](verify_episodes.py)、[低成交额成交与执行质量](verify_turnover.py)、[纳斯达克年调](verify_ndx.py)、[日线成交额](verify_dollar.py)、[资金规模和联合压力](verify_joint.py)、[东京和多伦多](verify_pacific.py)及[日期与核价](verify_records.py)分别核对发布数据。按[发布清单](results.sha256)比对文件，复算训练赢家、现金账户、统计区间、连续路径、准入、29 项差额、名单、费用和成交核查。区块抽样按每个日期被重复抽到的次数计权。它们能检出账目和统计错误，不能证明原始行情真实。快速查看可用 `python verify_stage.py --fast` 跳过重复抽样。
 
 **从公共历史档重建。** 可用 `python3 -I -S reproduce_stage.py budget` 在本地估算传输量。主试验约 49.03 GB，含补测的完整流程约 251.46 GB，含重复读取，未计重试、依赖包与可选原件核查。只复核上述结果无需传输这些原始数据。先确认各数据源的个人研究使用条件、本地空间与带宽。程序按月在内存处理股票分钟档和交易报告，保留复算所需的缩减档。默认单线程取数以降低峰值内存。每次传入新的空目录，避免两次构建同时改写同一个本地缓存。
 
