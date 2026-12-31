@@ -143,6 +143,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("midas.py", "--out", root)
     execute("dynamic_pool.py", "--out", root, *extra)
     execute("dynamic.py", "--out", root)
+    execute("historical_breadth.py", "--out", root)
     execute("validation_tape.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     for program in ("historical", "member_audit", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
@@ -227,6 +228,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
     execute("verify_dynamic.py", "--out", root)
+    execute("verify_breadth.py", "--out", root)
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
@@ -334,6 +336,7 @@ def main():
         execute("verify_extra.py")
         execute("verify_windows.py")
         execute("verify_dynamic.py")
+        execute("verify_breadth.py")
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
