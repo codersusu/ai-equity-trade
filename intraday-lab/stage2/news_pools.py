@@ -110,10 +110,12 @@ def grids(old):
         yield cal, month, g[SIGNALS], g[PRINTS]
 
 
-def build(old):
+def build(old, on_grid=None):
     plans = {(n, p): [] for n in NAMES for p in ("original", *POOLS)}
     checks, tags = [], {}
     for cal, month, grid, marks in grids(old):
+        if on_grid is not None:
+            on_grid(old, cal, grid, marks)
         dates = cal.dates
         for pair, picked, stats in rank(grid):
             plans[pair].extend(attach(picked, marks, pair[0]))
@@ -213,10 +215,10 @@ def explain(before, after, y, x):
                 new_bp=add, removed_bp=drop, difference_bp=change)
 
 
-def run(root=OUT):
-    main = build(False)
+def run(root=OUT, on_grid=None):
+    main = build(False, on_grid)
     checked = main_audit(main, root)
-    old = build(True)
+    old = build(True, on_grid)
     checked.extend(check(old, root, "earlier"))
     out = root/"test"
     publish(pd.DataFrame(checked), out/"rerank_controls.csv")

@@ -1,0 +1,52 @@
+"""Share one monthly feature read across four independent replays.
+
+Individual scripts still work without this runner. Only filtered rows and
+the corresponding prices (kept separately) survive the monthly loop. No
+cache is read or written across runs by this module. The full command
+compares the new bytes against the previous standalone runs.
+"""
+import argparse
+from collections import defaultdict
+from pathlib import Path
+
+import availability
+import gap_edges
+import news_pools
+import opening_capacity
+from scoring import OUT
+
+
+class Panels:
+    def __init__(self):
+        self.calendar = {}
+        self.samples = defaultdict(list)
+
+    def visit(self, old, cal, grid, marks):
+        self.calendar[old] = cal
+        for gate in (gap_edges.envelope, opening_capacity.broad):
+            sample = gap_edges.sample_month(cal, grid, marks, gate)
+            self.samples[gate, old].append(sample)
+
+    def streams(self, gate):
+        result = []
+        for old in (True, False):
+            sample = self.samples.pop((gate, old))
+            result.append(tuple(gap_edges.periods(old, self.calendar[old], sample)))
+        result.append(tuple(gap_edges.short_history(gate)))
+        return tuple(result)
+
+
+def run(root=OUT):
+    panels = Panels()
+    news_pools.run(root, on_grid=panels.visit)
+    gap_edges.run(root, panels.streams(gap_edges.envelope))
+    streams = panels.streams(opening_capacity.broad)
+    assert not panels.samples
+    opening_capacity.run(root, streams)
+    availability.run(root, streams)
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--out", type=Path, default=OUT)
+    run(cli.parse_args().out)

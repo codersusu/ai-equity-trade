@@ -5,9 +5,30 @@ import numpy as np
 import pandas as pd
 
 from opening_capacity import broad, ranked, top
+from gap_edges import envelope
+from replay_mornings import Panels
 
 
 class SizeAndHistory(unittest.TestCase):
+    def test_one_grid_separate_eligibility_and_price_rows(self):
+        days = pd.DatetimeIndex(["2022-01-03"])
+        cal = type("Fake", (), {"dates": days})
+        grid = self.grid.drop(columns="early").assign(o0=98.)
+        grid.index = list(range(5, 5+len(grid)))
+        prices = pd.DataFrame({"exit": -grid.index}, index=grid.index)
+        original = grid.copy()
+        panels = Panels()
+        panels.visit(False, cal, grid, prices)
+        pd.testing.assert_frame_equal(grid, original)
+        for gate in (envelope, broad):
+            selected, marks = panels.samples[gate, False][0]
+            self.assertNotIn("exit", selected.columns)
+            pd.testing.assert_frame_equal(marks, prices.loc[selected.index])
+        a = panels.samples[envelope, False][0][0]
+        b = panels.samples[broad, False][0][0]
+        self.assertTrue(set(a.symbol) < set(b.symbol))
+        self.assertTrue(a.sec.all())
+
     def setUp(self):
         symbols = list("ABCDEFXZ")
         self.grid = pd.DataFrame(dict(i=0, symbol=symbols, rich=True, gap=.05, early=.02, breakout=True,

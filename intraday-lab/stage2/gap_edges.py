@@ -53,17 +53,17 @@ def pick(sample, change):
     return ordered.groupby("date", sort=False).head(3).index
 
 
-def long_history(old, gate=envelope):
-    data, execution = [], []
-    for cal, month, grid, marks in pools.grids(old):
-        g = grid.loc[grid.rich].copy()
-        g["sec"] = g.rich & g.liquidity.ge(20e6) & g.cik.gt(0) & g.sic.gt(0)
-        g["early"] = g.c14/g.o0-1
-        e = gate(g, cal.dates)
-        data.append(e)
-        execution.append(marks.loc[e.index])
-        if month.endswith("-12"):
-            print("Morning controls through", month, flush=True)
+def sample_month(cal, grid, marks, gate):
+    """Keep these controls separate from the ranks and their price evidence."""
+    g = grid.loc[grid.rich].copy()
+    g["sec"] = g.rich & g.liquidity.ge(20e6) & g.cik.gt(0) & g.sic.gt(0)
+    g["early"] = g.c14/g.o0-1
+    e = gate(g, cal.dates)
+    return e, marks.loc[e.index]
+
+
+def periods(old, cal, samples):
+    data, execution = zip(*samples, strict=True)
     tape = pd.concat(data, ignore_index=True)
     prices = pd.concat(execution, ignore_index=True)
     assert tape.index.equals(prices.index)
@@ -75,6 +75,15 @@ def long_history(old, gate=envelope):
         orders = tape[tape.date.between(start, end)]
         cash = pools.settle_book(cal, window)
         yield window, days, orders, prices, cash
+
+
+def long_history(old, gate=envelope):
+    samples = []
+    for cal, month, grid, marks in pools.grids(old):
+        samples.append(sample_month(cal, grid, marks, gate))
+        if month.endswith("-12"):
+            print("Morning controls through", month, flush=True)
+    yield from periods(old, cal, samples)
 
 
 def short_history(gate=envelope):
@@ -192,8 +201,10 @@ def evaluate(root, inputs):
     return results, logs, universe, daily
 
 
-def run(root=OUT):
-    bundle = [evaluate(root, gen) for gen in (long_history(True), long_history(False), short_history())]
+def run(root=OUT, streams=None):
+    if streams is None:
+        streams = (long_history(True), long_history(False), short_history())
+    bundle = [evaluate(root, gen) for gen in streams]
     results, logs, universe, daily = [sum(parts, []) for parts in zip(*bundle, strict=True)]
     out = root/"test"
     publish(pd.DataFrame(results), out/"edges_summary.csv", precision="%.14g")

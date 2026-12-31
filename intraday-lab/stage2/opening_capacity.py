@@ -132,9 +132,10 @@ def examine(root, inputs):
     return results, logs, universe, daily, tests
 
 
-def run(root=OUT):
-    bundle = [examine(root, gen) for gen in
-              (long_history(True, broad), long_history(False, broad), short_history(broad))]
+def run(root=OUT, streams=None):
+    if streams is None:
+        streams = (long_history(True, broad), long_history(False, broad), short_history(broad))
+    bundle = [examine(root, gen) for gen in streams]
     results, logs, universe, daily, tests = [sum(parts, []) for parts in zip(*bundle, strict=True)]
     out = root/"test"
     publish(pd.DataFrame(results), out/"capacity_summary.csv", precision="%.14g")

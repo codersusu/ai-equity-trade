@@ -125,11 +125,13 @@ def apply(root, stream, overlay):
     return rows, logs, universe, daily
 
 
-def run(root=OUT):
+def run(root=OUT, streams=None):
     a = flags(source.run(root))
     coverage = evidence(a, root)
-    groups = [apply(root, stream, a) for stream in (
-        cap.long_history(True, cap.broad), cap.long_history(False, cap.broad), cap.short_history(cap.broad))]
+    if streams is None:
+        streams = (cap.long_history(True, cap.broad), cap.long_history(False, cap.broad),
+                   cap.short_history(cap.broad))
+    groups = [apply(root, stream, a) for stream in streams]
     results, logs, universe, daily = [sum(items, []) for items in zip(*groups, strict=True)]
     folder = root/"test"
     publish(coverage, folder/"availability_coverage.csv")

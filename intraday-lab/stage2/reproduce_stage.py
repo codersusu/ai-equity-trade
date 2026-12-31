@@ -169,7 +169,6 @@ def supplements(root, download, workers, reuse_prints):
     execute("nbbo_check.py", "--out", root)
     execute("earlier_io.py", "--workers", min(workers, 2), *extra)
     execute("earlier.py", "--out", root)
-    execute("news_pools.py", "--out", root)
     execute("release_coverage.py", "--out", root)
     execute("later_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("later.py", "--out", root)
@@ -178,10 +177,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("ndx_control.py", "--out", root)
     execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("summer.py", "--out", root)
-    execute("gap_edges.py", "--out", root)
-    execute("opening_capacity.py", "--out", root)
-    if (HOME/"filing_days.csv.gz").exists():
-        execute("availability.py", "--out", root)
+    execute("replay_mornings.py", "--out", root)
     if (HOME/"filing_exceptions.csv").exists():
         execute("filing_exceptions.py", "--out", root)
     execute("dollar_cross.py", "--out", root)
