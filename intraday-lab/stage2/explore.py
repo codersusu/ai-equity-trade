@@ -355,6 +355,40 @@ def start_months():
     return result
 
 
+def exposures():
+    """Published concentration cuts, plus prior-period daily mean comparisons."""
+    from market_mix import report, load, location
+    result, previous = {}, None
+    for window in STAGES:
+        rows = load(location(window)/"regimes.csv.gz")
+        holdings = load(location(window)/"concentration.csv.gz")
+        table = {(r["rule"], r["dimension"], r["level"]): r for r in rows}
+        assert len(table) == len(rows)
+        segment = result[window] = {k: {"market": {}, "group": [], "symbol": [], "change": {}}
+                                    for k in RULES}
+        for r in rows:
+            if r["dimension"] == "year":
+                continue
+            counts = [int(r[k]) for k in ("sessions", "active", "trades", "unresolved")]
+            rates = [float(r[k]) for k in ("gross_bp", "daily_bp", "total_pct")]
+            segment[r["rule"]]["market"][r["level"]] = counts+rates
+        for r in holdings:
+            fields = [r["name"], int(r["trades"]), int(r["events"])]
+            metrics = [float(r[k]) for k in ("gross_usd", "net_usd", "ex_group_pct")]
+            segment[r["rule"]][r["dimension"]].append(fields+metrics)
+        for a in segment.values():
+            assert len(a["market"]) == 5
+            for kind in ("group", "symbol"):
+                assert a[kind]
+                a[kind].sort(key=lambda row: (-row[4], row[0]))
+        if previous is not None:
+            for r in report(previous, table):
+                segment[r["rule"]]["change"][r["dimension"]] = [
+                    r[k] for k in ("change_bp", "within_bp", "mix_bp")]
+        previous = table
+    return result
+
+
 def triples():
     """Keep every roster, with rates in hundredths and p-value counts in 20,001."""
     data = pd.read_csv(RESULTS/"test/trio_paths.csv.gz", float_precision="round_trip")
@@ -398,6 +432,7 @@ def payload(upto=False):
         result["overhead"] = overhead()
         result["cash"] = cash_paths(view, result["overhead"])
         result["starts"] = start_months()
+        result["exposure"] = exposures()
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
         result["uniform"] = comparisons("uniform")

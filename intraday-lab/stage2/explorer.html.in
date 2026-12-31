@@ -85,6 +85,24 @@ tbody tr:hover td{background:#eff6f6}
 #markCounts{max-width:760px;margin:12px 0 0;white-space:normal;table-layout:fixed}
 #markCounts :is(td,th){padding:8px 5px}
 #markCounts :is(td,th):first-child{position:static;width:20%}
+#context .paired{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,470px),1fr));gap:22px 34px;margin-top:16px}
+#context table{table-layout:fixed;margin:10px 0;white-space:normal}
+#context :is(th,td){position:static;line-height:1.55;overflow-wrap:anywhere;padding:8px 3px}
+#context :is(td,th):first-child{padding-left:0;width:26%}
+#context .local label{max-width:none;flex-basis:100%}
+#context :is(select,button){font-size:16px;min-height:44px}
+#context .local{gap:7px}
+#context .local button{min-width:84px}
+#context dl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:5px 8px;margin:12px 0}
+#context dd{font-weight:600;overflow-wrap:anywhere}
+#context dt{color:var(--muted)}
+#context .divide td{border-top:1.2px solid var(--muted)}
+@media(max-width:540px){
+ #context :is(td,th){font-size:13px;padding:8px 1px}
+ #context :is(td,th):first-child{width:24%}
+ #context .local button{flex:1}
+ #context select{max-width:100%;text-overflow:ellipsis}
+}
 #starts .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));gap:15px 34px}
 #starts .local{align-items:flex-end}
 #starts .local label{max-width:290px}
@@ -258,6 +276,30 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 </thead><tbody></tbody></table>
 <p id="markCoverage" class="note"></p>
 <p class="note">当天到过包括收盘结算。每分钟结束时，只有全部未卖持仓都有该分钟的价格才估值。按收盘价标记持仓，不扣假设的提前卖出费用。缺价和分钟内的波动可能使实际回撤更深。</p>
+</details>
+<details class="panel audit" id="context" hidden><summary id="contextTitle">不同市况和标的的表现</summary>
+<p class="note">按原账户的基准成交计算，不随上方的成交情景改变。按日期和按标的分别拆解同一份净收益，不能把各组的收益率相加。</p>
+<div class="paired">
+<div>
+<h3>按 SPY 前 20 个交易日的表现分组</h3>
+<table id="stateReturns" aria-label="按前期波动率及涨跌分组，日均收益为基点"><thead>
+<tr><th>此前市况</th><th>持仓日数</th><th>日均毛利</th><th>日均净利</th></tr>
+</thead><tbody></tbody></table>
+<p class="note">持仓日数以该组总天数作分母。日均收益按基点计，含空仓日。按年化波动率分三组，再按前期日收益之和是否为负另分两组。两个维度各自覆盖所有交易日。</p>
+<p id="contextDelta"></p><p id="contextRisk" class="note"></p>
+</div>
+<div>
+<h3>拿掉某个标的或某一组，结果会怎样？</h3>
+<div class="local">
+<label>分组方式<select id="impactDim"><option value="symbol">交易代码</option><option value="group">行业或基金组别</option></select></label>
+<label>按净贡献从高到低排列<select id="impactName"></select></label>
+<button id="impactHigh" type="button">最高</button><button id="impactLow" type="button">最低</button>
+</div>
+<p id="impactText" aria-live="polite"></p>
+<dl id="impactStats"></dl>
+<p class="note">金额以美元计。从每日账户收益中剔除对应交易的净贡献后再复利。保留其余交易的原仓位，不补买其他标的。代码不一定对应同一家发行人。个股组别采用粗略的行业分类。</p>
+</div>
+</div>
 </details>
 <details class="panel audit" id="starts" hidden><summary id="startTitle">如果晚几个月开始交易</summary>
 <p class="note">每月首个交易日以 3 万美元重新开始。沿用当时的选股和下单计划，重算整股、费用和结算。选择账户与时间段后，下表同时显示两种成交情景，独立于上方情景设置。闲钱无息，未扣固定月费。</p>
@@ -525,6 +567,39 @@ function universe(id){
  if(family==="P"&&key!=="end")return "只取提前查到公告且通过价格、流动性筛选的股票，按此前日成交额中位数排序。"+top;
  return "只买 "+(family==="P"||key==="panic"?"SPY":"QQQ")+"，使用已结算现金的 90%。";
 }
+const classNames={core:"核心指数",sector:"行业 ETF",industry:"细分产业 ETF",style:"风格与宽基",overseas:"海外 ETF",Construction:"建筑",Finance_real_estate:"金融与房地产",Manufacturing:"制造",Mining:"采矿",Retail:"零售",Services:"服务",Transport_communications_utilities:"交通、通信和公用事业",Wholesale:"批发",Agriculture:"农林渔业",Unknown:"行业不明"};
+function exposure(){
+ const a=db.exposure?.[period]?.[chosen];
+ $("context").hidden=!a;
+ if(!a)return;
+ $("contextTitle").textContent=chosen+" · "+current().name+"期市况与收益集中度";
+ if(!$("context").open)return;
+ const labels={low:"低于 15%",medium:"15% 至不足 25%",high:"至少 25%",up:"持平或上涨",down:"下跌"};
+ tableBody("stateReturns").innerHTML=Object.entries(labels).map(([k,label])=>{
+  const [n,h,,,g,r]=a.market[k];
+  return html("tr",html("td",label)+html("td",h+" / "+n)+html("td",display(g),color(g))+html("td",display(r),color(r)),k==="up"?"divide":"");
+ }).join("");
+ const d=a.change.vol;
+ $("contextDelta").textContent=d?"从"+db.views[stages[stages.indexOf(period)-1]].name+"期到"+current().name+"期，日均净收益变化 "+display(d[0])+" 个基点。按两期平均权重拆分，同一波动组内的表现变化贡献 "+display(d[1])+"，各组天数占比变化贡献 "+display(d[2])+"。":"这是最早的一段。选择验证或留出期，可查看与前一段的差异。";
+ const u=a.market.up[3]+a.market.down[3];
+ $("contextRisk").textContent="本期有 "+u+" 笔退出无法确认。小组中的几次极端行情可能主导均值，拆分只解释历史差异。";
+ const k=$("impactDim").value, names=a[k], target=$("impactName");
+ const labelsByName=names.map(([name,,,,net],i)=>[i,(k==="group"?classNames[name]:name)+"　"+cash(net)]);
+ const token=period+"/"+chosen+"/"+k;
+ opts(target,Object.fromEntries(labelsByName),target.dataset.key===token?target.value:"0");
+ target.dataset.key=token;
+ $("impactHigh").onclick=()=>{target.value="0";impact()};
+ $("impactLow").onclick=()=>{target.value=String(names.length-1);impact()};
+ impact();
+}
+function impact(){
+ const k=$("impactDim").value, list=db.exposure[period][chosen][k];
+ const [name,n,events,gross,net,rest]=list[+$("impactName").value];
+ $("impactText").textContent=(k==="group"?classNames[name]:name)+"　"+events+" 个交易日，"+n+" 笔往返。";
+ const base=current().metrics[chosen+"/base"].total_pct;
+ $("impactStats").innerHTML=[["毛盈亏",cash(gross)],["交易成本",cash(gross-net)],["净贡献",cash(net)],
+    ["原账户累计收益",pct(base)],["剔除后累计收益",pct(rest)]].map(([label,v])=>html("dt",label)+html("dd",v)).join("");
+}
 function startTable(id,lines){
  tableBody(id).innerHTML=lines.map(([k,a,b])=>html("tr",html("td",k)+html("td",a)+html("td",b))).join("");
 }
@@ -766,6 +841,7 @@ function selection(){
  $("caseNotes").textContent=db.scenarios[c]+"　"+notes[c]+" 1 bp 等于 0.01%。";
  bookSelection();
  markedRisk();
+ exposure();
  startMonth();
  missingEntries();
  overhead();
@@ -993,6 +1069,9 @@ $("compare").onchange=()=>{follow=false;compare=$("compare").value;draw()};
 $("singleRule").onchange=funds;
 $("month").oninput=cursor;
 $("book").ontoggle=bookSelection;
+$("context").ontoggle=exposure;
+$("impactDim").onchange=exposure;
+$("impactName").onchange=impact;
 $("starts").ontoggle=startMonth;
 $("startDay").onchange=startDetail;
 $("startLength").onchange=startMonth;
