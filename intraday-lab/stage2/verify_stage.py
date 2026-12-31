@@ -19,7 +19,7 @@ FEES = ["commission", "regulatory", "spread", "slip", "outage_cost"]
 
 
 def csv(root, name):
-    return pd.read_csv(root/name, float_precision="round_trip", keep_default_na=False, na_values=[""])
+    return pd.read_csv(root/name, float_precision="round_trip", low_memory=False, keep_default_na=False, na_values=[""])
 
 
 def digest(root):

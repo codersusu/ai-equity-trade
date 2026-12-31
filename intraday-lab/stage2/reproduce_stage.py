@@ -103,8 +103,12 @@ def primary(root):
 def supplements(root, download, workers, reuse_prints):
     extra = ["--download"] if download else []
     execute("daily_check.py", *extra)
+    execute("midas_io.py", *extra)
+    execute("midas.py", "--out", root)
+    execute("validation_tape.py", "--out", root, "--workers", min(workers, 2),
+            *(["--resume"] if reuse_prints else []), *extra)
     for program in ("historical", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
-                    "scorecard", "stock_evidence", "size_attribution", "adverse", "precision_check", "cost_check"):
+                    "scorecard", "stock_evidence", "size_attribution", "rank_effect", "adverse", "precision_check", "cost_check"):
         execute(program+".py", "--out", root)
     execute("retail.py", "--out", root, *extra)
     execute("bridge.py", "--out", root, *extra)
@@ -120,6 +124,7 @@ def supplements(root, download, workers, reuse_prints):
     # Require both directions of equality for staged generated outputs.
     compare_files(OUT/"test", root/"test")
     compare_files(OUT/"validate", root/"validate")
+    execute("verify_extra.py", "--out", root)
 
 
 def main():
@@ -134,6 +139,7 @@ def main():
         if args.download or args.out:
             cli.error("Verify reads only the checked-in outputs")
         execute("verify_stage.py")
+        execute("verify_extra.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")

@@ -20,6 +20,7 @@ from ledger import CAL, WINDOWS, ETF_CLASS, costs, window_days
 from panels import read_panel
 from pools import EQUITY, GROUPS
 from scoring import OUT, publish
+from rank_effect import Ranking
 from stats import circular
 from stock_rules import decision, masks, prepare_month
 
@@ -83,12 +84,14 @@ def declared(main):
             for name in ["B.3", "B.12", "B.30", "B.39", "X.sec", "X.ex"]}
 
 
-def stock_mixture(bank, check, end):
+def stock_mixture(bank, check, end, audit=None):
     issuers = load_issuers(end)
     for month in MONTHS[1:]:
         if month > end[:7]:
             break
         panel = prepare_month(month, issuers)
+        if audit is not None:
+            audit.stock(panel)
         frame = panel.info
         mask, score = masks(frame)["X.sec"]
         active = frame.loc[mask, ["i", "sp", "symbol"]].assign(value=score[mask])
@@ -119,7 +122,7 @@ def stock_mixture(bank, check, end):
             print("stock subsets through", month, flush=True)
 
 
-def fund_mixture(bank, check, end):
+def fund_mixture(bank, check, end, audit=None):
     panel = load_panel(end)
     names = sorted(EQUITY)
     core = set(GROUPS["core"])
@@ -133,6 +136,8 @@ def fund_mixture(bank, check, end):
             continue
         ranking = sorted([(s, v) for s, v in zip(names, row, strict=True) if np.isfinite(v)],
                          key=lambda r: (-r[1], r[0]))
+        if audit is not None:
+            audit.funds(panel, i, ranking, lists, core)
         better = next(j for j, (s, v) in enumerate(ranking) if s in core)
         # Reorder into best core first, then all outsiders that can beat it.
         potential = [ranking[better]]+ranking[:better]
@@ -184,8 +189,10 @@ def run(root=OUT):
     book = {name: np.zeros((len(CAL.dates), len(KEYS))) for name in ROSTER}
     check = declared(main)
     end = WINDOWS["test"][1]
-    fund_mixture(book, check, end)
-    stock_mixture(book, check, end)
+    audit = Ranking(main, ticket, KEYS, FRESH)
+    fund_mixture(book, check, end, audit)
+    stock_mixture(book, check, end, audit)
+    audit.report(root)
     if any(check.values()):
         raise ValueError(f"Unmatched registered decisions: { {k: len(v) for k,v in check.items()} }")
     rows, comparisons, data = [], [], []

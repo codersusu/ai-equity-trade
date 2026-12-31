@@ -20,7 +20,7 @@ def publish(table, path, *, precision="%.10g"):
     dest.parent.mkdir(parents=True, exist_ok=True)
     opt = dict(index=False, float_format=precision, lineterminator="\n", date_format="%Y-%m-%d")
     if str(dest).endswith(".gz"):
-        with dest.open("wb") as file, gzip.GzipFile(filename="", fileobj=file, mtime=0) as stream:
+        with dest.open("wb") as file, gzip.GzipFile(filename="", fileobj=file, mtime=0, mode="wb") as stream:
             table.to_csv(stream, **opt)
     else:
         table.to_csv(dest, **opt)

@@ -1,0 +1,103 @@
+"""Supplementary checks of external classifications and trading-print clocks."""
+import io
+from itertools import combinations, islice, product
+import string
+import unittest
+from unittest.mock import patch
+from zipfile import ZipFile
+
+import numpy as np
+import pandas as pd
+
+import midas
+import midas_io
+from finra_check import START
+from validation_tape import evaluate
+from rank_effect import fixed_choices
+
+
+def wrap(name, payload):
+    stream = io.BytesIO()
+    with ZipFile(stream, "w") as archive:
+        archive.writestr(name, payload)
+    return stream.getvalue()
+
+
+class Coverage(unittest.TestCase):
+    def test_nested_classification(self):
+        names = ["".join(w) for w in islice(product(string.ascii_uppercase, repeat=3), 1100)]
+        a = ["Date,Ticker,Security,McapRank"]+[f"20140630,{s},Stock,10" for s in names]
+        a += [a[1], "20140630,ZZZ,Stock,9", "20140630,ZZZ,ETF,8",
+              "20140630,ABC.A,Stock,", "20140630,NA,Stock,1"]
+        blob = wrap("inner.zip", wrap("panel.csv", "\n".join(a)))
+        result, details = midas_io.reduce_file(io.BytesIO(blob), pd.Period("2014Q2"))
+        self.assertEqual(len(result), 1102)
+        self.assertEqual(details["usable_last"], 1101)
+        self.assertEqual(details["exact_duplicates"], 1)
+        self.assertEqual(details["conflicted_rows"], 2)
+        self.assertEqual(details["missing_rank"], 1)
+        self.assertIn("NA", result.symbol.tolist())
+        self.assertNotIn("ZZZ", result.symbol.tolist())
+        with self.assertRaises(ValueError):
+            midas_io.reduce_file(io.BytesIO(blob), pd.Period("2014Q3"))
+
+    def test_roster_is_old_enough(self):
+        current = pd.Period("2021Q1")
+        prior = pd.Period("2020Q2")
+        midas.frozen.cache_clear()
+        with patch.object(midas, "last_names", return_value=(pd.Index(["SPY", "A", "B"]),
+                          pd.Timestamp("2020-06-30"))) as read:
+            self.assertListEqual(list(midas.frozen(current)[0]), ["A", "B"])
+            read.assert_called_once_with(prior)
+        midas.frozen.cache_clear()
+        with patch.object(midas, "last_names", return_value=(pd.Index(["A"]), pd.Timestamp("2020-09-30"))):
+            with self.assertRaises(AssertionError):
+                midas.frozen(current)
+        midas.frozen.cache_clear()
+
+    def test_future_classification_only(self):
+        day = pd.Timestamp("2023-02-28")
+        after = pd.Timestamp("2023-08-28")
+        a = pd.DataFrame(dict(date=[day]*3, symbol=["A", "B", "C"]))
+        labels = pd.DataFrame(dict(date=[day, day, after, after], symbol=["A", "B", "A", "C"],
+                                   stock=[True, False, False, True], cap_rank=[7, 2, 4, 8]))
+        with patch.object(midas, "read_quarter", return_value=labels):
+            checked = midas.labels(a)
+        self.assertEqual(checked.kind.tolist(), ["stock", "other", "absent"])
+        self.assertEqual(checked.later_kind.tolist(), ["other", "absent", "stock"])
+        self.assertTrue(checked.later.eq(after).all())
+        self.assertListEqual(checked.cap_rank.tolist(), [7, 2, -1])
+        self.assertListEqual(a.columns.tolist(), ["date", "symbol"])
+
+    def test_condition_on_actual_number_of_orders(self):
+        # The second row is a miss. An executed order must not replace it.
+        trips = np.array([[1., 1., 24.], [1., 0., 0.], [1., 1., -30.], [1., 1., 17.], [1., 1., 40.]])
+        for k in range(1, len(trips)+1):
+            for slots in [1, 3]:
+                ranked, average = fixed_choices(trips[:k], slots)
+                exact = [trips[list(rows)].sum(axis=0) for rows in combinations(range(k), min(slots, k))]
+                np.testing.assert_array_equal(ranked, exact[0])
+                np.testing.assert_allclose(average, np.mean(exact, axis=0))
+
+    def test_targeted_print_audit_does_not_change_fills(self):
+        day = pd.Timestamp("2021-06-30")
+        a = pd.DataFrame([dict(date=day, symbol="A", rule="X.65", window="validate", qty=40,
+                                entry_min=16, exit_min=390, clock=385, gross_bp=10.,
+                                notional=4000., outage=1)])
+        key = ("A", "20210630")
+        t0, t1 = START+60*16, START+60*385
+        shared = {t0: [(100., 40)], t1+6: [(102., 15), (104., 24)], t1+22: [(100., 11)]}
+        comp = evaluate({key: shared}, a).iloc[0]
+        self.assertAlmostEqual(comp.gross_delta_bp, 290.)
+        self.assertEqual(comp.exit_lag, 6)
+        self.assertEqual((comp.enough12, comp.enough60), (0, 1))
+        self.assertEqual(a.outage.iat[0], 1)
+        self.assertEqual(a.exit_min.iat[0], 390)
+        none = evaluate({key: {t1+60: [(100., 40)]}}, a).iloc[0]
+        self.assertTrue(np.isnan(none.exit_only_usd) and np.isnan(none.replaced_usd))
+        missing = evaluate({key: {t1: [(100., 40)]}}, a).iloc[0]
+        self.assertTrue(np.isfinite(missing.exit_only_usd) and np.isnan(missing.replaced_usd))
+
+
+if __name__ == "__main__":
+    unittest.main()

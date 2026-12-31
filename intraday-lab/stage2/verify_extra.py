@@ -1,0 +1,338 @@
+"""Offline cross-checks of auxiliary tables against published primary ledgers.
+
+No research, execution, or data-loader imports. No internet, no local data
+cache. Uses the released csv files to make derived tables easier to audit.
+"""
+from pathlib import Path
+import argparse
+import json
+
+import numpy as np
+import pandas as pd
+
+HOME = Path(__file__).resolve().parent
+
+
+def read(path):
+    return pd.read_csv(path, low_memory=False, keep_default_na=False, na_values=[""], float_precision="round_trip")
+
+
+def agree(x, y, err=2e-6):
+    np.testing.assert_allclose(x, y, rtol=2e-8, atol=err, equal_nan=True)
+
+
+def check_files(root):
+    checks = ["source", "period", "part"]
+    early = read(root/"validate/audit/files.csv").set_index(checks)
+    late = read(root/"test/audit/files.csv").set_index(checks)
+    pd.testing.assert_frame_equal(early, late.loc[early.index])
+    assert len(early) == 97*4 + 37*2 + 44 and len(late) == 136*4+50*2+57
+    data = read(HOME/"hf_inputs.csv").set_index("file")
+    bars = read(HOME/"minute_audit.csv").set_index("month")
+    reduced = read(HOME/"cache_inputs.csv").set_index("file")
+    sec = {g: read(HOME/(g+"_inputs.csv")).set_index("quarter") for g in ("insider", "financial")}
+    for row in late.reset_index().itertuples():
+        g, date, cut = row.source, row.period, row.part
+        if g == "minute":
+            assert row.raw_sha256 == data.at["finn-"+date+".parquet", "sha256"]
+            assert row.reduced_sha256 == bars.at[date, cut+"_sha256"]
+        else:
+            assert row.raw_sha256 == sec[g].at[date, "sha256"]
+            folder = "inside" if g == "insider" else "statements"
+            assert row.reduced_sha256 == reduced.at[f"{folder}/{date}-{cut}.csv.gz", "sha256"]
+    pin = read(HOME/"print_inputs.csv").set_index("file")
+    trf = read(root/"test/trf_files.csv").set_index("file")
+    assert len(pin) == len(trf) == 39
+    for f in ("sha256", "url", "bytes", "rows"):
+        pd.testing.assert_series_equal(trf[f], pin[f])
+    official = HOME/"results"
+    meta = json.loads((official/"owner_meta.json").read_text())
+    review = read(HOME/"owner_review.csv")
+    assert review.accession.is_unique
+    assert len(review) == meta["exceptions"]+meta["targets"]-meta["matched"]
+    assert review.matches.eq(1).sum() == meta["exceptions"]
+    assert review.loc[review.review.eq("page"), "accepted_et"].notna().all()
+    assert review.loc[review.accepted_et.isna(), "review"].isin(["unavailable", "http_404"]).all()
+    cut = read(official/"form4_cutoff.csv")
+    assert cut.accession.is_unique and cut.status.eq("ok").all()
+    assert cut.bulk_usd.between(99900., 100100.).all()
+    for col in ["bulk", "xml"]:
+        assert cut[col+"_usd"].ge(100000.).eq(cut[col+"_include"]).all()
+    print("Verified raw and reduced input references, timing exceptions and filing thresholds")
+
+
+def study_period(root, w):
+    phase = "test" if w == "test" else "validate"
+    folder = root/phase/w
+    trades = read(folder/"trades.csv.gz")
+    data = read(folder/"daily.csv.gz").set_index("date").filter(regex="/base$")
+    data.columns = data.columns.str.split("/").str[0]
+    primary = read(root/phase/"summary.csv")
+    metrics = primary[primary.window.eq(w) & primary.scenario.eq("base")].set_index("rule")
+    card = read(root/"test/scorecard.csv").set_index("rule").loc[metrics.index]
+    key = "validation" if w == "validate" else w
+    agree(metrics.total_pct, card[key+"_pct"])
+    t = root/"test"
+    if w == "test":
+        for col in ["active", "trades", "unresolved", "sharpe", "cagr_pct", "mean_exposure_pct", "net_usd"]:
+            agree(card[col], metrics[col])
+        gates = read(t/"test/admission.csv").set_index("rule").loc[metrics.index]
+        np.testing.assert_array_equal(card.passed, gates.passed)
+        np.testing.assert_array_equal(card.failed_checks.isna(), gates.passed.eq(1))
+        retail = read(t/"retail.csv").set_index("rule").loc[metrics.index]
+        agree(retail.pnl_usd, metrics.net_usd)
+        agree(retail.monthly_net_usd*39, metrics.net_usd, 1e-4)
+        exposure = trades[["buy_pct", "sell_pct"]].max(axis=1)
+        check = exposure.gt(1).groupby(trades.rule).sum()
+        agree(retail.one_pct_either, check.reindex(metrics.index, fill_value=0))
+        agree(metrics.total_pct, read(t/"spread_replacement.csv").set_index("rule").loc[
+             metrics.index, "full_charge_pct"])
+    size = read(t/"size_daily.csv.gz").set_index("date").loc[data.index]
+    summaries = read(t/"size_composition.csv")
+    match = summaries[summaries.window.eq(w)].set_index("pool").loc[size.columns]
+    agree(size.mean()*1e4, match.net_day_bp)
+    agree(match.gross_day_bp-match.cost_day_bp, match.net_day_bp)
+    for k in ("3", "39"):
+        agree(size["B.list."+k], size["B.draw."+k], 1e-14)
+    pair = read(t/"pool_effect.csv")
+    pair = pair[pair.window.eq(w) & pair.group.eq("all")]
+    assert len(pair) == 29
+    for row in pair.itertuples():
+        a, b = row.pair.split(" vs ")
+        diff = 1e4*(data[a]-data[b])
+        agree(diff.mean(), row.mean_net_delta_bp)
+        agree(diff.sum(), row.sum_gross_delta_bp-row.sum_extra_cost_bp, 1e-4)
+    links = read(t/"stock_links.csv.gz")
+    links = links[links.window.eq(w)].copy()
+    levels = ["rule", "date", "symbol"]
+    stock = trades[trades.rule.str.startswith(("X.", "N.")) | trades.rule.isin(["P.add", "P.drop"])]
+    assert not links.duplicated(levels).any() and len(stock) == len(links)
+    joined = links.merge(stock, on=levels, validate="1:1")
+    assert len(joined) == len(stock)
+    assert joined.loc[joined.rule.eq("X.ex"), "sp"].eq(False).all()
+    assert joined.loc[joined.rule.isin(["X.100", "X.sp"]), "sp"].all()
+    assert joined.loc[joined.rule.str.startswith("N."), "event"].notna().all()
+    dates = read(t/"industry_pairs.csv.gz")
+    dates = dates[dates.window.eq(w)]
+    assert len(dates) == stock.rule.str.startswith(("X.", "N.")).sum()
+    assert not dates.duplicated(levels).any() and not dates.symbol.eq(dates.peer).any()
+    assert dates.loc[dates.same_bucket.eq(0), "gross_delta"].isna().all()
+    industry = read(t/"industry_matches.csv")
+    for row in industry[industry.window.eq(w)].itertuples():
+        sub = dates[dates.rule.eq(row.rule)]
+        assert sub.gross_delta.count() == row.pairs
+        mean = sub.groupby("date").gross_delta.mean().dropna()
+        agree(mean.mean(), row.gross_delta_bp)
+    print(w, len(data), "dates,", len(trades), "trades,", len(stock), "issuer rows checked")
+    return trades
+
+
+def check_clocks(root, trades):
+    t = root/"test"
+    match = read(t/"trf_same.csv.gz")
+    keys = ["rule", "date", "symbol"]
+    complete = trades[trades.outage.eq(0)]
+    linked = complete.merge(match, on=keys, validate="1:1", suffixes=("", "_trf"))
+    assert len(linked) == len(complete) == len(match)
+    agree(linked.qty, linked.qty_trf)
+    agree(linked.base_gross_bp, linked.gross_bp)
+    agree(linked.base_pnl, linked.pnl)
+    valid = linked.entry_lag.notna() & linked.exit_lag.notna()
+    np.testing.assert_array_equal(linked.gross_delta_bp.notna(), valid)
+    adjusted = (1+linked.gross_bp/10000)*(1+linked.sell_delta_bp/10000)/(1+linked.buy_delta_bp/10000)
+    agree((adjusted-1)*10000-linked.gross_bp, linked.gross_delta_bp)
+    assert linked.enough12.le(linked.enough60).all()
+    normal = read(t/"trf_match.csv").query('shift == "same"')
+    for row in normal.itertuples():
+        sample = linked[linked.rule.eq(row.rule)]
+        paired = sample[sample.gross_delta_bp.notna()]
+        assert len(sample) == row.orders and len(paired) == row.both
+        agree(paired.pnl.sum(min_count=1), row.matched_base_usd, 1e-5)
+        agree(paired.replaces_usd.sum(min_count=1), row.replaced_usd, 1e-5)
+    ext = read(t/"extension_events.csv.gz")
+    assert not ext.duplicated(keys).any() and ext.date.max() <= "2026-11-30"
+    assert ext.period.eq("extension").eq(ext.date.gt("2026-03-31")).all()
+    for row in read(t/"extension_marks.csv").itertuples():
+        sample = ext[ext.period.eq(row.period) & ext.rule.eq(row.rule)]
+        assert row.legs == len(sample) and row.events == sample.date.nunique()
+        assert row.both_prints == sample.trf_bp.count()
+        agree(sample.trf_bp.mean(), row.trf_mean_bp)
+        agree(sample.hourly_bp.mean(), row.hourly_bp)
+    print("External clock and markout arithmetic checked")
+
+
+def check_validation_trf(root):
+    trips = read(root/"validation_tape_trips.csv.gz")
+    report = read(root/"validation_tape.csv")
+    pin = read(HOME/"validation_print_inputs.csv")
+    assert pin.file.nunique() == len(pin) == 37 and pin.orders.sum() == len(trips)
+    keys = ["window", "date", "rule", "symbol"]
+    parts = []
+    for w in ["develop", "validate"]:
+        sample = read(root/"validate"/w/"trades.csv.gz")
+        parts.append((sample[sample.outage.eq(1)] if w == "develop" else sample).assign(window=w))
+    t = pd.concat(parts, ignore_index=True)
+    paired = t.merge(trips, on=keys, suffixes=("_base", ""), validate="1:1")
+    assert len(paired) == len(t) == len(trips)
+    for k in ["pnl", "outage", "gross_bp", "contribution"]:
+        agree(paired[k], paired[k+"_base"])
+    assert paired.exit_checked.eq(paired.exit_min.where(paired.outage.eq(0), paired.exit_plan)).all()
+    assert paired.exit_lag.notna().eq(paired.exit_only_usd.notna()).all()
+    assert paired.entry_lag.notna().mul(paired.exit_lag.notna()).eq(paired.replaced_usd.notna()).all()
+    assert paired.enough12.le(paired.enough60).all() and paired.enough60.le(paired.exit_qty_met).all()
+    for a in report.itertuples():
+        x = trips[trips.rule.eq(a.rule) & trips.window.eq(a.window)]
+        if a.subset == "best5":
+            x = x.nlargest(5, "contribution")
+        elif a.subset == "worst5":
+            x = x.nsmallest(5, "contribution")
+        elif a.subset == "unpriced":
+            x = x[x.outage == 1]
+        else:
+            assert a.subset == "all"
+        assert a.trips == len(x) and a.exits == x.exit_lag.count() and a.paired == x.replaced_usd.count()
+        agree(a.base_usd, x.pnl.sum(), .0002)
+        agree(a.alternative_usd, x.replaced_usd.sum(min_count=1), .0002)
+        agree(a.replaced_exit_delta_usd, (x.exit_only_usd-x.pnl).sum(min_count=1), .0002)
+    print("Verified validation tape comparisons", len(t))
+
+
+def check_midas(root):
+    from verify_stage import metrics, adjust, resample
+    f = root/"test"
+    source = read(HOME/"midas_inputs.csv").set_index("quarter")
+    assert len(source) == 50 and source.index.is_unique
+    roster = read(f/"midas_rosters.csv")
+    assert len(roster) == 135*2
+    for row in roster.itertuples():
+        q = pd.Period(row.month, "M").asfreq("Q")
+        assert str(q-3) == row.source_quarter and row.roster_date == source.at[str(q-3), "last"]
+        assert row.listed <= source.at[str(q-3), "usable_last"]
+        assert row.signals <= row.candidates <= row.opening <= row.liquid <= row.listed*row.sessions
+    primary = read(f/"midas_daily.csv.gz").set_index("date")
+    summary = read(f/"midas_accounts.csv")
+    trades = read(f/"midas_trades.csv.gz")
+    missed = read(f/"midas_missed.csv")
+    prefix = read(root/"midas_prefix.csv").set_index("rule")
+    keys = ["date", "symbol", "rule", "window"]
+    labels = read(f/"midas_class.csv.gz")
+    assert not labels.duplicated(keys).any()
+    assert (pd.to_datetime(labels.later)-pd.to_datetime(labels.date)).dt.days.between(175, 185).all()
+    bridge = read(f/"midas_effect.csv")
+    names = {"X.midas": "X.sec", "X.midas_ex": "X.ex"}
+    assert len(summary) == 72 and len(bridge) == 18
+    for w in ["develop", "validate", "test"]:
+        folder = root/("test" if w == "test" else "validate")/w
+        old = read(folder/"daily.csv.gz").set_index("date")
+        new = primary.loc[primary.window.eq(w)].drop(columns="window")
+        assert new.index.equals(old.index) and new.shape[1] == 24
+        outcomes = summary.loc[summary.window.eq(w)].copy()
+        outcomes.index = outcomes.rule+"/"+outcomes.scenario
+        indexed = new.copy()
+        indexed.index = pd.DatetimeIndex(indexed.index)
+        metrics(indexed, outcomes)
+        base = outcomes[outcomes.scenario.eq("base")].set_index("rule")
+        for rule, ref in names.items():
+            b = trades[trades.window.eq(w) & trades.rule.eq(rule)]
+            assert len(b) == base.loc[rule, "trades"]
+            assert (missed.window.eq(w) & missed.rule.eq(rule)).sum() == base.loc[rule, "missed"]
+            assert len(labels[labels.window.eq(w) & labels.rule.eq(rule)]) == len(b)
+            r = new[rule+"/base"]
+            agree(b.groupby("date").contribution.sum().reindex(r.index, fill_value=0.), r)
+            agree(b.pnl.sum(), base.loc[rule, "net_usd"], .0005)
+            if w != "test":
+                col = "base_develop_pct" if w == "develop" else "base_validation_pct"
+                agree(base.loc[rule, "total_pct"], prefix.loc[rule, col])
+            effect = bridge.loc[bridge.window.eq(w) & bridge.rule.eq(rule)]
+            assert len(effect) == 3 and set(effect.type) == {"same_fill", "new_fill", "lost_fill"}
+            agree(effect.difference_bp.sum(), (r-old[ref+"/base"]).sum()*1e4, .0001)
+    extra = {k: new[k+"/base"] for k in names}
+    extra.update({f"{k} vs {v}": extra[k]-old[v+"/base"] for k, v in names.items()})
+    combined = pd.DataFrame(extra)
+    for col, block in (("p", 20), ("p5", 5), ("p60", 60)):
+        p, _ = resample(combined.values, block)
+        checks = pd.Series(p, index=combined.columns)
+        for group, source_name in [(200, "inference"), (31, "paired")]:
+            data = read(f/f"midas_{group}.csv").set_index("rule")
+            reference = read(f/"test"/f"{source_name}.csv").set_index("rule")
+            assert len(data) == group and data.index.is_unique
+            agree(data.loc[reference.index, col], reference[col])
+            rest = data.index.difference(reference.index)
+            assert len(rest) == 2
+            agree(data.loc[rest, col], checks.loc[rest])
+            agree(data[f"{col}_holm_{group}"], adjust(data[col].to_numpy()))
+    print("Verified two additional stock pools, their clocks, attributions and inference")
+
+
+def check_ranking(root):
+    from verify_stage import adjust, resample
+    f = root/"test"
+    t = read(f/"rank_events.csv.gz")
+    r = read(f/"rank_daily.csv.gz").set_index("date")
+    summary = read(f/"rank_summary.csv")
+    assert len(summary) == 27 and not t.duplicated(["rule", "date"]).any()
+    assert not r.index.duplicated().any() and r.index.is_monotonic_increasing
+    assert t.candidates.ge(1).all()
+    sizes = np.where(t.rule.str.startswith("B."), 1, 3)
+    agree(t.rank_selected, np.minimum(t.candidates, sizes))
+    agree(t.draw_selected, t.rank_selected)
+    np.testing.assert_array_equal(t.alternative, (t.candidates > sizes).astype(int))
+    for group in ["rank", "draw"]:
+        agree(t[group+"_gross"]-t[group+"_cost"], t[group+"_pnl"])
+        assert (t[group+"_fills"] <= t[group+"_selected"]+1e-8).all()
+    no = t.alternative.eq(0)
+    agree(t.loc[no, "rank_pnl"], t.loc[no, "draw_pnl"])
+    t["increment"] = (t.rank_pnl-t.draw_pnl)/30_000.
+    pivot = t.pivot(index="date", columns="rule", values="increment")
+    agree(pivot.reindex(index=r.index, columns=r.columns).fillna(0.), r)
+    base = read(f/"size_daily.csv.gz").set_index("date")
+    assert base.index.equals(r.index)
+    winners = t.pivot(index="date", columns="rule", values="rank_pnl").reindex(r.index).fillna(0.)/30_000.
+    for number in [3, 12, 30, 39]:
+        agree(winners[f"B.{number}"], base[f"B.list.{number}"])
+    agree(winners["X.sec"], base["X.eligible.full"])
+    agree(winners["X.ex"], base["X.out.full"])
+    for w in ["develop", "validate", "test"]:
+        folder = root/("test" if w == "test" else "validate")/w
+        universe = read(folder/"daily.csv.gz").date
+        baseline = read(folder.parent/"summary.csv")
+        filled = baseline[baseline.window.eq(w) & baseline.scenario.eq("base")].set_index("rule")
+        audited = summary[summary.window.eq(w)].set_index("rule").loc[r.columns]
+        agree(r.loc[universe].mean(0)*10000, audited.delta_bp)
+        agree(audited.ranked_day_bp-audited.random_day_bp, audited.delta_bp)
+        agree(audited.gross_delta_bp-audited.cost_delta_bp, audited.delta_bp)
+        agree(audited.signals, filled.loc[r.columns, "signals"])
+    family = read(f/"pool_family.csv")
+    assert family.groupby("kind").size().to_dict() == {"pool": 31, "rank": 9, "size": 10}
+    agree(family.p_holm_50, adjust(family.p.to_numpy()))
+    prior = read(f/"midas_31.csv").set_index("rule")
+    agree(prior.p, family.set_index("rule").loc[prior.index, "p"])
+    vectors = {k+" vs draw": r.loc[universe, k] for k in r}
+    for row in read(f/"size_contrasts.csv").query('window == "test"').itertuples():
+        vectors[row.alternative+" vs "+row.reference] = (
+            base.loc[universe, row.alternative]-base.loc[universe, row.reference])
+    data = pd.DataFrame(vectors)
+    assert data.shape == (len(universe), 19)
+    stats = family.set_index("rule").loc[data.columns]
+    agree(stats.daily_bp, data.mean(0)*10000.)
+    p, _ = resample(data.values, 20)
+    agree(p, stats.p)
+    print("Verified ranking controls and 50 paired comparisons")
+
+
+def verify(root):
+    if not __debug__:
+        raise RuntimeError("Run without -O")
+    check_files(root)
+    for w in ["develop", "validate", "test"]:
+        trades = study_period(root, w)
+    check_clocks(root, trades)
+    check_validation_trf(root)
+    check_midas(root)
+    check_ranking(root)
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--out", type=Path, default=HOME/"results")
+    verify(cli.parse_args().out)
