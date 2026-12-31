@@ -226,6 +226,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("cash_hurdle.py", "--out", root, *extra)
     execute("verify_hurdle.py", "--out", root, "--source", CACHE/"raw/DGS3MO-201412-202603.csv")
     execute("bridge.py", "--out", root, *extra)
+    execute("etf_trios.py", "--out", root)
     execute("small_orders.py", "--out", root, *extra)
     execute("extension_data.py", "hourly", *extra)
     execute("extension_data.py", "prints", "--workers", min(workers, 2),
@@ -304,6 +305,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_dynamic.py", "--out", root)
     execute("verify_breadth.py", "--out", root)
     execute("verify_joint_inference.py", "--out", root)
+    execute("verify_trios.py", "--out", root)
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
@@ -421,6 +423,7 @@ def main():
         execute("verify_dynamic.py")
         execute("verify_breadth.py")
         execute("verify_joint_inference.py")
+        execute("verify_trios.py")
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
