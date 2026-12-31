@@ -1,0 +1,21 @@
+{
+  "id":"R1-SPY-creation-units",
+  "stage":"Diagnostic after seeing the contradictory 2006 payment date, sponsor rules, NAV, total-return and timing tests. The annual plan totals, 50,000 unit rule, dates of discontinuation and presence of numeric units (149 dates in 2006) are already known. Freeze before computing any changes or linking observations to payment dates. This is a new way to check a discrepancy, not an independent trial.",
+  "question":"Does the growth in fund units outside 50,000-unit creation baskets identify a likely SPY trust distribution date, without guessing a cash credit or matching an annual investment return?",
+  "inputs":"Existing frozen US spy_nav daily Shares Outstanding and NAV, spy_distributions, cal_XNYS, US 2006 prospectus and SPY annual reports for FY 2006-2011 including corrected 2011 filing. No new transaction prices, later records or strategy. US series only. No imputation from total assets.",
+  "unit":50000,
+  "control":["2006-10-01","2009-09-30"],
+  "transition":["2009-10-01","2010-09-30"],
+  "negative_control":["2010-10-01","2011-09-30"],
+  "target":["2006-06-01","2006-09-30"],
+  "ex":"2006-06-16",
+  "rule_candidate":"2006-07-31",
+  "method":[
+    "At each pair of adjacent scheduled US sessions with two numeric integer shares-outstanding fields, compute change modulo 50000 (always nonnegative, including on net redemption days). Do not bridge a missing date, zero, placeholder or non-integer share value. Match every nonzero residual and keep all unmatched dates. An increment divisible by 50000 cannot be detected, several valid increments can have the same residual. Other operational changes may be present.",
+    "Controls first. Extract all four ordinary disclosed trust payments per fiscal year from the ex, record, pay file. A payment must be a session. For the 12 payments in FY 2007-09 report the full residual-match counts and day-level flags at offsets -3 through +3 US sessions from payment. Also show matches on ex and record days of those payments when inside a comparable range. Do not assign early payments to later selected records.",
+    "Require every control payment to have one nonzero residual on the same unique offset and all control residuals to be accounted for. For each full control fiscal year compare the sum of residuals to trust-reported dividend reinvestment units. Compare the sum of residuals times payment-date NAV to reported reinvestment dollars, with exact difference and an illustrative reporting band of half the displayed NAV unit per share plus USD 0.50 per printed aggregate (sum at actual displayed precision, with caveats where trailing zeros are omitted). Include same-day NAV of residual as a diagnostic only. If units or offsets fail, report full exceptions and do not infer a date.",
+    "Separately show FY2010 around the 2009-10-30 end of the service. The FY2010 report shows residual plan issuance despite the announced discontinuation. Do not use this transition to determine the control lag. In FY2011 count any nonzero residual, require consistency with reported zero issuance for clean negative controls.",
+    "Record and commit control checks before examining target-period changes. In June-September 2006 count nonzero dates, report missing coverage and flags for ex, record, calendar-rule date and the control offset. Only if the control time and unit checks agree, negative controls are clean, a sole residue appears and the same offset implies the rule date is it acceptable to call it an independently supported proxy for trust-level timing. Consider whether residual size and NAV are compatible with partial annual plan totals. Do not pretend other 2006 payments were fully observed.",
+    "Preserve the bad sponsor row, flag the historical period, keep cash_available_at unknown and require independent payment documentation and account posting rules. No trust NAV, primary-market basket, creation transaction or fund plan is an executable investor reinvestment. No signal or portfolio performance."
+  ]
+}
