@@ -1,0 +1,372 @@
+{
+  "groups": {
+    "absolute_move": {
+      "other": {
+        "contribution": 0.007685873,
+        "fresh_better": 820,
+        "level_contribution": 0.001584301,
+        "mean": 0.007711391,
+        "n": 1506,
+        "surprise_contribution": 0.006101572,
+        "ties": 0
+      },
+      "top": {
+        "contribution": 0.00111112,
+        "fresh_better": 0,
+        "level_contribution": -0.000172762,
+        "mean": 0.335780439,
+        "n": 5,
+        "surprise_contribution": 0.001283882,
+        "ties": 0
+      }
+    },
+    "absolute_score_gap": {
+      "other": {
+        "contribution": 0.012541808,
+        "fresh_better": 816,
+        "level_contribution": 0.00026976,
+        "mean": 0.012583447,
+        "n": 1506,
+        "surprise_contribution": 0.012272048,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.003744815,
+        "fresh_better": 4,
+        "level_contribution": 0.001141779,
+        "mean": -1.131683047,
+        "n": 5,
+        "surprise_contribution": -0.004886594,
+        "ties": 0
+      }
+    },
+    "advance": {
+      "other": {
+        "contribution": 0.008145698,
+        "fresh_better": 819,
+        "level_contribution": 0.001494189,
+        "mean": 0.008172742,
+        "n": 1506,
+        "surprise_contribution": 0.006651509,
+        "ties": 0
+      },
+      "top": {
+        "contribution": 0.000651295,
+        "fresh_better": 1,
+        "level_contribution": -8.265e-05,
+        "mean": 0.196821348,
+        "n": 5,
+        "surprise_contribution": 0.000733945,
+        "ties": 0
+      }
+    },
+    "all": {
+      "pooled": {
+        "contribution": 0.008796993,
+        "fresh_better": 820,
+        "level_contribution": 0.001411539,
+        "mean": 0.008796993,
+        "n": 1511,
+        "surprise_contribution": 0.007385454,
+        "ties": 0
+      }
+    },
+    "decline": {
+      "other": {
+        "contribution": 0.007274236,
+        "fresh_better": 820,
+        "level_contribution": 0.001604088,
+        "mean": 0.007298387,
+        "n": 1506,
+        "surprise_contribution": 0.005670149,
+        "ties": 0
+      },
+      "top": {
+        "contribution": 0.001522757,
+        "fresh_better": 0,
+        "level_contribution": -0.000192549,
+        "mean": 0.460177074,
+        "n": 5,
+        "surprise_contribution": 0.001715305,
+        "ties": 0
+      }
+    },
+    "gap": {
+      "longer": {
+        "contribution": 0.003693179,
+        "fresh_better": 178,
+        "level_contribution": -0.001987181,
+        "mean": 0.017170443,
+        "n": 325,
+        "surprise_contribution": 0.00568036,
+        "ties": 0
+      },
+      "one_day": {
+        "contribution": 0.005103814,
+        "fresh_better": 642,
+        "level_contribution": 0.00339872,
+        "mean": 0.006502414,
+        "n": 1186,
+        "surprise_contribution": 0.001705094,
+        "ties": 0
+      }
+    },
+    "previous": {
+      "down_large": {
+        "contribution": -0.001743163,
+        "fresh_better": 17,
+        "level_contribution": 0.013545313,
+        "mean": -0.039907869,
+        "n": 66,
+        "surprise_contribution": -0.015288476,
+        "ties": 0
+      },
+      "down_medium": {
+        "contribution": 0.000109672,
+        "fresh_better": 53,
+        "level_contribution": 0.005965202,
+        "mean": 0.001076072,
+        "n": 154,
+        "surprise_contribution": -0.005855529,
+        "ties": 0
+      },
+      "down_small": {
+        "contribution": 0.005427626,
+        "fresh_better": 299,
+        "level_contribution": -0.014301813,
+        "mean": 0.017713052,
+        "n": 463,
+        "surprise_contribution": 0.019729439,
+        "ties": 0
+      },
+      "up_large": {
+        "contribution": 0.001966373,
+        "fresh_better": 6,
+        "level_contribution": 0.006651226,
+        "mean": 0.07427974,
+        "n": 40,
+        "surprise_contribution": -0.004684853,
+        "ties": 0
+      },
+      "up_medium": {
+        "contribution": 0.001319827,
+        "fresh_better": 38,
+        "level_contribution": 0.007498881,
+        "mean": 0.010021396,
+        "n": 199,
+        "surprise_contribution": -0.006179054,
+        "ties": 0
+      },
+      "up_small": {
+        "contribution": 0.001850524,
+        "fresh_better": 401,
+        "level_contribution": -0.017619669,
+        "mean": 0.004812635,
+        "n": 581,
+        "surprise_contribution": 0.019470192,
+        "ties": 0
+      },
+      "zero_small": {
+        "contribution": -0.000133865,
+        "fresh_better": 6,
+        "level_contribution": -0.0003276,
+        "mean": -0.025283815,
+        "n": 8,
+        "surprise_contribution": 0.000193734,
+        "ties": 0
+      }
+    },
+    "update": {
+      "higher": {
+        "contribution": 0.001652709,
+        "fresh_better": 114,
+        "level_contribution": 0.03366062,
+        "mean": 0.005440617,
+        "n": 459,
+        "surprise_contribution": -0.032007911,
+        "ties": 0
+      },
+      "lower": {
+        "contribution": 0.007144284,
+        "fresh_better": 706,
+        "level_contribution": -0.032249081,
+        "mean": 0.01026142,
+        "n": 1052,
+        "surprise_contribution": 0.039393365,
+        "ties": 0
+      }
+    },
+    "weekday_mon_is_1": {
+      "1": {
+        "contribution": 0.003034607,
+        "fresh_better": 156,
+        "level_contribution": -0.001493249,
+        "mean": 0.016202443,
+        "n": 283,
+        "surprise_contribution": 0.004527856,
+        "ties": 0
+      },
+      "2": {
+        "contribution": 0.002407658,
+        "fresh_better": 151,
+        "level_contribution": -0.000513489,
+        "mean": 0.011773371,
+        "n": 309,
+        "surprise_contribution": 0.002921147,
+        "ties": 0
+      },
+      "3": {
+        "contribution": 0.002435392,
+        "fresh_better": 167,
+        "level_contribution": 0.002699783,
+        "mean": 0.011794478,
+        "n": 312,
+        "surprise_contribution": -0.000264392,
+        "ties": 0
+      },
+      "4": {
+        "contribution": 0.002493299,
+        "fresh_better": 168,
+        "level_contribution": -0.000470497,
+        "mean": 0.012352051,
+        "n": 305,
+        "surprise_contribution": 0.002963796,
+        "ties": 0
+      },
+      "5": {
+        "contribution": -0.001573964,
+        "fresh_better": 178,
+        "level_contribution": 0.001188991,
+        "mean": -0.007875029,
+        "n": 302,
+        "surprise_contribution": -0.002762954,
+        "ties": 0
+      }
+    }
+  },
+  "original_sha256": "5a9edd44efe9362c150fed45fb03129019e5f9b202cc09344fb791ea2e995563",
+  "plan_sha256": "0aaff195e3f8d986b6fbb9d157eff2bb5b19735351d16cd8f78549882394702c",
+  "scope": "Post hoc. Positive means the updated estimate had HIGHER loss. No new forecasts, no timing choice.",
+  "within_year_largest_absolute_gap": {
+    "2006": {
+      "other": {
+        "contribution": 0.01791512,
+        "fresh_better": 142,
+        "level_contribution": -0.00194366,
+        "mean": 0.017986781,
+        "n": 250,
+        "surprise_contribution": 0.01985878,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.004960939,
+        "fresh_better": 1,
+        "level_contribution": 0.001220981,
+        "mean": -1.245195626,
+        "n": 1,
+        "surprise_contribution": -0.006181919,
+        "ties": 0
+      }
+    },
+    "2007": {
+      "other": {
+        "contribution": 0.002436417,
+        "fresh_better": 130,
+        "level_contribution": 0.007481991,
+        "mean": 0.002446163,
+        "n": 250,
+        "surprise_contribution": -0.005045574,
+        "ties": 0
+      },
+      "top": {
+        "contribution": 0.012591358,
+        "fresh_better": 0,
+        "level_contribution": -0.000208719,
+        "mean": 3.160430799,
+        "n": 1,
+        "surprise_contribution": 0.012800077,
+        "ties": 0
+      }
+    },
+    "2008": {
+      "other": {
+        "contribution": 0.008581519,
+        "fresh_better": 133,
+        "level_contribution": 0.006881878,
+        "mean": 0.008615572,
+        "n": 252,
+        "surprise_contribution": 0.001699641,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.007427621,
+        "fresh_better": 1,
+        "level_contribution": 0.000847914,
+        "mean": -1.879188,
+        "n": 1,
+        "surprise_contribution": -0.008275534,
+        "ties": 0
+      }
+    },
+    "2009": {
+      "other": {
+        "contribution": 0.010917172,
+        "fresh_better": 136,
+        "level_contribution": -0.011863023,
+        "mean": 0.010960667,
+        "n": 251,
+        "surprise_contribution": 0.022780195,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.002952808,
+        "fresh_better": 1,
+        "level_contribution": 0.000625996,
+        "mean": -0.744107538,
+        "n": 1,
+        "surprise_contribution": -0.003578804,
+        "ties": 0
+      }
+    },
+    "2010": {
+      "other": {
+        "contribution": 0.010827307,
+        "fresh_better": 148,
+        "level_contribution": -0.002313567,
+        "mean": 0.010870443,
+        "n": 251,
+        "surprise_contribution": 0.013140874,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.003675667,
+        "fresh_better": 1,
+        "level_contribution": 0.000734525,
+        "mean": -0.926268185,
+        "n": 1,
+        "surprise_contribution": -0.004410193,
+        "ties": 0
+      }
+    },
+    "2011": {
+      "other": {
+        "contribution": 0.025801792,
+        "fresh_better": 126,
+        "level_contribution": 0.00407721,
+        "mean": 0.025904588,
+        "n": 251,
+        "surprise_contribution": 0.021724582,
+        "ties": 0
+      },
+      "top": {
+        "contribution": -0.01720014,
+        "fresh_better": 1,
+        "level_contribution": 0.002917428,
+        "mean": -4.33443528,
+        "n": 1,
+        "surprise_contribution": -0.020117568,
+        "ties": 0
+      }
+    }
+  }
+}
