@@ -5,12 +5,19 @@ import numpy as np
 import pandas as pd
 
 from accepted import adjudicate, categories, compare_days, group
-from accepted_io import extract_links, stratify
+from accepted_io import extract_links, is_document, stratify
 from tse_io import COLS, page_rows
 from tse_prices import gap_kept, within, summarize
 
 
 class DisclosureDates(unittest.TestCase):
+    def test_sgml_document_missing_html_start(self):
+        x = b"<DOCUMENT>\n<FILENAME>abc.htm\n<TEXT><body>X</body></html></TEXT></DOCUMENT>"
+        self.assertTrue(is_document(x, "https://www.sec.gov/abc.htm"))
+        self.assertFalse(is_document(x, "https://www.sec.gov/other.htm"))
+        self.assertFalse(is_document(x[:-5], "https://www.sec.gov/abc.htm"))
+        self.assertFalse(is_document(b"<html><body>partial", "https://www.sec.gov/sample.htm"))
+
     def test_calendar_boundaries(self):
         day = pd.Timestamp("2024-01-16")  # previous session is Jan 12
         body = ["2024-01-11", "2024-01-12", "2024-01-14", "2024-01-16", "", "2024-01-17", ""]
@@ -59,7 +66,7 @@ class TokyoRanges(unittest.TestCase):
         title = "Auction Trades Regular Way Final special quote morning trading session 2026年 9月 8日\n"
         # Fill the regular-way page with other names; skip the later off-exchange table.
         row = "100A 100  資産 NAME   1,101 1,105 1,096 1,102 1,103 1,110 1,100 1,104 0 1 1 1 1\n"
-        body = title+row+"3456 100 ignore\n"*3001
+        body = title+row.replace("100A 100", "100A D 100")+row.replace("100A", "100A5")+"3456 100 ignore\n"*3001
         data, _ = page_rows([body, "ToSTNeT\n"+row], "20260908", ["100A.T", "2999.T"])
         self.assertEqual(data.page.tolist(), [1, 0])
         self.assertTrue(data.loc[1, COLS].isna().all())

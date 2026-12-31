@@ -79,7 +79,9 @@ def page_rows(pages, day, targets):
         if not re.search(date, header):
             raise ValueError(f"{day} page {i} has wrong date")
         for line in body.splitlines():
-            match = re.match(r"^\s*([0-9][0-9A-Z]{3})\s+100\s+", line)
+            # The exchange inserts a separate marker (e.g. D) between
+            # code and unit on some dates. Never truncate a 5-digit code.
+            match = re.match(r"^\s*([0-9][0-9A-Z]{3})\s+(?:[A-Z]{1,3}\s+)?100\s+", line)
             if not match:
                 continue
             counter += 1
@@ -172,7 +174,9 @@ def run(root=OUT, download=False, resume=False):
         assert len(meta) == 1 and meta.at[0, "day"] == day
         assert compact.symbol.tolist() == targets and compact.page.gt(0).sum() == meta.at[0, "found"]
         provenance.append(meta)
-    table = pd.concat(provenance, ignore_index=True).sort_values("day").reset_index(drop=True)
+    # Row counts are a local sanity check, not a census of all TSE listings.
+    table = pd.concat(provenance, ignore_index=True).drop(columns="calendar_rows")
+    table = table.sort_values("day").reset_index(drop=True)
     publish(table, FOLDER/PIN.name)
     if references is not None:
         pd.testing.assert_frame_equal(table, references.reset_index())

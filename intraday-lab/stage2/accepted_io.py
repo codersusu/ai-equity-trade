@@ -107,6 +107,22 @@ def local(accession, url):
     return existing if existing.exists() else FOLDER/name
 
 
+def is_document(body, url):
+    """Some EDGAR HTML documents omit the opening html tag, e.g. 2016.
+
+    Only accept that layout inside a complete named SGML document with
+    a body element. Alternate index pages have no closing html tag.
+    """
+    lower = body.lower()
+    if b"<html" in lower:
+        return (url.endswith(("-index.htm", "-index.html")) or b"</html" in lower)
+    if not lower.strip().endswith(b"</document>") or b"<body" not in lower:
+        return False
+    names = re.findall(rb"<filename>([^<\r\n]+)", lower)
+    return (lower.lstrip().startswith(b"<document>") and b"</body>" in lower
+            and names == [url.rsplit("/", 1)[-1].lower().encode("ascii")])
+
+
 def document(url):
     """One public document at a time. Never substitute a later amendment."""
     for attempt in range(5):
@@ -114,7 +130,7 @@ def document(url):
         try:
             with urlopen(Request(url, headers={"User-Agent": UA}), timeout=90) as r:
                 body = r.read()
-                if r.status != 200 or b"<html" not in body.lower():
+                if r.status != 200 or not is_document(body, url):
                     raise OSError("Invalid SEC filing")
                 return body
         except HTTPError as e:
@@ -148,6 +164,7 @@ def evidence(data, download):
                 else:
                     raise FileNotFoundError(path)
             if raw:
+                assert is_document(raw, url)
                 row.update(state="present", bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest())
             else:
                 row.update(state="no_link" if not url else "absent", bytes=0, sha256="")

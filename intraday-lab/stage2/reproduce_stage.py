@@ -167,6 +167,9 @@ def supplements(root, download, workers, reuse_prints):
     # EDGAR pages is a separate, optional source audit.
     for window in ("primary", "later", "summer"):
         execute("release_check.py", "--out", root, "--sample", window)
+    if (HOME/"accepted_labels.csv").exists():
+        execute("accepted_io.py")
+        execute("accepted.py", "--out", root)
     execute("case_evidence.py", "--out", root)
     execute("item_groups.py", "--out", root)
     execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2), "--also-turnover",
@@ -182,6 +185,8 @@ def supplements(root, download, workers, reuse_prints):
     if (HOME/"direct_open_inputs.csv").exists():
         execute("direct_open_io.py", *extra)
         execute("direct_open.py", "--out", root)
+    if (HOME/"tse_relations.csv.gz").exists():
+        execute("tse_prices.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
@@ -201,6 +206,9 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_dollar.py", "--out", root)
     execute("verify_joint.py", "--out", root)
     execute("verify_pacific.py", "--out", root)
+    for kind, marker in [("accepted", "accepted_labels.csv"), ("tse", "tse_relations.csv.gz")]:
+        if (HOME/marker).exists():
+            execute("verify_records.py", "--only", kind, "--out", root)
 
 
 def budget():
@@ -296,6 +304,9 @@ def main():
         execute("verify_dollar.py")
         execute("verify_joint.py")
         execute("verify_pacific.py")
+        for kind, marker in [("accepted", "accepted_labels.csv"), ("tse", "tse_relations.csv.gz")]:
+            if (HOME/marker).exists():
+                execute("verify_records.py", "--only", kind)
         return
     if not __debug__:
         raise RuntimeError("Run without -O")
