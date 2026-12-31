@@ -31,11 +31,11 @@
 
 ### 原始文件如何去重和复核
 
-主清单和十五组附加实验的 2,246 条来源记录指向 2,241 个不同网址。按内容指纹去重为 2,228 份原文件，共 2,893,471,960 字节。主清单的 637 个键中有 626 份不同内容，例如不同提交的同一证券样例可以逐字节相同。相同内容不表示同一可用日期，多个网址也不表示多份独立证据。复算时保留每条来源、日期、版本和用途。
+主清单和十七组附加实验的 2,291 条来源记录指向 2,270 个不同网址。按内容指纹去重为 2,257 份原文件，共 2,894,326,538 字节。主清单的 637 个键中有 626 份不同内容，例如不同提交的同一证券样例可以逐字节相同。相同内容不表示同一可用日期，多个网址也不表示多份独立证据。复算时保留每条来源、日期、版本和用途。
 
-[离线清点程序](audit/inventory.py)只查固定清单的内容、大小和完整性。跨组的日历、持仓、报告和年度文件只在总数中计一次。原缓存核实 2,228 份，独立复取目录找到 2,082 份相同内容。其余 146 份均为 H.10 周报。仅在临时副本剔除样式和脚本引用中的动态标识后，146 份逐字节相同。所有计算字段和汇总一致，原始指纹仍分别记录。两个财报季的补充实验、交收日历和日本单位变更所需的新文件都与原始指纹一致。对外部材料的引用、两份产品目录、一个文献录用稿以及 11 份本地执行报告另列，不与这批原文件混计。只得到清单并不授权复制或重新发布原件。
+[离线清点程序](audit/inventory.py)只查固定清单的内容、大小和完整性。跨组的日历、持仓、报告和年度文件只在总数中计一次。原缓存核实 2,257 份，独立复取目录找到 2,111 份相同内容。其余 146 份均为 H.10 周报。仅在临时副本剔除样式和脚本引用中的动态标识后，146 份逐字节相同。所有计算字段和汇总一致，原始指纹仍分别记录。两个财报季的补充实验、交收日历和日本单位变更所需的新文件都与原始指纹一致。对外部材料的引用、两份产品目录、一个文献录用稿以及 11 份本地执行报告另列，不与这批原文件混计。只得到清单并不授权复制或重新发布原件。
 
-**最少输入复核。** 为每个主题各建空目录，只放该组已核实的输入，分别离线复算。二十二个补充模块均得到原结果。整股预算 22 份，公告识别和时钟 179 份，市场回报与购买力 10 份，分派再投资 11 份，退市 407 份，两个年度间的份额跟踪 2 份，另加登记名册后 5 份，持仓交叉核对 31 份，基金招募书 95 份，卖款时钟 324 份，行业基金 10 份，另两季公告 245 份，原文位置复核 72 份，日本交易单位 11 份，日风险估计 2 份，行业变更 41 份，新来源样本 6 份，董事与高管申报 125 份，澳元与持仓门槛 149 份，EPS 跨年度比较 4 份，EPS 原件核对 89 份，持仓频率 34 份。该测试验证最少输入能否运行，不能证明原版可再次下载。
+**最少输入复核。** 为每个主题各建空目录，只放该组已核实的输入，分别离线复算。二十四个补充模块均得到原结果。整股预算 22 份，公告识别和时钟 179 份，市场回报与购买力 10 份，分派再投资 11 份，退市 407 份，两个年度间的份额跟踪 2 份，另加登记名册后 5 份，持仓交叉核对 31 份，基金招募书 95 份，卖款时钟 324 份，行业基金 10 份，另两季公告 245 份，原文位置复核 72 份，日本交易单位 11 份，日风险估计 2 份，行业变更 41 份，新来源样本 6 份，董事与高管申报 125 份，澳元与持仓门槛 149 份，EPS 跨年度比较 4 份，EPS 原件核对 89 份，持仓频率 34 份，公开组合 28 份，格式与版本复查 45 份。该测试验证最少输入能否运行，不能证明原版可再次下载。
 
 ### 公开动量研究组合的 12 个文件
 
@@ -49,6 +49,23 @@
 | 亚太除日本 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip) |
 
 原文件会更新，保留指纹，禁止用来还原当时可见信号。用欧、日、亚太除日本的美元合计组合时，汇兑与当地收益可能交织。国际规模组按当地市值总额划分，大盘覆盖约 90% 市值。美国使用 NYSE 市值中位数分组。动量断点分别基于地区大股票和 NYSE 股票过去 2–12 个月收益的第 30 和 70 百分位。两者都与拟议 B0 可交易池不同。
+
+### 估值、营业盈利和投资组合
+
+在上面 12 份月度资料外，再固定 16 份。首先读取 2000 年 1 月至 2011 年 12 月每个文件的首个月度市值加权或因子区块。程序到期即停，后续月份、等权和年度行均不参与。各地用美元计价并含分红。选样不等于面向个人投资者、可无摩擦执行的股票池。
+
+| 研究分组 ZIP | 账面市值比 | 营业盈利 | 资产增长 | 五因子 |
+|---|---|---|---|---|
+| 美国 | [B/M](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_2x3_CSV.zip) | [OP](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_OP_2x3_CSV.zip) | [Inv](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_INV_2x3_CSV.zip) | [FF5](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip) |
+| 日本 | [B/M](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_BE-ME_CSV.zip) | [OP](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_OP_CSV.zip) | [Inv](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_INV_CSV.zip) | [FF5](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_5_Factors_CSV.zip) |
+| 欧洲 | [B/M](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip) | [OP](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_OP_CSV.zip) | [Inv](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_INV_CSV.zip) | [FF5](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_5_Factors_CSV.zip) |
+| 亚太除日本 | [B/M](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_BE-ME_CSV.zip) | [OP](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_OP_CSV.zip) | [Inv](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_INV_CSV.zip) | [FF5](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_5_Factors_CSV.zip) |
+
+- 美国按照 NYSE 规模中位数及特征的 30%、70% 分位划分。看 [B/M](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios.html)、[OP](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_op.html)、[Inv](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_inv.html) 和[五因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html)的具体入选条件。每年 6 月形成组合。B/M 用上个自然年内结束的财年账面值与上年 12 月市值。Inv 用前两个财年总资产差除以较早一年的总资产。资本支出不能替代这一比率。
+- OP 分子为营收减销货成本、利息和销售一般管理费用。入选时要求营收与至少一项相关开支可得，不据此自行把其余空值改为零。[资料库变更记录](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)说明从 2018 年 8 月起分母纳入少数股东权益。部分分组说明和文件开头只写账面权益。核对时保留该差异，避免把毛利润除总资产或其他盈利指标当作同一排序。
+- 海外分区以当地总市值累计前 90% 作为大盘组，并从大盘组求特征分位。比较[国际五因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5developed.html)与[估值](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_developed.html)、[营业盈利](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_profitability_developed.html)和[资产增长](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_investment_developed.html)分组的要求。五因子说明对规模和三个基本面因子列出上年 12 月与当年 6 月市值，单独 OP、Inv 分组说明只列当年 6 月。这是待查的选样差异，无法从文档确认代码或归因。
+- 以两个规模组中有利端减另一端的月收益差简单平均，分别核对 HML、RMW、CMA 和动量。三个基本面有利端分别为高、高、低。比较共同的市场、无风险利率、HML，不要求三因子与五因子的 SMB 相同。用原三因子市场超额加同文件 RF 为主。处理顺序、容差和列名详见[原假设](spec/published_styles.json)、[源文件索引与结果](evidence/published_styles.json)。
+- 复核另用 9 份同版 TXT 和 4 份美国历史五因子 CSV。分别对照 2020、2021、2024、2025 年 8 月的[三因子档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)与[五因子档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3_archive.html)，按该年 7 月底稿版本配对。45 个所需对象包括前述 28 份、4 份已备历史三因子和新取的 13 份。复核区间不变。不同格式的同源文件只能查数值和解析，无法证明底层公司数据无误。[逐项核对](evidence/style_discrepancies.json) · [影响](RESULTS.md#价值和动量能分散多少风险)
 
 ### 市场长期亏损与购买力
 

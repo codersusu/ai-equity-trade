@@ -55,7 +55,14 @@ def check(meta, url, fetch=False, cache=CACHE):
         list(inventory.rows(meta)) == [meta]
         and meta["url"] == url
         and 0 < meta["bytes"] <= 12 * MB
-        and url.startswith(BASE),
+        and (
+            url.startswith(BASE)
+            or re.fullmatch(
+                re.escape(FF + "/Data_Library/Historical_Archives/08%20")
+                + r"(2020|2021|2024|2025)%20Update/ftp/F-F_Research_Data_(5_Factors_2x3|Factors)_CSV\.zip",
+                url,
+            )
+        ),
         "unregistered archive",
     )
     p = cache / "objects" / meta["sha256"]

@@ -33,6 +33,8 @@ EXTRA = {
     "eps_vintages": ("eps_vintages",),
     "eps_review": ("eps_review",),
     "holdings_frequency": ("holdings_frequency",),
+    "published_styles": ("published_styles",),
+    "style_discrepancies": ("style_discrepancies",),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -48,6 +50,8 @@ LINKS = {
     "source_probe": ("source_probe", "primary_sha256"),
     "ownership": ("ownership_frame", "primary_sha256"),
     "holdings_frequency": ("holdings_frequency", "primary_sha256"),
+    "published_styles": ("published_styles", "primary_sha256"),
+    "style_discrepancies": ("style_discrepancies", "primary_sha256"),
     "australia": ("australia", "primary_sha256"),
     "sector_transition": ("sector_transition", "primary_sha256"),
 }
@@ -97,6 +101,11 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
+    if name == "style_discrepancies":
+        original = (ROOT / "evidence/published_styles.json").read_bytes()
+        if hashlib.sha256(original).hexdigest() != read(name)["original_report_sha256"]:
+            raise ValueError("format check refers to another style report")
+        extra.extend(rows(json.loads(original)))
     if name == "eps_vintages":
         reused = read("reading_results")["reference_archive"]
         if reused["sha256"] != read(name)["reading_2019_sha256"]:
