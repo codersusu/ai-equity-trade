@@ -53,6 +53,7 @@ LINKS = {
     "asset_dates": ("asset_dates", "primary_sha256"),
     "risk_refresh": ("risk_refresh", "primary_sha256"),
     "market_score": ("market_score", "primary_sha256"),
+    "style_loadings": ("style_loadings", "primary_sha256"),
     "yen_translation": ("yen_translation", "primary_sha256"),
     "basket_budget": ("basket_budget", "input_sha256"),
     "reinvestment_target": ("reinvestment_checks", "hashes"),
@@ -127,6 +128,16 @@ def group(name):
             if meta["sha256"] != sha:
                 raise ValueError("different settlement reference file")
             extra.append(meta)
+    if name == "style_loadings":
+        original = (ROOT / "evidence/published_styles.json").read_bytes()
+        manifest = read(name)
+        if hashlib.sha256(original).hexdigest() != manifest["original_report_sha256"]:
+            raise ValueError("factor exposures refer to a different source report")
+        items = json.loads(original)["sources"]
+        for key, sha in manifest["ff5_sha256"].items():
+            if items[key]["sha256"] != sha:
+                raise ValueError("changed five-factor series")
+            extra.append(items[key])
     if name == "style_discrepancies":
         original = (ROOT / "evidence/published_styles.json").read_bytes()
         if hashlib.sha256(original).hexdigest() != read(name)["original_report_sha256"]:

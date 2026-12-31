@@ -127,6 +127,7 @@ class InventoryTests(TestCase):
                 "holdings_frequency": 34,
                 "published_styles": 28,
                 "style_discrepancies": 45,
+                "style_loadings": 16,
                 "basket_budget": 22,
                 "reinvestment_target": 11,
                 "continuity_register": 5,
