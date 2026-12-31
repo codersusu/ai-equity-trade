@@ -1,4 +1,4 @@
-"""Changing minutes without changing the later signal or the dollar size.
+"""Changing minutes without changing the later signal or the share count.
 
 Match only fixed-share fills of the two five-minute diagnostic books. A
 short-sale report is not a quote and these sums do not form account returns.

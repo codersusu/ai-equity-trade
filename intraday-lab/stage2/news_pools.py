@@ -80,7 +80,8 @@ def attach(choice, marks, name):
         yield Observation(p, base, late)
 
 
-def build(old):
+def grids(old):
+    """Historical morning features and a separate, never ranked, execution table."""
     if old:
         end = "2014-12-31"
         cal = sessions("2011-12-01", end)
@@ -96,8 +97,6 @@ def build(old):
     names = pd.Index(sorted((set(identity.symbols) | set(history.columns) | set(old_pool()))-set(FUNDS)))
     months = dates.to_period("M").astype(str)
     memory = [earlier.read(cal, months[0], "daily")]
-    plans = {(n, p): [] for n in NAMES for p in ("original", *POOLS)}
-    checks, tags = [], {}
     for month in months.unique()[1:]:
         ids = np.flatnonzero((months == month) & cal.full)
         memory = memory[-2:]+[earlier.read(cal, month, "daily")]
@@ -108,8 +107,15 @@ def build(old):
         mapped, sic = earlier.eligible(identity, names, ordinary[ids])
         g = grid.assign(cik=mapped[a, b], sic=sic[a, b])
         g = g.merge(docs, how="left", on=["i", "cik"], validate="m:1")
-        marks = g[PRINTS]
-        for pair, picked, stats in rank(g[SIGNALS]):
+        yield cal, month, g[SIGNALS], g[PRINTS]
+
+
+def build(old):
+    plans = {(n, p): [] for n in NAMES for p in ("original", *POOLS)}
+    checks, tags = [], {}
+    for cal, month, grid, marks in grids(old):
+        dates = cal.dates
+        for pair, picked, stats in rank(grid):
             plans[pair].extend(attach(picked, marks, pair[0]))
             for z in picked.itertuples():
                 key = (pair, dates[z.i], z.symbol)
