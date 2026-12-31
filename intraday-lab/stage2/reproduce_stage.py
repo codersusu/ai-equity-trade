@@ -36,6 +36,17 @@ def portable_features():
     return os.getenv("NPY_DISABLE_CPU_FEATURES")
 
 
+@lru_cache(maxsize=1)
+def portable_blas():
+    """Keep vector reductions at the AVX2 width used for the frozen draw tables.
+
+    The pinned x86-64 NumPy wheel links OpenBLAS. Limit its dispatch only
+    on compatible hosts. Do not select an unsupported ISA on other CPUs.
+    """
+    from numpy._core._multiarray_umath import __cpu_features__ as features
+    return all(features.get(name, False) for name in ("AVX2", "FMA3"))
+
+
 def execute(file, *args):
     print("\n==", file, *map(str, args), flush=True)
     env = {**os.environ, "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1",
@@ -43,6 +54,8 @@ def execute(file, *args):
     disabled = portable_features()
     if disabled:
         env["NPY_DISABLE_CPU_FEATURES"] = disabled
+    if portable_blas():
+        env["OPENBLAS_CORETYPE"] = "Haswell"
     subprocess.run([sys.executable, "-u", file, *map(str, args)], cwd=HOME, env=env, check=True)
 
 

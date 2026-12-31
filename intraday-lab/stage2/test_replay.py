@@ -4,8 +4,9 @@ import io
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
-from reproduce_stage import (compare_rebuild, import_primary, primary_paths,
+from reproduce_stage import (compare_rebuild, execute, import_primary, primary_paths,
                              require_local_run, sha)
 
 
@@ -67,6 +68,19 @@ class ReplayInput(unittest.TestCase):
         (self.source/"another.csv").write_bytes(b"changed")
         with self.assertRaisesRegex(ValueError, "Result changed"):
             compare_rebuild(self.source, self.ref)
+
+    def test_numeric_dispatch_is_local_to_the_worker(self):
+        import os
+        before = os.environ.copy()
+        with patch("reproduce_stage.portable_features", return_value="AVX512F"), \
+                patch("reproduce_stage.portable_blas", return_value=True), \
+                patch("reproduce_stage.subprocess.run") as run, redirect_stdout(io.StringIO()):
+            execute("run_stage.py", "validate")
+        worker = run.call_args.kwargs["env"]
+        self.assertEqual(worker["NPY_DISABLE_CPU_FEATURES"], "AVX512F")
+        self.assertEqual(worker["OPENBLAS_CORETYPE"], "Haswell")
+        self.assertEqual(worker["OPENBLAS_NUM_THREADS"], "1")
+        self.assertEqual(os.environ.copy(), before)
 
     def test_check_decision_inputs_before_reusing_public_summary(self):
         folder = self.dest/"runs"
