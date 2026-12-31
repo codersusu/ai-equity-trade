@@ -605,6 +605,52 @@ def transfers(root):
     print("Transfer routes, holdings, price and account comparisons checked on", len(e), "events")
 
 
+def seasonal(root):
+    a = read(HOME/"venue_inputs.csv")
+    b = read(HOME/"season_inputs.csv")
+    cols = ["file", "center", "bytes", "rows", "sha256", "url", "month"]
+    assert b.file.is_unique and len(b) == 35
+    pd.testing.assert_frame_equal(a.loc[a.month.ge("2026-07"), cols].reset_index(drop=True), b[cols])
+    assert b.panel_sha256.str.fullmatch("[0-9a-f]{64}").all()
+    folder = root/"test"
+    x = read(folder/"season_triplets.csv.gz")
+    summary = read(folder/"season_comparison.csv")
+    key = ["window", "date", "rule", "symbol"]
+    t = pd.concat([read(folder/f"{k}_trades.csv.gz").assign(window=k) for k in ["summer", "later"]])
+    t = t[t.date.lt("2026-12-01") & t.scenario.eq("base")]
+    assert set(x.clock) == {16, 20, 25} and len(x) == len(t)*3
+    assert not x.duplicated(key+["clock"]).any()
+    paired = x.merge(t[key+["qty", "pnl"]], on=key, how="inner", suffixes=("", "_ref"), validate="m:1")
+    assert len(paired) == len(x) and paired.qty.eq(paired.qty_ref).all()
+    agree(paired.pnl, paired.original_usd)
+    for kind in ["entry_lag", "exit_lag"]:
+        assert x[kind].dropna().between(0, 59).all()
+    seen = x.entry_lag.notna() & x.exit_lag.notna()
+    for estimate in ["first_usd", "last_usd", "stress_usd"]:
+        assert x[estimate].notna().eq(seen).all()
+    assert x.loc[seen, "first_usd"].gt(x.loc[seen, "stress_usd"]).all()
+    assert (x.enough12.le(x.enough60) & x.enough60.le(seen)).all()
+    assert x.complete.eq(seen.groupby([x[k] for k in key]).transform("sum").eq(3)).all()
+    keys = ["window", "rule", "clock", "subset", "match"]
+    assert len(summary) == 5*3*4*2 and not summary.duplicated(keys).any()
+    for s in summary.itertuples():
+        q = x[x.window.eq(s.window) & x.clock.eq(s.clock) & x.rule.eq(s.rule)]
+        if s.subset != "full":
+            assert s.window == "summer" and s.subset in ("first_week", "remainder")
+            q = q[q.date.between("2026-08-03", "2026-08-07").eq(s.subset == "first_week")]
+        sel = {"single_clock": q.first_usd.notna(), "all_clocks": q.complete.eq(1)}[s.match]
+        kept = q[sel]
+        assert len(q) == s.orders and len(kept) == s.paired
+        agree([s.paired_usd, s.excluded_usd, s.original_usd],
+              [kept.original_usd.sum(), q[~sel].original_usd.sum(), q.original_usd.sum()])
+        agree([s.enough12, s.enough60], [kept.enough12.sum(), kept.enough60.sum()])
+        if len(kept):
+            agree([s.entry_p50, s.exit_p50], [kept.entry_lag.median(), kept.exit_lag.median()])
+        for field in ("first_usd", "last_usd", "stress_usd"):
+            agree(getattr(s, field), kept[field].sum(min_count=1))
+    print("Three clocks, two periods and August concentration verified", len(t))
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -619,6 +665,7 @@ def verify(root):
     for sample in ["primary", "later", "summer"]:
         documents(root, sample)
     tape(root)
+    seasonal(root)
 
 
 if __name__ == "__main__":

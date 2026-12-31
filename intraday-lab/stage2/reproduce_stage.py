@@ -131,18 +131,24 @@ def supplements(root, download, workers, reuse_prints):
     execute("finra_check.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     execute("exit_risk.py", "--out", root, *(["--resume"] if reuse_prints else []), *extra)
-    execute("venue_data.py", "--out", root, "--workers", min(workers, 2),
-            *(["--resume"] if reuse_prints else []), *extra)
-    execute("venue_check.py", "--out", root)
     execute("nbbo_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("nbbo_check.py", "--out", root)
     execute("earlier_io.py", "--workers", min(workers, 2), *extra)
     execute("earlier.py", "--out", root)
+    execute("news_pools.py", "--out", root)
     execute("later_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("later.py", "--out", root)
+    execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)
+    execute("summer.py", "--out", root)
+    execute("nbbo_events.py", "--out", root)
+    execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season",
+            *(["--resume"] if reuse_prints else []), *extra)
+    execute("venue_check.py", "--out", root)
+    execute("season_io.py", "--out", root, "--workers", min(workers, 2), "--resume", *extra)
+    execute("season_tape.py", "--out", root)
     # Recompute comparisons from the recorded SEC details. Re-fetching all
     # EDGAR pages is a separate, optional source audit.
-    for window in ("primary", "later"):
+    for window in ("primary", "later", "summer"):
         execute("release_check.py", "--out", root, "--sample", window)
     execute("case_evidence.py", "--out", root)
     execute("item_groups.py", "--out", root)
@@ -157,6 +163,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
     execute("verify_dynamic.py", "--out", root)
+    execute("verify_pools.py", "--out", root)
 
 
 def budget():
@@ -203,6 +210,7 @@ def budget():
         "two Daily TAQ samples": 435781+9576765664+436154+12744648538,
         "earlier minute and SEC archives": amount("earlier_minutes.csv")+amount("earlier_sec.csv"),
         "later five-minute and SEC archives": amount("later_inputs.csv"),
+        "three earlier five-minute vintages": amount("summer_inputs.csv"),
         "four facilities in 2023-25": amount("holdout_sources.csv"),
     }
     print("Estimated cold transfers (decimal GB). Repeated reads included. No downloads.")
@@ -235,6 +243,7 @@ def main():
         execute("verify_extra.py")
         execute("verify_windows.py")
         execute("verify_dynamic.py")
+        execute("verify_pools.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")

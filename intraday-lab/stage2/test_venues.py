@@ -1,5 +1,8 @@
 """Independent examples for cross-facility clocks, absence and weighting."""
-from io import BytesIO
+from contextlib import redirect_stdout
+from io import BytesIO, StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -12,6 +15,7 @@ import venue_data as source
 import venue_check as study
 import holdout_tape as matched
 import holdout_tape_io as periods
+import season_tape as recent
 
 
 def packet(lines, count=None):
@@ -58,6 +62,38 @@ class FacilityTests(unittest.TestCase):
             source.extract(packet(text), "B", self.target)
         with self.assertRaises(ValueError):
             source.extract(packet(text, 0), "N", self.target)
+
+    def test_share_one_zip_between_two_independent_reductions(self):
+        body = packet(["Q|SPY|20260401|10:31:01|S|3|92||",
+                       "Q|SPY|20260401|10:32:00|E|50|100||"])
+        later = self.target.assign(minute=62, key="SPY|20260401|10:32")
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            ref = SimpleNamespace(file="check.zip", month="2026-04", url="example", center="Q",
+                                  bytes=len(body.getbuffer()))
+            locations = [path/"first", path/"second"]
+            for grid, target in zip([self.target, later], locations):
+                target.mkdir()
+                with redirect_stdout(StringIO()):
+                    source.write_panel(ref, grid, body, "a"*64, target, path/"unused", 0)
+                result = pd.read_parquet(target/"check.zip.parquet")
+                self.assertEqual(list(result.minute), list(grid.minute))
+            self.assertEqual(pd.read_parquet(locations[1]/"check.zip.parquet").volume.iat[0], 50.)
+
+    def test_clock_comparison_does_not_impute_missing_pairs(self):
+        days = pd.to_datetime(["2026-08-03", "2026-08-12"])
+        orders = pd.DataFrame(dict(window="summer", rule="N.down", date=days, symbol="A",
+                                   qty=30, pnl=[15., -7.]))
+        data = {(d, "A", m): SimpleNamespace(wait=0, first=100.+m/100., last=102., volume=50, volume12=25)
+                for d in days for m in (16, 20, 25, 385)}
+        del data[(days[0], "A", 16)]
+        paired = recent.compare(orders, data)
+        self.assertEqual(paired.complete.to_list(), [0, 0, 0, 1, 1, 1])
+        report = recent.report(paired)
+        full = report[report.subset.eq("full") & report.match.eq("all_clocks")]
+        self.assertEqual(full.excluded_usd.tolist(), [15., 15., 15.])
+        self.assertEqual(full.enough60.tolist(), [1, 1, 1])
+        self.assertTrue(full.first_usd.gt(full.stress_usd).all())
 
     def test_incomplete_pairs_and_unavailable_reference(self):
         tag = SimpleNamespace(wait=1, first=200., volume=100, volume12=1)

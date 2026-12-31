@@ -148,7 +148,8 @@ def locations(file, folder=FOLDER):
     return folder/(file+".parquet"), folder/(file+".csv")
 
 
-def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN, original_source=PARENT/"print_inputs.csv"):
+def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN,
+                original_source=PARENT/"print_inputs.csv", second=None):
     target, mark = locations(r.file, folder)
     panel = sha256("\n".join(selected.key).encode()).hexdigest()
     if resume and target.exists() and mark.exists():
@@ -176,10 +177,22 @@ def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN, origin
         assert original.at[r.file, "sha256"] == digest
     print("verified bytes", r.file, round(time.monotonic()-start, 1), flush=True)
     try:
-        table, stats = extract(raw, r.center, selected)
+        if second is not None:
+            more, other_folder, other_pin = second
+            write_panel(r, more, raw, digest, other_folder, other_pin, start)
+        return write_panel(r, selected, raw, digest, folder, pin, start)
     finally:
         if isinstance(raw, io.BytesIO):
             raw.close()
+
+
+def write_panel(r, selected, raw, digest, folder, pin, start):
+    """Reduce independent key panels from the same raw ZIP on a fresh build."""
+    target, mark = locations(r.file, folder)
+    if pin.exists() and pd.read_csv(pin).set_index("file").at[r.file, "sha256"] != digest:
+        raise ValueError(f"{r.file}: raw archive changed")
+    panel = sha256("\n".join(selected.key).encode()).hexdigest()
+    table, stats = extract(raw, r.center, selected)
     table.to_parquet(target, compression="zstd", index=False)
     info = pd.DataFrame([dict(file=r.file, url=r.url, center=r.center, month=r.month, bytes=r.bytes,
                               sha256=digest, keys=panel, **stats, panel_sha256=sha(target))])
@@ -188,15 +201,21 @@ def reduce_file(r, selected, download, resume, *, folder=FOLDER, pin=PIN, origin
     return info
 
 
-def build(root=OUT, download=False, resume=False, workers=1, phase="all"):
+def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_season=False):
     FOLDER.mkdir(parents=True, exist_ok=True)
     registry = sources()
     months = (MONTHS[3:] if phase == "extension" else
               MONTHS[:3] if phase == "reference" else MONTHS[3:]+MONTHS[:3])
     selected = {m: targets(m, root) for m in months}
+    extras = {}
+    if also_season:
+        import season_io
+        season_io.FOLDER.mkdir(parents=True, exist_ok=True)
+        extras = {m: (grid, season_io.FOLDER, season_io.PIN) for m, grid in season_io.grids(root).items()}
     jobs = [r for m in months for r in registry[registry.month.eq(m)].itertuples()]
     with ThreadPoolExecutor(workers) as pool:
-        futures = [pool.submit(reduce_file, r, selected[r.month], download, resume) for r in jobs]
+        futures = [pool.submit(reduce_file, r, selected[r.month], download, resume,
+                               second=extras.get(r.month)) for r in jobs]
         rows = [f.result() for f in futures]
     table = pd.concat(rows, ignore_index=True).sort_values("file").reset_index(drop=True)
     if PIN.exists():
@@ -214,4 +233,5 @@ if __name__ == "__main__":
     cli.add_argument("--resume", action="store_true")
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--phase", choices=["all", "extension", "reference"], default="all")
+    cli.add_argument("--also-season", action="store_true", help="reuse fresh reads for later filing clocks")
     build(**vars(cli.parse_args()))
