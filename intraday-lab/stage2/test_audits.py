@@ -1,5 +1,6 @@
 """Negative controls for staging, original filings, venue and statistics checks."""
 import io
+from itertools import combinations
 from pathlib import Path
 import tempfile
 from types import SimpleNamespace
@@ -11,6 +12,7 @@ import pandas as pd
 
 from cost_check import bucket
 from small_orders import update_spread
+from size_attribution import stock_weights, breadth_weights
 from document_check import form4, financial
 from finra_check import scan, first, HEADER, START, CLOSE
 from ledger import CAL, CASES, Plan, PrintPair, Observation
@@ -35,6 +37,20 @@ class IntegrityChecks(unittest.TestCase):
              "accession": np.arange(10), "current": np.r_[1e13, np.arange(9)*.01], "year_ago": 1.,
              "date": pd.date_range("2020-01-01", periods=10)})
         self.assertAlmostEqual(eps_history(a).scale.iat[-1], np.std(np.arange(8)*.01, ddof=1))
+
+    def test_subsets_by_exhaustive_enumeration(self):
+        for n in range(1, 10):
+            for m in range(0, n+1):
+                for k in range(0, n+1):
+                    stocks, funds = np.zeros(m), np.zeros(m+1)
+                    draws = list(combinations(range(n), k))
+                    for draw in draws:
+                        inside = [i for i in draw if i < m]
+                        stocks[inside[:3]] += 1.
+                        funds[1+inside[0] if inside else 0] += 1.
+                    np.testing.assert_allclose(stock_weights(n, k, m), stocks/len(draws))
+                    np.testing.assert_allclose(breadth_weights(n, k, m), funds/len(draws))
+        np.testing.assert_array_equal(stock_weights(2, 65, 2), [1., 1.])
 
     def test_digest_and_gzip_pin(self):
         with tempfile.TemporaryDirectory() as name:
