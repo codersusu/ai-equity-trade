@@ -575,6 +575,49 @@ def check_historical_members(root):
     print("Verified historical membership, ticker composition and adjusted coverage")
 
 
+def check_direct_quotes(root):
+    files = read(HOME/"nbbo_inputs.csv")
+    assert len(files) == files.file.nunique() == 4 and files.rows.gt(0).all()
+    assert files.bytes.sum() == 435781+436154+9576765664+12744648538
+    assert files.sha256.str.fullmatch(r"[a-f0-9]{64}").all()
+    folder = root/"test"
+    ledger = read(folder/"test/trades.csv.gz")
+    t = ledger[ledger.date.ge("2025-04-01")]
+    counts = t.groupby("rule").symbol.nunique()
+    index_size = read(folder/"member_cells.csv.gz")
+    stocks = {"fixed65": 65, "march_index": index_size.loc[index_size.date.eq("2026-03-31"), "n"].sum()}
+    stocks.update({k: counts.get(k, 0) for k in ["X.65", "X.sp", "X.100", "X.ex", "X.sec",
+                                                 "N.up", "N.down", "N.break", "N.buy", "N.eps"]})
+    funds = read(HOME/"etf_inputs.csv")
+    etf = funds[funds.group.ne("reference")].groupby("group").symbol.size()
+    state = read(folder/"nbbo_states.csv")
+    df = read(folder/"nbbo_costs.csv")
+    assert len(df) == (3*len(etf)+len(stocks))*3*4
+    cols = ["pairs", "sized", "eligible", "buy_ok", "sell_ok", "both_ok", "small",
+            "irregular", "above_base", "above_stress", "age_60"]
+    for row in df.itertuples():
+        n = stocks[row.cohort] if row.clock == "X" else etf[row.cohort]
+        assert row.symbols == n
+        assert row.pairs == n*(2 if row.when == "both" else 1)
+        assert 0 <= row.both_ok <= min(row.buy_ok, row.sell_ok) <= max(row.buy_ok, row.sell_ok) <= row.sized
+        assert 0 <= row.above_stress <= row.above_base <= row.sized <= row.eligible <= row.pairs
+        assert 0 <= row.small <= row.irregular <= row.sized
+        if row.sized:
+            if row.seconds == 0:
+                assert row.buy_bp_p50 > 0 and row.sell_bp_p50 > 0 and row.total_bp_p50 > 0
+            assert row.total_bp_p90 >= row.total_bp_p50 and row.age_s_p90 >= row.age_s_p50 > 0
+    key = ["clock", "cohort", "allocation", "seconds"]
+    parts = df[df.when.ne("both")].groupby(key)[cols].sum()
+    both = df[df.when.eq("both")].set_index(key)[cols].sort_index()
+    pd.testing.assert_frame_equal(parts, both)
+    assert set(df.when) == {"20260701", "20260702", "both"} and set(df.seconds) == {0, 1, 5, 15}
+    for (c, k, _), g in state.groupby(["clock", "cohort", "hhmm"]):
+        total = 8*(stocks[k] if c == "X" else etf[k])
+        assert len(g) == g.status.nunique() == 6 and g["count"].sum() == total and g.snapshots.eq(total).all()
+    assert len(state) == (2*len(etf)+len(stocks))*2*6
+    print("Verified sample clocks, cohort denominators and national quote diagnostics")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -590,6 +633,7 @@ def verify(root):
     check_index(root)
     check_missing_exits(root)
     check_venues(root)
+    check_direct_quotes(root)
 
 
 if __name__ == "__main__":
