@@ -1,0 +1,445 @@
+{
+  "annual": {
+    "2006": {
+      "repeated_in_n_reports": 3,
+      "units": 96447,
+      "usd": 12194198
+    },
+    "2007": {
+      "repeated_in_n_reports": 3,
+      "units": 80264,
+      "usd": 11506562
+    },
+    "2008": {
+      "repeated_in_n_reports": 3,
+      "units": 95213,
+      "usd": 13008992
+    },
+    "2009": {
+      "repeated_in_n_reports": 4,
+      "units": 135148,
+      "usd": 12270791
+    },
+    "2010": {
+      "repeated_in_n_reports": 3,
+      "units": 21395,
+      "usd": 2216596
+    },
+    "2011": {
+      "repeated_in_n_reports": 2,
+      "units": 0,
+      "usd": 0
+    }
+  },
+  "hashes": {
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "spy_annual_2006": "968cdf10a4549cadcb4f5b5d78351c9e86b96a0c35645bf64860eef85af500c4",
+    "spy_annual_2007": "ec09808911850d9945771ccd52bdee094fbdc0406a49c453b71303456c83be29",
+    "spy_annual_2008": "fb5e6ccb035c3a5c0b0dbcb1962d394166ba59d6065488f0c77c3f8cf2a60ebf",
+    "spy_annual_2009": "00313bc7cfc2e8d8ecf17321523445fac31f7b3c8b504d0d24783a6203209e5b",
+    "spy_annual_2010": "c09c5591ed3959f153b5513033d4e04b6641a295e6c772b7fa4b7c853a8ec118",
+    "spy_annual_2011": "0a95be7c6eb8656717f0605de35c20ab493ec23598f2e437f880c224319c1728",
+    "spy_annual_2011A": "df37159043014a9751a085a9c162391d1c0f86d3d52c06b5d59023670ce83f81",
+    "spy_distributions": "cda51ef2c83cf024abc960ef072cdb7e4b452598d762bc793a99bd1a7c50e663",
+    "spy_nav": "0081c9be454d8857130feaa07a3187dcca1363488392d4ef1e7a48c48ddab065",
+    "spy_prospectus_2006": "fc379f6d949c896f317f03b2f5cc9c7f6c55b973ec23365c0aa8a86ced4afd21"
+  },
+  "sections": {
+    "2007": {
+      "counts": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 4,
+        "2": 1,
+        "3": 0
+      },
+      "events": {
+        "2006-10-31": {
+          "ex": "2006-09-15",
+          "ex_residual": null,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2006-09-19",
+          "record_residual": null
+        },
+        "2007-01-31": {
+          "ex": "2006-12-15",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1,
+            2
+          ],
+          "record": "2006-12-19",
+          "record_residual": 0
+        },
+        "2007-04-30": {
+          "ex": "2007-03-16",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2007-03-20",
+          "record_residual": 0
+        },
+        "2007-07-31": {
+          "ex": "2007-06-15",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2007-06-19",
+          "record_residual": 0
+        }
+      },
+      "minus_report_units": 0,
+      "nav_on_change": {
+        "illustrative_half_unit_band_usd": "1.7003760",
+        "inside_band": false,
+        "marked_usd": "11543561.653886",
+        "minus_report_usd": "36999.653886"
+      },
+      "nav_on_payment_if_all_residues_mapped": {},
+      "nonzero_residues": {
+        "2006-11-01": 22377,
+        "2007-02-01": 21405,
+        "2007-02-02": 55,
+        "2007-05-01": 18558,
+        "2007-08-01": 17869
+      },
+      "payment_nav_within_three_sessions_diagnostic": {
+        "illustrative_half_unit_band_usd": "0.7171125",
+        "inside_band": false,
+        "marked_usd": "11521632.176728",
+        "minus_report_usd": "15070.176728"
+      },
+      "residual_units": 80264,
+      "sessions": 250,
+      "unknown_changes": [],
+      "unknown_parent_residues": []
+    },
+    "2008": {
+      "counts": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 4,
+        "2": 0,
+        "3": 0
+      },
+      "events": {
+        "2007-10-31": {
+          "ex": "2007-09-21",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2007-09-25",
+          "record_residual": 0
+        },
+        "2008-01-31": {
+          "ex": "2007-12-21",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2007-12-26",
+          "record_residual": 0
+        },
+        "2008-04-30": {
+          "ex": "2008-03-20",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2008-03-25",
+          "record_residual": 0
+        },
+        "2008-07-31": {
+          "ex": "2008-06-20",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2008-06-24",
+          "record_residual": 0
+        }
+      },
+      "minus_report_units": 0,
+      "nav_on_change": {
+        "illustrative_half_unit_band_usd": "1.6301715",
+        "inside_band": false,
+        "marked_usd": "13040765.059983",
+        "minus_report_usd": "31773.059983"
+      },
+      "nav_on_payment_if_all_residues_mapped": {
+        "1": {
+          "illustrative_half_unit_band_usd": "0.5476065",
+          "inside_band": false,
+          "marked_usd": "13027533.510849",
+          "minus_report_usd": "18541.510849"
+        }
+      },
+      "nonzero_residues": {
+        "2007-11-01": 14721,
+        "2008-02-01": 25885,
+        "2008-05-01": 21870,
+        "2008-08-01": 32737
+      },
+      "payment_nav_within_three_sessions_diagnostic": {
+        "illustrative_half_unit_band_usd": "0.5476065",
+        "inside_band": false,
+        "marked_usd": "13027533.510849",
+        "minus_report_usd": "18541.510849"
+      },
+      "residual_units": 95213,
+      "sessions": 253,
+      "unknown_changes": [],
+      "unknown_parent_residues": []
+    },
+    "2009": {
+      "counts": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      "events": {
+        "2008-10-31": {
+          "ex": "2008-09-19",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            2
+          ],
+          "record": "2008-09-23",
+          "record_residual": 0
+        },
+        "2009-01-30": {
+          "ex": "2008-12-19",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2008-12-23",
+          "record_residual": 0
+        },
+        "2009-04-30": {
+          "ex": "2009-03-20",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2009-03-24",
+          "record_residual": 0
+        },
+        "2009-07-31": {
+          "ex": "2009-06-19",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2009-06-23",
+          "record_residual": 0
+        }
+      },
+      "minus_report_units": 0,
+      "nav_on_change": {
+        "illustrative_half_unit_band_usd": "0.5675740",
+        "inside_band": false,
+        "marked_usd": "12499433.429009",
+        "minus_report_usd": "228642.429009"
+      },
+      "nav_on_payment_if_all_residues_mapped": {},
+      "nonzero_residues": {
+        "2008-11-04": 42855,
+        "2009-02-02": 40259,
+        "2009-05-01": 29136,
+        "2009-08-03": 22898
+      },
+      "payment_nav_within_three_sessions_diagnostic": {
+        "illustrative_half_unit_band_usd": "0.7487395",
+        "inside_band": false,
+        "marked_usd": "12294410.519762",
+        "minus_report_usd": "23619.519762"
+      },
+      "residual_units": 135148,
+      "sessions": 252,
+      "unknown_changes": [],
+      "unknown_parent_residues": []
+    },
+    "2010": {
+      "counts": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      "events": {
+        "2009-10-30": {
+          "ex": "2009-09-18",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [
+            1
+          ],
+          "record": "2009-09-22",
+          "record_residual": 0
+        },
+        "2010-01-29": {
+          "ex": "2009-12-18",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2009-12-22",
+          "record_residual": 0
+        },
+        "2010-04-30": {
+          "ex": "2010-03-19",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2010-03-23",
+          "record_residual": 0
+        },
+        "2010-07-30": {
+          "ex": "2010-06-18",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2010-06-22",
+          "record_residual": 0
+        }
+      },
+      "minus_report_units": 0,
+      "nav_on_change": {
+        "illustrative_half_unit_band_usd": "0.5106975",
+        "inside_band": false,
+        "marked_usd": "2234404.304715",
+        "minus_report_usd": "17808.304715"
+      },
+      "nav_on_payment_if_all_residues_mapped": {
+        "1": {
+          "illustrative_half_unit_band_usd": "0.5106975",
+          "inside_band": false,
+          "marked_usd": "2220101.340710",
+          "minus_report_usd": "3505.340710"
+        }
+      },
+      "nonzero_residues": {
+        "2009-11-02": 21395
+      },
+      "payment_nav_within_three_sessions_diagnostic": {
+        "illustrative_half_unit_band_usd": "0.5106975",
+        "inside_band": false,
+        "marked_usd": "2220101.340710",
+        "minus_report_usd": "3505.340710"
+      },
+      "residual_units": 21395,
+      "sessions": 252,
+      "unknown_changes": [],
+      "unknown_parent_residues": []
+    },
+    "2011": {
+      "counts": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "events": {
+        "2010-10-29": {
+          "ex": "2010-09-17",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2010-09-21",
+          "record_residual": 0
+        },
+        "2011-01-31": {
+          "ex": "2010-12-17",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2010-12-21",
+          "record_residual": 0
+        },
+        "2011-04-29": {
+          "ex": "2011-03-18",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2011-03-22",
+          "record_residual": 0
+        },
+        "2011-07-29": {
+          "ex": "2011-06-17",
+          "ex_residual": 0,
+          "offsets_unavailable": [],
+          "offsets_with_residual": [],
+          "record": "2011-06-21",
+          "record_residual": 0
+        }
+      },
+      "minus_report_units": 0,
+      "nav_on_change": {
+        "illustrative_half_unit_band_usd": "0.5",
+        "inside_band": true,
+        "marked_usd": "0",
+        "minus_report_usd": "0"
+      },
+      "nav_on_payment_if_all_residues_mapped": {},
+      "nonzero_residues": {},
+      "payment_nav_within_three_sessions_diagnostic": {
+        "illustrative_half_unit_band_usd": "0.5",
+        "inside_band": true,
+        "marked_usd": "0",
+        "minus_report_usd": "0"
+      },
+      "residual_units": 0,
+      "sessions": 253,
+      "unknown_changes": [],
+      "unknown_parent_residues": []
+    }
+  },
+  "spec_sha256": "4110a3e5f8cf7c28d0f99e6956f810009c5059cbed4d7efcb785657e8cfa37d0",
+  "tests": {
+    "all_control_unit_totals_exact": true,
+    "can_check_target_date": false,
+    "complete": true,
+    "control_counts": {
+      "-1": 0,
+      "-2": 0,
+      "-3": 0,
+      "0": 0,
+      "1": 11,
+      "2": 2,
+      "3": 0
+    },
+    "negative_clean": true,
+    "unique_full_offset": null
+  }
+}
