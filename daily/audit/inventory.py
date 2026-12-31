@@ -32,6 +32,7 @@ EXTRA = {
     "australia": ("australia",),
     "eps_vintages": ("eps_vintages",),
     "eps_review": ("eps_review",),
+    "holdings_frequency": ("holdings_frequency",),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -46,6 +47,7 @@ LINKS = {
     "sector_snapshot": ("sector_snapshot", "primary_sha256"),
     "source_probe": ("source_probe", "primary_sha256"),
     "ownership": ("ownership_frame", "primary_sha256"),
+    "holdings_frequency": ("holdings_frequency", "primary_sha256"),
     "australia": ("australia", "primary_sha256"),
     "sector_transition": ("sector_transition", "primary_sha256"),
 }
