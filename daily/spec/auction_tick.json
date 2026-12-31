@@ -1,0 +1,10 @@
+{
+  "follows": "R1-SPY-historical-auction-access",
+  "status": "Before the new table. The August 2000 Amex Rule 127 decimalization filing, read after the initial protocol, explicitly mentions 1/64 for SPDRs. A 2002 filing says the phase-in started 2000-08-28 and all Amex equities were decimal by 2001-01-29. These sources motivate the extra check.",
+  "question": "Can the four-decimal sample represent legacy ticks, and do the hypothetical limit amounts lie on a possible grid?",
+  "diagnostics": [
+    "Keep the original 1/16 and 1/8 scenarios. Add 1/64 to that same comparison. Compare tick floors applied to the unmodified raw reference, counting a changed limit, a changed quantity and a changed size category separately.",
+    "Partition the historical closing references by reference date through 2000-08-27, 2000-08-28 through 2001-01-28 and 2001-01-29 onward. For the one-session-per-date set report distance to the nearest 1/64 grid, both exact and within 0.00005 (half the precision of the archive), and exactly on one cent. Count how often the nominal cent limit cannot be expressed as a multiple of 1/64. A price can be on both grids or on neither."
+  ],
+  "boundary": "Phase dates are for the exchange, not a confirmed first SPY decimal date. No rounding of the archived evidence. No inference about the primary market or execution conditions from agreement with a grid. No signal calculations."
+}
