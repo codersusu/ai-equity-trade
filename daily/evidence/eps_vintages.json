@@ -1,0 +1,1084 @@
+{
+  "comparisons": {
+    "contemporaneous": {
+      "2019": {
+        "changed_value": 116,
+        "coverage": {
+          "both_current_columns": 2198,
+          "chronological_pairs": 2011,
+          "current_eps": 2218,
+          "prior_original_eps": 2011,
+          "unique_current": 4216,
+          "unique_previous": 2127
+        },
+        "different_issuers": 2011,
+        "direction_changed": 27,
+        "gap_above_one_cent": 80,
+        "groups": {
+          "amount_only": 89,
+          "reversed": 22,
+          "tie_changed": 5,
+          "unchanged": 1895
+        },
+        "observations": 2011,
+        "original_later_flagged_amended": 10,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 40,
+            "not_comparable": 35,
+            "same": 41
+          },
+          "EPS_unchanged": {
+            "different": 63,
+            "not_comparable": 417,
+            "same": 1415
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 879,
+            "flat": 3,
+            "up": 20
+          },
+          "flat": {
+            "down": 1,
+            "flat": 72,
+            "up": 1
+          },
+          "up": {
+            "down": 2,
+            "flat": 0,
+            "up": 1033
+          }
+        }
+      },
+      "2020": {
+        "changed_value": 91,
+        "coverage": {
+          "both_current_columns": 2135,
+          "chronological_pairs": 1939,
+          "current_eps": 2149,
+          "prior_original_eps": 1939,
+          "unique_current": 4104,
+          "unique_previous": 2060
+        },
+        "different_issuers": 1939,
+        "direction_changed": 21,
+        "gap_above_one_cent": 74,
+        "groups": {
+          "amount_only": 70,
+          "reversed": 19,
+          "tie_changed": 2,
+          "unchanged": 1848
+        },
+        "observations": 1939,
+        "original_later_flagged_amended": 3,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 38,
+            "not_comparable": 21,
+            "same": 32
+          },
+          "EPS_unchanged": {
+            "different": 60,
+            "not_comparable": 405,
+            "same": 1383
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 1188,
+            "flat": 1,
+            "up": 15
+          },
+          "flat": {
+            "down": 1,
+            "flat": 49,
+            "up": 0
+          },
+          "up": {
+            "down": 4,
+            "flat": 0,
+            "up": 681
+          }
+        }
+      },
+      "2021": {
+        "changed_value": 132,
+        "coverage": {
+          "both_current_columns": 2602,
+          "chronological_pairs": 1918,
+          "current_eps": 2655,
+          "prior_original_eps": 1918,
+          "unique_current": 4864,
+          "unique_previous": 2377
+        },
+        "different_issuers": 1918,
+        "direction_changed": 31,
+        "gap_above_one_cent": 110,
+        "groups": {
+          "amount_only": 101,
+          "reversed": 27,
+          "tie_changed": 4,
+          "unchanged": 1786
+        },
+        "observations": 1918,
+        "original_later_flagged_amended": 10,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 58,
+            "not_comparable": 28,
+            "same": 46
+          },
+          "EPS_unchanged": {
+            "different": 56,
+            "not_comparable": 400,
+            "same": 1330
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 441,
+            "flat": 2,
+            "up": 22
+          },
+          "flat": {
+            "down": 0,
+            "flat": 40,
+            "up": 2
+          },
+          "up": {
+            "down": 5,
+            "flat": 0,
+            "up": 1406
+          }
+        }
+      },
+      "pooled": {
+        "changed_value": 339,
+        "different_issuers": 2362,
+        "direction_changed": 79,
+        "gap_above_one_cent": 264,
+        "groups": {
+          "amount_only": 260,
+          "reversed": 68,
+          "tie_changed": 11,
+          "unchanged": 5529
+        },
+        "observations": 5868,
+        "original_later_flagged_amended": 23,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 136,
+            "not_comparable": 84,
+            "same": 119
+          },
+          "EPS_unchanged": {
+            "different": 179,
+            "not_comparable": 1222,
+            "same": 4128
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 2508,
+            "flat": 6,
+            "up": 57
+          },
+          "flat": {
+            "down": 2,
+            "flat": 161,
+            "up": 3
+          },
+          "up": {
+            "down": 11,
+            "flat": 0,
+            "up": 3120
+          }
+        }
+      }
+    },
+    "later_overwrite": {
+      "2019": {
+        "changed_value": 76,
+        "coverage": {
+          "chronological_triples": 1769,
+          "initial_pairs": 2011,
+          "next_comparative": 1769,
+          "unique_next": 1853
+        },
+        "different_issuers": 1769,
+        "direction_changed": 25,
+        "gap_above_one_cent": 62,
+        "groups": {
+          "amount_only": 51,
+          "reversed": 12,
+          "tie_changed": 13,
+          "unchanged": 1693
+        },
+        "observations": 1769,
+        "original_later_flagged_amended": 2,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 31,
+            "not_comparable": 19,
+            "same": 26
+          },
+          "EPS_unchanged": {
+            "different": 46,
+            "not_comparable": 376,
+            "same": 1271
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 741,
+            "flat": 3,
+            "up": 1
+          },
+          "flat": {
+            "down": 5,
+            "flat": 61,
+            "up": 2
+          },
+          "up": {
+            "down": 11,
+            "flat": 3,
+            "up": 942
+          }
+        }
+      },
+      "2020": {
+        "changed_value": 108,
+        "coverage": {
+          "chronological_triples": 1743,
+          "initial_pairs": 1939,
+          "next_comparative": 1743,
+          "unique_next": 1804
+        },
+        "different_issuers": 1743,
+        "direction_changed": 22,
+        "gap_above_one_cent": 90,
+        "groups": {
+          "amount_only": 86,
+          "reversed": 16,
+          "tie_changed": 6,
+          "unchanged": 1635
+        },
+        "observations": 1743,
+        "original_later_flagged_amended": 7,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 50,
+            "not_comparable": 22,
+            "same": 36
+          },
+          "EPS_unchanged": {
+            "different": 53,
+            "not_comparable": 371,
+            "same": 1211
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 1075,
+            "flat": 0,
+            "up": 2
+          },
+          "flat": {
+            "down": 3,
+            "flat": 39,
+            "up": 2
+          },
+          "up": {
+            "down": 14,
+            "flat": 1,
+            "up": 607
+          }
+        }
+      },
+      "pooled": {
+        "changed_value": 184,
+        "different_issuers": 1904,
+        "direction_changed": 47,
+        "gap_above_one_cent": 152,
+        "groups": {
+          "amount_only": 137,
+          "reversed": 28,
+          "tie_changed": 19,
+          "unchanged": 3328
+        },
+        "observations": 3512,
+        "original_later_flagged_amended": 9,
+        "share_count_association": {
+          "EPS_changed": {
+            "different": 81,
+            "not_comparable": 41,
+            "same": 62
+          },
+          "EPS_unchanged": {
+            "different": 99,
+            "not_comparable": 747,
+            "same": 2482
+          }
+        },
+        "transitions": {
+          "down": {
+            "down": 1816,
+            "flat": 3,
+            "up": 3
+          },
+          "flat": {
+            "down": 8,
+            "flat": 100,
+            "up": 4
+          },
+          "up": {
+            "down": 25,
+            "flat": 4,
+            "up": 1549
+          }
+        }
+      }
+    }
+  },
+  "inputs_by_year": {
+    "2018": {
+      "facts": {
+        "comparative_eps": {
+          "conflict": 0,
+          "missing": 2047,
+          "unique": 2269
+        },
+        "comparative_shares": {
+          "conflict": 0,
+          "missing": 2371,
+          "unique": 1945
+        },
+        "eps": {
+          "conflict": 0,
+          "missing": 2018,
+          "unique": 2298
+        },
+        "shares": {
+          "conflict": 0,
+          "missing": 2354,
+          "unique": 1962
+        }
+      },
+      "later_flagged_amended": 48,
+      "precision": {
+        "ddate": "nearest_month_end",
+        "period": "nearest_month_end",
+        "qtrs": "nearest_integer"
+      },
+      "selection": {
+        "december_end": 4431,
+        "fiscal_q2": 4445,
+        "fiscal_year": 4921,
+        "grouped_issuers": 4316,
+        "in_quarter": 4316,
+        "multiple_issuers_excluded": 0,
+        "original_10q": 5522,
+        "period_label": 4926,
+        "positive_cik": 4316,
+        "single_issuer": 4316,
+        "unique_10q": 4316
+      }
+    },
+    "2019": {
+      "facts": {
+        "comparative_eps": {
+          "conflict": 0,
+          "missing": 2013,
+          "unique": 2203
+        },
+        "comparative_shares": {
+          "conflict": 0,
+          "missing": 2334,
+          "unique": 1882
+        },
+        "eps": {
+          "conflict": 0,
+          "missing": 1998,
+          "unique": 2218
+        },
+        "shares": {
+          "conflict": 0,
+          "missing": 2324,
+          "unique": 1892
+        }
+      },
+      "later_flagged_amended": 27,
+      "precision": {
+        "ddate": "nearest_month_end",
+        "period": "nearest_month_end",
+        "qtrs": "nearest_integer"
+      },
+      "selection": {
+        "december_end": 4331,
+        "fiscal_q2": 4332,
+        "fiscal_year": 4602,
+        "grouped_issuers": 4217,
+        "in_quarter": 4218,
+        "multiple_issuers_excluded": 1,
+        "original_10q": 5343,
+        "period_label": 4789,
+        "positive_cik": 4218,
+        "single_issuer": 4218,
+        "unique_10q": 4216
+      }
+    },
+    "2020": {
+      "facts": {
+        "comparative_eps": {
+          "conflict": 0,
+          "missing": 1964,
+          "unique": 2140
+        },
+        "comparative_shares": {
+          "conflict": 0,
+          "missing": 2286,
+          "unique": 1818
+        },
+        "eps": {
+          "conflict": 0,
+          "missing": 1955,
+          "unique": 2149
+        },
+        "shares": {
+          "conflict": 0,
+          "missing": 2277,
+          "unique": 1827
+        }
+      },
+      "later_flagged_amended": 36,
+      "precision": {
+        "ddate": "nearest_month_end",
+        "period": "nearest_month_end",
+        "qtrs": "nearest_integer"
+      },
+      "selection": {
+        "december_end": 4214,
+        "fiscal_q2": 4218,
+        "fiscal_year": 4512,
+        "grouped_issuers": 4105,
+        "in_quarter": 4106,
+        "multiple_issuers_excluded": 1,
+        "original_10q": 5339,
+        "period_label": 4667,
+        "positive_cik": 4106,
+        "single_issuer": 4106,
+        "unique_10q": 4104
+      }
+    },
+    "2021": {
+      "facts": {
+        "comparative_eps": {
+          "conflict": 0,
+          "missing": 2255,
+          "unique": 2609
+        },
+        "comparative_shares": {
+          "conflict": 0,
+          "missing": 2623,
+          "unique": 2241
+        },
+        "eps": {
+          "conflict": 0,
+          "missing": 2209,
+          "unique": 2655
+        },
+        "shares": {
+          "conflict": 0,
+          "missing": 2573,
+          "unique": 2291
+        }
+      },
+      "later_flagged_amended": 94,
+      "precision": {
+        "ddate": "nearest_month_end",
+        "period": "nearest_month_end",
+        "qtrs": "nearest_integer"
+      },
+      "selection": {
+        "december_end": 4975,
+        "fiscal_q2": 4984,
+        "fiscal_year": 5294,
+        "grouped_issuers": 4866,
+        "in_quarter": 4870,
+        "multiple_issuers_excluded": 2,
+        "original_10q": 6230,
+        "period_label": 5454,
+        "positive_cik": 4870,
+        "single_issuer": 4870,
+        "unique_10q": 4864
+      }
+    }
+  },
+  "reading_2019_sha256": "4c57e36f04b54a2b9917537e12974cba68353f765affbf168bd506478780e13e",
+  "scope": "Filing observations, not independent securities. Rounded SEC labels. Later comparative figures are not available at the time of the earlier report. No forecast, price or performance.",
+  "selection_for_review": {
+    "2019_contemporaneous_amount_only": {
+      "count": 89,
+      "rank": "0187846c973e486f8dda3ceaeeb068644b7734b7a0802d8fd5b140f019e7dada",
+      "rows": [
+        {
+          "accepted": "2018-08-09T16:32:00",
+          "accession": "0001144204-18-043320",
+          "amended_flag": 0,
+          "cik": 921114,
+          "comparative_eps": "-1.4600",
+          "comparative_shares": "5519895.0000",
+          "eps": "-0.1900",
+          "filed": "20180809",
+          "shares": "16464675.0000"
+        },
+        {
+          "accepted": "2019-08-14T16:07:00",
+          "accession": "0001558370-19-008168",
+          "amended_flag": 0,
+          "cik": 921114,
+          "comparative_eps": "-0.6800",
+          "comparative_shares": "4652777.0000",
+          "eps": "-0.6900",
+          "filed": "20190814",
+          "shares": "7720977.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "amount_only",
+        "cik": 921114,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2019_contemporaneous_reversed": {
+      "count": 22,
+      "rank": "011ff184f67a6750db3c276cdf65ad12336b6805eb1337f9cb2941e6a2aed29b",
+      "rows": [
+        {
+          "accepted": "2018-08-14T16:23:00",
+          "accession": "0001628280-18-011119",
+          "amended_flag": 0,
+          "cik": 922521,
+          "comparative_eps": "-0.0200",
+          "comparative_shares": "44440751.0000",
+          "eps": "-0.0200",
+          "filed": "20180814",
+          "shares": "84448219.0000"
+        },
+        {
+          "accepted": "2019-08-14T16:22:00",
+          "accession": "0001628280-19-010762",
+          "amended_flag": 0,
+          "cik": 922521,
+          "comparative_eps": "-1.5400",
+          "comparative_shares": "844482.0000",
+          "eps": "-0.2700",
+          "filed": "20190814",
+          "shares": "5879225.0000"
+        }
+      ],
+      "transition": {
+        "after": "up",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "reversed",
+        "cik": 922521,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2019_contemporaneous_tie_changed": {
+      "count": 5,
+      "rank": "2589abdb291770bc7885ed4ce6680c9f515f858959a0ee4f981668a28f47fb84",
+      "rows": [
+        {
+          "accepted": "2018-07-27T16:04:00",
+          "accession": "0001020569-18-000082",
+          "amended_flag": 0,
+          "cik": 1020569,
+          "comparative_eps": "0.3000",
+          "comparative_shares": "264930419.0000",
+          "eps": "0.3300",
+          "filed": "20180727",
+          "shares": "286569251.0000"
+        },
+        {
+          "accepted": "2019-08-01T16:16:00",
+          "accession": "0001020569-19-000199",
+          "amended_flag": 0,
+          "cik": 1020569,
+          "comparative_eps": "0.3200",
+          "comparative_shares": "286569251.0000",
+          "eps": "0.3200",
+          "filed": "20190801",
+          "shares": "287481288.0000"
+        }
+      ],
+      "transition": {
+        "after": "flat",
+        "before": "down",
+        "beyond_one_cent": false,
+        "category": "tie_changed",
+        "cik": 1020569,
+        "denominator": "same",
+        "original_flag": 0
+      }
+    },
+    "2019_contemporaneous_unchanged": {
+      "count": 1895,
+      "rank": "000d0b94adde28cd3ec42ede0451e8f93af1af629281395918eb27a155973af3",
+      "rows": [
+        {
+          "accepted": "2018-08-01T17:38:00",
+          "accession": "0000933036-18-000026",
+          "amended_flag": 0,
+          "cik": 933036,
+          "comparative_eps": "-0.1700",
+          "comparative_shares": null,
+          "eps": "0.2500",
+          "filed": "20180802",
+          "shares": null
+        },
+        {
+          "accepted": "2019-08-08T17:52:00",
+          "accession": "0000933036-19-000039",
+          "amended_flag": 0,
+          "cik": 933036,
+          "comparative_eps": "0.2500",
+          "comparative_shares": null,
+          "eps": "1.7000",
+          "filed": "20190809",
+          "shares": null
+        }
+      ],
+      "transition": {
+        "after": "up",
+        "before": "up",
+        "beyond_one_cent": false,
+        "category": "unchanged",
+        "cik": 933036,
+        "denominator": "not_comparable",
+        "original_flag": 0
+      }
+    },
+    "2019_later_overwrite_reversed": {
+      "count": 12,
+      "rank": "088c0349cc681876ac8bce5144ace44fd8970a65faba778530e31d218c88307d",
+      "rows": [
+        {
+          "accepted": "2018-08-07T13:15:00",
+          "accession": "0001477932-18-003853",
+          "amended_flag": 0,
+          "cik": 1407878,
+          "comparative_eps": "0.0000",
+          "comparative_shares": "36675123.0000",
+          "eps": "-0.0100",
+          "filed": "20180807",
+          "shares": "38776436.0000"
+        },
+        {
+          "accepted": "2019-08-13T06:07:00",
+          "accession": "0001477932-19-004706",
+          "amended_flag": 0,
+          "cik": 1407878,
+          "comparative_eps": "-0.0100",
+          "comparative_shares": "38776436.0000",
+          "eps": "0.0000",
+          "filed": "20190813",
+          "shares": "50774989.0000"
+        },
+        {
+          "accepted": "2020-08-13T11:34:00",
+          "accession": "0001477932-20-004814",
+          "amended_flag": 0,
+          "cik": 1407878,
+          "comparative_eps": "-0.2800",
+          "comparative_shares": "15332130.0000",
+          "eps": "-0.0600",
+          "filed": "20200813",
+          "shares": "17641667.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "up",
+        "beyond_one_cent": true,
+        "category": "reversed",
+        "cik": 1407878,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2020_contemporaneous_amount_only": {
+      "count": 70,
+      "rank": "020bd4a2dfc152f2bd15ed3456ef75f7f618ca1c2d398868a746845b8c0d9d3a",
+      "rows": [
+        {
+          "accepted": "2019-08-14T15:52:00",
+          "accession": "0001185185-19-001143",
+          "amended_flag": 0,
+          "cik": 1138476,
+          "comparative_eps": "0.1000",
+          "comparative_shares": "3204000.0000",
+          "eps": "0.0800",
+          "filed": "20190814",
+          "shares": "3204000.0000"
+        },
+        {
+          "accepted": "2020-08-13T17:10:00",
+          "accession": "0001185185-20-001158",
+          "amended_flag": 0,
+          "cik": 1138476,
+          "comparative_eps": "0.0200",
+          "comparative_shares": "12816000.0000",
+          "eps": "0.0100",
+          "filed": "20200813",
+          "shares": "12816000.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "amount_only",
+        "cik": 1138476,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2020_contemporaneous_reversed": {
+      "count": 19,
+      "rank": "2d4af242a78cb364a644759d7c363c510e611bf0552bd35e2f4a73b8825e1139",
+      "rows": [
+        {
+          "accepted": "2019-08-05T13:27:00",
+          "accession": "0000717538-19-000178",
+          "amended_flag": 0,
+          "cik": 717538,
+          "comparative_eps": "0.6700",
+          "comparative_shares": "14480000.0000",
+          "eps": "0.6200",
+          "filed": "20190805",
+          "shares": "14527000.0000"
+        },
+        {
+          "accepted": "2020-08-06T11:00:00",
+          "accession": "0000717538-20-000165",
+          "amended_flag": 0,
+          "cik": 717538,
+          "comparative_eps": "0.6000",
+          "comparative_shares": "14963000.0000",
+          "eps": "0.6100",
+          "filed": "20200806",
+          "shares": "14998000.0000"
+        }
+      ],
+      "transition": {
+        "after": "up",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "reversed",
+        "cik": 717538,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2020_contemporaneous_tie_changed": {
+      "count": 2,
+      "rank": "0d6de1f260d6035831fa296dd749e92c8f3ebd3f4b6c49020228c8bf5df3ccf0",
+      "rows": [
+        {
+          "accepted": "2019-08-12T16:04:00",
+          "accession": "0001654954-19-009237",
+          "amended_flag": 0,
+          "cik": 1140102,
+          "comparative_eps": "0.1100",
+          "comparative_shares": "4931201.0000",
+          "eps": "0.0900",
+          "filed": "20190812",
+          "shares": "4631299.0000"
+        },
+        {
+          "accepted": "2020-08-11T17:26:00",
+          "accession": "0001654954-20-008882",
+          "amended_flag": 0,
+          "cik": 1140102,
+          "comparative_eps": "0.2300",
+          "comparative_shares": "9939668.0000",
+          "eps": "0.0900",
+          "filed": "20200811",
+          "shares": "13549727.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "flat",
+        "beyond_one_cent": true,
+        "category": "tie_changed",
+        "cik": 1140102,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2020_contemporaneous_unchanged": {
+      "count": 1848,
+      "rank": "000580dc923d728c0421a90c0f2646c95d9d157846abbfd0d7f518edc234cac4",
+      "rows": [
+        {
+          "accepted": "2019-08-08T16:16:00",
+          "accession": "0000318833-19-000041",
+          "amended_flag": 0,
+          "cik": 318833,
+          "comparative_eps": "-1.0400",
+          "comparative_shares": null,
+          "eps": "0.2000",
+          "filed": "20190808",
+          "shares": null
+        },
+        {
+          "accepted": "2020-08-06T19:58:00",
+          "accession": "0000318833-20-000064",
+          "amended_flag": 0,
+          "cik": 318833,
+          "comparative_eps": "0.2000",
+          "comparative_shares": "30467000.0000",
+          "eps": "-0.4400",
+          "filed": "20200807",
+          "shares": "30628000.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "down",
+        "beyond_one_cent": false,
+        "category": "unchanged",
+        "cik": 318833,
+        "denominator": "not_comparable",
+        "original_flag": 0
+      }
+    },
+    "2020_later_overwrite_reversed": {
+      "count": 16,
+      "rank": "01aa88ef2fd69795fabf63394691223816675d3226e1775311c969cb7961f635",
+      "rows": [
+        {
+          "accepted": "2019-08-07T07:27:00",
+          "accession": "0001564590-19-029654",
+          "amended_flag": 0,
+          "cik": 1008848,
+          "comparative_eps": "0.9800",
+          "comparative_shares": "47201000.0000",
+          "eps": "-0.5800",
+          "filed": "20190807",
+          "shares": "47486000.0000"
+        },
+        {
+          "accepted": "2020-08-07T18:37:00",
+          "accession": "0001564590-20-038393",
+          "amended_flag": 0,
+          "cik": 1008848,
+          "comparative_eps": "-0.5800",
+          "comparative_shares": "47486000.0000",
+          "eps": "-0.3700",
+          "filed": "20200810",
+          "shares": "47705000.0000"
+        },
+        {
+          "accepted": "2021-08-12T16:56:00",
+          "accession": "0001564590-21-044034",
+          "amended_flag": 0,
+          "cik": 1008848,
+          "comparative_eps": "-2.1900",
+          "comparative_shares": "7960000.0000",
+          "eps": "-2.2900",
+          "filed": "20210812",
+          "shares": "9992000.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "up",
+        "beyond_one_cent": true,
+        "category": "reversed",
+        "cik": 1008848,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2021_contemporaneous_amount_only": {
+      "count": 101,
+      "rank": "010360a22e57c1a8932f8ddbcc421ea12be2d584cde4c82bb13ccb5dfd9e8109",
+      "rows": [
+        {
+          "accepted": "2020-08-12T17:13:00",
+          "accession": "0001437749-20-017682",
+          "amended_flag": 0,
+          "cik": 1434647,
+          "comparative_eps": "-0.3300",
+          "comparative_shares": "28386119.0000",
+          "eps": "0.0100",
+          "filed": "20200812",
+          "shares": "63164403.0000"
+        },
+        {
+          "accepted": "2021-08-13T17:01:00",
+          "accession": "0001437749-21-019912",
+          "amended_flag": 0,
+          "cik": 1434647,
+          "comparative_eps": "0.2100",
+          "comparative_shares": "3947728.0000",
+          "eps": "-0.4000",
+          "filed": "20210813",
+          "shares": "29174565.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "amount_only",
+        "cik": 1434647,
+        "denominator": "different",
+        "original_flag": 0
+      }
+    },
+    "2021_contemporaneous_reversed": {
+      "count": 27,
+      "rank": "01519f5b925b646c17b1fdd33e8bed5aba9fceec1975468683340a2212abecf7",
+      "rows": [
+        {
+          "accepted": "2020-08-14T16:51:00",
+          "accession": "0001558370-20-010685",
+          "amended_flag": 0,
+          "cik": 355379,
+          "comparative_eps": "-0.0040",
+          "comparative_shares": null,
+          "eps": "-0.0130",
+          "filed": "20200814",
+          "shares": null
+        },
+        {
+          "accepted": "2021-08-13T11:06:00",
+          "accession": "0001558370-21-011615",
+          "amended_flag": 0,
+          "cik": 355379,
+          "comparative_eps": "-6.5300",
+          "comparative_shares": null,
+          "eps": "-1.3400",
+          "filed": "20210813",
+          "shares": null
+        }
+      ],
+      "transition": {
+        "after": "up",
+        "before": "down",
+        "beyond_one_cent": true,
+        "category": "reversed",
+        "cik": 355379,
+        "denominator": "not_comparable",
+        "original_flag": 0
+      }
+    },
+    "2021_contemporaneous_tie_changed": {
+      "count": 4,
+      "rank": "4a762fc3078498c92a12af0e86456e8d0fbb9c9fbfbfaf6657c9820b47227b22",
+      "rows": [
+        {
+          "accepted": "2020-08-05T16:39:00",
+          "accession": "0001635282-20-000056",
+          "amended_flag": 0,
+          "cik": 1635282,
+          "comparative_eps": "0.0000",
+          "comparative_shares": "65535000.0000",
+          "eps": "-0.0500",
+          "filed": "20200805",
+          "shares": "68290000.0000"
+        },
+        {
+          "accepted": "2021-08-04T16:14:00",
+          "accession": "0001635282-21-000103",
+          "amended_flag": 0,
+          "cik": 1635282,
+          "comparative_eps": "-0.0600",
+          "comparative_shares": "68290000.0000",
+          "eps": "-0.0600",
+          "filed": "20210804",
+          "shares": "85343000.0000"
+        }
+      ],
+      "transition": {
+        "after": "flat",
+        "before": "down",
+        "beyond_one_cent": false,
+        "category": "tie_changed",
+        "cik": 1635282,
+        "denominator": "same",
+        "original_flag": 0
+      }
+    },
+    "2021_contemporaneous_unchanged": {
+      "count": 1786,
+      "rank": "00091eed296663da939eea4bebc1dc05da930aef9901c482c03a198ca6a47bc5",
+      "rows": [
+        {
+          "accepted": "2020-08-12T17:58:00",
+          "accession": "0001731122-20-000836",
+          "amended_flag": 0,
+          "cik": 1781405,
+          "comparative_eps": "-0.1100",
+          "comparative_shares": "6045320.0000",
+          "eps": "-0.0400",
+          "filed": "20200813",
+          "shares": "11159661.0000"
+        },
+        {
+          "accepted": "2021-08-13T17:19:00",
+          "accession": "0001731122-21-001357",
+          "amended_flag": 0,
+          "cik": 1781405,
+          "comparative_eps": "-0.0400",
+          "comparative_shares": "11159661.0000",
+          "eps": "-0.1000",
+          "filed": "20210813",
+          "shares": "12726911.0000"
+        }
+      ],
+      "transition": {
+        "after": "down",
+        "before": "down",
+        "beyond_one_cent": false,
+        "category": "unchanged",
+        "cik": 1781405,
+        "denominator": "same",
+        "original_flag": 0
+      }
+    }
+  },
+  "sources": {
+    "2018": {
+      "bytes": 87202498,
+      "retrieved_utc": "2026-12-31T05:03:03+00:00",
+      "sha256": "30030056223c456d5cb7a42722ffa990345fda12deb5cfff723b1ae47dc9bf8d",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q3.zip"
+    },
+    "2020": {
+      "bytes": 87582976,
+      "retrieved_utc": "2026-12-31T05:03:49+00:00",
+      "sha256": "6a402070d4b1f12db0d2256533b38705735684ecb58bc12ce53a61dd12abe26e",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q3.zip"
+    },
+    "2021": {
+      "bytes": 97252395,
+      "retrieved_utc": "2026-12-31T05:04:41+00:00",
+      "sha256": "0fae2ceb149c0fe7e83b35b19157f910c864dee7e25d5ecf8b93dc42ee261b99",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q3.zip"
+    }
+  },
+  "spec_sha256": "7b4b26ef8ee18b3086503921dd03b3a19ca8dcdad5b1a629169d5e322b6561e5"
+}
