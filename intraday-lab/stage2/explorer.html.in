@@ -84,11 +84,22 @@ tbody tr:hover td{background:#eff6f6}
 .audit p{margin-top:8px;max-width:85ch}
 .audit .local{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 14px}
 .audit label{flex:1 1 190px;max-width:360px}
+#monthlyCost{display:block;width:100%;margin-top:4px;padding:7px 10px;min-height:44px;font:inherit;font-size:16px;color:var(--ink);border:1px solid var(--hair);border-radius:6px;cursor:text}
+#monthlyCost:invalid{border-color:var(--neg)}
+#cashRates{min-height:44px;font-size:16px}
 .audit td:first-child,.audit th:first-child{padding-left:0}
 .audit .hscroll{margin-top:12px}
 .note.slide{margin:11px 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
 .slide+.hscroll{margin-top:0}
-#misses .slide[hidden]+.hscroll{margin-top:12px}
+#misses .slide[hidden]+.hscroll,#costOfCash .slide[hidden]+.hscroll{margin-top:12px}
+@media(max-width:900px){
+ #feeTable,#feeTable tbody,#feeTable tr{display:block;width:100%}
+ #feeTable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #feeTable tr+tr{margin-top:16px}
+ #feeTable td{display:flex;justify-content:space-between;align-items:baseline;gap:8px;white-space:normal;overflow-wrap:anywhere;padding:6px 5px}
+ #feeTable td:first-child{max-width:none;position:static;background:#f2f6f6;font-size:15px;padding:8px 5px}
+ #feeTable td:not(:first-child)::before{content:attr(data-caption);font-size:13px;color:var(--muted);text-align:left;flex:none}
+}
 @media(max-width:600px){#missTable :is(td,th){padding:8px 6px;font-size:13px}#missTable :is(td,th):first-child{min-width:88px;padding-left:0}}
 .panel>p.slide{padding-left:13px}
 .audit>p.slide,#singles>p.slide{padding-left:0}
@@ -144,6 +155,15 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 </div></div>
 <p class="explain" id="caseNotes"></p>
 </section>
+<details class="panel audit" id="costOfCash" hidden><summary id="costTitle">每月固定支出和现金利息</summary>
+<p class="note">沿用上方的策略和时期，另列三种本金与执行条件。金额为美元，试算不影响主结果。</p>
+<div class="local"><label>每月固定支出（美元）<input type="number" id="monthlyCost" min="0" max="30000" step="0.01" value="99" inputmode="decimal" required aria-describedby="feeBudget"></label>
+<label>隔夜余额计息方式<select id="cashRates"><option value="0">不计息</option><option value="50">按参照利率的一半</option><option value="100">按全部参照利率</option></select></label></div>
+<p id="feeBudget" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="月费与现金参照"><table id="feeTable">
+<thead><tr><th>本金与执行</th><th>未扣月费净额</th><th>扣月费净额</th><th>参照收益</th><th>扣费后减参照</th><th>追平参照的月费</th><th>跑赢参照的时期</th></tr></thead><tbody></tbody></table></div>
+<p class="note">按前一日可查的三个月期美债利率计算参照，券商利率可能更低。按原日净收益率复利，月初首个交易日结束后扣费，不重算整股和佣金。余额耗尽即停止。各期独立起算，开支与计息方式相同。</p>
+</details>
 <details class="panel audit" id="misses" hidden><summary id="missTitle">漏掉买入会怎样？</summary>
 <p id="missCost" aria-live="polite"></p>
 <p class="note" id="missSource"></p>
@@ -360,6 +380,42 @@ function universe(id){
  if(family==="P"&&key!=="end")return "只取提前查到公告且通过价格、流动性筛选的股票，按此前日成交额中位数排序。"+top;
  return "只买 "+(family==="P"||key==="panic"?"SPY":"QQQ")+"，使用已结算现金的 90%。";
 }
+function overhead(){
+ const choices=db.overhead?.[period]?.[chosen];
+ $("costOfCash").hidden=!choices;
+ if(!choices)return;
+ $("costTitle").textContent=chosen+" · "+current().name+"期月费上限";
+ const credit=$("cashRates").value, input=$("monthlyCost"), amount=input.valueAsNumber;
+ const body=tableBody("feeTable");
+ if(!input.validity.valid || !Number.isFinite(amount)){
+  body.replaceChildren();
+  $("feeBudget").textContent="请输入 0 至 30,000 美元之间的月费，最多两位小数。";
+  return;
+ }
+ const labels={base:"3 万 · 基准",stress_late:"3 万 · 加压延迟","10k":"1 万 · 基准"};
+ const signed=x=>(x>=.005?"+":"")+cash(x);
+ const results=Object.entries(labels).map(([key,title])=>{
+  const [income,perDollar,reference]=choices[key][credit];
+  const limit=(income-reference)/perDollar;
+  const net=income-amount*perDollar, diff=net-reference;
+  const live=net+(key==="10k"?10000:30000)>0;
+  const wins=Object.keys(db.views).filter(w=>{
+    const [gain,b,cashYield]=db.overhead[w][chosen][key][credit];
+    return gain-amount*b>cashYield;
+  }).map(w=>db.views[w].name);
+  const ceiling=limit>=0?cash(limit):"零费仍落后";
+  const row=html("td",title)+html("td",signed(income),color(income))+
+   html("td",live?signed(net):"余额耗尽",color(net))+html("td",cash(reference))+
+   html("td",live?signed(diff):"—",live?color(diff):"")+html("td",ceiling)+html("td",wins.join("、")||"无");
+  return {row:html("tr",row),live,diff,limit};
+ });
+ body.innerHTML=results.map(r=>r.row).join("");
+ const heads=$("feeTable").tHead.rows[0].cells;
+ for(const line of body.rows)for(const cell of line.cells)cell.dataset.caption=heads[cell.cellIndex].textContent;
+ const r=results[0];
+ const later=r.limit<0?"即使不收月费也低于现金参照。":"追平参照的月费约为 "+cash(r.limit)+" 美元。";
+ $("feeBudget").textContent="3 万美元基准账户"+(r.live?"扣费后比现金参照"+(r.diff>=0?"多 ":"少 ")+cash(Math.abs(r.diff))+" 美元。":"会耗尽余额。")+later;
+}
 function missingEntries(){
  const a=db.misses?.[period]?.[chosen];
  $("misses").hidden=!a;
@@ -413,6 +469,7 @@ function selection(){
  }else note.textContent="本次预览仅含开发和验证数据。";
  $("caseNotes").textContent=db.scenarios[c]+"　"+notes[c]+" 1 bp 等于 0.01%。";
  missingEntries();
+ overhead();
  draw();
 }
 function table(){
@@ -593,6 +650,8 @@ $("sort").onchange=table;
 $("compare").onchange=()=>{follow=false;compare=$("compare").value;draw()};
 $("singleRule").onchange=funds;
 $("month").oninput=cursor;
+$("monthlyCost").oninput=overhead;
+$("cashRates").onchange=overhead;
 $("chart").onpointermove=ev=>{
  const {w,ll,rr,n}=chartBox;const rect=$("chart").getBoundingClientRect();
  const x=(ev.clientX-rect.left)*w/rect.width;

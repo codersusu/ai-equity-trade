@@ -10,11 +10,11 @@
 
 **被动买盘和重要信息日。** 标普调入股在调仓日尾盘累计亏 0.40%。纳指 100 调出股在生效日常跑赢调入股，但等额买入全部合格调出股，扣费后每次平均亏 1.64 个基点。低频规则里，通胀或非农发布日、议息声明后、大跌次日反弹的留出累计分别为 −1.66%、+0.93%、+1.87%。各自去掉最好五日后都亏损。
 
-**对小额账户的影响。** 固定选股，在较迟入场、买入最多按当分钟成交量 1% 计算且每侧摩擦 10 bp 的[联合压力检验](results/test/joint_summary.csv)中，高开延续的 3 万美元账户在留出期赚 23.58%，3 千美元账户亏 2.82%。每个窗口均收佣金、规费，股数随可用现金变化。所有 20 组个股信号与名单在四种本金、三档费用下，分别再去最好五日，留出期没有一组仍赚钱。
+**对小额账户的影响。** 固定选股，在较迟入场、买入最多按当分钟成交量 1% 计算且每侧摩擦 10 bp 的[联合压力检验](results/test/joint_summary.csv)中，高开延续的 3 万美元账户在留出期赚 23.58%，3 千美元账户亏 2.82%。每个窗口均收佣金、规费，股数随可用现金变化。所有 20 组个股信号与名单在四种本金、三档费用下，分别再去最好五日，留出期没有一组仍赚钱。 若账户不计息，三指数择强在留出期最多能承担约 54 美元月费才可追平同期三个月期美债利率参照。
 
 [42 项主结果与失败原因](results/test/scorecard.csv) · [完整研究登记与来源](PLAN.md) · [复现和独立审核](#复现和独立审核) · [第一阶段](../README.md)
 
-[扩池与择股](#扩池与择股分别贡献了什么) · [公司披露](#公司披露后的盘中表现) · [被动调仓和低频交易](#被动调仓和低频信息日) · [东京与多伦多](#更换上市地和披露时段) · [成交核查](#成本与成交限制) · [账户约束](#交易约束与审计)
+[扩池与择股](#扩池与择股分别贡献了什么) · [公司披露](#公司披露后的盘中表现) · [被动调仓和低频交易](#被动调仓和低频信息日) · [东京与多伦多](#更换上市地和披露时段) · [成交核查](#成本与成交限制) · [固定开支](#资金留在账户里每月还有多少预算) · [账户约束](#交易约束与审计)
 
 ## 主要结果
 
@@ -476,6 +476,25 @@ N.up 留出利润在八次扰动下都存在，主要问题在跨期表现和大
 - **赢家有无成交记录？** N.up 前 10 单赚 22,342 美元，其余 531 单合计亏 1,153 美元。四处场外报告中，前 10 单有 9 单在两端头 12 秒都有足量记录，整分钟则 10 单全有。仅查 NYSE TRF 分别只有 2 单和 6 单。头 12 秒未达量的是 2024 年 11 月 8 日的 BE。当日另外两笔 AAOI 和 UPST 也在这十笔之列。按[申报详情](results/test/accepted_trades.csv.gz)回查，这十份记录的受理时间均在前一交易日 17:30 之前或交易日早上 08:45 之前。用四处的首个有报告秒并加压，这 10 单仍赚约 22,596 美元，其余亏约 9,774 美元。N.break 前 3 笔也都在头 12 秒有足量记录。这说明记录缺失和盈利集中是两种不同的风险。[逐组核对](results/test/missed_evidence.csv)
 - 这里没有把成交报告的覆盖率当成个人订单成交概率。最坏组合事前未知。等概率漏单也只是一个参照，开盘急涨、队列拥挤和止损退出困难都会让遗漏与收益相关。处理卖不掉的持仓仍需单独的退出压力检查。
 
+### 资金留在账户里，每月还有多少预算？
+
+先看一个直接影响个人决策的比较。2023 年至 2026 年一季度，3 万美元按前一日可查的[三个月期美债利率](https://fred.stlouisfed.org/series/DGS3MO)逐日计息，39 个月合计约 5,046 美元。假设交易账户没有利息、暂时不收月费，11 个基准盈利账户中只有 B.3 和 N.up 超过它。每月另付 99 美元后，3 个账户保住本金，只有 N.up 超过利率参照。99 美元是开支算例，没有实际订阅任何服务。
+
+| 留出，3 万美元基准 | 盘中持仓小时 | 净额 | 再付每月 99 美元后 | 付费后与参照之差 | 追平参照的最高月费 |
+|---|---:|---:|---:|---:|---:|
+| 披露后高开 N.up | 1,882 | +21,189 | +16,530 | +11,484 | 343.03 |
+| 三指数择强 B.3 | 1,360 | +7,417 | +3,057 | −1,989 | 53.84 |
+| 换月 M.QQQ | 956 | +4,394 | +251 | −4,795 | 零费仍差 652 |
+| 披露突破 N.break | 1,919 | +4,413 | −331 | −5,377 | 零费仍差 633 |
+
+表中金额均为美元，持仓重叠时段只算一次。持仓时间不是需要盯盘的工时。现金参照按实际隔夜日历天数累乘，不使用未来的利率。短债收益率不是保证能获得的活期利率，也未计债券自身的买卖价差。月费从每月首个交易日结束时扣除，之后继续按原日收益率计算，不能直接用 39 乘月费从期末减去。这里没有重新计算整股、佣金最低额和未结算款是否有利息。
+
+- **计息会影响选择。** 如果每晚的账户余额能获得参照利率的一半，B.3 付费后反超参照约 862 美元。但这项在开发和验证仍分别落后约 13,209 和 4,300 美元。即使拿到全部利息，N.break 付费后在留出也只多 26 美元，前两段分别少 4,930 和 1,853 美元。
+- **换时期和成本。** 在不收月费、账户能拿到参照利率一半的情况下，只有 N.break 在 3 万美元基准下三个窗口都超过参照。改成加压并延迟或改为 1 万美元，均无一项能做到。加压延迟时，大跌后反弹 H.panic 本身三段为正，但只有 9、13、5 笔，验证仅赚 0.32%。各段移除收益最好的五天后都亏损。
+- **固定支出。** 在三种本金与执行口径、零息至全额计息的九组条件中，每月 99 美元都没有一项能连续三个窗口跑赢参照。1 万美元账户有 15 条情形中途耗尽余额，来自 5 组账户与时期的三档利息假设。对它们不再计算扣费后的收益。高开策略留出可承担的 343 美元月费也不能用作今后的预算，验证期即使用全额利息且不收月费仍跑输参照。
+
+[135 个月的利率因子](results/test/cash_months.csv) · [1,134 条预算核算](results/test/cash_hurdles.csv) · [持仓时间](results/test/retail.csv) · [独立核算](verify_hurdle.py)
+
 ## 这个实验能回答什么
 
 主问题是同一账户在一整段时间内能留下多少可重复的日内交易利润。基准账户每次从 30,000 美元起步，税前、只做多、无融资。各策略单独开户模拟，不把各列收益相加，也不把从不同时段挑出的赢家拼接。1 个基点（bp）是万分之一，1 万美元头寸变动 1 bp 对应 1 美元。文中“净”指已扣报价摩擦、滑点、佣金、规费和相应异常退出罚金，未扣个人时间、所得税、固定软件费和闲钱利息差。
@@ -506,11 +525,13 @@ N.up 留出利润在八次扰动下都存在，主要问题在跨期表现和大
 
 **只用 Python 标准库。** 下载项目后运行 `python3 -I -S quick_check.py`。这个[独立核算器](quick_check.py)从已公布的往返费用和损益重建每日现金，检查 T+1 未结算款、持仓预算、日终回撤、1,512 条分期情景路径、Holm 校正和准入判断。它校验已发布的检验结果，不重做统计抽样。
 
+检查固定月费和利息可直接运行 `python3 -I -S verify_hurdle.py`。它只用月度利率因子和逐日净收益，从期末反推每笔月费的影响。若已取回原始 H.15 利率档，可加 `--source .cache/raw/DGS3MO-201412-202603.csv` 逐日重算 135 个月的利息。
+
 若只查成本与漏单，还可运行 `python3 -I -S fill_bounds.py --verify`。以原账本的股数、损益与收益率重算三段共 126 组单边盈亏平衡成本、756 组遗漏压力，以及 11 个盈利主账户的场外报告分组。
 
 **用另一种语言交叉核算。** 可选运行 `node audit_export.mjs`。这个[独立脚本](audit_export.mjs)只用 Node.js 内置库，测试版本为 24.22.3。它核对所用文件的 SHA-256，按 88,348 笔基准往返、688 笔未买入记录和逐日收益重算 1,512 条分期情景路径的净收益、夏普、回撤和去掉最好日或年份的结果。加上滚动基金、时间粒度、资金规模三张补充表，共核对 3,576 行汇总中的毛收益、费用和净收益关系。它不读策略代码，不从逐笔行情寻找成交。
 
-**包括统计抽样的离线核查。** 下列步骤使用 Linux 与 Python 3.12.14。安装依赖之后无需联网。勿用 `python -O`，它会关闭完整性断言。
+**包括统计抽样的离线核查。** 下列步骤使用 Linux x86-64、AVX2 和 FMA3、Python 3.12.14 及上层锁定的依赖。安装依赖之后无需联网。勿用 `python -O`，它会关闭完整性断言。
 
 ```bash
 python3.12 -m venv .venv
@@ -523,6 +544,8 @@ python -m unittest -q
 
 [主核算器](verify_stage.py)、[补充核算器](verify_extra.py)、[历史窗口和公告对照](verify_windows.py)、[滚动 ETF](verify_dynamic.py)、[扩池与排名](verify_breadth.py)、[成组检验与同时区间](verify_joint_inference.py)、[场外量与报价](verify_depth.py)、[公告股扩池](verify_pools.py)、[信号阈值](verify_edges.py)、[下单容量](verify_capacity.py)、[同日披露股选择](verify_components.py)、[实际可见时间边界](verify_availability.py)、[五分钟与一分钟](verify_resolution.py)、[筛选条件变化](verify_grid.py)、[其他披露](verify_material.py)、[连续持仓与申报](verify_episodes.py)、[低成交额成交与执行质量](verify_turnover.py)、[纳斯达克年调](verify_ndx.py)、[日线成交额](verify_dollar.py)、[资金规模和联合压力](verify_joint.py)、[东京和多伦多](verify_pacific.py)及[日期与核价](verify_records.py)分别核对发布数据。按[发布清单](results.sha256)比对文件，复算训练赢家、现金账户、统计区间、连续路径、准入、29 项差额、名单、费用和成交核查。区块抽样按每个日期被重复抽到的次数计权。它们能检出账目和统计错误，不能证明原始行情真实。快速查看可用 `python verify_stage.py --fast` 跳过重复抽样。
 
+**为什么固定运算环境？** 在第二台机器上，初次复算的开发和验证账本、所有日收益及选股记录都与原文件一致，但汇总表中有 34 个百分数的最后一位不同。程序在留出前停止。原因是 NumPy 在新机器上选择了 AVX-512 的复利函数。矩阵乘法的加总次序也会影响等概率选股的最后几位。重建入口在兼容机器上为子进程恢复原运算方式，未修改原结果、容差或通过条件。若分开运行脚本，在支持 AVX2 和 FMA3 的 x86-64 机器上使用 `export OPENBLAS_CORETYPE=Haswell`，若 NumPy 启用了 AVX-512 再用 `export NPY_DISABLE_CPU_FEATURES=AVX512F`。其他系统可以按上文离线核对，不能保证从原始数据重算时各文件字节完全相同。
+
 **从公共历史档重建。** 可用 `python3 -I -S reproduce_stage.py budget` 在本地估算传输量。主试验约 49.03 GB，含补测的完整流程约 251.46 GB，含重复读取，未计重试、依赖包与可选原件核查。只复核上述结果无需传输这些原始数据。先确认各数据源的个人研究使用条件、本地空间与带宽。程序按月在内存处理股票分钟档和交易报告，保留复算所需的缩减档。默认单线程取数以降低峰值内存。每次传入新的空目录，避免两次构建同时改写同一个本地缓存。
 
 ```bash
@@ -532,7 +555,7 @@ python reproduce_stage.py full --download --out .cache/rebuilt-full
 
 - `primary` 从数据重算训练、验证、留出和连续路径。训练与[已冻结的选择](results/selection.csv)一致、验证文件与[留出前的清单](results/validation.sha256)一致后才会计算最后一段。验证末之前的 201 组决策、时钟、价格和容量摘要必须一致。逐个比对重建文件与发布版本。
 - `full` 另算机制、市场状态、股票身份、独立数据、费用和成交核查。若本地已有经过校验的缩减档，离线运行 `python reproduce_stage.py full --reuse-prints --out .cache/rebuilt-offline`。复用缩减档不能算第二次独立采集。
-- 若此前已经在其他空目录完成 `primary`，可在 `full` 命令后加 `--from-primary .cache/rebuilt-primary`。先核对完整的 55 个文件，将其复制到新的输出目录，并在新位置复算准入。五项盘初检验[共用一次按月读入](replay_mornings.py)，仍分别做条件筛选和资金记账。可单独运行 [news_pools.py](news_pools.py)、[gap_edges.py](gap_edges.py)、[opening_capacity.py](opening_capacity.py)、[availability.py](availability.py)、[pool_components.py](pool_components.py)，用 `--out` 指向已有所需对照的重建副本。
+- 若已在本机完成 `primary` 并保留 `.cache/runs/` 内的[11 张本地决策与成交表](local_run.sha256)，可在 `full` 命令后加 `--from-primary .cache/rebuilt-primary`。先核对 11 张表和完整的 55 个主输出文件。只将后者复制到新的输出目录，并在新位置复算准入。换机器或清理过中间文件时请省略这个选项，直接运行完整流程。五项盘初检验[共用一次按月读入](replay_mornings.py)，仍分别做条件筛选和资金记账。可单独运行 [news_pools.py](news_pools.py)、[gap_edges.py](gap_edges.py)、[opening_capacity.py](opening_capacity.py)、[availability.py](availability.py)、[pool_components.py](pool_components.py)，用 `--out` 指向已有所需对照的重建副本。
 - 公开文件的人工标注和滚动快照按取证时的输入冻结。要另查原件，可用 `python notices.py --fetch`（系统需 pdftotext）、`python clock_audit.py --download`、`python document_check.py --download` 和 `python threshold_check.py --download`。[SEC 夜间 ZIP](results/sec_meta.json)会替换，逐日新版本不能充当前一版。个别时钟例外可按[持股文件地址](owner_review.csv)和[业绩文件地址](results/filing_conflicts.csv)逐一检查。
 - 取数目录、原始 SHA-256 和缩减档摘要见[分钟与公告](hf_inputs.csv)、[分钟核查](minute_audit.csv)、[ETF 日线](etf_inputs.csv)、[小时线](hourly_inputs.csv)、[个股日线](stock_daily_input.json)、[申报](insider_inputs.csv)、[财报](financial_inputs.csv)、[历史普通股名单](midas_inputs.csv)、[执行质量](quality_inputs.csv)、[中间文件](cache_inputs.csv)、[验证成交](validation_print_inputs.csv)、[留出成交](print_inputs.csv)、[四处成交](venue_inputs.csv)。日线与小时线按取用字段规范化后校验。上游撤档、修订、重新打包或软件版本改变都可能阻断复建。应找回原快照或另建版本，不要覆盖原指纹。原行情、完整申报文本、个人信息和本地缓存不再分发。
 
@@ -548,4 +571,4 @@ python reproduce_stage.py full --download --out .cache/rebuilt-full
 - [全体候选的登记日](filing_days.csv.gz)、[60 份假期申报](filing_exceptions.csv)和[15 份倒序日期](filing_prior.csv)单独固定。`python availability_io.py --rebuild` 需要原始受理披露、已验证的 SEC 目录缓存和上述 2,081 个申报详情页。`python filing_exceptions.py --download --verify` 按固定网址核查这两组例外与订单的交集。
 - 东京和多伦多使用[五分钟](pacific_inputs.csv)、[同版十五分钟](direct_open_inputs.csv)和事前整理的市场名单。日本公告的 [TDnet 归档](tokyo_sources.csv)及[财报标签](tokyo_receipts.csv.gz)可用 `python tokyo_news.py --download` 复查。只有在原件仍处于交易所最近 31 日的查询范围内才加 `--live` 重查 12 月当时报页。[交易所 87 份个股日报](tse_sources.csv)的可选校验需 pdftotext。用 `python tse_io.py --download --resume` 读取本地缺失的日报并在缓存中提取对应行，再运行 `python tse_prices.py --build` 与[核价记录](tse_relations.csv.gz)比对。遇到下载中断可加 `--ranges`，每段核验范围、长度和版本时间，组装后校验整份摘要。市场数据缓存与日报原件不进仓库。
 
-**阅读副本。** `python explore.py` 在 `.cache/intraday-stage2-zh.html` 生成离线查询页。可按阶段、信号和成交条件切换，展开账户下的漏单检查可查看单边成本上限，月末路径用逐日净收益复利计算。展开扩池比较可切换成统一的基金费用，并检查相同日期的毛额和净额。单标的表固定基准费用。用 `python charts.py` 生成项目图表，需要系统安装 Noto Sans CJK，或设置 `CJK_FONT` 与 `CJK_FONT_BOLD` 指向可用字体。展示程序不影响策略判断。
+**阅读副本。** `python explore.py` 在 `.cache/intraday-stage2-zh.html` 生成离线查询页。可按阶段、信号和成交条件切换，展开账户下的漏单检查可查看单边成本上限，月末路径用逐日净收益复利计算。展开月费上限可输入固定开支、改变隔夜计息比例，同时查看三个窗口中哪些能超过利率参照。展开扩池比较可切换成统一的基金费用，并检查相同日期的毛额和净额。单标的表固定基准费用。用 `python charts.py` 生成项目图表，需要系统安装 Noto Sans CJK，或设置 `CJK_FONT` 与 `CJK_FONT_BOLD` 指向可用字体。展示程序不影响策略判断。

@@ -279,6 +279,25 @@ def filing_choices():
     return result
 
 
+def overhead():
+    """Zero-fee net and burden per expense dollar determine any monthly bill."""
+    data = pd.read_csv(RESULTS/"test/cash_hurdles.csv", float_precision="round_trip")
+    keys = ["window", "rule", "scenario", "credit_pct"]
+    assert len(data) == 1134 and not data.duplicated(keys).any()
+    assert set(data.rule) == set(RULES) and set(data.window) == set(STAGES)
+    assert set(data.scenario) == {"base", "stress_late", "10k"}
+    assert set(data.credit_pct) == {0, 50, 100}
+    checks = data.net_zero-99*data.loss_per_dollar
+    valid = (checks+data.principal) > 0
+    assert (valid == data.net_99.notna()).all()
+    np.testing.assert_allclose(checks[valid], data.net_99[valid], atol=1e-6)
+    result = {}
+    for r in data.itertuples():
+        slot = result.setdefault(r.window, {}).setdefault(r.rule, {}).setdefault(r.scenario, {})
+        slot[r.credit_pct] = [r.net_zero, r.loss_per_dollar, r.cash_earnings]
+    return result
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -287,6 +306,7 @@ def payload(upto=False):
                   pools={name: syms for name, syms in GROUPS.items() if name != "reference"},
                   version="第二阶段" if not upto else "开发和验证预览")
     if not upto:
+        result["overhead"] = overhead()
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
         result["uniform"] = comparisons("uniform")
