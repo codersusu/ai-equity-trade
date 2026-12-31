@@ -9,11 +9,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from inputs import PARENT
+from inputs import HOME, PARENT
 from issuers import sp_members
 from ledger import TIER
 from nbbo_io import CLOCKS, CUTS, DAYS, DELAYS, FOLDER
-from pools import GROUPS
+from pools import EQUITY, GROUPS
 from scoring import OUT, publish
 from stock_rules import STOCKS
 
@@ -28,6 +28,12 @@ def groups(root):
             yield "B", category, "single", names, 27000.
             yield "M", category, "single", names, 27000.
             yield "M", category, "group", names, 27000./len(names)
+    registry = pd.read_csv(HOME/"rolling_funds.csv.gz", keep_default_na=False)
+    valid = registry.month.eq("2026-03") & registry.decision.eq("eligible")
+    extra = sorted(set(registry.loc[valid, "symbol"])-set(EQUITY))
+    yield "B", "march_extra", "single", extra, 27000.
+    yield "M", "march_extra", "third", extra, 9000.
+    yield "M", "march_extra", "group", extra, 3000.
     old = pd.read_csv(PARENT/"stocks.csv", keep_default_na=False).symbol.to_list()
     yield "X", "fixed65", "third", old, 9000.
     index = sp_members().loc["2026-03-31"]
@@ -127,7 +133,7 @@ def summary(z):
 def evaluate(grid, data):
     qc, costs = [], []
     for method, code, allocation, names, dollars in data:
-        level = "stock" if method == "X" else code
+        level = "stock" if method == "X" or code == "march_extra" else code
         friction = TIER[level]
         base = 2*sum(friction[:2])
         limit = 2*sum(friction[2:])

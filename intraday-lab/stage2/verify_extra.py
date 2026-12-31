@@ -591,6 +591,9 @@ def check_direct_quotes(root):
                                                  "N.up", "N.down", "N.break", "N.buy", "N.eps"]})
     funds = read(HOME/"etf_inputs.csv")
     etf = funds[funds.group.ne("reference")].groupby("group").symbol.size()
+    pool = read(HOME/"rolling_funds.csv.gz")
+    names = pool.loc[pool.month.eq("2026-03") & pool.position.gt(0), "symbol"]
+    etf.loc["march_extra"] = (~names.isin(funds.symbol)).sum()
     state = read(folder/"nbbo_states.csv")
     df = read(folder/"nbbo_costs.csv")
     assert len(df) == (3*len(etf)+len(stocks))*3*4
@@ -598,6 +601,9 @@ def check_direct_quotes(root):
             "irregular", "above_base", "above_stress", "age_60"]
     for row in df.itertuples():
         n = stocks[row.cohort] if row.clock == "X" else etf[row.cohort]
+        if row.cohort == "march_extra":
+            assert row.dollars == {"single": 27000, "third": 9000, "group": 3000}[row.allocation]
+            assert (row.baseline_bp, row.stress_bp) == (8, 20)
         assert row.symbols == n
         assert row.pairs == n*(2 if row.when == "both" else 1)
         assert 0 <= row.both_ok <= min(row.buy_ok, row.sell_ok) <= max(row.buy_ok, row.sell_ok) <= row.sized
