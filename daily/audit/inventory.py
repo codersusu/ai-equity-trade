@@ -37,7 +37,7 @@ LINKS = {
     "settlement_clock": ("settlement_clock", "primary_sha256"),
     "sector_snapshot": ("sector_snapshot", "primary_sha256"),
 }
-GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity")))
+GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity", "reading_provenance")))
 
 
 def read(name):
@@ -83,6 +83,16 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
+    if name == "reading_provenance":
+        for trial in ("reading", "replication"):
+            sample = read(trial + "_sample")
+            for key, result in read(trial + "_results")["cases"].items():
+                if result["reference"]["status"] == "labelled":
+                    extra.append(
+                        sample["cases"][key]["exhibit"]
+                        if trial == "reading"
+                        else sample["sources"][key + "_exhibit"]
+                    )
     if name == "sector_snapshot":
         quarter = read("fund_marks")["sources"]["bulk"]
         if quarter["sha256"] != read(name)["quarter_sha256"]:

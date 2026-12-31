@@ -101,6 +101,7 @@ class InventoryTests(TestCase):
                 "main": 626,
                 "reading": 179,
                 "replication": 245,
+                "reading_provenance": 72,
                 "fund_marks": 31,
                 "fund_horizons": 95,
                 "removal": 407,

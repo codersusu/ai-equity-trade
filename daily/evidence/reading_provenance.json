@@ -1,0 +1,974 @@
+{
+  "input_sha256": {
+    "reading_clock": "3423bc96497f328a7ad27156c644fe8fcce7b7a7265f9cba3c95044b36afeca6",
+    "reading_picks": "97b37de17c6a1d5dd7662c26b589beae45cb129e9a7aebfb446c7f4a4560e666",
+    "reading_results": "cbfdb676d25e17f41b546ab1f1de1f0c3548fa02fb27662d27624c427925a769",
+    "reading_sample": "8dd717f6b9145e1116f81f8b6c22f4b7bdd679def0aaa1e1760998f5e37737e6",
+    "replication_picks": "06e72a008a33a8c0a3fff057e5a1247558727a562dfe51330904878727f91700",
+    "replication_results": "bd9975c0cf1f5940eec6f6ddc349925b987aaa832002a667da0f435c145d121b",
+    "replication_sample": "e9afaee354d8f67be6d64607b55bb42c34e3a9b14a84bbb50da6e430c801763c"
+  },
+  "plan_sha256": "c20fe9bc148cbd7fcdd67991e35d9c2ccf7cada9e5164e8ddd3bd7d5972fdeca",
+  "reading": {
+    "all": {
+      "methods": {
+        "assistant": {
+          "categories": {
+            "abstain": 2,
+            "supported_exact": 27
+          },
+          "exact": 27,
+          "extra_supported_vs_proximity": 11,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 27
+        },
+        "contextual": {
+          "categories": {
+            "abstain": 4,
+            "exact_metric": 1,
+            "exact_period": 1,
+            "supported_exact": 14,
+            "wrong_value": 8,
+            "wrong_value_at_supported_location": 1
+          },
+          "exact": 16,
+          "extra_supported_vs_proximity": 4,
+          "lost_supported_vs_proximity": 6,
+          "supported_exact": 14
+        },
+        "proximity": {
+          "categories": {
+            "abstain": 1,
+            "exact_period": 1,
+            "exact_uncertain": 4,
+            "supported_exact": 16,
+            "wrong_value": 6,
+            "wrong_value_at_supported_location": 1
+          },
+          "exact": 21,
+          "extra_supported_vs_proximity": 0,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 16
+        }
+      },
+      "n": 29,
+      "post_hoc_impossible_perfect_rule_choice": {
+        "location_supported": {
+          "ai_only": 7,
+          "both": 20,
+          "either_rule": 20,
+          "rule_only": 0
+        },
+        "numeric": {
+          "ai_only": 4,
+          "both": 23,
+          "either_rule": 23,
+          "rule_only": 0
+        }
+      }
+    },
+    "cases": {
+      "PA01": {
+        "assistant": "supported_exact",
+        "contextual": "abstain",
+        "proximity": "exact_uncertain"
+      },
+      "PA05": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA06": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA07": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "PA08": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "PA09": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA10": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "exact_uncertain"
+      },
+      "PA12": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA13": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA15": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "PA16": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "PA22": {
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "wrong_value"
+      },
+      "PA23": {
+        "assistant": "supported_exact",
+        "contextual": "abstain",
+        "proximity": "wrong_value"
+      },
+      "PA24": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PA26": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "PA29": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "PB02": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value_at_supported_location",
+        "proximity": "wrong_value_at_supported_location"
+      },
+      "PB05": {
+        "assistant": "supported_exact",
+        "contextual": "exact_metric",
+        "proximity": "wrong_value"
+      },
+      "PB10": {
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      },
+      "PB13": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PB16": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "exact_uncertain"
+      },
+      "PB18": {
+        "assistant": "supported_exact",
+        "contextual": "exact_period",
+        "proximity": "exact_period"
+      },
+      "PB20": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "PB24": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PB25": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "exact_uncertain"
+      },
+      "PB26": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PB27": {
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "PB28": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "PB31": {
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      }
+    },
+    "distinct_positions": 53,
+    "early": {
+      "daily": {
+        "methods": {
+          "assistant": {
+            "categories": {
+              "abstain": 2,
+              "supported_exact": 11
+            },
+            "exact": 11,
+            "extra_supported_vs_proximity": 2,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 11
+          },
+          "contextual": {
+            "categories": {
+              "abstain": 2,
+              "exact_metric": 1,
+              "supported_exact": 7,
+              "wrong_value": 3
+            },
+            "exact": 8,
+            "extra_supported_vs_proximity": 1,
+            "lost_supported_vs_proximity": 3,
+            "supported_exact": 7
+          },
+          "proximity": {
+            "categories": {
+              "abstain": 1,
+              "exact_uncertain": 1,
+              "supported_exact": 9,
+              "wrong_value": 2
+            },
+            "exact": 10,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 9
+          }
+        },
+        "n": 13,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 1,
+            "both": 10,
+            "either_rule": 10,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 0,
+            "both": 11,
+            "either_rule": 11,
+            "rule_only": 0
+          }
+        }
+      },
+      "month_end": {
+        "methods": {
+          "assistant": {
+            "categories": {
+              "supported_exact": 4
+            },
+            "exact": 4,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 4
+          },
+          "contextual": {
+            "categories": {
+              "supported_exact": 1,
+              "wrong_value": 3
+            },
+            "exact": 1,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 3,
+            "supported_exact": 1
+          },
+          "proximity": {
+            "categories": {
+              "supported_exact": 4
+            },
+            "exact": 4,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 4
+          }
+        },
+        "n": 4,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 0,
+            "both": 4,
+            "either_rule": 4,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 0,
+            "both": 4,
+            "either_rule": 4,
+            "rule_only": 0
+          }
+        }
+      },
+      "week_end": {
+        "methods": {
+          "assistant": {
+            "categories": {
+              "abstain": 1,
+              "supported_exact": 4
+            },
+            "exact": 4,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 4
+          },
+          "contextual": {
+            "categories": {
+              "abstain": 1,
+              "supported_exact": 1,
+              "wrong_value": 3
+            },
+            "exact": 1,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 3,
+            "supported_exact": 1
+          },
+          "proximity": {
+            "categories": {
+              "abstain": 1,
+              "supported_exact": 4
+            },
+            "exact": 4,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 4
+          }
+        },
+        "n": 5,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 0,
+            "both": 4,
+            "either_rule": 4,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 0,
+            "both": 4,
+            "either_rule": 4,
+            "rule_only": 0
+          }
+        }
+      }
+    },
+    "judgments": {
+      "metric": 11,
+      "period": 2,
+      "supported_prose": 22,
+      "supported_table": 14,
+      "uncertain": 4
+    }
+  },
+  "replication": {
+    "all": {
+      "methods": {
+        "agreed_else_assistant": {
+          "categories": {
+            "abstain": 4,
+            "exact_metric": 1,
+            "supported_exact": 32,
+            "wrong_value": 4,
+            "wrong_value_at_supported_location": 2
+          },
+          "exact": 33,
+          "extra_supported_vs_proximity": 12,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 32
+        },
+        "assistant": {
+          "categories": {
+            "abstain": 5,
+            "supported_exact": 38
+          },
+          "exact": 38,
+          "extra_supported_vs_proximity": 18,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 38
+        },
+        "contextual": {
+          "categories": {
+            "abstain": 5,
+            "exact_metric": 1,
+            "supported_exact": 21,
+            "wrong_value": 14,
+            "wrong_value_at_supported_location": 2
+          },
+          "exact": 22,
+          "extra_supported_vs_proximity": 8,
+          "lost_supported_vs_proximity": 7,
+          "supported_exact": 21
+        },
+        "proximity": {
+          "categories": {
+            "abstain": 5,
+            "exact_metric": 2,
+            "supported_exact": 20,
+            "wrong_value": 12,
+            "wrong_value_at_supported_location": 4
+          },
+          "exact": 22,
+          "extra_supported_vs_proximity": 0,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 20
+        }
+      },
+      "n": 43,
+      "post_hoc_impossible_perfect_rule_choice": {
+        "location_supported": {
+          "ai_only": 10,
+          "both": 28,
+          "either_rule": 28,
+          "rule_only": 0
+        },
+        "numeric": {
+          "ai_only": 9,
+          "both": 29,
+          "either_rule": 29,
+          "rule_only": 0
+        }
+      }
+    },
+    "cases": {
+      "RA02": {
+        "agreed_else_assistant": "exact_metric",
+        "assistant": "supported_exact",
+        "contextual": "exact_metric",
+        "proximity": "exact_metric"
+      },
+      "RA04": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "RA08": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "exact_metric"
+      },
+      "RA09": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RA12": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "RA13": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RA17": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RA19": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RA23": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RA24": {
+        "agreed_else_assistant": "abstain",
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      },
+      "RB08": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB09": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB11": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB12": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RB13": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RB14": {
+        "agreed_else_assistant": "wrong_value_at_supported_location",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value_at_supported_location",
+        "proximity": "wrong_value_at_supported_location"
+      },
+      "RB15": {
+        "agreed_else_assistant": "wrong_value",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RB17": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB18": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB19": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RB20": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "RB21": {
+        "agreed_else_assistant": "wrong_value",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RB24": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RC01": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value_at_supported_location"
+      },
+      "RC03": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RC04": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "RC06": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RC08": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RC09": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RC11": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "supported_exact"
+      },
+      "RC12": {
+        "agreed_else_assistant": "wrong_value",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RC13": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RC16": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RC17": {
+        "agreed_else_assistant": "abstain",
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      },
+      "RC19": {
+        "agreed_else_assistant": "wrong_value",
+        "assistant": "abstain",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RD02": {
+        "agreed_else_assistant": "abstain",
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      },
+      "RD04": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value_at_supported_location"
+      },
+      "RD10": {
+        "agreed_else_assistant": "abstain",
+        "assistant": "abstain",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      },
+      "RD12": {
+        "agreed_else_assistant": "wrong_value_at_supported_location",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value_at_supported_location",
+        "proximity": "wrong_value_at_supported_location"
+      },
+      "RD14": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "wrong_value"
+      },
+      "RD19": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "supported_exact",
+        "proximity": "wrong_value"
+      },
+      "RD20": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "wrong_value",
+        "proximity": "supported_exact"
+      },
+      "RD23": {
+        "agreed_else_assistant": "supported_exact",
+        "assistant": "supported_exact",
+        "contextual": "abstain",
+        "proximity": "abstain"
+      }
+    },
+    "distinct_positions": 86,
+    "early": {
+      "daily": {
+        "methods": {
+          "agreed_else_assistant": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 20,
+              "wrong_value": 2
+            },
+            "exact": 20,
+            "extra_supported_vs_proximity": 7,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 20
+          },
+          "assistant": {
+            "categories": {
+              "abstain": 4,
+              "supported_exact": 21
+            },
+            "exact": 21,
+            "extra_supported_vs_proximity": 8,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 21
+          },
+          "contextual": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 16,
+              "wrong_value": 6
+            },
+            "exact": 16,
+            "extra_supported_vs_proximity": 6,
+            "lost_supported_vs_proximity": 3,
+            "supported_exact": 16
+          },
+          "proximity": {
+            "categories": {
+              "abstain": 3,
+              "exact_metric": 1,
+              "supported_exact": 13,
+              "wrong_value": 6,
+              "wrong_value_at_supported_location": 2
+            },
+            "exact": 14,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 13
+          }
+        },
+        "n": 25,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 2,
+            "both": 19,
+            "either_rule": 19,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 2,
+            "both": 19,
+            "either_rule": 19,
+            "rule_only": 0
+          }
+        }
+      },
+      "month_end": {
+        "methods": {
+          "agreed_else_assistant": {
+            "categories": {
+              "abstain": 2,
+              "supported_exact": 10,
+              "wrong_value": 1
+            },
+            "exact": 10,
+            "extra_supported_vs_proximity": 3,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 10
+          },
+          "assistant": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 10
+            },
+            "exact": 10,
+            "extra_supported_vs_proximity": 3,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 10
+          },
+          "contextual": {
+            "categories": {
+              "abstain": 2,
+              "supported_exact": 7,
+              "wrong_value": 4
+            },
+            "exact": 7,
+            "extra_supported_vs_proximity": 2,
+            "lost_supported_vs_proximity": 2,
+            "supported_exact": 7
+          },
+          "proximity": {
+            "categories": {
+              "abstain": 2,
+              "supported_exact": 7,
+              "wrong_value": 4
+            },
+            "exact": 7,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 7
+          }
+        },
+        "n": 13,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 1,
+            "both": 9,
+            "either_rule": 9,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 1,
+            "both": 9,
+            "either_rule": 9,
+            "rule_only": 0
+          }
+        }
+      },
+      "week_end": {
+        "methods": {
+          "agreed_else_assistant": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 11,
+              "wrong_value": 2
+            },
+            "exact": 11,
+            "extra_supported_vs_proximity": 4,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 11
+          },
+          "assistant": {
+            "categories": {
+              "abstain": 4,
+              "supported_exact": 12
+            },
+            "exact": 12,
+            "extra_supported_vs_proximity": 5,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 12
+          },
+          "contextual": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 8,
+              "wrong_value": 5
+            },
+            "exact": 8,
+            "extra_supported_vs_proximity": 3,
+            "lost_supported_vs_proximity": 2,
+            "supported_exact": 8
+          },
+          "proximity": {
+            "categories": {
+              "abstain": 3,
+              "supported_exact": 7,
+              "wrong_value": 5,
+              "wrong_value_at_supported_location": 1
+            },
+            "exact": 7,
+            "extra_supported_vs_proximity": 0,
+            "lost_supported_vs_proximity": 0,
+            "supported_exact": 7
+          }
+        },
+        "n": 16,
+        "post_hoc_impossible_perfect_rule_choice": {
+          "location_supported": {
+            "ai_only": 2,
+            "both": 10,
+            "either_rule": 10,
+            "rule_only": 0
+          },
+          "numeric": {
+            "ai_only": 2,
+            "both": 10,
+            "either_rule": 10,
+            "rule_only": 0
+          }
+        }
+      }
+    },
+    "judgments": {
+      "metric": 18,
+      "period": 5,
+      "supported_prose": 34,
+      "supported_table": 28,
+      "uncertain": 1
+    },
+    "same_automatic_pointer_and_sign": {
+      "methods": {
+        "agreed_else_assistant": {
+          "categories": {
+            "exact_metric": 1,
+            "supported_exact": 8,
+            "wrong_value": 4,
+            "wrong_value_at_supported_location": 2
+          },
+          "exact": 9,
+          "extra_supported_vs_proximity": 0,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 8
+        },
+        "assistant": {
+          "categories": {
+            "abstain": 1,
+            "supported_exact": 14
+          },
+          "exact": 14,
+          "extra_supported_vs_proximity": 6,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 14
+        },
+        "contextual": {
+          "categories": {
+            "exact_metric": 1,
+            "supported_exact": 8,
+            "wrong_value": 4,
+            "wrong_value_at_supported_location": 2
+          },
+          "exact": 9,
+          "extra_supported_vs_proximity": 0,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 8
+        },
+        "proximity": {
+          "categories": {
+            "exact_metric": 1,
+            "supported_exact": 8,
+            "wrong_value": 4,
+            "wrong_value_at_supported_location": 2
+          },
+          "exact": 9,
+          "extra_supported_vs_proximity": 0,
+          "lost_supported_vs_proximity": 0,
+          "supported_exact": 8
+        }
+      },
+      "n": 15,
+      "post_hoc_impossible_perfect_rule_choice": {
+        "location_supported": {
+          "ai_only": 6,
+          "both": 8,
+          "either_rule": 8,
+          "rule_only": 0
+        },
+        "numeric": {
+          "ai_only": 5,
+          "both": 9,
+          "either_rule": 9,
+          "rule_only": 0
+        }
+      }
+    }
+  },
+  "review_sha256": "0190fa255e4a9096b800718984a88928a37397984a8553edb917bf46549a3c54",
+  "scope": "Review of selected locations AFTER both score tables. All labels and original decisions unchanged. Manual context, not independent review or economic value."
+}

@@ -1,0 +1,1531 @@
+{
+  "PA01": {
+    "006": {
+      "note": "headline_dilution_unspecified",
+      "position": {
+        "cell": 2,
+        "offset": 278,
+        "row": 2,
+        "table": 2
+      },
+      "status": "uncertain"
+    },
+    "014": {
+      "note": "gaap_diluted",
+      "position": {
+        "cell": 2,
+        "offset": 1413,
+        "row": 7,
+        "table": 6
+      },
+      "status": "supported_table"
+    }
+  },
+  "PA05": {
+    "007": {
+      "note": "reported_before_exclusion",
+      "position": {
+        "cell": null,
+        "offset": 206,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "028": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 1478,
+        "row": 8,
+        "table": 11
+      },
+      "status": "supported_table"
+    }
+  },
+  "PA06": {
+    "009": {
+      "note": "net_headline",
+      "position": {
+        "cell": null,
+        "offset": 331,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "011": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 614,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA07": {
+    "008": {
+      "note": "joint_basic_diluted",
+      "position": {
+        "cell": null,
+        "offset": 377,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "687": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 7,
+        "offset": 24520,
+        "row": 56,
+        "table": 9
+      },
+      "status": "metric"
+    }
+  },
+  "PA08": {
+    "014": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 775,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "018": {
+      "note": "adjusted_earnings",
+      "position": {
+        "cell": null,
+        "offset": 1062,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    }
+  },
+  "PA09": {
+    "004": {
+      "note": "diluted_column",
+      "position": {
+        "cell": 2,
+        "offset": 673,
+        "row": 6,
+        "table": 1
+      },
+      "status": "supported_table"
+    },
+    "253": {
+      "note": "total_common",
+      "position": {
+        "cell": 2,
+        "offset": 10325,
+        "row": 48,
+        "table": 9
+      },
+      "status": "supported_table"
+    }
+  },
+  "PA10": {
+    "013": {
+      "note": "bullet_dilution_unspecified",
+      "position": {
+        "cell": 2,
+        "offset": 521,
+        "row": 2,
+        "table": 5
+      },
+      "status": "uncertain"
+    },
+    "063": {
+      "note": "reported_net",
+      "position": {
+        "cell": null,
+        "offset": 2374,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA12": {
+    "019": {
+      "note": "gaap_diluted",
+      "position": {
+        "cell": null,
+        "offset": 820,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA13": {
+    "027": {
+      "note": "diluted_quarter_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 1221,
+        "row": 2,
+        "table": 9
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA15": {
+    "024": {
+      "note": "gaap_net",
+      "position": {
+        "cell": null,
+        "offset": 1187,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "152": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 15011,
+        "row": 35,
+        "table": 6
+      },
+      "status": "supported_table"
+    },
+    "159": {
+      "note": "number_of_shares",
+      "position": {
+        "cell": 16,
+        "offset": 15112,
+        "row": 38,
+        "table": 6
+      },
+      "status": "metric"
+    }
+  },
+  "PA16": {
+    "012": {
+      "note": "net_common",
+      "position": {
+        "cell": null,
+        "offset": 471,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "014": {
+      "note": "prior_year",
+      "position": {
+        "cell": null,
+        "offset": 560,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    }
+  },
+  "PA22": {
+    "014": {
+      "note": "adjusted_earnings",
+      "position": {
+        "cell": null,
+        "offset": 574,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    }
+  },
+  "PA23": {
+    "096": {
+      "note": "adjusted_ebitda",
+      "position": {
+        "cell": null,
+        "offset": 4192,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "097": {
+      "note": "eps_global_dilution",
+      "position": {
+        "cell": null,
+        "offset": 4268,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA24": {
+    "010": {
+      "note": "attributed_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 371,
+        "row": 2,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "033": {
+      "note": "attributed_income",
+      "position": {
+        "cell": null,
+        "offset": 2844,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PA26": {
+    "016": {
+      "note": "gaap_first_in_pair",
+      "position": {
+        "cell": 2,
+        "offset": 741,
+        "row": 2,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "045": {
+      "note": "nongaap_income_prior_year",
+      "position": {
+        "cell": 24,
+        "offset": 2385,
+        "row": 8,
+        "table": 4
+      },
+      "status": "metric"
+    }
+  },
+  "PA29": {
+    "005": {
+      "note": "adjusted_earnings",
+      "position": {
+        "cell": null,
+        "offset": 143,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "029": {
+      "note": "attributed_income",
+      "position": {
+        "cell": 3,
+        "offset": 1520,
+        "row": 10,
+        "table": 7
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB02": {
+    "143": {
+      "note": "joint_basic_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 13528,
+        "row": 15,
+        "table": 2
+      },
+      "status": "supported_table"
+    },
+    "151": {
+      "note": "net_common",
+      "position": {
+        "cell": 4,
+        "offset": 13756,
+        "row": 17,
+        "table": 2
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB05": {
+    "033": {
+      "note": "continuing_only",
+      "position": {
+        "cell": null,
+        "offset": 3761,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "154": {
+      "note": "net_after_discontinued",
+      "position": {
+        "cell": 3,
+        "offset": 11451,
+        "row": 29,
+        "table": 18
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB10": {},
+  "PB13": {
+    "009": {
+      "note": "attributed_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 643,
+        "row": 2,
+        "table": 2
+      },
+      "status": "supported_prose"
+    },
+    "066": {
+      "note": "attributed_income",
+      "position": {
+        "cell": null,
+        "offset": 5980,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "374": {
+      "note": "net_common",
+      "position": {
+        "cell": 4,
+        "offset": 16008,
+        "row": 36,
+        "table": 14
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB16": {
+    "007": {
+      "note": "headline_dilution_unspecified",
+      "position": {
+        "cell": null,
+        "offset": 204,
+        "row": null,
+        "table": null
+      },
+      "status": "uncertain"
+    },
+    "010": {
+      "note": "gaap_net",
+      "position": {
+        "cell": null,
+        "offset": 640,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PB18": {
+    "017": {
+      "note": "half_year",
+      "position": {
+        "cell": 3,
+        "offset": 1405,
+        "row": 1,
+        "table": 5
+      },
+      "status": "period"
+    },
+    "034": {
+      "note": "joint_basic_diluted",
+      "position": {
+        "cell": 3,
+        "offset": 2531,
+        "row": 1,
+        "table": 11
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PB20": {
+    "226": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 16886,
+        "row": 39,
+        "table": 45
+      },
+      "status": "metric"
+    },
+    "227": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 16931,
+        "row": 40,
+        "table": 45
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB24": {
+    "032": {
+      "note": "after_basic",
+      "position": {
+        "cell": null,
+        "offset": 5219,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PB25": {
+    "010": {
+      "note": "headline_dilution_unspecified",
+      "position": {
+        "cell": null,
+        "offset": 349,
+        "row": null,
+        "table": null
+      },
+      "status": "uncertain"
+    },
+    "196": {
+      "note": "quarter_net",
+      "position": {
+        "cell": null,
+        "offset": 8594,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PB26": {
+    "005": {
+      "note": "diluted_headline",
+      "position": {
+        "cell": null,
+        "offset": 193,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "PB27": {
+    "056": {
+      "note": "summary_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 6946,
+        "row": 7,
+        "table": 8
+      },
+      "status": "supported_table"
+    },
+    "248": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 10728,
+        "row": 30,
+        "table": 11
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB28": {
+    "025": {
+      "note": "continuing_only",
+      "position": {
+        "cell": null,
+        "offset": 6003,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "276": {
+      "note": "net_after_discontinued",
+      "position": {
+        "cell": 4,
+        "offset": 17689,
+        "row": 51,
+        "table": 8
+      },
+      "status": "supported_table"
+    }
+  },
+  "PB31": {
+    "016": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 1007,
+        "row": 2,
+        "table": 5
+      },
+      "status": "supported_prose"
+    },
+    "019": {
+      "note": "nongaap_prior_year",
+      "position": {
+        "cell": 2,
+        "offset": 1227,
+        "row": 2,
+        "table": 5
+      },
+      "status": "metric"
+    }
+  },
+  "RA02": {
+    "005": {
+      "note": "continuing_only",
+      "position": {
+        "cell": null,
+        "offset": 156,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "286": {
+      "note": "net_after_discontinued",
+      "position": {
+        "cell": 3,
+        "offset": 22685,
+        "row": 33,
+        "table": 12
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA04": {
+    "019": {
+      "note": "strategic_charges_millions",
+      "position": {
+        "cell": 2,
+        "offset": 1597,
+        "row": 2,
+        "table": 5
+      },
+      "status": "metric"
+    },
+    "062": {
+      "note": "summary_reported",
+      "position": {
+        "cell": 3,
+        "offset": 4819,
+        "row": 8,
+        "table": 8
+      },
+      "status": "supported_table"
+    },
+    "141": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 3,
+        "offset": 10557,
+        "row": 28,
+        "table": 9
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA08": {
+    "008": {
+      "note": "continuing_only",
+      "position": {
+        "cell": null,
+        "offset": 291,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "012": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 680,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RA09": {
+    "008": {
+      "note": "gaap_headline",
+      "position": {
+        "cell": null,
+        "offset": 385,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "223": {
+      "note": "attributed_income",
+      "position": {
+        "cell": 3,
+        "offset": 10828,
+        "row": 28,
+        "table": 3
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA12": {
+    "009": {
+      "note": "percentage_increase",
+      "position": {
+        "cell": null,
+        "offset": 275,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "019": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 692,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "054": {
+      "note": "reported_diluted_column",
+      "position": {
+        "cell": 12,
+        "offset": 3780,
+        "row": 3,
+        "table": 2
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA13": {
+    "010": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 485,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "012": {
+      "note": "march_quarter",
+      "position": {
+        "cell": null,
+        "offset": 579,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    },
+    "612": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 24639,
+        "row": 55,
+        "table": 2
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA17": {
+    "011": {
+      "note": "quarter_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 472,
+        "row": 2,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "127": {
+      "note": "joint_basic_diluted",
+      "position": {
+        "cell": 3,
+        "offset": 9639,
+        "row": 19,
+        "table": 8
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA19": {
+    "016": {
+      "note": "broken_decimal",
+      "position": {
+        "cell": null,
+        "offset": 526,
+        "row": null,
+        "table": null
+      },
+      "status": "uncertain"
+    },
+    "026": {
+      "note": "prior_half_year",
+      "position": {
+        "cell": null,
+        "offset": 810,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    },
+    "417": {
+      "note": "quarterly_highlights",
+      "position": {
+        "cell": 4,
+        "offset": 23998,
+        "row": 12,
+        "table": 19
+      },
+      "status": "supported_table"
+    }
+  },
+  "RA23": {
+    "011": {
+      "note": "attributed_income",
+      "position": {
+        "cell": null,
+        "offset": 572,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "013": {
+      "note": "prior_year",
+      "position": {
+        "cell": null,
+        "offset": 666,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    }
+  },
+  "RA24": {},
+  "RB08": {
+    "037": {
+      "note": "net_above_adjusted",
+      "position": {
+        "cell": 3,
+        "offset": 666,
+        "row": 7,
+        "table": 1
+      },
+      "status": "supported_table"
+    },
+    "106": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 7331,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RB09": {
+    "010": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 324,
+        "row": 2,
+        "table": 2
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RB11": {
+    "106": {
+      "note": "joint_basic_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 9677,
+        "row": 16,
+        "table": 2
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB12": {
+    "016": {
+      "note": "quarter_net",
+      "position": {
+        "cell": null,
+        "offset": 646,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "023": {
+      "note": "prior_year",
+      "position": {
+        "cell": null,
+        "offset": 991,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    }
+  },
+  "RB13": {
+    "011": {
+      "note": "income_bullet",
+      "position": {
+        "cell": 4,
+        "offset": 460,
+        "row": 1,
+        "table": 2
+      },
+      "status": "supported_prose"
+    },
+    "035": {
+      "note": "gaap_diluted_column",
+      "position": {
+        "cell": 12,
+        "offset": 1460,
+        "row": 5,
+        "table": 12
+      },
+      "status": "supported_table"
+    },
+    "069": {
+      "note": "prior_year",
+      "position": {
+        "cell": null,
+        "offset": 2228,
+        "row": null,
+        "table": null
+      },
+      "status": "period"
+    }
+  },
+  "RB14": {
+    "021": {
+      "note": "net_loss_attributed",
+      "position": {
+        "cell": null,
+        "offset": 577,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "113": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 10582,
+        "row": 18,
+        "table": 2
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB15": {
+    "201": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 8,
+        "offset": 15978,
+        "row": 38,
+        "table": 3
+      },
+      "status": "metric"
+    },
+    "202": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 2,
+        "offset": 16022,
+        "row": 40,
+        "table": 3
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB17": {
+    "021": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 1360,
+        "row": 1,
+        "table": 6
+      },
+      "status": "supported_prose"
+    },
+    "165": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 11284,
+        "row": 35,
+        "table": 27
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB18": {
+    "008": {
+      "note": "net_headline",
+      "position": {
+        "cell": null,
+        "offset": 228,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "124": {
+      "note": "net_common",
+      "position": {
+        "cell": null,
+        "offset": 8666,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RB19": {
+    "015": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 738,
+        "row": 2,
+        "table": 4
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RB20": {
+    "029": {
+      "note": "income_prior_half_year",
+      "position": {
+        "cell": 13,
+        "offset": 1376,
+        "row": 9,
+        "table": 7
+      },
+      "status": "metric"
+    },
+    "034": {
+      "note": "summary_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 1447,
+        "row": 12,
+        "table": 7
+      },
+      "status": "supported_table"
+    },
+    "241": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 3,
+        "offset": 21473,
+        "row": 27,
+        "table": 30
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB21": {
+    "137": {
+      "note": "basic_prior_year",
+      "position": {
+        "cell": 8,
+        "offset": 13749,
+        "row": 28,
+        "table": 6
+      },
+      "status": "metric"
+    },
+    "138": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 13768,
+        "row": 29,
+        "table": 6
+      },
+      "status": "supported_table"
+    }
+  },
+  "RB24": {
+    "033": {
+      "note": "income_prior_year",
+      "position": {
+        "cell": 13,
+        "offset": 1431,
+        "row": 9,
+        "table": 5
+      },
+      "status": "metric"
+    },
+    "248": {
+      "note": "basic_prior_year",
+      "position": {
+        "cell": 13,
+        "offset": 20267,
+        "row": 32,
+        "table": 12
+      },
+      "status": "metric"
+    },
+    "251": {
+      "note": "third_column_quarter",
+      "position": {
+        "cell": 10,
+        "offset": 20302,
+        "row": 33,
+        "table": 12
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC01": {
+    "016": {
+      "note": "net_loss",
+      "position": {
+        "cell": null,
+        "offset": 939,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "152": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 3,
+        "offset": 18793,
+        "row": 30,
+        "table": 3
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC03": {
+    "015": {
+      "note": "loss_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 397,
+        "row": 1,
+        "table": 2
+      },
+      "status": "supported_prose"
+    },
+    "165": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 14251,
+        "row": 20,
+        "table": 14
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC04": {
+    "010": {
+      "note": "revenue",
+      "position": {
+        "cell": null,
+        "offset": 1173,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "260": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 3,
+        "offset": 30562,
+        "row": 31,
+        "table": 1
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC06": {
+    "016": {
+      "note": "net_common_bullet",
+      "position": {
+        "cell": 3,
+        "offset": 571,
+        "row": 1,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "024": {
+      "note": "net_common",
+      "position": {
+        "cell": null,
+        "offset": 1030,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RC08": {
+    "017": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 4,
+        "offset": 1098,
+        "row": 1,
+        "table": 5
+      },
+      "status": "supported_prose"
+    },
+    "031": {
+      "note": "gaap_net",
+      "position": {
+        "cell": null,
+        "offset": 2682,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "153": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 12452,
+        "row": 27,
+        "table": 8
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC09": {
+    "005": {
+      "note": "common_headline",
+      "position": {
+        "cell": null,
+        "offset": 203,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "007": {
+      "note": "net_share",
+      "position": {
+        "cell": null,
+        "offset": 450,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RC11": {
+    "013": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 4,
+        "offset": 1350,
+        "row": 1,
+        "table": 4
+      },
+      "status": "supported_prose"
+    },
+    "028": {
+      "note": "gaap_net",
+      "position": {
+        "cell": null,
+        "offset": 2268,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RC12": {
+    "204": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 15338,
+        "row": 17,
+        "table": 8
+      },
+      "status": "metric"
+    },
+    "205": {
+      "note": "net_diluted",
+      "position": {
+        "cell": 4,
+        "offset": 15354,
+        "row": 18,
+        "table": 8
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC13": {
+    "022": {
+      "note": "before_adjusted",
+      "position": {
+        "cell": 2,
+        "offset": 926,
+        "row": 1,
+        "table": 5
+      },
+      "status": "supported_prose"
+    },
+    "145": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 11341,
+        "row": 15,
+        "table": 10
+      },
+      "status": "metric"
+    },
+    "146": {
+      "note": "thirteen_weeks",
+      "position": {
+        "cell": 4,
+        "offset": 11357,
+        "row": 16,
+        "table": 10
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC16": {
+    "010": {
+      "note": "gaap_bullet",
+      "position": {
+        "cell": 3,
+        "offset": 472,
+        "row": 1,
+        "table": 2
+      },
+      "status": "supported_prose"
+    },
+    "161": {
+      "note": "basic_current_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 10329,
+        "row": 25,
+        "table": 17
+      },
+      "status": "metric"
+    },
+    "163": {
+      "note": "second_column_quarter",
+      "position": {
+        "cell": 8,
+        "offset": 10356,
+        "row": 26,
+        "table": 17
+      },
+      "status": "supported_table"
+    }
+  },
+  "RC17": {},
+  "RC19": {
+    "019": {
+      "note": "estimate_range",
+      "position": {
+        "cell": null,
+        "offset": 1451,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    }
+  },
+  "RD02": {},
+  "RD04": {
+    "024": {
+      "note": "net_loss_common",
+      "position": {
+        "cell": null,
+        "offset": 2829,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "110": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 10430,
+        "row": 36,
+        "table": 7
+      },
+      "status": "supported_table"
+    }
+  },
+  "RD10": {},
+  "RD12": {
+    "019": {
+      "note": "net_loss_bullet",
+      "position": {
+        "cell": 2,
+        "offset": 1199,
+        "row": 1,
+        "table": 5
+      },
+      "status": "supported_prose"
+    },
+    "213": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 14748,
+        "row": 28,
+        "table": 11
+      },
+      "status": "supported_table"
+    }
+  },
+  "RD14": {
+    "022": {
+      "note": "operating_expenses",
+      "position": {
+        "cell": 7,
+        "offset": 3062,
+        "row": 6,
+        "table": 1
+      },
+      "status": "metric"
+    },
+    "162": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 9876,
+        "row": 24,
+        "table": 3
+      },
+      "status": "metric"
+    },
+    "163": {
+      "note": "diluted_loss",
+      "position": {
+        "cell": 4,
+        "offset": 9893,
+        "row": 25,
+        "table": 3
+      },
+      "status": "supported_table"
+    }
+  },
+  "RD19": {
+    "031": {
+      "note": "projection_date_fragment",
+      "position": {
+        "cell": null,
+        "offset": 2181,
+        "row": null,
+        "table": null
+      },
+      "status": "metric"
+    },
+    "046": {
+      "note": "common_bullet",
+      "position": {
+        "cell": 3,
+        "offset": 4212,
+        "row": 1,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "070": {
+      "note": "attributed_income",
+      "position": {
+        "cell": null,
+        "offset": 6643,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  },
+  "RD20": {
+    "015": {
+      "note": "net_bullet_global_dilution",
+      "position": {
+        "cell": 2,
+        "offset": 652,
+        "row": 1,
+        "table": 3
+      },
+      "status": "supported_prose"
+    },
+    "020": {
+      "note": "net_global_dilution",
+      "position": {
+        "cell": null,
+        "offset": 1090,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    },
+    "214": {
+      "note": "basic_prior_half_year",
+      "position": {
+        "cell": 16,
+        "offset": 16310,
+        "row": 32,
+        "table": 16
+      },
+      "status": "metric"
+    }
+  },
+  "RD23": {
+    "088": {
+      "note": "net_global_dilution",
+      "position": {
+        "cell": null,
+        "offset": 7484,
+        "row": null,
+        "table": null
+      },
+      "status": "supported_prose"
+    }
+  }
+}
