@@ -34,6 +34,7 @@ from . import (
     overseas,
     profit_review,
     settlement,
+    stress,
     valuation,
 )
 from .sources import CACHE, REFERENCE, URLS, fetch, inputs, require, save_json
@@ -79,6 +80,7 @@ def evaluate(index):
             "overseas_review_clock": overseas.audit(files),
             "review_clock": cadence.audit(files),
             "history": history.audit(files),
+            "stress_sessions": stress.audit(files),
             "spy_nav_reconciliation": nav_result,
             "spy_nav_boundary_challenge": nav_boundary.audit(files, nav_result),
             "published_momentum": factor_audit.audit(files),

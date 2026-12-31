@@ -237,8 +237,10 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 ## 5. 成交与资金账的最低要求
 
 - **时钟。** 当日收盘信息全部可用后生成目标，最早到有资格参加的下一次正常交易时段成交。记录发单、进入经纪商、转发、交易所截止、开盘和实际回报时间。纽约、[Arca](https://www.nyse.com/trade/auctions) 与 [Nasdaq](https://www.nasdaqtrader.com/content/productsservices/trading/crosses/openclose_faqs.pdf)的机制及历史版本不同。券商截止可以更早。开盘时点延后、未开盘、无有效交易、熔断和部分成交均须支持。
+- **异常日。** [七个异常日复核](RESULTS.md#日线开盘价能证明可以调仓吗)表明，要把证券状态、全市场暂停、单个交易场所中断以及经纪商路由分别记录。逐笔留原成交与后续撤销、更正和复牌顺序。没有证据时，禁止用次日新增的现金填回上一开盘，也不将当日高低点作为限价单成交依据。
 - **数量与跳空。** 按下单前已知的可用现金、参考价和费用确定整股数量。不能先看开盘价再回填数量。现金上限严格的买单可用带保护价的开盘限价单，成交假设单列。没有竞价明细时，价格触及限价不自动认定成交。持有至翌日的跳空全额计入。
 - **费用和流动性。** 按实际券商与历史版本拆出佣金、平台和监管费用、税费、半点差、滑点、影响、外汇与整股余款。若以真实成交偏差计价，不再叠加已包含的点差。成交上限先用滞后成交额，开盘容量另需竞价量，全天成交量不能证明开盘能全部成交。按交易金额分桶检查撤单、延迟、部分成交及清仓天数。
+- **低流动性。** [SEC 2018 备忘录](https://www.sec.gov/files/thinly_traded_eqs_data_summary.pdf)表 1 的 2017 年第四季度样本中，日均股数不超过十万的占全 NMS 证券数量一半、股数成交量 1.78%。单看普通股，符合该条件的为 1,301 / 4,656，不能照搬全体比例，也不能用股数替代成交金额。个股池先限定流动性，单列小盘股的点差、拍卖容量与无法退出率。
 - **账户与结算。** 美股常规股票从 T+3 到 [2017-09-05 起 T+2](https://www.sec.gov/newsroom/press-releases/2017-68-0)，再到 [2024-05-28 起 T+1](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin)。按成交时适用规则和结算日历计算。主情景只动用已结算现金。允许使用未结算卖款的情景须核实[现金账户规则](https://www.federalreserve.gov/frrs/regulations/section-2208-cash-account.htm)和[经纪商限制](https://www.fidelity.com/learning-center/trading-investing/trading/avoiding-cash-trading-violations)，逐笔追踪资金来源、防止善意违规与搭便车。不能将主情景的保守自限写成所有账户的法律要求。
 - **经纪商只作示例。** [IBKR 美股收费](https://www.interactivebrokers.com/en/pricing/commissions-stocks.php)区分 Fixed、Tiered、Lite。Lite 有居民与账户条件，特定开闭盘、盘外、低于一美元等订单的月度股数占比超过 10% 涉及另行计费。不能把每天开盘换仓默认成免费。[碎股](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/fractional-share-investing-buying-slice-instead-whole-share)的成交时段、订单类型、合并路由和转出都要核实。[经纪商说明](https://www.interactivebrokers.com/en/trading/fractional-trading.php)还提示资格可能改变。
 - **利息与外汇。** [IBKR 利息](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)示例中，美元首 10,000 不计息，净资产低于 100,000 还会按比例影响适用利率。当前规则不回填过去。基线闲置现金按零，另比真实分层计息与可购买的短债。后者需要最小面额、买入、到期、结算和再投资。[SOFR](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates)和 DTB3 只能作为参照。[示例外汇费表](https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php)的低档手动换汇有最低费用，自动换汇通常含约 0.03% 调整，二者分开建模。
@@ -257,8 +259,8 @@ SEC 采集遵循 [EDGAR 访问说明](https://www.sec.gov/search-filings/edgar-s
 |---|---|---|
 | ETF 价格和现金账 | 完整期逐日与日历对账，每个缺口可归因。按年覆盖分红、拆合股及特殊分派。两来源样本吻合，差异突破相应最小报价单位或分派精度即查原件。独立复核日线开盘是否可作竞价代理 | SPY 22 个财年金额对上年报，94 项分派中一项付款日期隔离，QQQ 旧代码缺 1,588 日。缺完整长窗、独立成交价和开盘验证 |
 | 个股名册和退出 | 每个出生、代码变化和退出可定位。历史名册不能由当前存活者生成。月末分市场、年份、规模与独立总量和历史样本对账。所有持仓退出有条款和资金处理，未知退出不得静默删去 | 16 份 N-PORT 查跨市场和宽基持仓，5 份查净资产，13 份查动量基金及更正。21 期 SPY 历史年报、四种退出案例、GCI 代码交接、季度交易与退市索引和东证截面仅用于发现问题。美股全市场未通过 |
-| 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 已证明存在分钟舍入与重列。尚无系统化公开时点档案 |
-| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 已证实股票、票据和结算标签存在差异。核了费用、整股预算、隔夜跳空与订单限制。尚缺获准使用的完整交收日历和实际到账时钟，未建立成交引擎 |
+| 财报与事件 | 抽样覆盖年报、季报、更正件、同日不同公告、盘后和周末。能从原始申报与版本重算，不用后来的重列值 | 核了 29 份季报原始数据和 18 份年报，存在时间取整与后期重列。尚无系统化公开时点档案 |
+| 资金与成交 | 现金、应收、待交收、持股、权益日终守恒。拒绝不可能的数量、用未来价格倒推的委托、无依据的停牌成交和重复分红。至少复验一次跳空、未成交和费用翻倍情景 | 已证实股票、票据和结算标签存在差异。核了费用、整股预算、隔夜跳空与订单限制。已发现异常日振幅与成交量跨源差异。尚缺获准使用的完整交收日历和实际到账时钟，未建立成交引擎 |
 | 可重建性与授权 | 数据有日期、版本、指纹、处理权限和退出订阅后的保留方案。复核人员能用许可范围内的同版文件重建结论 | 公开样本和本地执行报告已分别建索引。商业数据未验收 |
 
 验收失败时先缩小可辩护的结论，不能改用今日股票名单、假定零成本或凭最后报价把退出抹平。若关键缺失无法修补，保留失败记录并停止对应分支。

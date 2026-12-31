@@ -37,7 +37,7 @@ def one_csv(path):
         return z.read(infos[0]).decode("latin-1")
 
 
-def daily_quotes(path: Path, start: date, end: date):
+def daily_bars(path: Path, start: date, end: date):
     result = {}
     for row in csv.reader(StringIO(one_csv(path))):
         if not row:
@@ -52,9 +52,13 @@ def daily_quotes(path: Path, start: date, end: date):
             0 < low <= min(o, c) <= max(o, c) <= high and volume > 0,
             f"inconsistent OHLC or volume {day}",
         )
-        result[day] = (o, c)
+        result[day] = (o, high, low, c, volume)
     require(result, f"missing {start} through {end} prices")
     return result
+
+
+def daily_quotes(path: Path, start: date, end: date):
+    return {d: (bar[0], bar[3]) for d, bar in daily_bars(path, start, end).items()}
 
 
 def bar_window(path: Path, start: date, end: date):
