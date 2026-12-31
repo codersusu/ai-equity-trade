@@ -1,0 +1,1687 @@
+{
+  "midas_hashes": {
+    "2020_q2": "b0ec4cb9ba2dbca51cd1bd1c6a078dade8d2afd2e16aa4e2f8d39308483017dd",
+    "2020_q3": "a5c42687379869439e58bba5ec0dbee1d4a67cc8349497566334fba2109a4274",
+    "2020_q4": "c08627aed760bea20675d2d09b4ae403fde98fd3b91887dea5936d217c52ef8a",
+    "2021_q1": "1f5ed4996f125faf6addb95ddd8397e17ae4bec89d77e46453df4f822efeaf12"
+  },
+  "plan_sha256": "c833e768dc25de8ba356e753121dd08e5782ca7c5c50843fbd90f9e7e5588a14",
+  "pooled": {
+    "activity": {
+      "odd_message_pct": "66.873777",
+      "odd_share_pct": "22.754889",
+      "rows": 250
+    },
+    "all_rows": 330,
+    "budgets": {
+      "1000": {
+        "activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 0,
+            "10": 0,
+            "100": 0
+          },
+          "positive_with_data": 1,
+          "size_over_mean_pct": {
+            "max": "0.000008",
+            "median": "0.000008"
+          }
+        },
+        "auction_shares_required_at_point_one_percent": {
+          "max": 4000,
+          "median": "1000.000000"
+        },
+        "end_price_checked_activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 0,
+            "10": 0,
+            "100": 0
+          },
+          "positive_with_data": 0,
+          "size_over_mean_pct": null
+        },
+        "orders_by_size": {
+          "mixed": 0,
+          "odd": 6,
+          "round": 0,
+          "zero": 324
+        },
+        "positive_share_counts": {
+          "max": 4,
+          "median": "1.000000"
+        }
+      },
+      "10000": {
+        "activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 2,
+            "10": 0,
+            "100": 0
+          },
+          "positive_with_data": 175,
+          "size_over_mean_pct": {
+            "max": "0.001422",
+            "median": "0.000106"
+          }
+        },
+        "auction_shares_required_at_point_one_percent": {
+          "max": 47000,
+          "median": "2000.000000"
+        },
+        "end_price_checked_activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 1,
+            "10": 0,
+            "100": 0
+          },
+          "positive_with_data": 82,
+          "size_over_mean_pct": {
+            "max": "0.001422",
+            "median": "0.000102"
+          }
+        },
+        "orders_by_size": {
+          "mixed": 0,
+          "odd": 242,
+          "round": 0,
+          "zero": 88
+        },
+        "positive_share_counts": {
+          "max": 47,
+          "median": "2.000000"
+        }
+      },
+      "100000": {
+        "activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 138,
+            "10": 3,
+            "100": 0
+          },
+          "positive_with_data": 250,
+          "size_over_mean_pct": {
+            "max": "0.021267",
+            "median": "0.001086"
+          }
+        },
+        "auction_shares_required_at_point_one_percent": {
+          "max": 480000,
+          "median": "16000.000000"
+        },
+        "end_price_checked_activity": {
+          "over_one_thousandth_at_percent_of_mean": {
+            "1": 66,
+            "10": 2,
+            "100": 0
+          },
+          "positive_with_data": 126,
+          "size_over_mean_pct": {
+            "max": "0.014220",
+            "median": "0.001010"
+          }
+        },
+        "orders_by_size": {
+          "mixed": 6,
+          "odd": 324,
+          "round": 0,
+          "zero": 0
+        },
+        "positive_share_counts": {
+          "max": 480,
+          "median": "16.000000"
+        }
+      }
+    },
+    "coverage": {
+      "absent_stock_day": 10,
+      "complete": 250,
+      "no_form_key": 40,
+      "outside_calendar": 30
+    },
+    "end_price_agrees_before_volume_screen": 133,
+    "end_price_checked_activity": {
+      "odd_message_pct": "69.975278",
+      "odd_share_pct": "24.978862",
+      "rows": 126
+    }
+  },
+  "post_observation": {
+    "complete_rows": 250,
+    "days_absent": {
+      "20": 10
+    },
+    "distinct_symbol_window_pairs": 224,
+    "distinct_windows": 5,
+    "groups_by_multiplicity": {
+      "1": 198,
+      "2": 26
+    },
+    "linked_symbols": 123,
+    "over_one_thousandth_at_percent_of_mean": {
+      "1": {
+        "maximum": 132,
+        "minimum": 132
+      },
+      "10": {
+        "maximum": 3,
+        "minimum": 3
+      },
+      "100": {
+        "maximum": 0,
+        "minimum": 0
+      }
+    },
+    "spec_sha256": "17acc967834c06774610315c09ca3aca93a115f470cf02c7817572f70560a1be",
+    "symbols": 118,
+    "symbols_with_multiple_end_dates": 59,
+    "unequal_marks": 0,
+    "unequal_sizes": 0
+  },
+  "primary_sha256": {
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "cns_201911a": "4aae6bf703725c824c23b1a16902095d0891d3fc9d63790f26cee6b0e14555b7",
+    "cns_202011a": "1a149e574dad29e39cf784c631d07c74546cac97fc7bef9ec9f378de39409434",
+    "cns_202102a": "44531d3f8f89182ea519eba8b9f19be56527175bdb4ab51349bcd1a1479e1c31",
+    "midas_2019q4": "7291906f9993bbb8bc3d2c20b451c32999856c6d6738ef06fdfb644cd31c376b",
+    "momentum_amom_2020-04-30": "00b993256e9770001f396c880464a0ffbd178e247f641e6443655a4101d3d3a7",
+    "momentum_amom_2020-04-30_index": "9b684a04a785c54d80e418b8be9b1efa85a2b0d4607ad86374b85c21ec29620a",
+    "momentum_amom_2020-07-31": "c1db38467413449f7139f5c8571c969158648c1f4dfe12d457248221a598ebbc",
+    "momentum_amom_2020-07-31_index": "99bbf6cdbe4775c4cc71aedaf5e6f24fcc3c82db59c22918b24cbac941496efd",
+    "momentum_amom_2020-10-30": "a38559f9e46b5beaa95ff44ce3735a45264e878a37b5e98dc23c45a52485105d",
+    "momentum_amom_2020-10-30_index": "cf88f6314f2c51ed28ead72a188073770fde80dc28cb3436a7a4c9d09170dfe5",
+    "momentum_amom_2021-01-29": "a26f0bf596b0bcb4e764da2c962591a5db37c3e5982c0106fd3811fbb53bf683",
+    "momentum_amom_2021-01-29_index": "fe42d6080ac42d0ef0003045bd283a85da956876236a29a7e51325e611051a3b",
+    "momentum_mtum_2020-04-30": "44261f804c0703c370400a073d28fa1863f8101920127e8be7ea6c349ca9cbc2",
+    "momentum_mtum_2020-04-30_index": "8e55e49c5268adc65aa3523c19e4e1b0a0b4fd2314b157f792d28f5d581cdf95",
+    "momentum_mtum_2020-07-31": "89ee61ae90e7bc5ffa327f0a2fad00685f0cdb8e9dae831de025d93b504ec91d",
+    "momentum_mtum_2020-07-31_index": "a0f1432ac26f1c28d1a0ee479f7e9db5310a6b2465463ea57df9f3d21dfafc25",
+    "momentum_mtum_2020-10-31": "3d426f13e74424118a33b41613173e8a15d04c54ae6b4fb499d170404ac1620d",
+    "momentum_mtum_2020-10-31_index": "c6d40c7d2f6196e223ba84e66f43988b6b6eafd782215aa5c203040262744c7b",
+    "momentum_mtum_2021-01-31": "7b10951acc7043610a676f17bd885a272a8c9124ebd977cc3b11bf4aecae09b8",
+    "momentum_mtum_2021-01-31_index": "a476cf1227f2db1853e015edad3b71a8d2161fc2e46e5d8be2dc0faf7e8a383e",
+    "momentum_pmom_2019-09-30": "739b87afdb99cf170db1214d0f85ad6996bdebdac387ee0687555bab37ecf7fc",
+    "momentum_pmom_2019-09-30_index": "2bb40d7b6b6acd11bf17d28041693ebb06f4df216ffc537a4d94174d354d0bd6",
+    "momentum_qmom_2020-09-30": "6933ab11df6675976133cdbaa930955bdcb9db4d9f3ca914535aa9bbb3bb8e19",
+    "momentum_qmom_2020-09-30_index": "3960d2ed3bffd6cd9cd9dc0de4fd1ce3c07a2822023f3833170272e568cdfe4b",
+    "momentum_spmo_2019-11-30": "4ee84f11d7063bbcc61930d65cf5f10e02f97339fe7f986c3fb9f45e66852a2b",
+    "momentum_spmo_2019-11-30_index": "e24121b77ca06b17d7fc42a7204b5c401d4f4c349cf28493f235487605211a73"
+  },
+  "report_level": {
+    "capital_cents_for_100_shares_in_each": {
+      "max": 981589548,
+      "median": 453283527
+    },
+    "positive_odd_positions": {
+      "1000": {
+        "max": 4,
+        "median": 0
+      },
+      "10000": {
+        "max": 30,
+        "median": 22
+      },
+      "100000": {
+        "max": 30,
+        "median": 30
+      }
+    }
+  },
+  "reports": {
+    "amom_2020-04-30": {
+      "activity": {
+        "odd_message_pct": "60.433679",
+        "odd_share_pct": "23.658582",
+        "rows": 30
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 27,
+            "size_over_mean_pct": {
+              "max": "0.000944",
+              "median": "0.000147"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 8000,
+            "median": 2000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 7,
+            "size_over_mean_pct": {
+              "max": "0.000944",
+              "median": "0.000152"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 27,
+            "round": 0,
+            "zero": 3
+          },
+          "positive_share_counts": {
+            "max": 8,
+            "median": 2
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 19,
+              "10": 1,
+              "100": 0
+            },
+            "positive_with_data": 30,
+            "size_over_mean_pct": {
+              "max": "0.010545",
+              "median": "0.001834"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 90000,
+            "median": "18000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 6,
+              "10": 1,
+              "100": 0
+            },
+            "positive_with_data": 9,
+            "size_over_mean_pct": {
+              "max": "0.010545",
+              "median": "0.001758"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 90,
+            "median": "18.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 453283527,
+      "coverage": {
+        "complete": 30
+      },
+      "end_price_agrees_before_volume_screen": 9,
+      "end_price_checked_activity": {
+        "odd_message_pct": "62.697203",
+        "odd_share_pct": "25.719663",
+        "rows": 9
+      },
+      "observations": [
+        "2020-04-02",
+        "2020-04-30"
+      ]
+    },
+    "amom_2020-07-31": {
+      "activity": {
+        "odd_message_pct": "70.006570",
+        "odd_share_pct": "25.238982",
+        "rows": 26
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 21,
+            "size_over_mean_pct": {
+              "max": "0.000596",
+              "median": "0.000209"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 5000,
+            "median": "1000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 11,
+            "size_over_mean_pct": {
+              "max": "0.000437",
+              "median": "0.000247"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 24,
+            "round": 0,
+            "zero": 6
+          },
+          "positive_share_counts": {
+            "max": 5,
+            "median": "1.000000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 21,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 26,
+            "size_over_mean_pct": {
+              "max": "0.009540",
+              "median": "0.002601"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 54000,
+            "median": "16000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 11,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 14,
+            "size_over_mean_pct": {
+              "max": "0.005135",
+              "median": "0.002497"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 54,
+            "median": "16.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 438032906,
+      "coverage": {
+        "absent_stock_day": 1,
+        "complete": 26,
+        "no_form_key": 3
+      },
+      "end_price_agrees_before_volume_screen": 15,
+      "end_price_checked_activity": {
+        "odd_message_pct": "68.889660",
+        "odd_share_pct": "23.186462",
+        "rows": 14
+      },
+      "observations": [
+        "2020-07-06",
+        "2020-07-31"
+      ]
+    },
+    "amom_2020-10-30": {
+      "activity": {
+        "odd_message_pct": "64.359627",
+        "odd_share_pct": "20.306889",
+        "rows": 26
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 1,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 19,
+            "size_over_mean_pct": {
+              "max": "0.001251",
+              "median": "0.000163"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 4000,
+            "median": "2000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 8,
+            "size_over_mean_pct": {
+              "max": "0.000441",
+              "median": "0.000110"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 22,
+            "round": 0,
+            "zero": 8
+          },
+          "positive_share_counts": {
+            "max": 4,
+            "median": "2.000000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 18,
+              "10": 1,
+              "100": 0
+            },
+            "positive_with_data": 26,
+            "size_over_mean_pct": {
+              "max": "0.021267",
+              "median": "0.001656"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 43000,
+            "median": "13000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 9,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 12,
+            "size_over_mean_pct": {
+              "max": "0.006354",
+              "median": "0.001470"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 43,
+            "median": "13.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 929528531,
+      "coverage": {
+        "absent_stock_day": 1,
+        "complete": 26,
+        "no_form_key": 3
+      },
+      "end_price_agrees_before_volume_screen": 13,
+      "end_price_checked_activity": {
+        "odd_message_pct": "70.647602",
+        "odd_share_pct": "23.983382",
+        "rows": 12
+      },
+      "observations": [
+        "2020-10-05",
+        "2020-10-30"
+      ]
+    },
+    "amom_2021-01-29": {
+      "activity": {
+        "odd_message_pct": "77.045034",
+        "odd_share_pct": "31.490381",
+        "rows": 26
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 1,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 15,
+            "size_over_mean_pct": {
+              "max": "0.001422",
+              "median": "0.000091"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 9000,
+            "median": "1000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 1,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 11,
+            "size_over_mean_pct": {
+              "max": "0.001422",
+              "median": "0.000091"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 18,
+            "round": 0,
+            "zero": 12
+          },
+          "positive_share_counts": {
+            "max": 9,
+            "median": "1.000000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 14,
+              "10": 1,
+              "100": 0
+            },
+            "positive_with_data": 26,
+            "size_over_mean_pct": {
+              "max": "0.014220",
+              "median": "0.001010"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 94000,
+            "median": "11000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 9,
+              "10": 1,
+              "100": 0
+            },
+            "positive_with_data": 17,
+            "size_over_mean_pct": {
+              "max": "0.014220",
+              "median": "0.001001"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 94,
+            "median": "11.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 981589548,
+      "coverage": {
+        "absent_stock_day": 1,
+        "complete": 26,
+        "no_form_key": 3
+      },
+      "end_price_agrees_before_volume_screen": 17,
+      "end_price_checked_activity": {
+        "odd_message_pct": "75.664126",
+        "odd_share_pct": "29.488095",
+        "rows": 17
+      },
+      "observations": [
+        "2020-12-31",
+        "2021-01-29"
+      ]
+    },
+    "mtum_2020-04-30": {
+      "activity": {
+        "odd_message_pct": "57.148212",
+        "odd_share_pct": "15.444098",
+        "rows": 29
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 1,
+            "size_over_mean_pct": {
+              "max": "0.000008",
+              "median": "0.000008"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 4000,
+            "median": 4000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 1,
+            "round": 0,
+            "zero": 29
+          },
+          "positive_share_counts": {
+            "max": 4,
+            "median": 4
+          }
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 19,
+            "size_over_mean_pct": {
+              "max": "0.000280",
+              "median": "0.000090"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 47000,
+            "median": "1500.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 7,
+            "size_over_mean_pct": {
+              "max": "0.000160",
+              "median": "0.000084"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 20,
+            "round": 0,
+            "zero": 10
+          },
+          "positive_share_counts": {
+            "max": 47,
+            "median": "1.500000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 13,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 29,
+            "size_over_mean_pct": {
+              "max": "0.002797",
+              "median": "0.000919"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 480000,
+            "median": "13000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 5,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 13,
+            "size_over_mean_pct": {
+              "max": "0.001722",
+              "median": "0.000919"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 1,
+            "odd": 29,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 480,
+            "median": "13.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 412898345,
+      "coverage": {
+        "complete": 29,
+        "no_form_key": 1
+      },
+      "end_price_agrees_before_volume_screen": 13,
+      "end_price_checked_activity": {
+        "odd_message_pct": "55.113600",
+        "odd_share_pct": "16.005270",
+        "rows": 13
+      },
+      "observations": [
+        "2020-04-02",
+        "2020-04-30"
+      ]
+    },
+    "mtum_2020-07-31": {
+      "activity": {
+        "odd_message_pct": "67.625573",
+        "odd_share_pct": "24.235262",
+        "rows": 28
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 15,
+            "size_over_mean_pct": {
+              "max": "0.000150",
+              "median": "0.000099"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 6000,
+            "median": "1500.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 8,
+            "size_over_mean_pct": {
+              "max": "0.000144",
+              "median": "0.000079"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 16,
+            "round": 0,
+            "zero": 14
+          },
+          "positive_share_counts": {
+            "max": 6,
+            "median": "1.500000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 13,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 28,
+            "size_over_mean_pct": {
+              "max": "0.001861",
+              "median": "0.000899"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 68000,
+            "median": "10000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 6,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 20,
+            "size_over_mean_pct": {
+              "max": "0.001861",
+              "median": "0.000634"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 68,
+            "median": "10.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 968878196,
+      "coverage": {
+        "absent_stock_day": 2,
+        "complete": 28
+      },
+      "end_price_agrees_before_volume_screen": 22,
+      "end_price_checked_activity": {
+        "odd_message_pct": "70.744767",
+        "odd_share_pct": "26.671128",
+        "rows": 20
+      },
+      "observations": [
+        "2020-07-06",
+        "2020-07-31"
+      ]
+    },
+    "mtum_2020-10-31": {
+      "activity": {
+        "odd_message_pct": "66.877036",
+        "odd_share_pct": "21.799201",
+        "rows": 28
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 15,
+            "size_over_mean_pct": {
+              "max": "0.000358",
+              "median": "0.000093"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 7000,
+            "median": "2000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 8,
+            "size_over_mean_pct": {
+              "max": "0.000358",
+              "median": "0.000110"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 16,
+            "round": 0,
+            "zero": 14
+          },
+          "positive_share_counts": {
+            "max": 7,
+            "median": "2.000000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 13,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 28,
+            "size_over_mean_pct": {
+              "max": "0.003936",
+              "median": "0.000923"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 73000,
+            "median": "10000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 8,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 12,
+            "size_over_mean_pct": {
+              "max": "0.003936",
+              "median": "0.001295"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 73,
+            "median": "10.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 929528531,
+      "coverage": {
+        "absent_stock_day": 2,
+        "complete": 28
+      },
+      "end_price_agrees_before_volume_screen": 14,
+      "end_price_checked_activity": {
+        "odd_message_pct": "74.344625",
+        "odd_share_pct": "28.115381",
+        "rows": 12
+      },
+      "observations": [
+        "2020-10-05",
+        "2020-10-30"
+      ]
+    },
+    "mtum_2021-01-31": {
+      "activity": {
+        "odd_message_pct": "74.090700",
+        "odd_share_pct": "28.180451",
+        "rows": 30
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 17,
+            "size_over_mean_pct": {
+              "max": "0.000131",
+              "median": "0.000056"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 4000,
+            "median": 1000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 12,
+            "size_over_mean_pct": {
+              "max": "0.000131",
+              "median": "0.000040"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 17,
+            "round": 0,
+            "zero": 13
+          },
+          "positive_share_counts": {
+            "max": 4,
+            "median": 1
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 8,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 30,
+            "size_over_mean_pct": {
+              "max": "0.001436",
+              "median": "0.000459"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 40000,
+            "median": "13000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 6,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 19,
+            "size_over_mean_pct": {
+              "max": "0.001436",
+              "median": "0.000386"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 40,
+            "median": "13.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 981589548,
+      "coverage": {
+        "complete": 30
+      },
+      "end_price_agrees_before_volume_screen": 19,
+      "end_price_checked_activity": {
+        "odd_message_pct": "72.018175",
+        "odd_share_pct": "26.139107",
+        "rows": 19
+      },
+      "observations": [
+        "2020-12-31",
+        "2021-01-29"
+      ]
+    },
+    "pmom_2019-09-30": {
+      "activity": null,
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 3000,
+            "median": "1000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 4,
+            "round": 0,
+            "zero": 26
+          },
+          "positive_share_counts": {
+            "max": 3,
+            "median": "1.000000"
+          }
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 33000,
+            "median": 3000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 27,
+            "round": 0,
+            "zero": 3
+          },
+          "positive_share_counts": {
+            "max": 33,
+            "median": 3
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 334000,
+            "median": "36000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 4,
+            "odd": 26,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 334,
+            "median": "36.000000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 384131969,
+      "coverage": {
+        "outside_calendar": 30
+      },
+      "end_price_agrees_before_volume_screen": 0,
+      "end_price_checked_activity": null,
+      "observations": null
+    },
+    "qmom_2020-09-30": {
+      "activity": null,
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 1000,
+            "median": 1000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 1,
+            "round": 0,
+            "zero": 29
+          },
+          "positive_share_counts": {
+            "max": 1,
+            "median": 1
+          }
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 12000,
+            "median": 3000
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 25,
+            "round": 0,
+            "zero": 5
+          },
+          "positive_share_counts": {
+            "max": 12,
+            "median": 3
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 128000,
+            "median": "30500.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 1,
+            "odd": 29,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 128,
+            "median": "30.500000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 165697806,
+      "coverage": {
+        "no_form_key": 30
+      },
+      "end_price_agrees_before_volume_screen": 0,
+      "end_price_checked_activity": null,
+      "observations": [
+        "2020-09-02",
+        "2020-09-30"
+      ]
+    },
+    "spmo_2019-11-30": {
+      "activity": {
+        "odd_message_pct": "55.408214",
+        "odd_share_pct": "20.597607",
+        "rows": 27
+      },
+      "all_rows": 30,
+      "budgets": {
+        "1000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "auction_shares_required_at_point_one_percent": null,
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 0,
+            "size_over_mean_pct": null
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 0,
+            "round": 0,
+            "zero": 30
+          },
+          "positive_share_counts": null
+        },
+        "10000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 27,
+            "size_over_mean_pct": {
+              "max": "0.000263",
+              "median": "0.000128"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 7000,
+            "median": "2000.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 0,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 10,
+            "size_over_mean_pct": {
+              "max": "0.000232",
+              "median": "0.000103"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 7,
+            "median": "2.000000"
+          }
+        },
+        "100000": {
+          "activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 19,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 27,
+            "size_over_mean_pct": {
+              "max": "0.003243",
+              "median": "0.001597"
+            }
+          },
+          "auction_shares_required_at_point_one_percent": {
+            "max": 72000,
+            "median": "21500.000000"
+          },
+          "end_price_checked_activity": {
+            "over_one_thousandth_at_percent_of_mean": {
+              "1": 6,
+              "10": 0,
+              "100": 0
+            },
+            "positive_with_data": 10,
+            "size_over_mean_pct": {
+              "max": "0.003243",
+              "median": "0.001270"
+            }
+          },
+          "orders_by_size": {
+            "mixed": 0,
+            "odd": 30,
+            "round": 0,
+            "zero": 0
+          },
+          "positive_share_counts": {
+            "max": 72,
+            "median": "21.500000"
+          }
+        }
+      },
+      "capital_cents_for_100_shares_in_each": 91788870,
+      "coverage": {
+        "absent_stock_day": 3,
+        "complete": 27
+      },
+      "end_price_agrees_before_volume_screen": 11,
+      "end_price_checked_activity": {
+        "odd_message_pct": "58.677919",
+        "odd_share_pct": "21.641585",
+        "rows": 10
+      },
+      "observations": [
+        "2019-11-01",
+        "2019-11-29"
+      ]
+    }
+  },
+  "settlement_hashes": {
+    "201911b": "c876734ab1a9d19fdd0953fbc083205f59b739d6a74193603e60ff016e840831",
+    "201912a": "0acc46df46d66647129fc9f9a555e54328801f3b1331b507474ff6b1d9c629d2",
+    "202004a": "141a62e3890390c92a6814e07fc8cf41b81ec346edeffb3624a27677a1969331",
+    "202004b": "0c76d404fbd48726c22ea031092ec208fbf42fb41ca4128adaccfa493d6259e7",
+    "202005a": "bcfb6cacb42f70a28e20da11d2581d11ee88b12be9ab90b9e351e54fd7123bf7",
+    "202007a": "0f37e14f6ee36dbe1efae19a3c913db3d0a07bf9752e2ae6f481cf4d782ee4c6",
+    "202007b": "6dcd2dba62bfd6f9edefbe89f0ca41c1a0269237dc7b7d190b2bb3029dddd4e2",
+    "202008a": "fa9aa05d95c5837293ddff5909c0121533294016e1bb18e46d19973787327577",
+    "202009a": "f6fdf98bed89c7be2e48441add3f2c6d84dbf45b03e5a07e15493e7a2015056b",
+    "202009b": "ccbd98fae8cc080a8760f47beb5e1b884120b5f053cb4dc69e0310dcbbfd3632",
+    "202010a": "3ac41fcdf65b60b978acb59fc1f25b07af0041dc70f8e41deac576d051dc2468",
+    "202010b": "2c0c524e92e99f0afdceef86c060e986523b16dd666e6abf6f11224358bacd31",
+    "202101a": "e3f3d6a465e786b8419283a5556181bffd1820f60993a698b160587fa69f506a",
+    "202101b": "40205f258e7151ec708c54a67a5313fe244f621e745c3998a1e338993d4a0f2c"
+  }
+}

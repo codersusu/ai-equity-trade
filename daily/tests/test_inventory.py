@@ -117,6 +117,7 @@ class InventoryTests(TestCase):
                 "etf_scale": 43,
                 "panel_coverage": 53,
                 "limit_clock": 6,
+                "basket_activity": 45,
                 "asset_growth": 4,
                 "asset_dates": 125,
                 "eps_vintages": 4,
