@@ -107,7 +107,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("midas.py", "--out", root)
     execute("validation_tape.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
-    for program in ("historical", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
+    for program in ("historical", "member_audit", "asof_funds", "asof_stocks", "pool_effect", "mechanisms",
                     "scorecard", "stock_evidence", "size_attribution", "rank_effect",
                     "selection_review", "index_boundaries", "account_attribution",
                     "adverse", "precision_check", "cost_check"):

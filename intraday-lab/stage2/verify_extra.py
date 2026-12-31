@@ -539,6 +539,42 @@ def check_venues(root):
     print("Verified four-facility coverage, prices and eligible matched subsets")
 
 
+def check_historical_members(root):
+    f = root/"test"
+    pop = read(f/"member_cells.csv.gz")
+    universe = read(f/"audit/universe.csv.gz").set_index("i")
+    total = pop.groupby("i")[["n", "early"]].sum()
+    assert total.index.equals(universe.index)
+    agree(total.n, universe.sp)
+    agree(total.early, universe.sp_early)
+    assert pop.n.gt(0).all() and pop.cap.isin([-1]+list(range(1, 11))).all()
+    assert not pop.duplicated(["i", "cap", "simple", "term"]).any()
+    assert (pop[pop.date.eq("2026-03-31")].term).all()
+    assert pop["first"].ge(pop.early).all() and pop.early.ge(pop.decision).all()
+    assert pop.any_bar.ge(pop["first"]).all() and pop.n.ge(pop.any_bar).all()
+    view = read(f/"member_coverage.csv")
+    assert len(view) == 15*6
+    groups = {"develop": (2015, 2019), "validate": (2020, 2022), "test": (2023, 2026)}
+    for w, part in view.groupby("window"):
+        limits = groups[w] if w in groups else (int(w), int(w))
+        mask = pop.simple & pop.date.str[:4].astype(int).between(*limits)
+        d = pop[mask]
+        c = d[d.cap.gt(0)].set_index(["i", "cap", "term"])
+        weights = c.n.unstack().dropna()
+        sizes = weights[False]
+        for x in part.itertuples():
+            field = x.field
+            ratios = (c[field]/c.n).unstack().reindex(weights.index)
+            for k, count, value, adjusted in [(True, x.terminal, x.terminal_rate, x.terminal_matched),
+                                                (False, x.former, x.former_rate, x.former_matched)]:
+                subset = d[d.term.eq(k)]
+                agree([len(sizes), sizes.sum(), subset.n.sum()], [x.paired_cells, x.paired_former, count])
+                raw = subset[field].sum()/count if count else np.nan
+                value_check = np.average(ratios[k], weights=sizes) if len(sizes) else np.nan
+                agree([raw, value_check], [value, adjusted])
+    print("Verified historical membership, ticker composition and adjusted coverage")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -548,6 +584,7 @@ def verify(root):
     check_clocks(root, trades)
     check_validation_trf(root)
     check_midas(root)
+    check_historical_members(root)
     check_ranking(root)
     check_group_tests(root)
     check_index(root)

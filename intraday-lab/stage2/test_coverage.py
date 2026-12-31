@@ -43,6 +43,23 @@ class Coverage(unittest.TestCase):
         with self.assertRaises(ValueError):
             midas_io.reduce_file(io.BytesIO(blob), pd.Period("2014Q3"))
 
+    def test_population_includes_missing_and_standardizes_by_date_size(self):
+        from member_audit import compare, summarize
+        grid = pd.DataFrame(dict(i=[50]*6+[51, 51], symbol=["X", "Y", "T", "S", "X.B", "Q", "Z", "Q"],
+                                 term=[False, False, True, True, False, False, False, True]))
+        cap = grid[["i", "symbol"]].assign(cap_rank=[10, 10, 10, 8, 10, -1, 10, 10])
+        seen = grid.loc[[0, 2, 3, 4, 6], ["i", "symbol"]]
+        daily = seen.assign(minutes=301, dv15=1000., close=14.)
+        opening = seen.assign(o0=14., c14=[None, 15, 15, 15, 15])
+        cells = summarize(grid, cap, daily, opening)
+        self.assertEqual(cells.n.sum(), 8)
+        out = compare(cells).set_index("field")
+        self.assertEqual(out.at["first", "paired_former"], 3)
+        self.assertEqual(out.at["first", "terminal_matched"], 2/3)
+        self.assertEqual(out.at["early", "former_rate"], .5)
+        self.assertEqual(out.at["early", "former_matched"], 2/3)
+        self.assertEqual(out.at["decision", "former_matched"], 1/3)
+
     def test_roster_is_old_enough(self):
         current = pd.Period("2021Q1")
         prior = pd.Period("2020Q2")
