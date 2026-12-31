@@ -165,6 +165,24 @@ class Coverage(unittest.TestCase):
         self.assertAlmostEqual(tests[0]["daily_bp"], 100.)
         self.assertAlmostEqual(tests[1]["daily_bp"], 160.)
 
+    def test_overnight_gap_keeps_missing_dates_and_distributions(self):
+        from exit_risk import fund_gaps
+        dates = pd.bdate_range("2022-10-03", periods=5)
+        raw = pd.DataFrame(dict(open=[99., 99., 99., 92.4], close=[100., 100., 105., 90.],
+                                 dividend=[.0, 1., 0., 0.]), index=dates[[0, 1, 3, 4]])
+        result = fund_gaps({"ABC": raw}, dates)
+        np.testing.assert_allclose(result.ABC, [0., np.nan, np.nan, -.12, np.nan], atol=1e-12)
+
+    def test_unmatched_exits_do_not_become_zero(self):
+        from exit_risk import summarize
+        cases = pd.DataFrame(dict(window="validate", rule="M.sector", date=["2021-06-30", "2021-06-30"],
+                                  core_missing=[0, 3], exit_lag=np.nan, exit_qty_met=0,
+                                  exit_only_usd=np.nan, pnl=-5., estimated_gap_pct=np.nan, gap_usd=np.nan))
+        seen = summarize(cases).iloc[0]
+        self.assertEqual((seen.unconfirmed, seen.dates, seen.core_all_missing), (2, 1, 1))
+        self.assertTrue(np.isnan(seen.repriced_delta_usd))
+        self.assertTrue(np.isnan(seen.median_absolute_pct))
+
 
 if __name__ == "__main__":
     unittest.main()

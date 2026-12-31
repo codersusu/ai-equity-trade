@@ -424,6 +424,43 @@ def check_index(root):
     print("Verified S&P 500 membership reconciliation")
 
 
+def check_missing_exits(root):
+    folder = root/"test"
+    detail = read(folder/"unconfirmed_exits.csv")
+    segments = []
+    for window in ["develop", "validate", "test"]:
+        trades = read(root/("test" if window == "test" else "validate")/window/"trades.csv.gz")
+        segments.append(trades[trades.outage.eq(1)])
+    main = pd.concat(segments, ignore_index=True)
+    keys = ["window", "date", "symbol", "rule"]
+    paired = main.merge(detail, on=keys, validate="1:1", suffixes=("_base", ""))
+    assert len(paired) == len(detail) == len(main)
+    agree(paired.pnl, paired.pnl_base)
+    agree(paired.exit_plan, paired.exit_plan_base)
+    assert paired.exit_min.eq(390).all()
+    assert paired.core_missing.isin([0, 1, 2, 3]).all()
+    assert paired.exit_lag.dropna().between(0., 59.).all()
+    assert paired.exit_lag.notna().equals(paired.exit_only_usd.notna())
+    assert (paired.exit_qty_met.le(paired.exit_lag.notna().astype(int))).all()
+    assert paired.estimated_gap_pct.isna().equals(paired.gap_usd.isna())
+    assert (paired.next_session.isna() | paired.next_session.gt(paired.date)).all()
+    # Full base model mark is charged exactly 50bp before the outage stress.
+    mark = paired.outage_cost/.005
+    agree(mark*paired.estimated_gap_pct/100., paired.gap_usd)
+    t = read(folder/"exit_risk.csv").set_index(["window", "rule"])
+    assert len(t) == paired.groupby(["window", "rule"]).ngroups
+    for key, g in paired.groupby(["window", "rule"]):
+        r = t.loc[key]
+        agree([len(g), g.date.nunique(), g.core_missing.eq(3).sum(), g.exit_lag.notna().sum(),
+               g.exit_qty_met.sum(), g.estimated_gap_pct.count(), g.estimated_gap_pct.lt(-2).sum()],
+              [r.unconfirmed, r.dates, r.core_all_missing, r.other_exit,
+               r.sufficient, r.gap_observations, r.gap_lt_minus_2])
+        agree((g.exit_only_usd-g.pnl).sum(min_count=1), r.repriced_delta_usd)
+        agree([g.estimated_gap_pct.min(), g.estimated_gap_pct.max(), g.estimated_gap_pct.abs().dropna().median()],
+              [r.low_pct, r.high_pct, r.median_absolute_pct])
+    print("Verified", len(main), "unconfirmed exits and overnight risk observations")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -436,6 +473,7 @@ def verify(root):
     check_ranking(root)
     check_group_tests(root)
     check_index(root)
+    check_missing_exits(root)
 
 
 if __name__ == "__main__":
