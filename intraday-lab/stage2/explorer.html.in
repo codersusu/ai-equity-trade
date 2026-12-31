@@ -80,6 +80,24 @@ tbody tr:hover td{background:#eff6f6}
 .audit{padding:18px 20px}
 .audit[hidden],.audit [hidden]{display:none}
 #breadth{margin-top:22px}
+#trios .local{align-items:flex-end}
+#trios label{flex:1 1 92px;max-width:145px}
+#trios .trioMode{flex:1 1 235px;max-width:310px}
+#trios button{font-size:14px;min-height:44px;padding:7px 12px}
+#trios table{table-layout:fixed;width:100%}
+#trios tbody th{font-weight:500;white-space:normal;color:var(--ink);background:transparent}
+#trios tr:first-child :is(td,th){background:var(--sea);font-weight:600}
+#trios thead tr:first-child th{background:#f2f6f6;font-weight:500}
+#trios th:first-child{width:29%;min-width:0}
+#trios .local select{font-size:16px;min-height:44px}
+@media(max-width:600px){
+ #trios .local{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ #trios :is(.trioMode,button){grid-column:span 3;max-width:none}
+ #trios .local label{max-width:none}
+ #trios :is(td,th){padding:8px 2px;font-size:13px}
+ #trios th:first-child{width:26%;padding-left:0}
+ #trios td{font-variant-numeric:tabular-nums}
+}
 .audit summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
 .audit p{margin-top:8px;max-width:85ch}
 .audit .local{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 14px}
@@ -191,6 +209,20 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <thead><tr><th>名单</th><th>毛收益</th><th>费用</th><th>净收益</th><th>较核心</th><th>较池内随机</th></tr></thead><tbody></tbody></table></div>
 <p class="note">“抽”在每月备选里等概率抽取相应数量，加入核心后择强，对所有可能名单求期望。“较池内随机”比较同一可见名单中择强与等概率买一只的净收益差。没有计算的比较用横线表示。</p>
 </div>
+</details>
+<details class="panel audit" id="trios" hidden><summary>任选三只 ETF · 16,279 种名单</summary>
+<p class="note">替换时，所选三只首小时都上涨才买其中最强者。追加时，仍要求 SPY、QQQ、IWM 同涨，再从六只中买最强者。每个交易日最多持有一只。</p>
+<div class="local">
+<label class="trioMode">判断入场与选股<select id="trioMode"><option value="replace">替换原三只 · 9,139 种</option><option value="add">保留原三只并追加 · 7,140 种</option></select></label>
+<label>基金一<select id="trioFund0"></select></label><label>基金二<select id="trioFund1"></select></label><label>基金三<select id="trioFund2"></select></label>
+<button type="button" id="trioExample">查看开发期选出的名单</button>
+</div>
+<p id="trioTop" aria-live="polite"></p>
+<p class="note">各期从 3 万美元起算，依次为 2015 至 2019 年、2020 至 2022 年、2023 年至 2026 年一季度。各项费用和去五日分别测算。</p>
+<div class="hscroll" aria-label="三只基金选择结果"><table id="trioTable">
+<thead><tr><th scope="col">口径</th><th scope="col">开发</th><th scope="col">验证</th><th scope="col">留出</th></tr></thead><tbody></tbody></table></div>
+<p id="trioInference" class="note" aria-live="polite"></p>
+<p class="note">按核心费率指每只基金均用每侧 1 个基点的价差与滑点，仍扣佣金和规费。原三只指只在 SPY、QQQ、IWM 中择强。全组统计校正含 32,557 项收益或差额，不能消除事后决定检验这个问题的影响。</p>
 </details>
 <details class="panel audit" id="sizes" hidden><summary>同时遇上延迟、部分成交和较宽价差，账户规模有多大影响？</summary>
 <p class="note">每组仍用原先的三席位现金账户，09:50 买、15:57 卖。实际买入量再限制到当分钟成交量的 1%，卖出超过该比例额外扣 10 个基点。四种本金分别重算每次交易的整股数、费用和可用现金。</p>
@@ -497,6 +529,49 @@ function funds(){
   return "<tr>"+html("td",id)+html("td",selected?"是":"—","primary")+["develop","validate","test"].map(stage=>{const x=db.views[stage]?.single[k].total_pct;return html("td",pct(x),color(x))}).join("")+html("td",pct(a.cagr_pct),color(a.cagr_pct))+html("td",display(a.sharpe))+html("td",a.active)+html("td",pct(a.ex_five_pct),color(a.ex_five_pct))+"</tr>"
  }).join("");
 }
+function tripleTable(){
+ const source=db.trios;
+ if(!source)return;
+ $("trios").hidden=false;
+ const mode=$("trioMode"), picks=[0,1,2].map(n=>$("trioFund"+n));
+ const names=Object.values(db.pools).flat().sort();
+ const rows=source.rows, ref=rows[source.core];
+ const labels=["基准累计","成本加压","加压并延迟","去五日","按核心费率","最大回撤","夏普","成交笔数","未买入","退出未确认"];
+ const form=(k,value)=>k>=7?value:k===6?display(value/100):pct(value/100);
+ function show(){
+  const active=picks.map(el=>el.value);
+  picks.forEach((el,i)=>{
+   for(const option of el.options)option.disabled=active.some((sym,j)=>j!==i&&sym===option.value);
+  });
+  const key=mode.value+"."+active.slice().sort().join("-");
+  const row=rows[key], original=key===source.core;
+  const desc=mode.value==="add"?"原三只加 ":"";
+  $("trioTop").textContent=desc+active.join("、")+(source.examples[mode.value]===key?"，按开发期夏普选定。":original?"，原核心名单。":"，事后查阅。");
+  let codes=labels.map((v,k)=>k);
+  if(!original)codes.splice(1,0,-1);
+  tableBody("trioTable").innerHTML=codes.map(k=>{
+   const label=k<0?"原三只":labels[k];
+   return '<tr><th scope="row">'+label+'</th>'+[0,10,20].map(start=>{
+    const value=k<0?ref[start]:row[start+k];
+    return html("td",form(k,value),k>=0&&k<=4?color(value):"");
+   }).join("")+'</tr>';
+  }).join("");
+  const chance=n=>shortP(n/20001);
+  let info="留出日均净收益的单侧 p 值为 "+chance(row[30])+"，全组校正后为 "+chance(row[31])+"。";
+  if(!original)info+="与原三只相比，含空仓日的日均差额为 "+(row[32]>0?"+":"")+display(row[32]/100)+" 个基点，校正后 p 值为 "+chance(row[33])+"。";
+  $("trioInference").textContent=info;
+ }
+ function preset(){
+  const members=source.examples[mode.value].split(".")[1].split("-");
+  const options=Object.fromEntries(names.filter(s=>mode.value==="replace"||!db.pools.core.includes(s)).map(s=>[s,s]));
+  picks.forEach((el,i)=>opts(el,options,members[i]));
+  show();
+ }
+ for(const el of picks)el.onchange=show;
+ $("trioExample").onclick=preset;
+ mode.onchange=preset;
+ preset();
+}
 function auditTables(){
  const selector=(id,labels,value)=>opts($(id),labels,value);
  const currency=x=>html("td",pct(x),color(x));
@@ -657,7 +732,7 @@ $("chart").onpointermove=ev=>{
  const x=(ev.clientX-rect.left)*w/rect.width;
  $("month").value=Math.min(n,Math.max(0,Math.round((x-ll)/(rr-ll)*n)));cursor()
 };
-auditTables();repaint();tableHints();
+auditTables();tripleTable();repaint();tableHints();
 new ResizeObserver(()=>draw()).observe($("chart").parentElement);
 </script>
 </body></html>

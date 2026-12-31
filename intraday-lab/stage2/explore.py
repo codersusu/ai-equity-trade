@@ -298,6 +298,34 @@ def overhead():
     return result
 
 
+def triples():
+    """Keep every roster, with rates in hundredths and p-value counts in 20,001."""
+    data = pd.read_csv(RESULTS/"test/trio_paths.csv.gz", float_precision="round_trip")
+    tests = pd.read_csv(RESULTS/"test/trio_tests.csv.gz", float_precision="round_trip")
+    chosen = pd.read_csv(HOME/"trio_choice.csv")
+    core = "replace.IWM-QQQ-SPY"
+    ids = list(data.loc[data.window.eq("develop"), "basket"])
+    assert len(set(ids)) == len(ids) == 16279 and len(tests) == 32557
+    fields = ["total_pct", "stress_total_pct", "stress_late_total_pct", "ex_five_pct",
+              "cheap_total_pct", "max_dd_pct", "sharpe", "trades", "missed", "unresolved"]
+    panels = []
+    for window in STAGES:
+        t = data.loc[data.window.eq(window)].set_index("basket")
+        assert t.index.is_unique and set(t.index) == set(ids)
+        scaled = t.loc[ids, fields].to_numpy()*np.array([100]*7+[1]*3)
+        assert np.isfinite(scaled).all()
+        panels.append(np.rint(scaled).astype(int))
+    level = tests.loc[tests.measure.eq("level")].set_index("basket")
+    diff = tests.loc[tests.measure.eq("vs_core")].set_index("basket")
+    assert set(diff.index) == set(ids)-{core}
+    p = level.loc[ids, ["raw_p", "adjusted_p"]].to_numpy()*20001
+    compared = diff.reindex(ids)[["daily_bp", "adjusted_p"]].fillna(0.).to_numpy()*[100, 20001]
+    packed = np.column_stack([*panels, np.rint(p).astype(int), np.rint(compared).astype(int)])
+    assert packed.shape == (16279, 34)
+    baskets = dict(zip(ids, packed.tolist(), strict=True))
+    return dict(rows=baskets, core=core, examples=chosen.set_index("family").basket.to_dict())
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -311,6 +339,7 @@ def payload(upto=False):
         result["comparisons"] = comparisons()
         result["uniform"] = comparisons("uniform")
         result["breadth"] = breadth()
+        result["trios"] = triples()
         result["edges"] = sensitivity()
         result["grids"] = time_grids()
         if result["grids"]:
