@@ -55,7 +55,7 @@ def targets(data):
     return t
 
 
-def build(root=OUT, download=False, resume=False, workers=1, year=None):
+def build(root=OUT, download=False, resume=False, workers=1, year=None, also_turnover=False):
     FOLDER.mkdir(exist_ok=True, parents=True)
     inputs = sources()
     months = ["2024-11"]+[m for m in MONTHS if m != "2024-11"]
@@ -64,9 +64,14 @@ def build(root=OUT, download=False, resume=False, workers=1, year=None):
     b = orders(root)
     grid = {m: targets(b[b.month == m]) for m in months}
     files = [r for m in months for r in inputs[inputs.month.eq(m)].itertuples()]
+    extras = {}
+    if also_turnover:
+        import turnover_io
+        extras = turnover_io.additional(root, months)
     with ThreadPoolExecutor(workers) as pool:
         tasks = [pool.submit(tape.reduce_file, r, grid[r.month], download, resume,
-                             folder=FOLDER, pin=PIN, original_source=HOME/"print_inputs.csv") for r in files]
+                             folder=FOLDER, pin=PIN, original_source=HOME/"print_inputs.csv",
+                             second=extras.get((r.month, r.center))) for r in files]
         result = pd.concat([job.result() for job in tasks], ignore_index=True)
     result = result.sort_values("file").reset_index(drop=True)
     assert len(result) == len(files)
@@ -85,4 +90,5 @@ if __name__ == "__main__":
     cli.add_argument("--resume", action="store_true")
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--year", choices=["2023", "2024", "2025"])
+    cli.add_argument("--also-turnover", action="store_true", help="reuse fresh NYSE reads for stock pool checks")
     build(**vars(cli.parse_args()))

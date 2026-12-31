@@ -143,6 +143,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("release_coverage.py", "--out", root)
     execute("later_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("later.py", "--out", root)
+    execute("ndx_io.py", *extra)
+    execute("ndx.py", "--out", root)
     execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("summer.py", "--out", root)
     execute("gap_edges.py", "--out", root)
@@ -152,7 +154,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("nbbo_events.py", "--out", root)
     execute("morning_check.py", "--out", root)
     execute("taq_check.py", "--out", root)
-    execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season",
+    execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season", "--also-turnover",
             *(["--resume"] if reuse_prints else []), *extra)
     execute("venue_check.py", "--out", root)
     execute("season_io.py", "--out", root, "--workers", min(workers, 2), "--resume", *extra)
@@ -163,9 +165,11 @@ def supplements(root, download, workers, reuse_prints):
         execute("release_check.py", "--out", root, "--sample", window)
     execute("case_evidence.py", "--out", root)
     execute("item_groups.py", "--out", root)
-    execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2),
+    execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2), "--also-turnover",
             *(["--resume"] if reuse_prints else []), *extra)
     execute("holdout_tape.py", "--out", root)
+    execute("turnover_io.py", "--out", root, "--resume", *extra)
+    execute("turnover_probe.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
@@ -179,6 +183,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_capacity.py", "--out", root)
     execute("verify_resolution.py", "--out", root)
     execute("verify_material.py", "--out", root)
+    execute("verify_ndx.py", "--out", root)
+    execute("verify_turnover.py", "--out", root)
 
 
 def budget():
@@ -228,6 +234,7 @@ def budget():
         "later five-minute and SEC archives": amount("later_inputs.csv"),
         "three earlier five-minute vintages": amount("summer_inputs.csv"),
         "four facilities in 2023-25": amount("holdout_sources.csv"),
+        "Nasdaq annual transfer clocks": amount("ndx_inputs.csv"),
     }
     print("Estimated cold transfers (decimal GB). Repeated reads included. No downloads.")
     print("Verification: 0 GB once installed.")
@@ -264,6 +271,8 @@ def main():
         execute("verify_capacity.py")
         execute("verify_resolution.py")
         execute("verify_material.py")
+        execute("verify_ndx.py")
+        execute("verify_turnover.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")

@@ -201,7 +201,7 @@ def write_panel(r, selected, raw, digest, folder, pin, start):
     return info
 
 
-def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_season=False):
+def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_season=False, also_turnover=False):
     FOLDER.mkdir(parents=True, exist_ok=True)
     registry = sources()
     months = (MONTHS[3:] if phase == "extension" else
@@ -211,11 +211,17 @@ def build(root=OUT, download=False, resume=False, workers=1, phase="all", also_s
     if also_season:
         import season_io
         season_io.FOLDER.mkdir(parents=True, exist_ok=True)
-        extras = {m: (grid, season_io.FOLDER, season_io.PIN) for m, grid in season_io.grids(root).items()}
+        extras = {(m, center): (grid, season_io.FOLDER, season_io.PIN)
+                  for m, grid in season_io.grids(root).items() for center in CENTER.values()}
+    if also_turnover:
+        import turnover_io
+        earlier = turnover_io.additional(root, months)
+        assert not extras.keys() & earlier.keys()
+        extras.update(earlier)
     jobs = [r for m in months for r in registry[registry.month.eq(m)].itertuples()]
     with ThreadPoolExecutor(workers) as pool:
         futures = [pool.submit(reduce_file, r, selected[r.month], download, resume,
-                               second=extras.get(r.month)) for r in jobs]
+                               second=extras.get((r.month, r.center))) for r in jobs]
         rows = [f.result() for f in futures]
     table = pd.concat(rows, ignore_index=True).sort_values("file").reset_index(drop=True)
     if PIN.exists():
@@ -234,4 +240,5 @@ if __name__ == "__main__":
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--phase", choices=["all", "extension", "reference"], default="all")
     cli.add_argument("--also-season", action="store_true", help="reuse fresh reads for later filing clocks")
+    cli.add_argument("--also-turnover", action="store_true", help="reuse fresh NYSE reads for stock pool checks")
     build(**vars(cli.parse_args()))
