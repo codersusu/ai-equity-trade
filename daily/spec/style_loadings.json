@@ -1,0 +1,20 @@
+{
+  "id":"R1-descriptive-style-attribution",
+  "stage":"Before estimating the regressions. Same published monthly USD table cells as R1-published-momentum and R1-published-styles; their simple differences, co-movements, source defects and crisis months are known. Not a test for discovery, performance selection, factor design, portfolio construction or trading.",
+  "question":"How different are the mean excess over the local region's USD stock market, fitted market sensitivity and intercept when attributing a published large-stock winner cell? Can an apparent intercept be sensitive to including a factor built partly from the left-hand side itself?",
+  "data":"Existing frozen inputs of published_styles. Require aligned labels. Read only the original 144 January 2000 to December 2011 months, stop before later observations. Four data library regions. Target 1: the big winner cell minus the bill. Target 2: big winners minus big neutral (no bill subtracted). All numbers in arithmetic bp per month. No account returns, index investing, signals, selection of securities or simulated positions.",
+  "regions":["US","Japan","Europe","Asia_Pacific_ex_Japan"],
+  "targets":["big_winner_less_bill","big_winner_less_neutral"],
+  "models":{
+    "market":["mkt"],
+    "ff3":["mkt","smb","hml"],
+    "ff3_mom":["mkt","smb","hml","mom"],
+    "ff5":["mkt","smb","hml","rmw","cma"],
+    "ff5_mom":["mkt","smb","hml","rmw","cma","mom"],
+    "ff5_small":["mkt","smb","hml","rmw","cma","small_winners_minus_losers"]
+  },
+  "factor_sources":"Use the three-factor file for market and both FF3 descriptions, the five-factor file for all FF5 descriptions, each with its own bill. Check any discrepancy in the market and bill. Do not mix the two size factors. Posted Mom or WML includes the big-winner leg. The small-only alternative uses SW-SL from the same six cells, thus excludes the big cell directly, but also changes the proxy, universe, scale, size and noise. It is not an exogenous instrument.",
+  "windows":{"full":[200001,201112],"first_half":[200001,200512],"second_half":[200601,201112]},
+  "method":"OLS with intercept. For all 4 x 2 x 6 x 3 = 144 fits report n, observed means, component contributions to mean, coefficients, R-squared, monthly residual standard deviation, intercept standard errors using uncorrected Newey-West Bartlett lags 5 and 12 (zero-lag cross-products plus weighted symmetric lag cross-products, no degrees of freedom adjustment), and a pointwise descriptive band of 1.96 times lag-5 SE. Reconcile means and excess over the market via (beta-1) times market premium for the funded long leg. For the long-minus-neutral difference account for beta as is. Check full-window FF5 plus reported momentum intercept sensitivity to deleting each calendar year once, 96 additional refits. No additional inference from these overlapping omissions. Report all, including negative values.",
+  "interpretation":"Lead with full-window US large-stock winner versus the market. Show each regional result and both time halves. Compare fitted changes when adding momentum and replacing it with the small leg. No selection, p-value search, declarations of statistical significance or independent alpha, annualization of intercepts, forecasts, or post-2011 performance. All effects are gross and conditional on a contemporaneous linear model. Do not interpret co-movement as a causal decomposition. Check against a second implementation."
+}
