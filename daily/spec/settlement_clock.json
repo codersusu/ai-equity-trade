@@ -1,0 +1,25 @@
+{
+  "id": "R1-sale-funding-calendar",
+  "stage": "Calendar extension, after all previous round 1 results and before assembling the full label set or calculating the sale-funding simulations. Not a blind test. Previously used 82 of 322 SEC archives for selected date, security, and price checks. The new reader must never use security prices, volumes or names for decisions. No capital path, account performance or securities selection.",
+  "question": "How often could counting equity trading sessions instead of settlement dates change a sale-funded replacement order? Under regular US historical settlement lags and conservative use after settlement, how much time could there be for a first buy and up to two retries before the next daily, weekly or monthly review?",
+  "first": "2004-01-01",
+  "last": "2021-12-31",
+  "T2_start_trade": "2017-09-05",
+  "inputs": [
+    "All 22 SEC CNS fails archives 2004Q1–2009Q2 and all 300 half-month archives 2009-07 to 2021-12 as linked on the SEC fails to deliver page, 82 already pinned and 240 new. Read distinct printed settlement dates. Validate file and period coverage, trailer counts and quantities when present and preserve exceptions. A date with no printed failure is not proof of a closure or that cash was available. These records are published with delays and can only be retrospective checks.",
+    "Already pinned New York exchange date fixture cal_XNYS, including the preceding December 2003 session to identify the first weekly and monthly anchors. Use only its dates, never an instrument, signal, price or assumed fill.",
+    "Independent calendar cross-check using effective dates only from the New York Fed EFFR API in the same window, split into nonoverlapping shorter ranges if response coverage is restricted. No use of levels for accrual, execution, or signals. Do not equate transaction dates to publication or funds release. Retain all discrepancies including changing publication conventions. Preserve source rights notices."
+  ],
+  "date_sets": [
+    "Report CNS versus equity days, and EFFR effective dates versus equity days and CNS. Also compare the intersection of stock sessions and EFFR dates to CNS. Distinguish dates on only one calendar. A bank or rate calendar by itself is not a US equities settlement calendar.",
+    "Separate retrospective diagnostic fixed in advance: start from stock trading dates, remove the second Monday in October and November 11 on weekdays, or November 12 if the 11th is a Sunday (no preceding Friday substitution if Saturday). Add 2004-06-11, 2007-01-02, 2012-10-29, 2012-10-30 and 2018-12-05 as hypothetical clearing dates during exceptional stock closures. Three of these dates were seen in the earlier probes. No refitting or use of unexpected closures in a strategy.",
+    "Keep every disagreement. Label threshold changes and possible missing observations preclude treating even exact date agreement as an official business-day or funds-availability rule."
+  ],
+  "clock": [
+    "Use each equity session D as a hypothetical regular-way sale date. Subsets for week and month are the first trading sessions of a new ISO week or local calendar month relative to the preceding trading date. Do not compute a trading signal. Count k dates strictly after D, where k=3 until 2017-09-04 and 2 thereafter. Compare dates based on observed CNS labels with a naive k trading-session count. Mark any result beyond the last date as censored, never fill later dates. Report collisions where two sale days map to one date.",
+    "Two hypothetical cash conventions: first trading opening strictly after the corresponding date (primary), or on or after the date if the broker and cutoff permitted pre-open use (sensitivity only). No other funding, borrowing, company actions or exchange-specific failures. Compare first buying opportunities to the naive schedule. Do not imply the timing is operative for a particular account.",
+    "For both calendars and each convention count available equity openings from that hypothetical first buy up to but excluding the next scheduled anchor, as 0, 1, 2, or 3+. Use common complete comparisons for that calendar pair, including the next anchor. Also flag right-censoring. Report T+3 and T+2 eras separately. An unchanged target can survive its next review with its age intact. Zero openings does not rule out an order in a subsequent interval or a purchase from prior cash."
+  ],
+  "checks": "Independently verify using a separate calendar calculation. Do not use any dates or outputs from the withdrawn source. No 2022 or later market observations. Do not use the generated labels to authorize orders, infer borrow, or decide a sale occurred. No raw archives in Git.",
+  "stop": "Stop at the stated 18 years, two hypothetical cash clocks, two calendar counts and three fixed review schedules. If a date range is unavailable or untrustworthy, record the gap and do not bridge it. No selection using observed prices or a hypothetical performance objective."
+}
