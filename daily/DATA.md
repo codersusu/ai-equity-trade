@@ -51,7 +51,7 @@
 
 ### 基金历史回报的两个披露年度
 
-[SEC 基金风险和回报摘要库](https://www.sec.gov/data-research/sec-markets-data/mutual-fund-prospectus-riskreturn-summary-data-sets)的 [2011 年](https://www.sec.gov/files/dera/data/mutual-fund-prospectus-risk/return-summary-data-sets/2011_rr1.zip)和 [2021 年](https://www.sec.gov/files/dera/data/mutual-fund-prospectus-risk/return-summary-data-sets/2021_rr1.zip)档案，分别对应本次选取的 2010、2020 年末回报。可选清单 [fund_horizons.json](evidence/fund_horizons.json)共 95 个对象，446,885,447 字节。两个年包、5 个季度索引、22 份申报各自的索引、XBRL 和正文，另有 11 组历史招募书索引及正文。仅发布指纹、地址、核查输出和复算步骤。登记分成[问题](spec/fund_horizons.json)、[看完字段后的筛选](spec/fund_horizons_selection.json)及[观察汇总后的异常追查](spec/fund_horizons_outliers.json)。没有下载个股或基金行情。
+[SEC 基金风险和回报摘要库](https://www.sec.gov/data-research/sec-markets-data/mutual-fund-prospectus-riskreturn-summary-data-sets)的 [2011 年](https://www.sec.gov/files/dera/data/mutual-fund-prospectus-risk/return-summary-data-sets/2011_rr1.zip)和 [2021 年](https://www.sec.gov/files/dera/data/mutual-fund-prospectus-risk/return-summary-data-sets/2021_rr1.zip)档案，分别对应本次选取的 2010、2020 年末回报。可选清单 [fund_horizons.json](evidence/fund_horizons.json)共 95 个对象，446,885,447 字节。两份年度档案、5 个季度索引、22 份申报各自的索引、XBRL 和正文，另有 11 组历史招募书索引及正文。仅发布指纹、地址、核查输出和复算步骤。登记分成[问题](spec/fund_horizons.json)、[看完字段后的筛选](spec/fund_horizons_selection.json)及[观察汇总后的异常追查](spec/fund_horizons_outliers.json)。没有下载个股或基金行情。
 
 - **计量。** [2001 年标准化税后披露规则](https://www.govinfo.gov/content/pkg/FR-2001-02-05/pdf/01-2063.pdf)、[2009 年招募书与业绩表要求](https://www.govinfo.gov/content/pkg/FR-2009-01-26/pdf/E9-1035.pdf)和 [N-1A 第 4、26 项](https://www.sec.gov/files/form-n-1a.pdf)。使用扣除适用费用、税前、按分派再投及期末可赎回价值计的年均复合总回报。示意公式 `P(1+T)^n=ERV`。考虑适用的最高销售费等，年度柱图口径可不同。只用默认绩效维度的 1、5、10 年数，不以成立以来、税后、比较指数或某个短期收益替代。没有验证每一处费用豁免及其延续、合同外收费、个人税负或可购买性。
 - **数据键。** [SEC 字段说明](https://www.sec.gov/dera/data/rr1.pdf)和[分类标准说明](https://xbrl.sec.gov/rr/2010/rr-architecture-2010-02-28.pdf)，对照 [2010](https://xbrl.sec.gov/rr/2010/rr-2010-02-28.xsd)、[2018](https://xbrl.sec.gov/rr/2018/rr-2018-01-31.xsd)、[2021](https://xbrl.sec.gov/rr/2021/rr-2021.xsd) 三版定义。解压流按列名读 `SUB / SCN / TAG / NUM / TXT` 五张表。基金系列、份额、文件、绩效维度分开，`pure` 是无量纲比率，0.50 对应 50%。数值包保留到小数点后四位。额外维度、单位不符、份额身份不唯一、空值、非首选行等按规则隔离。真实份额不同，即使名称相近也不串接。
@@ -64,10 +64,10 @@
 
 ### 两期档案能否连上同一份额
 
-[样本衔接方案](spec/fund_continuity.json)在两期分布、极值和少数个案已知后另行登记。只用上述两份年包。先把 `SUB` 主申报人 CIK 按申报号附在 `SCN` 系列和份额名册，检查全表和符合原筛选要求的两种口径。不同主申报人可能涉及联合申报，先不推断所有权。主样本限原筛选的单一注册人。
+[样本衔接方案](spec/fund_continuity.json)在两期分布、极值和少数个案已知后另行登记。只用上述两份年度档案。先把 `SUB` 主申报人 CIK 按申报号附在 `SCN` 系列和份额名册，检查全表和符合原筛选要求的两种口径。不同主申报人可能涉及联合申报，先不推断所有权。主样本限原筛选的单一注册人。
 
 - 全档案的 2011、2021 年 `SCN` 分别有 40,412、55,911 行，10,564、12,454 个不同系列，两期共有 6,177 个系列。28,864、34,300 个不同的系列和份额组合中有 15,314 个两期都有。早期有 2,339 个组合没有出现在后档案，但系列仍在。最初 152、后来 383 个系列关联不止一个主申报人 CIK。不得以名称模糊配对。
-- [严格衔接](audit/continuity_inputs.py)以早期选定份额为目标，查后一期该份额最早的合格申报。先有一年数才查同份报告的十年数。不递补到更晚报告，不自动承接另一个份额。反向从后期有十年数的代表份额出发，条件是早期同份额有一年数。代表份额方向不同，覆盖数不要求相同。两边独立挑选的代表恰巧相同的集合应完全一致。
+- [严格衔接](audit/continuity_inputs.py)以早期选定份额为目标，查后一期该份额最早的合格申报。先确认一年回报，再查同份报告的十年回报。不递补到更晚报告，不自动承接另一个份额。反向从后期已披露十年回报的代表份额出发，核对早期同份额的一年回报。代表份额方向不同，覆盖数不要求相同。两边独立挑选的代表恰巧相同的集合应完全一致。
 - 对成功衔接的字符串只做实体解码、大小写和空白标准化。空值单计。另用独立的表格连接和按字段透视，复核整个过程，包括不同起始组的缺失数、名称与标签变化和两方向的主样本交集。程序和主张都限于申报覆盖，未复原现金、销售渠道或可投资性。
 
 原始衔接核查结束后[追加名册对照](spec/continuity_register.json)，范围是主清单中三个 CSV 旧快照。2019-07-09、2020-07-13 和 2021-07-12 更新，按 `CIK Number + Series ID + Class ID` 对照，分别有 44,894、43,194 和 42,209 条。另以历史非空代码试作连接，三期完整表中有 117、178、124 个代码对到多个标识。区分空白与 `[NULL]` 占位符后都按缺失处理。同一名册的 XML 版本更新时间可能不同，不替代历史 CSV。[交叉核对及限制](RESULTS.md#用另一种名册再查一次)。
@@ -90,7 +90,7 @@
 - **另一种格式。** 首个[发行人申报](https://www.sec.gov/Archives/edgar/data/49728/000004972819000106/0000049728-19-000106-index.html)主件是 [HTML](https://www.sec.gov/Archives/edgar/data/49728/000004972819000106/form25december2019.htm)，按索引重新登记读取方式。41 份自愿申报均为 HTML。单列[人工核查依据](audit/removal_voluntary.py)，复算时要求原表有相应日期、交易所和证券描述。38 份可以从符号查到 `(c)`，3 份勾选用外部图像或特殊字体，保留未知。一份文件可能包含多个股类、基金或债券，按件数统计。
 - **早期身份。** [2019 年 FAST Act 终稿](https://www.govinfo.gov/content/pkg/FR-2019-04-02/pdf/2019-05695.pdf)及[4 月](https://www.govinfo.gov/content/pkg/FR-2019-04-08/pdf/C1-2019-05695.pdf)、[8 月更正](https://www.govinfo.gov/content/pkg/FR-2019-08-13/pdf/2019-17138.pdf)给出封面变更背景。封面列示交易代码与内嵌结构化标记须分开看。10-Q、10-K、8-K 等标记要求分批实施，美国会计准则下大型加速申报公司从 2019-06-15 及以后结束的报告期开始。机器没有读到代码的，先查原文和具体股类。只看退市申报日前、同 CIK 的最近原始单一申报主体 10-Q 或 10-K，从 2019 年二季度索引开始。代码和场所必须一致。`TradingSymbol` 可有多个，不能只取第一个。
 - **事件文件。** 另取同 CIK 在申报日前后七个自然日内、距离最近且只含一个申报主体的原始 8-K。先比日距，同距离取较早日，再按申报号。可能与退出无关或落后于更早公告，不能认定该件是最早预警。本轮没有系统搜索新闻稿、交易所公告或所有历史交易状态。
-- **时间比较。** [MIDAS 方法](https://www.sec.gov/marketstructure/mar_methodology.html)不提供开盘竞价证据。只用已封存的历史封面代码，仅检查 `Stock` 的两个成交笔数字段（`TradesForHidden`、`TradesForOddLots`）任一个大于零的记录，同一键交易字段一致才允许折叠。保留最后一条代码行和最后一条有正笔数的日期，末日仍有正数则右删失。按 EDGAR 接收时刻与纽约时间 23:30 的检查截点，计算下一次计划机会，另分开盘前、盘中和收盘后。忽略资料分发和读取延迟，结论只适用于这个日终流程。盘前紧急处置需要另一套时钟。
+- **时间比较。** [MIDAS 方法](https://www.sec.gov/marketstructure/mar_methodology.html)不提供开盘竞价证据。只用已封存的历史封面代码，仅检查 `Stock` 的两个成交笔数字段（`TradesForHidden`、`TradesForOddLots`）任一个大于零的记录，同一键交易字段一致才允许折叠。分别保留最后出现代码和最后记录到成交的日期。季度最后一日仍有成交的，按右删失处理。按 EDGAR 接收时刻与纽约时间 23:30 的检查截点，计算下一次计划机会，另分开盘前、盘中和收盘后。忽略资料分发和读取延迟，结论只适用于这个日终流程。盘前紧急处置需要另一套时钟。
 
 [抽样提交](https://github.com/codersusu/ai-equity-trade/commit/bc806e39ac0c84299cbeefb37141b58b904b5067)与[代码对应表提交](https://github.com/codersusu/ai-equity-trade/commit/f0756a68b8e7644a5184b9acdb175483a2ff7682)先于核对逐日活动。[封面和 8-K 记录](evidence/removal_links.json)增加 99 个输入，61,133,943 字节，含前后季度 EDGAR 索引。两份清单共 404 项，其中 5 项也出现在主清单，不视为独立信息源。[8-K 分类](audit/removal_events.py)在查看逐日记录前单独提交。按表格编号、旧代码、报告日和关键措辞复核原文，不通过附近的公告反向补充缺失的股票身份。[核验输出](evidence/removal.json)保留全部 24 件。原始文件不入库。
 
