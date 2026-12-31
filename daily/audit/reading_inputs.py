@@ -14,7 +14,7 @@ from urllib.parse import urljoin
 
 from lxml import html
 
-from . import filings, reading
+from . import filings, reading, sources
 from .sources import CACHE, MB, ROOT, digest, filing_index, read_public, require
 
 PLAN = json.loads(reading.PLAN.read_bytes())
@@ -118,8 +118,13 @@ def checked(meta, limit, allow_fetch=False, cache=CACHE):
     )
     path = cache / "objects" / sha
     if allow_fetch and not path.exists():
-        observed = retrieve(meta["url"], limit, cache)
-        require(observed["sha256"] == sha, "changed SEC version, keep the old manifest")
+        # The two clock audits also need this exact pinned calendar, which is not
+        # on EDGAR. Use its named primary download without broadening retrieve().
+        if meta["url"] == sources.URLS["cal_XNYS"]:
+            observed = sources.fetch("cal_XNYS", cache)
+        else:
+            observed = retrieve(meta["url"], limit, cache)
+        require(observed["sha256"] == sha, "changed input version, keep the old manifest")
     require(
         path.is_file() and path.stat().st_size == meta["bytes"] and digest(path) == sha,
         "missing or changed item, obtain the specified version before replay",

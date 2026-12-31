@@ -29,6 +29,14 @@
 | 本地核验 [旧版 605](https://www.nyse.com/trade/reports/rule-605/archive) 与 [新版 605](https://www.nyse.com/trade/reports/rule-605) | 有效价差单位和订单规模差异、修订风险 | [规则说明](https://www.sec.gov/files/rules/final/2024/34-99679.pdf)和[格式](https://www.sec.gov/files/rules/sro/nms/2025/34-103939-appendix.pdf)决定可比较的字段。只能在许可范围内处理。报告不能解决指定开盘成交问题 |
 | 已核验 [French 美国历次档案](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors_archive.html)、[日本日动量文件](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_Mom_Factor_Daily_CSV.zip) | 版本漂移，因子日期与实际交易日错位 | 历史档案用于研究校验。全市场因子收益不代表小账户可复制。当前档案不能直接做历史择时输入 |
 
+### 原始文件如何去重和复核
+
+主清单和五组附加实验的 1,337 条来源记录指向 1,333 个不同网址。按内容指纹去重为 1,320 份原文件，共 1,877,062,688 字节。主清单的 637 个键中有 626 份不同内容，例如不同提交的同一证券样例可以逐字节相同。相同内容不表示同一可用日期，多个网址也不表示多份独立证据。复算时保留每条来源、日期、版本和用途。
+
+[离线清点程序](audit/inventory.py)只查固定清单的内容、大小和完整性。跨组的日历、持仓、报告和年度文件只在总数中计一次。原缓存核实 1,320 份。独立复取目录中找到 1,317 份相同内容，另三份为已记录的 H.10 网页变更。对外部材料的引用、两份产品目录、一个文献录用稿以及 11 份本地执行报告另列，不与这批原文件混计。只得到清单并不授权复制或重新发布原件。
+
+**最少输入复核。** 为每个主题各建空目录，只放该组已核实的输入，分别离线复算。九个补充模块均得到原结果。整股预算 22 份，公告识别和时钟 179 份，市场回报与购买力 10 份，分派再投资 11 份，退市 407 份，两个年度间的份额跟踪 2 份，另加登记名册后 5 份，持仓交叉核对 31 份，基金招募书 95 份。该测试验证最少输入能否运行，不能证明原版可再次下载。
+
 ### 公开动量研究组合的 12 个文件
 
 [美国动量定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_mom_factor.html)、[国际分组定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_developed.html)与[国际多空定义](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_developed_mom.html)有不同断点。每个地区依次查当月六个按市值加权组合、动量因子、市场因子及无风险利率。不加载等权表、年度表或每日表。数字以百分数表示，乘 100 转为基点。文件头所列数据库版本均为 202610，美国 CRSP，另三组 Bloomberg。仅截取 2000-01 到 2011-12 的第一个月度数据块，见[登记](spec/factor_audit.json)和[解析器](audit/factor_audit.py)。

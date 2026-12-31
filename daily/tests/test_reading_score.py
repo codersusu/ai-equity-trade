@@ -1,8 +1,10 @@
+import hashlib
 from decimal import Decimal
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import ClassVar
 from unittest import TestCase
+from unittest.mock import patch
 from zipfile import ZipFile
 
 from audit import reading
@@ -14,6 +16,41 @@ class SourceTests(TestCase):
     acc = "0001234567-19-012345"
     folder = "/Archives/edgar/data/1234567/000123456719012345/"
     row: ClassVar[dict] = {"cik": 1234567, "accession": acc}
+
+    def test_calendar_can_be_the_only_missing_main_input(self):
+        data = b"example"
+        sha = hashlib.sha256(data).hexdigest()
+        meta = {"sha256": sha, "url": corpus.sources.URLS["cal_XNYS"], "bytes": len(data)}
+
+        def fake(name, cache):
+            self.assertEqual(name, "cal_XNYS")
+            (cache / "objects").mkdir()
+            (cache / "objects" / sha).write_bytes(data)
+            return meta
+
+        with (
+            TemporaryDirectory() as root,
+            patch.object(corpus.sources, "fetch", side_effect=fake) as grab,
+        ):
+            cache = Path(root)
+            with self.assertRaisesRegex(ValueError, "missing"):
+                corpus.checked(meta, 100, False, cache)
+            grab.assert_not_called()
+            for online in (True, False, True):
+                self.assertEqual(corpus.checked(meta, 100, online, cache).read_bytes(), data)
+            grab.assert_called_once_with("cal_XNYS", cache)
+
+    def test_pinned_calendar_fetch_never_generalizes_to_other_urls(self):
+        meta = {"sha256": "a" * 64, "url": corpus.sources.URLS["cal_XNYS"], "bytes": 8}
+        with (
+            TemporaryDirectory() as root,
+            patch.object(corpus.sources, "fetch", return_value={"sha256": "b" * 64}) as grab,
+        ):
+            with self.assertRaisesRegex(ValueError, "only SEC"):
+                corpus.checked(dict(meta, url=meta["url"] + "?x"), 100, True, Path(root))
+            grab.assert_not_called()
+            with self.assertRaisesRegex(ValueError, "changed input"):
+                corpus.checked(meta, 100, True, Path(root))
 
     def test_strict_issuer_and_date_sample(self):
         def row(cik, accession, day="2019-07-25", form="8-K"):
