@@ -1,0 +1,8 @@
+{
+  "follows": "R1-Canada-and-US-fund-marks",
+  "status": "Escalation for the same two Apple cases at December 31, 2019. Before reading the corresponding financial statements. Both originals were reviewed. Their valUSD/netAssets weights agree, yet dividing by balance gives values more than 99% below the pinned price. The balances look like possible cost amounts, not unit counts. Do not repair them from prices.",
+  "question": "Can original portfolio schedules explain the two balance fields? Are unrelated current values and weights still usable for these cases?",
+  "selection": ["0001145549-20-011320","0001145549-20-011324"],
+  "method": "Use the same December 2019 report date only. Seek annual N-CSR schedules from the two registrants, or a combined report clearly identifying both series. Match by fund, date and Apple issuer. Check the original units, value and any cost fields against schedule shares and values. If schedules contain a cost total for common stocks, sum the balance field for the corresponding common-stock section before comparing. Keep exact, nearest-dollar or printed-unit agreement separate. Quantify on comparable rows when a schedule can be reconciled, without silently dropping unpaired rows. Check for same-period amendments where possible.",
+  "stop": "Do not infer individual acquisition cost from agreement at total level. Do not fix, replace, expand to another period or score a strategy. Report a failure if fund, currency, section or units cannot be recovered."
+}
