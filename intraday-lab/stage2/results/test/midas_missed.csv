@@ -1,0 +1,15 @@
+date,symbol,entry_min,reason,rule,window
+2016-08-31,MAS,16,missing_entry,X.midas,develop
+2017-09-05,TWX,16,missing_entry,X.midas,develop
+2018-05-29,MXIM,16,missing_entry,X.midas,develop
+2018-09-25,CXO,16,missing_entry,X.midas,develop
+2019-09-13,NSC,16,missing_entry,X.midas,develop
+2015-10-21,NYCB,16,missing_entry,X.midas_ex,develop
+2017-05-22,ACIA,16,missing_entry,X.midas_ex,develop
+2018-05-29,MXIM,16,missing_entry,X.midas_ex,develop
+2019-05-03,TMUS,16,missing_entry,X.midas_ex,develop
+2020-05-12,FSCT,16,missing_entry,X.midas,validate
+2022-03-31,CHK,16,missing_entry,X.midas,validate
+2020-05-12,FSCT,16,missing_entry,X.midas_ex,validate
+2022-03-31,CHK,16,missing_entry,X.midas_ex,validate
+2024-03-15,UNP,16,missing_entry,X.midas,test
