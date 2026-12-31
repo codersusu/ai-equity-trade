@@ -6,11 +6,31 @@ import pandas as pd
 
 from accepted import adjudicate, categories, compare_days, group
 from accepted_io import extract_links, is_document, stratify
+from availability import flags, eligible
+from availability_io import page_day
 from tse_io import COLS, page_rows
 from tse_prices import gap_kept, within, summarize
 
 
 class DisclosureDates(unittest.TestCase):
+    def test_index_filing_not_report_date(self):
+        x = (b"act123 Filing Date 2025-11-12 Accepted 2025-11-10 18:05:00 "
+             b"Period of Report 2025-11-03")
+        self.assertEqual(page_day(x, "act123", "2025-11-10 18:05:00"), pd.Timestamp("2025-11-12"))
+
+    def test_edgar_delays(self):
+        t = pd.DataFrame(dict(date=pd.Timestamp("2025-11-11"),
+            filed=pd.to_datetime(["2025-11-10", "2025-11-11", "2025-11-11", "2025-11-11",
+                                  "2025-11-12", None]),
+            accepted=pd.to_datetime(["2025-11-10 17:30:00", "2025-11-10 17:30:01",
+                "2025-11-11 08:45:00", "2025-11-11 08:45:01", "2025-11-10 18:15:00",
+                "2025-11-10 16:00:01"])))
+        x = flags(t)
+        self.assertEqual(eligible(x, "original").index.tolist(), list(range(6)))
+        self.assertEqual(eligible(x, "filed").index.tolist(), [0, 1, 2, 3])
+        self.assertEqual(eligible(x, "evening").index.tolist(), [0, 2, 3])
+        self.assertEqual(eligible(x, "hour").index.tolist(), [0, 2])
+
     def test_sgml_document_missing_html_start(self):
         x = b"<DOCUMENT>\n<FILENAME>abc.htm\n<TEXT><body>X</body></html></TEXT></DOCUMENT>"
         self.assertTrue(is_document(x, "https://www.sec.gov/abc.htm"))

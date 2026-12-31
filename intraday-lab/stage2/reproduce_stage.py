@@ -150,6 +150,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("summer.py", "--out", root)
     execute("gap_edges.py", "--out", root)
     execute("opening_capacity.py", "--out", root)
+    if (HOME/"filing_days.csv.gz").exists():
+        execute("availability.py", "--out", root)
     execute("dollar_cross.py", "--out", root)
     execute("joint_pressure.py", "--out", root)
     execute("resolution.py", "--out", root)
@@ -198,6 +200,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
+    if (HOME/"filing_days.csv.gz").exists():
+        execute("verify_availability.py", "--out", root)
     execute("verify_resolution.py", "--out", root)
     execute("verify_material.py", "--out", root)
     execute("verify_ndx.py", "--out", root)
@@ -296,6 +300,8 @@ def main():
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
+        if (HOME/"filing_days.csv.gz").exists():
+            execute("verify_availability.py")
         execute("verify_resolution.py")
         execute("verify_material.py")
         execute("verify_ndx.py")
