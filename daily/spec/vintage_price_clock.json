@@ -1,0 +1,11 @@
+{
+  "follows": "R1-qqqq-coverage",
+  "status": "Second follow-up. The 61 archives are present. Overall CNS-to-SPY agreement at the pinned revision is already known (525 of 952 exact, 409 over one cent), as are the 16 QQQ reference agreements. No chronology was inspected for the SPY discrepancies beyond the known sample endpoints.",
+  "question": "Do SPY close differences cluster around a previously documented fund pricing-history boundary, and are they concentrated on particular kinds of days?",
+  "primary_cut": "2008-11-28",
+  "rationale": "2009 and 2010 reports, note 1 to annual return comparison tables. Through this date the bid/ask table refers to the listing market, thereafter to the consolidated quote when NAV is calculated. These are quotes, not the last trade. This split cannot identify causation.",
+  "additional_cut": "2008-09-16",
+  "additional_rationale": "SEC changes the public CNS threshold for fails beginning on this settlement date.",
+  "groups": "By assigned preceding XNYS date on or before vs after primary_cut, separately by settlement label before vs from additional_cut, separately by calendar year, and by month-end vs other sessions. Retain the same 952 unambiguous date pairs. Compare old releases with 952 dates and the current pin. Use pinned prices as denominators only for relative differences. Report exact, <=1c, >=5bp, mean signed bp and median absolute bp. No other cut search.",
+  "stop": "Do not calibrate an adjustment, choose a file, infer an executable price or treat the subgroups as independent tests. Stop after these checks even if differences remain unexplained."
+}
