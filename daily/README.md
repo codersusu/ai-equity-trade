@@ -84,6 +84,10 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 
 **独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 572 项。合计 637 项中 634 项逐字节相同。美联储 2019-11-25、2019-12-02 与 2019-12-23 三份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
 
+### 基金份额和分派时间
+
+可选。`.venv/bin/python -m audit.reinvestment_target` 用主清单中的 11 份文件，先复核已封存的基金再投资对照，再查 [SPY 分派日期争议](RESULTS.md#能否从新增份额识别分红付款日)。不会修改付款日或推定个人现金到账。
+
 ### 美元亏损与购买力
 
 可选。需主清单中八份市场文件。另用 [BLS 和 FRED 两个通道](DATA.md#市场长期亏损与购买力)核查 CPI，约 2.7 MB。先运行 `.venv/bin/python -m audit.market_horizons --fetch` 续取缺少的 CPI 文件，之后去掉 `--fetch` 离线复算。两份文件已在独立下载目录复核。源站更新后如指纹变化，程序会停止。

@@ -1,0 +1,51 @@
+{
+  "controls_sha256": "ec5e43b58415ec7ef0cb724851ccc102e7126a1daaff7568107c09cab28eb362",
+  "scope": "Partial FY2006 only. A trust issue date cannot certify a payment or account credit.",
+  "spec_sha256": "4110a3e5f8cf7c28d0f99e6956f810009c5059cbed4d7efcb785657e8cfa37d0",
+  "target": {
+    "cash_available_at": null,
+    "fixed_lag_controls_pass": false,
+    "if_all_at_scheduled_nav_usd": "3012667.941684",
+    "nav_on_change_usd": "2999243.309376",
+    "nonzero_residues": {
+      "2006-08-01": 23586
+    },
+    "reported_payment_date": "2006-06-16",
+    "residual_units_in_sample": 23586,
+    "residues_at_offsets": {
+      "2006-06-16": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "2006-06-20": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "2006-07-31": {
+        "-1": 0,
+        "-2": 0,
+        "-3": 0,
+        "0": 0,
+        "1": 23586,
+        "2": 0,
+        "3": 0
+      }
+    },
+    "rule_date_supported_as_proxy": false,
+    "sessions": 85,
+    "units_unexplained_if_related": 72861,
+    "unknown_changes": [],
+    "verified_trust_payment_date": null,
+    "within_annual_totals": true
+  }
+}

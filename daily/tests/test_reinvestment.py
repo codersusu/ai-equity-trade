@@ -57,3 +57,31 @@ class TrustChecks(unittest.TestCase):
             check = deepcopy(clean)
             check[k].update(change)
             self.assertFalse(r.verdict(check)["can_check_target_date"])
+
+    def test_signal_is_not_a_payment(self):
+        from datetime import date, timedelta
+
+        from audit import reinvestment_target as t
+
+        days = [date(2006, 6, 1) + timedelta(days=i) for i in range(80)]
+        candidate = t.nav_check.ASSUMED
+        n = days.index(candidate)
+        nav = {d: D("2.00") for d in days}
+        changes = dict.fromkeys(days, 0)
+        changes[days[n + 1]] = 1
+        controls = {"unique_full_offset": 1, "can_check_target_date": False}
+        totals = {"units": 3, "usd": 6}
+        for valid in (False, True):
+            controls["can_check_target_date"] = valid
+            z = t.evaluate(days, nav, changes, controls, totals)
+            self.assertEqual(z["rule_date_supported_as_proxy"], valid)
+            self.assertIsNone(z["verified_trust_payment_date"])
+            self.assertIsNone(z["cash_available_at"])
+        changes[days[n - 1]] = None
+        self.assertFalse(
+            t.evaluate(days, nav, changes, controls, totals)["rule_date_supported_as_proxy"]
+        )
+        result = json.loads(t.RESULTS.read_bytes())
+        self.assertFalse(result["target"]["rule_date_supported_as_proxy"])
+        self.assertEqual(result["controls_sha256"], r.digest(r.CONTROL))
+        self.assertIsNone(result["target"]["cash_available_at"])

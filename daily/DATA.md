@@ -142,6 +142,12 @@
 
 溢折价表在截至 9 月 30 日的年报中按年份列数。2005–2006 年列头写 closing price，表题与注释指向 bid/ask。[2008 年报](https://www.sec.gov/Archives/edgar/data/884394/000095013508007648/b72623a1nv30d.txt)注称当时依据 NYSE Alternext 16 时最优买卖价。[2009](https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt)和 2010 年称净值计算时的综合买卖中间价，并列出历史市场变更，2011 年写 NYSE Arca。没有据此假定每年所有取价方法相同。表没有逐日明细或每行起始日，只把对应年份与截至 9 月的日线计数并列排查。**不把两个口径之差当作错价率。**
 
+### 再投资计划的份额与金额
+
+[份额变化核查](RESULTS.md#能否从新增份额识别分红付款日)复用主清单 11 项。读取 [2006](https://www.sec.gov/Archives/edgar/data/884394/000095013506007169/b62738ssnv30d.txt)、[2007](https://www.sec.gov/Archives/edgar/data/884394/000095013507007280/b67147a1nv30d.txt)、[2008](https://www.sec.gov/Archives/edgar/data/884394/000095013508007648/b72623a1nv30d.txt)、[2009](https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt)、[2010](https://www.sec.gov/Archives/edgar/data/884394/000095012310109631/b82994a1nv30d.htm)、[2011](https://www.sec.gov/Archives/edgar/data/884394/000095012311100622/b88694a1nv30d.htm) 和[修订件](https://www.sec.gov/Archives/edgar/data/884394/000095012311100681/b88694a2nv30dza.htm)。早期取附注的再投资增发份额与金额，后期取净资产变动表，和同份文件中前两个财年重复列交叉核对。其余为 2006 年招股书、美国交易日历、SPY 净值日表和分派表。
+
+[对照程序](audit/reinvestment.py)只在相邻交易日的流通份额都有正整数时取差，不跨缺行。金额列示误差用年报 0.50 美元加每份净值最后一位的一半乘对应份额，仅为示意，原表尾零可能省略。固定偏移外，追加了将同一付款前后三个交易日内的余数归集后比较金额的诊断，不改变原判据。2006 年 9 月除息与登记未进入对照期，留到[争议期程序](audit/reinvestment_target.py)。整组增发不会留下余数，其他操作也可能产生余数。不能从份额推断个人再投资价格、税费或到账日。
+
 ### 公开交割记录怎样用于对账
 
 [SEC 交割失败文件说明](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)列明这是 NSCC 连续净额交收系统中未交割的余额。2008 年 9 月 16 日以前还有 10,000 股的披露下限。2009 年 7 月起改为半月包，通常上半月数据在当月末可见，下半月约在次月 15 日可见。没有准时承诺。余额不是每日新增，不能跨日相加当成新事件。失败可能来自多种原因，不能解释成卖空或可借库存。
