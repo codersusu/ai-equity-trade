@@ -173,6 +173,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("holdout_tape.py", "--out", root)
     execute("turnover_io.py", "--out", root, "--resume", *extra)
     execute("turnover_probe.py", "--out", root)
+    execute("turn_cases_io.py", "--out", root, "--resume", *extra)
+    execute("turn_cases.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.

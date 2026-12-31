@@ -118,6 +118,58 @@ def check_summary(data, summary, floor):
                 agree(s.additional_usd, t["fee"+lag].sum())
 
 
+def check_cases(data, dest):
+    """Reconstruct the dated tail selection before looking at replacement marks."""
+    x = data[data.rule.eq("X.sec") & data.pool.eq("thin")].copy()
+    assert x.outage.eq(0).all()
+    x["subset"] = "other"
+    x.loc[x.nlargest(5, "pnl").index, "subset"] = "top"
+    x.loc[x.nsmallest(5, "pnl").index, "subset"] = "bottom"
+    months = set(x.loc[x.subset.ne("other"), "date"].str[:7])
+    assert months == {"2023-05", "2023-06", "2023-07", "2023-08", "2024-04", "2025-12"}
+    x = x[x.date.str[:7].isin(months)].set_index(TRIP, verify_integrity=True).sort_index()
+    inputs = read(HOME/"turn_cases_inputs.csv").set_index("file", verify_integrity=True).sort_index()
+    main = read(HOME/"holdout_inputs.csv")
+    main = main[main.month.isin(months) & main.center.ne("N")].set_index("file", verify_integrity=True).sort_index()
+    fields = ["url", "month", "center", "bytes", "sha256", "rows"]
+    pd.testing.assert_frame_equal(inputs[fields], main[fields])
+    keys = read(HOME/"turnover_inputs.csv").set_index("month")["keys"]
+    assert len(inputs) == 36 and inputs["keys"].equals(inputs.month.map(keys))
+    cases = read(dest/"case_prints.csv")
+    assert set(cases.source) == {"single", "four"} and len(cases) == 2*len(x)
+    stats = read(dest/"case_print_summary.csv").set_index(["source", "subset"], verify_integrity=True)
+    assert len(stats) == 6 and len(x) >= 10
+    fields = ["entry_lag", "exit_lag", "enough12", "enough60", "gross_delta_bp"]+USD
+    for tag in ("single", "four"):
+        t = cases[cases.source.eq(tag)].set_index(TRIP, verify_integrity=True).sort_index()
+        pd.testing.assert_index_equal(x.index, t.index)
+        assert x.subset.equals(t.subset)
+        agree(x[["qty", "pnl"]], t[["qty", "pnl"]])
+        if tag == "single":
+            agree(x[fields], t[fields])
+        ok = t.entry_lag.notna() & t.exit_lag.notna()
+        for col in ["gross_delta_bp"]+USD:
+            assert ok.equals(t[col].notna())
+        assert (t.enough12.le(t.enough60) & t.enough60.le(ok.astype(int))).all()
+        for side in ("entry", "exit"):
+            field = side+"_lag"
+            assert t[field].dropna().isin(range(60)).all()
+            assert t[field].notna().equals(t[side+"_venues"].gt(0))
+            assert t[field].fillna(60).le(x[field].fillna(60)).all()
+        assert t.enough12.ge(x.enough12).all() and t.enough60.ge(x.enough60).all()
+        assert t.loc[ok, "first_usd"].gt(t.loc[ok, "stress_usd"]).all()
+        for label in ("top", "bottom", "other"):
+            z = t[t.subset.eq(label)]
+            filled = z[z.first_usd.notna()]
+            a = stats.loc[tag, label]
+            assert a.orders == len(z) and a.pairs == len(filled)
+            assert a.qty12 == filled.enough12.sum() and a.qty60 == filled.enough60.sum()
+            agree([a.original_usd, a.matched_usd, a.unmatched_usd],
+                  [z.pnl.sum(), filled.pnl.sum(min_count=1), z[z.first_usd.isna()].pnl.sum()])
+            agree(a[USD], filled[USD].sum(min_count=1))
+    print("Verified", len(x), "case-month orders, 36 extra panels and 6 case subsets")
+
+
 def run(root=HOME/"results"):
     dest = root/"test"
     core = read(dest/"test/trades.csv.gz").assign(pool="original")
@@ -135,6 +187,8 @@ def run(root=HOME/"results"):
     check_marks(data, dest)
     floor = read(dest/"spread_floor.csv").set_index(["rule", "months_lag"], verify_integrity=True)
     check_summary(data, read(dest/"turnover_summary.csv"), floor)
+    if (HOME/"turn_cases_inputs.csv").exists() or (dest/"case_prints.csv").exists():
+        check_cases(data, dest)
     print("Verified", len(data), "orders, 39 single-facility months, two execution reports and 120 subsets")
 
 

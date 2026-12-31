@@ -67,7 +67,11 @@ def build(root=OUT, download=False, resume=False, workers=1, year=None, also_tur
     extras = {}
     if also_turnover:
         import turnover_io
+        import turn_cases_io
         extras = turnover_io.additional(root, months)
+        extra_cases = turn_cases_io.additional(root, months)
+        assert not extras.keys() & extra_cases.keys()
+        extras.update(extra_cases)
     with ThreadPoolExecutor(workers) as pool:
         tasks = [pool.submit(tape.reduce_file, r, grid[r.month], download, resume,
                              folder=FOLDER, pin=PIN, original_source=HOME/"print_inputs.csv",

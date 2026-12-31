@@ -8,6 +8,8 @@ import pandas as pd
 import turnover_io as io
 import turnover_probe as probe
 import verify_turnover as audit
+import turn_cases
+import turn_cases_io as extra_io
 
 
 def trades():
@@ -48,6 +50,31 @@ class CheckTradingReports(unittest.TestCase):
             extra = io.additional(None, ["2024-01", "2026-07"])
         self.assertEqual(set(extra), {("2024-01", "N")})
         self.assertEqual(len(extra[("2024-01", "N")][0]), 8)
+
+    def test_share_only_non_nyse_case_archives(self):
+        periods = ["2023-05", "2024-04"]
+        grid = {m: pd.DataFrame() for m in periods}
+        with patch.object(extra_io, "targets_by_month", return_value=grid):
+            extra = extra_io.additional(None, periods+["2025-11"])
+        self.assertEqual(set(extra), {(m, c) for m in periods for c in "BQD"})
+
+    def test_same_archive_rejects_a_different_zip_with_same_size(self):
+        data = pd.DataFrame([dict(file="sample", url="example", month="2025-12",
+                                  center="Q", bytes=10, rows=100, sha256="abc")])
+        r = next(data.itertuples())
+        extra_io.check_same_archive(r, data, data.assign(minutes=2))
+        with self.assertRaises(AssertionError):
+            extra_io.check_same_archive(r, data, data.assign(sha256="abc2"))
+
+    def test_single_price_is_not_required_for_all_four(self):
+        sample = trades().iloc[:1].assign(month="2024-04", gross_bp=5.)
+        blank = turn_cases.positions(sample, lambda month: ({}, {}))
+        blank["subset"] = "top"
+        blank.loc[blank.source.eq("four"), turn_cases.PAY] = 15.
+        summary = turn_cases.describe(blank).query("subset == 'top'").set_index("source")
+        self.assertTrue(np.isnan(summary.loc["single", "first_usd"]))
+        self.assertEqual(summary.loc["single", "unmatched_usd"], 30.)
+        self.assertEqual(summary.loc["four", "first_usd"], 15.)
 
 
 if __name__ == "__main__":
