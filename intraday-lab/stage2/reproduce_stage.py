@@ -120,6 +120,7 @@ def supplements(root, download, workers, reuse_prints):
         execute(program+".py", "--out", root)
     execute("passive.py", "--out", root, *extra)
     execute("manager_check.py", "--out", root, *extra)
+    execute("index_routes.py", "--out", root)
     execute("retail.py", "--out", root, *extra)
     execute("bridge.py", "--out", root, *extra)
     execute("small_orders.py", "--out", root, *extra)

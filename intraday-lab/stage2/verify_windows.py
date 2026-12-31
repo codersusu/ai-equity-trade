@@ -492,6 +492,75 @@ def weekdays(root):
     print("All", len(pairs), "same-asset comparisons and 45 sampling bands checked")
 
 
+def transfers(root):
+    dest = root/"test"
+    ids = ["source_row", "side", "symbol"]
+    info = read(HOME/"index_inputs.csv").query('status=="in_scope"')
+    labels = read(HOME/"index_routes.csv")
+    e = read(dest/"transfer_evidence.csv")
+    assert len(e) == len(info) == len(labels) == 315
+    j = info.merge(labels, on=ids, validate="1:1").merge(e, on=ids+["route"], validate="1:1")
+    assert len(j) == len(e) and j.flow_date.eq(j.date).all() and j.published.lt(j.date).all()
+    assert j.mention.between(1, j.mentions).all()
+    assert not j[j.side.eq("drop")].route.eq("not_stated").any()
+    keys = [*ids, "window", "date"]
+    book = e.set_index(keys)
+    gross = read(dest/"rebalance_volume.csv").set_index(keys)
+    holdings = read(dest/"manager_inventory.csv").set_index(keys)
+    agree(book.o331_bp, gross.reindex(book.index).o331_bp)
+    agree(book[["nine_usd", "nine_L"]], holdings.reindex(book.index)[["nine_usd", "nine_L"]])
+    assert book.nine_usd.count() == holdings.nine_usd.count()
+    spy = e.o331_bp-e.residual_bp
+    assert spy.groupby(e.date).std(ddof=0).dropna().lt(1e-6).all()
+    t = []
+    for w in ["develop", "validate", "test"]:
+        loc = root/("validate" if w != "test" else "test")/w
+        f = read(loc/"trades.csv.gz")
+        t.append(f[f.rule.isin(["P.add", "P.drop"])])
+    all_orders = pd.concat(t)
+    filled = e[e.pnl.notna()].copy()
+    filled["rule"] = "P."+filled.side
+    filled["event"] = filled.source_row.astype(str)
+    fields = ["symbol", "rule", "event"]
+    v = filled.merge(all_orders, on=fields, validate="1:1", suffixes=("", "_order"))
+    assert len(filled) == len(v) == len(all_orders) and v.book_date.eq(v.date_order).all()
+    assert v.book_window.eq(v.window_order).all()
+    agree(v.pnl, v.pnl_order)
+    table = read(dest/"transfer_summary.csv")
+    assert len(table) == 32 and not table.duplicated(["window", "side", "group"]).any()
+    for row in table.itertuples():
+        g = e[e.side.eq(row.side)]
+        if row.group == "explicit":
+            g = g[g.route.isin(["mid400", "small600"])]
+        elif row.group != "all":
+            g = g[g.route.eq(row.group)]
+        a = g if row.window == "all" else g[g.window.eq(row.window)]
+        t = g if row.window == "all" else g[g.book_window.eq(row.window)]
+        agree([len(a), a.date.nunique(), a.nine_usd.count(), (a.nine_usd < 0.).sum(),
+               t.pnl.count(), t.pnl.sum(min_count=1)],
+              [row.events, row.dates, row.held, row.opposite, row.fills, row.book_net_usd])
+        for field in ["o331_bp", "residual_bp", "nine_L"]:
+            x = a[field].dropna().values
+            agree([len(x), np.median(x) if len(x) else np.nan, np.mean(x) if len(x) else np.nan],
+                  [getattr(row, field+"_"+k) for k in ["n", "median", "mean"]])
+    paired = read(dest/"transfer_same_day.csv")
+    adds = e[e.side.eq("add")].copy()
+    adds["type"] = np.where(adds.route.eq("not_stated"), "unstated", "explicit")
+    a = adds.groupby(["date", "type"])
+    sizes = a.size().unstack().dropna()
+    p = paired.set_index("date").sort_index()
+    assert sizes.index.equals(p.index)
+    for field, column in [("o331_bp", "stock"), ("residual_bp", "price"), ("nine_L", "fund")]:
+        average = a[field].mean().unstack().loc[p.index]
+        counts = a[field].count().unstack().loc[p.index]
+        for label in ["explicit", "unstated"]:
+            agree(sizes[label], p[label+"_n"])
+            agree(average[label], p[label+"_"+column])
+            agree(counts[label], p[label+"_"+column+"_n"])
+        agree(average.explicit-average.unstated, p["gap_"+column])
+    print("Transfer routes, holdings, price and account comparisons checked on", len(e), "events")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -499,6 +568,7 @@ def verify(root):
     recent(root)
     analogues(root)
     weekdays(root)
+    transfers(root)
     cases(root)
     items(root)
     for sample in ["primary", "later"]:

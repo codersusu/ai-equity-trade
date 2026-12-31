@@ -44,6 +44,39 @@ def bls_code(raw, day):
     return hashlib.sha256(match[0].lower().encode()).hexdigest()
 
 
+def routes():
+    marks = pd.read_csv(HOME/"index_routes.csv", keep_default_na=False)
+    sample = pd.read_csv(HOME/"index_inputs.csv", keep_default_na=False).query('status=="in_scope"')
+    joint = sample.merge(marks, on=["source_row", "side", "symbol"], validate="1:1")
+    assert len(sample) == len(joint) == len(marks)
+    assert joint.mention.between(1, joint.mentions).all()
+    assert joint.loc[joint.route.eq("not_stated"), "side"].eq("add").all()
+    assert joint.route.eq("not_stated").equals(joint.evidence.eq("unmentioned"))
+    assert set(joint.route) == {"not_stated", "mid400", "small600"}
+    return joint
+
+
+def check_route(text, r):
+    """Re-locate the ticker and test table/constituent markers.
+
+    Prose and negative evidence require reading the complete document.
+    """
+    markers = list(re.finditer(r"\b"+re.escape(r.symbol)+r"\b", text))
+    assert len(markers) == r.mentions and 1 <= r.mention <= len(markers)
+    start = markers[r.mention-1].start()
+    before = text[max(0, start-96):start]
+    code = {"mid400": r"MidCap\s*400", "small600": r"SmallCap\s*600"}
+    if r.route != "not_stated":
+        assert re.search(code[r.route], text, re.I)
+    if r.evidence == "table":
+        action = r"(?:Drop|Delet(?:ion|e)?|DEL|Removal|Remove)" if r.side == "add" else r"(?:Addition|Add)"
+        assert re.search(code[r.route]+r"\s+(?:Index\s+)?"+action+r"\s+.{0,57}$", before, re.I)
+    elif r.evidence == "member":
+        assert r.side == "add" and re.search(code[r.route]+r"\s+constituent\s+.{0,57}$", before, re.I)
+    else:
+        assert r.evidence in {"prose", "unmentioned"}
+
+
 def sp_code(raw, group):
     text = as_text(raw)
     dates = {(int(m[3] or 0), MONTHS[m[1].lower()], int(m[2])) for m in DATE.finditer(text)}
@@ -62,6 +95,8 @@ def sp_code(raw, group):
                    if row.wording == "open" else r"after.{0,15}close|following.{1,14}close")
         if not re.search(pattern, text, re.I):
             raise ValueError(f"Unknown wording for {row.symbol}")
+        if hasattr(row, "evidence"):
+            check_route(text, row)
     return hashlib.sha256(raw).hexdigest()
 
 
@@ -91,7 +126,7 @@ def calendar_checks():
 def remote_audit():
     rows = []
     ins, releases, _ = calendar_checks()
-    for url, group in ins.groupby("source"):
+    for url, group in routes().groupby("source"):
         raw = read_url(url).getvalue()
         digest = sp_code(raw, group)
         rows.append(["sp", url, digest == group.sha256.iat[0], digest])
