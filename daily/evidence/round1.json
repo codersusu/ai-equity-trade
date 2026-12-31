@@ -2533,6 +2533,830 @@
       "unique_issue_codes": 42,
       "weekday_national_holidays": 17
     },
+    "large_cap_trend_fund": {
+      "annual_reports": {
+        "2016": {
+          "changes_reported": {
+            "August 27, 2015": "100% T-Bills",
+            "January 8, 2016": "100% T-Bills",
+            "March 18, 2016": "100% Equities",
+            "October 29, 2015": "100% Equities"
+          },
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            }
+          }
+        },
+        "2017": {
+          "changes_reported": {},
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            },
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            }
+          }
+        },
+        "2018": {
+          "changes_reported": {},
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            },
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            },
+            "2018": {
+              "expense_pct": "0.60",
+              "turnover_pct": 12
+            }
+          }
+        },
+        "2018a": {
+          "changes_reported": {},
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            },
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            },
+            "2018": {
+              "expense_pct": "0.60",
+              "turnover_pct": 12
+            }
+          }
+        },
+        "2019": {
+          "changes_reported": {
+            "February 20, 2019": "100% Equities",
+            "October 30, 2018": "100% T-Bills"
+          },
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            },
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            },
+            "2018": {
+              "expense_pct": "0.60",
+              "turnover_pct": 12
+            },
+            "2019": {
+              "expense_pct": "0.60",
+              "turnover_pct": 162
+            }
+          },
+          "transaction_note": {
+            "gain_above_in_kind_sales_magnitude": true,
+            "in_kind_gain_in_operations_usd": 103669128,
+            "in_kind_gain_in_tax_note_usd": 103669128,
+            "paid_or_received_magnitudes": {
+              "government_in_usd": 0,
+              "government_out_usd": 0,
+              "in_kind_in_usd": 966527883,
+              "in_kind_out_usd": 28849895,
+              "purchases_usd": 1774811038,
+              "sales_usd": 1584080065
+            }
+          }
+        },
+        "2020": {
+          "changes_reported": {
+            "March 12, 2020": "50% T-Bills / 50% Equities",
+            "March 13, 2020": "100% T-Bills"
+          },
+          "financial_highlights": {
+            "2016": {
+              "expense_pct": "0.60",
+              "turnover_pct": 317
+            },
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            },
+            "2018": {
+              "expense_pct": "0.60",
+              "turnover_pct": 12
+            },
+            "2019": {
+              "expense_pct": "0.60",
+              "turnover_pct": 162
+            },
+            "2020": {
+              "expense_pct": "0.60",
+              "turnover_pct": 5
+            }
+          },
+          "transaction_note": {
+            "gain_above_in_kind_sales_magnitude": true,
+            "in_kind_gain_in_operations_usd": 152994042,
+            "in_kind_gain_in_tax_note_usd": 152994042,
+            "paid_or_received_magnitudes": {
+              "government_in_usd": 2498707639,
+              "government_out_usd": 77678862,
+              "in_kind_in_usd": 921249917,
+              "in_kind_out_usd": 63276120,
+              "purchases_usd": 130021868,
+              "sales_usd": 108812402
+            }
+          }
+        },
+        "2021": {
+          "changes_reported": {
+            "June 2, 2020": "Equity"
+          },
+          "financial_highlights": {
+            "2017": {
+              "expense_pct": "0.60",
+              "turnover_pct": 7
+            },
+            "2018": {
+              "expense_pct": "0.60",
+              "turnover_pct": 12
+            },
+            "2019": {
+              "expense_pct": "0.60",
+              "turnover_pct": 162
+            },
+            "2020": {
+              "expense_pct": "0.60",
+              "turnover_pct": 5
+            },
+            "2021": {
+              "expense_pct": "0.60",
+              "turnover_pct": 6
+            }
+          },
+          "transaction_note": {
+            "gain_above_in_kind_sales_magnitude": false,
+            "in_kind_gain_in_operations_usd": 105984018,
+            "in_kind_gain_in_tax_note_usd": 105948016,
+            "paid_or_received_magnitudes": {
+              "government_in_usd": 0,
+              "government_out_usd": 0,
+              "in_kind_in_usd": 55610654,
+              "in_kind_out_usd": 1073467244,
+              "purchases_usd": 2405102133,
+              "sales_usd": 94530468
+            }
+          }
+        }
+      },
+      "brokerage": {
+        "2019": {
+          "agrees_with_named_to_half_dollar": true,
+          "agrees_with_sai_to_half_dollar": true,
+          "brokers": 4,
+          "net_assets_monthly_average_usd": "1417985077.00",
+          "reported_bp_assets": "4.070858",
+          "reported_minus_named_usd": "0.00",
+          "reported_minus_sai_usd": "-0.34",
+          "reported_usd": "577241.66",
+          "sai_usd": "577242.00",
+          "sum_named_usd": "577241.66"
+        },
+        "2020": {
+          "agrees_with_named_to_half_dollar": true,
+          "agrees_with_sai_to_half_dollar": true,
+          "brokers": 6,
+          "net_assets_monthly_average_usd": "2684518818.00",
+          "reported_bp_assets": "1.434413",
+          "reported_minus_named_usd": "0.00",
+          "reported_minus_sai_usd": "0.00",
+          "reported_usd": "385071.00",
+          "sai_usd": "385071.00",
+          "sum_named_usd": "385071.00"
+        },
+        "2020a": {
+          "agrees_with_named_to_half_dollar": true,
+          "agrees_with_sai_to_half_dollar": true,
+          "brokers": 6,
+          "net_assets_monthly_average_usd": "2684518818.00",
+          "reported_bp_assets": "1.434413",
+          "reported_minus_named_usd": "0.00",
+          "reported_minus_sai_usd": "0.00",
+          "reported_usd": "385071.00",
+          "sai_usd": "385071.00",
+          "sum_named_usd": "385071.00"
+        },
+        "2021": {
+          "agrees_with_named_to_half_dollar": false,
+          "agrees_with_sai_to_half_dollar": false,
+          "brokers": 6,
+          "net_assets_monthly_average_usd": "2005327370.00",
+          "reported_bp_assets": "1.030729",
+          "reported_minus_named_usd": "-1.00",
+          "reported_minus_sai_usd": "3.00",
+          "reported_usd": "206695.00",
+          "sai_usd": "206692.00",
+          "sum_named_usd": "206696.00"
+        }
+      },
+      "disclosures": {
+        "pt_ann2016": {
+          "accepted_et": "2016-07-06T15:47:24-04:00",
+          "filed": "2016-07-06",
+          "form": "N-CSR"
+        },
+        "pt_ann2017": {
+          "accepted_et": "2017-07-03T14:47:44-04:00",
+          "filed": "2017-07-03",
+          "form": "N-CSR"
+        },
+        "pt_ann2018": {
+          "accepted_et": "2018-07-05T14:18:33-04:00",
+          "filed": "2018-07-05",
+          "form": "N-CSR"
+        },
+        "pt_ann2018a": {
+          "accepted_et": "2018-07-24T09:53:51-04:00",
+          "filed": "2018-07-24",
+          "form": "N-CSR/A"
+        },
+        "pt_ann2019": {
+          "accepted_et": "2019-07-08T17:08:22-04:00",
+          "filed": "2019-07-08",
+          "form": "N-CSR"
+        },
+        "pt_ann2020": {
+          "accepted_et": "2020-07-08T17:25:58-04:00",
+          "filed": "2020-07-08",
+          "form": "N-CSR"
+        },
+        "pt_ann2021": {
+          "accepted_et": "2021-07-07T16:21:59-04:00",
+          "filed": "2021-07-07",
+          "form": "N-CSR"
+        },
+        "pt_half2018": {
+          "accepted_et": "2019-01-07T09:10:40-05:00",
+          "filed": "2019-01-07",
+          "form": "N-CSRS"
+        },
+        "pt_half2019": {
+          "accepted_et": "2020-01-09T13:14:36-05:00",
+          "filed": "2020-01-09",
+          "form": "N-CSRS"
+        },
+        "pt_half2020": {
+          "accepted_et": "2021-01-06T17:28:30-05:00",
+          "filed": "2021-01-06",
+          "form": "N-CSRS"
+        },
+        "pt_k20150611": {
+          "accepted_et": "2015-06-11T16:33:50-04:00",
+          "filed": "2015-06-11",
+          "form": "497K"
+        },
+        "pt_k20160831": {
+          "accepted_et": "2016-08-31T16:02:27-04:00",
+          "filed": "2016-08-31",
+          "form": "497K"
+        },
+        "pt_k20170831": {
+          "accepted_et": "2017-08-31T12:43:23-04:00",
+          "filed": "2017-08-31",
+          "form": "497K"
+        },
+        "pt_k20171101": {
+          "accepted_et": "2017-11-01T12:43:11-04:00",
+          "filed": "2017-11-01",
+          "form": "497K"
+        },
+        "pt_k20180831": {
+          "accepted_et": "2018-08-31T12:52:13-04:00",
+          "filed": "2018-08-31",
+          "form": "497K"
+        },
+        "pt_k20190830": {
+          "accepted_et": "2019-08-30T16:19:49-04:00",
+          "filed": "2019-08-30",
+          "form": "497K"
+        },
+        "pt_k20200831": {
+          "accepted_et": "2020-08-31T10:57:35-04:00",
+          "filed": "2020-08-31",
+          "form": "497K"
+        },
+        "pt_k20210831": {
+          "accepted_et": "2021-08-31T10:41:27-04:00",
+          "filed": "2021-08-31",
+          "form": "497K"
+        },
+        "pt_nc2019": {
+          "accepted_et": "2019-07-15T17:40:57-04:00",
+          "filed": "2019-07-16",
+          "form": "NT N-CEN"
+        },
+        "pt_nc2020": {
+          "accepted_et": "2020-07-14T08:09:35-04:00",
+          "filed": "2020-07-14",
+          "form": "N-CEN"
+        },
+        "pt_nc2020a": {
+          "accepted_et": "2020-09-23T11:14:41-04:00",
+          "filed": "2020-09-23",
+          "form": "N-CEN/A"
+        },
+        "pt_nc2021": {
+          "accepted_et": "2021-07-14T13:19:34-04:00",
+          "filed": "2021-07-14",
+          "form": "N-CEN"
+        },
+        "pt_q20191031": {
+          "accepted_et": "2019-12-30T13:00:27-05:00",
+          "filed": "2019-12-30",
+          "form": "NPORT-P"
+        },
+        "pt_q20200131": {
+          "accepted_et": "2020-03-30T11:47:42-04:00",
+          "filed": "2020-03-30",
+          "form": "NPORT-P"
+        },
+        "pt_q20200430": {
+          "accepted_et": "2020-06-29T20:13:38-04:00",
+          "filed": "2020-06-29",
+          "form": "NPORT-P"
+        },
+        "pt_q20200731": {
+          "accepted_et": "2020-09-29T13:58:26-04:00",
+          "filed": "2020-09-29",
+          "form": "NPORT-P"
+        },
+        "pt_q20201031": {
+          "accepted_et": "2020-12-28T12:59:04-05:00",
+          "filed": "2020-12-28",
+          "form": "NPORT-P"
+        },
+        "pt_q20210131": {
+          "accepted_et": "2021-03-30T09:17:31-04:00",
+          "filed": "2021-03-30",
+          "form": "NPORT-P"
+        },
+        "pt_q20210430": {
+          "accepted_et": "2021-06-29T15:43:11-04:00",
+          "filed": "2021-06-29",
+          "form": "NPORT-P"
+        },
+        "pt_q20210731": {
+          "accepted_et": "2021-09-29T12:17:56-04:00",
+          "filed": "2021-09-29",
+          "form": "NPORT-P"
+        },
+        "pt_q20211031": {
+          "accepted_et": "2021-12-29T12:30:00-05:00",
+          "filed": "2021-12-29",
+          "form": "NPORT-P"
+        },
+        "pt_s20201015": {
+          "accepted_et": "2020-10-15T17:23:51-04:00",
+          "filed": "2020-10-15",
+          "form": "497"
+        },
+        "pt_sai2019": {
+          "accepted_et": "2019-08-28T17:27:37-04:00",
+          "filed": "2019-08-28",
+          "form": "485BPOS"
+        },
+        "pt_sai2020": {
+          "accepted_et": "2020-08-26T17:17:07-04:00",
+          "filed": "2020-08-26",
+          "form": "485BPOS"
+        },
+        "pt_sai2021": {
+          "accepted_et": "2021-08-26T14:17:55-04:00",
+          "filed": "2021-08-26",
+          "form": "485BPOS"
+        }
+      },
+      "interim_recheck": {
+        "by_fiscal_year": {
+          "2019": {
+            "as_of": "2018-10-31",
+            "interim_above_annual_usd": {},
+            "not_comparable": [],
+            "transaction_note": {
+              "gain_above_in_kind_sales_magnitude": true,
+              "in_kind_gain_in_operations_usd": 201588315,
+              "paid_or_received_magnitudes": {
+                "government_in_usd": 0,
+                "government_out_usd": 0,
+                "in_kind_in_usd": 641726215,
+                "in_kind_out_usd": 0,
+                "purchases_usd": 28869276,
+                "sales_usd": 18217280
+              }
+            },
+            "unannualized_turnover_pct": 2
+          },
+          "2020": {
+            "as_of": "2019-10-31",
+            "interim_above_annual_usd": {
+              "purchases_usd": 445232875
+            },
+            "not_comparable": [],
+            "transaction_note": {
+              "gain_above_in_kind_sales_magnitude": false,
+              "in_kind_gain_in_operations_usd": 2556130,
+              "paid_or_received_magnitudes": {
+                "government_in_usd": 0,
+                "government_out_usd": 0,
+                "in_kind_in_usd": 514496452,
+                "in_kind_out_usd": 26457398,
+                "purchases_usd": 575254743,
+                "sales_usd": 54714285
+              }
+            },
+            "unannualized_turnover_pct": 1
+          },
+          "2021": {
+            "as_of": "2020-10-31",
+            "interim_above_annual_usd": {},
+            "not_comparable": [
+              "government_in_usd",
+              "government_out_usd"
+            ],
+            "transaction_note": {
+              "gain_above_in_kind_sales_magnitude": false,
+              "in_kind_gain_in_operations_usd": 41300010,
+              "paid_or_received_magnitudes": {
+                "government_in_usd": null,
+                "government_out_usd": null,
+                "in_kind_in_usd": 31397852,
+                "in_kind_out_usd": 724610300,
+                "purchases_usd": 2339433854,
+                "sales_usd": 17738728
+              }
+            },
+            "unannualized_turnover_pct": 1
+          }
+        },
+        "spec_sha256": "e8c46b0bdc901f36f7a809425407ae70c4a2817688febebc190808baa91a270b"
+      },
+      "nport": {
+        "2019-10-31": {
+          "filed_lag_days": 60,
+          "liabilities_usd": "295856851.91",
+          "net_assets_usd": "2762113956.96",
+          "net_other_assets_pct_nav": "-10.333540",
+          "on_loan_usd": "278595456.69",
+          "other_assets_usd": "10432698.29",
+          "positions_ex_collateral_pct_nav": "99.958605",
+          "positions_pct_nav": "110.333540",
+          "rows": 508,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.816372",
+              "rows": 506,
+              "usd": "2757041931.11"
+            },
+            "other_short_term": {
+              "pct_nav": "0.142233",
+              "rows": 1,
+              "usd": "3928639.95"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "10.374935",
+              "rows": 1,
+              "usd": "286567539.52"
+            }
+          }
+        },
+        "2020-01-31": {
+          "filed_lag_days": 59,
+          "liabilities_usd": "235730148.07",
+          "net_assets_usd": "3170328993.58",
+          "net_other_assets_pct_nav": "-6.591221",
+          "on_loan_usd": "201333582.65",
+          "other_assets_usd": "26766762.53",
+          "positions_ex_collateral_pct_nav": "99.976027",
+          "positions_pct_nav": "106.591221",
+          "rows": 507,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.783072",
+              "rows": 505,
+              "usd": "3163451675.90"
+            },
+            "other_short_term": {
+              "pct_nav": "0.192955",
+              "rows": 1,
+              "usd": "6117298.45"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "6.615194",
+              "rows": 1,
+              "usd": "209723404.77"
+            }
+          }
+        },
+        "2020-04-30": {
+          "filed_lag_days": 60,
+          "liabilities_usd": "764758183.22",
+          "net_assets_usd": "2430823361.90",
+          "net_other_assets_pct_nav": "-31.452464",
+          "on_loan_usd": "733919260.00",
+          "other_assets_usd": "204330.51",
+          "positions_ex_collateral_pct_nav": "100.653024",
+          "positions_pct_nav": "131.452464",
+          "rows": 3,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "other_short_term": {
+              "pct_nav": "0.190286",
+              "rows": 1,
+              "usd": "4625522.81"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "30.799441",
+              "rows": 1,
+              "usd": "748680000.07"
+            },
+            "treasury_bill": {
+              "pct_nav": "100.462737",
+              "rows": 1,
+              "usd": "2442071691.73"
+            }
+          }
+        },
+        "2020-07-31": {
+          "filed_lag_days": 60,
+          "liabilities_usd": "116090135.24",
+          "net_assets_usd": "2095532146.68",
+          "net_other_assets_pct_nav": "-4.963285",
+          "on_loan_usd": "101995936.22",
+          "other_assets_usd": "12082903.05",
+          "positions_ex_collateral_pct_nav": "99.952500",
+          "positions_pct_nav": "104.963285",
+          "rows": 508,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.802632",
+              "rows": 505,
+              "usd": "2091396235.01"
+            },
+            "other_short_term": {
+              "pct_nav": "0.147385",
+              "rows": 1,
+              "usd": "3088490.26"
+            },
+            "purchased_warrant": {
+              "pct_nav": "0.002483",
+              "rows": 1,
+              "usd": "52037.30"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "5.010785",
+              "rows": 1,
+              "usd": "105002616.30"
+            }
+          }
+        },
+        "2020-10-31": {
+          "filed_lag_days": 58,
+          "liabilities_usd": "53765849.11",
+          "net_assets_usd": "1776734980.82",
+          "net_other_assets_pct_nav": "-2.596869",
+          "on_loan_usd": "45796490.92",
+          "other_assets_usd": "7626371.65",
+          "positions_ex_collateral_pct_nav": "99.952959",
+          "positions_pct_nav": "102.596869",
+          "rows": 507,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.779118",
+              "rows": 505,
+              "usd": "1772810490.44"
+            },
+            "other_short_term": {
+              "pct_nav": "0.173841",
+              "rows": 1,
+              "usd": "3088701.59"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "2.643910",
+              "rows": 1,
+              "usd": "46975266.25"
+            }
+          }
+        },
+        "2021-01-31": {
+          "filed_lag_days": 58,
+          "liabilities_usd": "52728543.84",
+          "net_assets_usd": "1813900672.94",
+          "net_other_assets_pct_nav": "-2.632105",
+          "on_loan_usd": "46319186.51",
+          "other_assets_usd": "4984782.55",
+          "positions_ex_collateral_pct_nav": "99.958529",
+          "positions_pct_nav": "102.632105",
+          "rows": 507,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.789193",
+              "rows": 505,
+              "usd": "1810076838.66"
+            },
+            "other_short_term": {
+              "pct_nav": "0.169336",
+              "rows": 1,
+              "usd": "3071585.57"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "2.673576",
+              "rows": 1,
+              "usd": "48496010.00"
+            }
+          }
+        },
+        "2021-04-30": {
+          "filed_lag_days": 60,
+          "liabilities_usd": "102123962.85",
+          "net_assets_usd": "1900253492.72",
+          "net_other_assets_pct_nav": "-5.206455",
+          "on_loan_usd": "97852910.22",
+          "other_assets_usd": "3188120.39",
+          "positions_ex_collateral_pct_nav": "99.977495",
+          "positions_pct_nav": "105.206455",
+          "rows": 507,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.823437",
+              "rows": 505,
+              "usd": "1896898341.38"
+            },
+            "other_short_term": {
+              "pct_nav": "0.154058",
+              "rows": 1,
+              "usd": "2927492.30"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "5.228960",
+              "rows": 1,
+              "usd": "99363501.50"
+            }
+          }
+        },
+        "2021-07-31": {
+          "filed_lag_days": 60,
+          "liabilities_usd": "126434371.70",
+          "net_assets_usd": "1941373855.22",
+          "net_other_assets_pct_nav": "-6.427718",
+          "on_loan_usd": "122431795.11",
+          "other_assets_usd": "1648326.47",
+          "positions_ex_collateral_pct_nav": "99.965693",
+          "positions_pct_nav": "106.427718",
+          "rows": 509,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.867678",
+              "rows": 507,
+              "usd": "1938804988.58"
+            },
+            "other_short_term": {
+              "pct_nav": "0.098015",
+              "rows": 1,
+              "usd": "1902843.12"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "6.462025",
+              "rows": 1,
+              "usd": "125452068.75"
+            }
+          }
+        },
+        "2021-10-31": {
+          "filed_lag_days": 59,
+          "liabilities_usd": "67230446.61",
+          "net_assets_usd": "2017155960.89",
+          "net_other_assets_pct_nav": "-3.257250",
+          "on_loan_usd": "64610813.28",
+          "other_assets_usd": "1526634.24",
+          "positions_ex_collateral_pct_nav": "99.973610",
+          "positions_pct_nav": "103.257250",
+          "rows": 508,
+          "sum_of_eight_amtPay_fields_usd": "0.00",
+          "values": {
+            "common_equity": {
+              "pct_nav": "99.862632",
+              "rows": 506,
+              "usd": "2014385036.86"
+            },
+            "other_short_term": {
+              "pct_nav": "0.110978",
+              "rows": 1,
+              "usd": "2238592.40"
+            },
+            "reinvested_cash_collateral": {
+              "pct_nav": "3.283640",
+              "rows": 1,
+              "usd": "66236144.00"
+            }
+          }
+        }
+      },
+      "sai_aggregate_usd": {
+        "2017": 16234,
+        "2018": 40017,
+        "2019": 577242,
+        "2020": 385071,
+        "2021": 206692
+      },
+      "separate_trnd_check": {
+        "form25_issuer_cik": "0000897878",
+        "later_etf_series": "S000064824",
+        "obligations_assumed_by_cik": "0000729153",
+        "original_note_issuer_cik": "0000897878",
+        "payment_confirmed": false,
+        "redeem_announcement": "2015-06-23"
+      },
+      "spec_sha256": "da0888417918645cae7987c7b3b29ffc29c841c3fc4214e72a2ac4800f944aaf",
+      "summaries": {
+        "2015-06-11": {
+          "equity_reference": "Wilshire US Large-Cap",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": false,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.60",
+          "trailing_turnover_pct": null
+        },
+        "2016-08-31": {
+          "equity_reference": "Wilshire US Large-Cap",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": false,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.62",
+          "trailing_turnover_pct": 317
+        },
+        "2017-08-31": {
+          "equity_reference": "Wilshire US Large-Cap",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": false,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.61",
+          "trailing_turnover_pct": 7
+        },
+        "2017-11-01": {
+          "equity_reference": "S&P 500",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": false,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.61",
+          "trailing_turnover_pct": 7
+        },
+        "2018-08-31": {
+          "equity_reference": "S&P 500",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": false,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.60",
+          "trailing_turnover_pct": 12
+        },
+        "2019-08-30": {
+          "equity_reference": "S&P 500",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": true,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.60",
+          "trailing_turnover_pct": 162
+        },
+        "2020-08-31": {
+          "equity_reference": "S&P 500",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": true,
+          "special_indicator_in_summary": false,
+          "table_total_pct": "0.60",
+          "trailing_turnover_pct": 5
+        },
+        "2021-08-31": {
+          "equity_reference": "S&P 500",
+          "management_fee_pct": "0.60",
+          "reports_first_business_day_close": true,
+          "special_indicator_in_summary": true,
+          "table_total_pct": "0.60",
+          "trailing_turnover_pct": 6
+        }
+      }
+    },
     "market_clocks": {
       "ny_early_closes": [
         "2019-07-03",
@@ -11184,6 +12008,456 @@
       "retrieved_utc": "2026-12-30T22:17:08+00:00",
       "sha256": "8a7168d7c4e862b894e64dcd03f7d328fd4bf908c698adcb578fc1e1e6e5a3af",
       "url": "https://www.sec.gov/Archives/edgar/data/1572661/000157266120000149/sp20194102principalsustain.htm"
+    },
+    "pt_ann2016": {
+      "bytes": 4221615,
+      "retrieved_utc": "2026-12-31T00:20:03+00:00",
+      "sha256": "1f8923211aedfe9234b73f510a422f7310a7540e3b02d3f31765857868bc369f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853116000865/petf-ncsra.htm"
+    },
+    "pt_ann2016_index": {
+      "bytes": 19224,
+      "retrieved_utc": "2026-12-31T00:23:49+00:00",
+      "sha256": "f73200e3139a72c8517c1a484af35ed278743dbba01b8b59c6fddb1e8c417c7a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853116000865/0000898531-16-000865-index.html"
+    },
+    "pt_ann2017": {
+      "bytes": 4658772,
+      "retrieved_utc": "2026-12-31T00:20:14+00:00",
+      "sha256": "2857f1f7b974453211e8ff980cdd904f0218a51fa0ad59f7843799b685daae1b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853117000342/petf-ncsra.htm"
+    },
+    "pt_ann2017_index": {
+      "bytes": 19205,
+      "retrieved_utc": "2026-12-31T00:23:52+00:00",
+      "sha256": "ea3fd5c86b367b9b7d5d40bf32b95f9e5af6328896628b1b980e9d0d9177e8ae",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853117000342/0000898531-17-000342-index.html"
+    },
+    "pt_ann2018": {
+      "bytes": 6581767,
+      "retrieved_utc": "2026-12-31T00:20:31+00:00",
+      "sha256": "51368ccfc6bc6c5e83186ed10a0d9d6a772ce00573d3c1ce39d337d79a822d14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853118000378/petf-ncsra.htm"
+    },
+    "pt_ann2018_index": {
+      "bytes": 25538,
+      "retrieved_utc": "2026-12-31T00:23:57+00:00",
+      "sha256": "dcd83bf1c1eef0d7ab012950abc32de9c59383185295cc6f1d786761644a689c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853118000378/0000898531-18-000378-index.html"
+    },
+    "pt_ann2018a": {
+      "bytes": 6579821,
+      "retrieved_utc": "2026-12-31T00:20:36+00:00",
+      "sha256": "6a409735565b9d079bb4ccaf3352f21fa919912ccd8120c5c9ea3169b77783ff",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853118000414/petf-ncsraa.htm"
+    },
+    "pt_ann2018a_index": {
+      "bytes": 25571,
+      "retrieved_utc": "2026-12-31T00:23:59+00:00",
+      "sha256": "5b340a7c85763381cb10218321bcc149fe7ca2b5993e15ed8b23711f5ad1ae98",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853118000414/0000898531-18-000414-index.html"
+    },
+    "pt_ann2019": {
+      "bytes": 4350782,
+      "retrieved_utc": "2026-12-31T00:20:43+00:00",
+      "sha256": "d1f24917d108e3d7b5e6a98f767e49a531dd901933947b5b22a4cfd147b6adfd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834419011668/fp0042510_ncsr.htm"
+    },
+    "pt_ann2019_index": {
+      "bytes": 32830,
+      "retrieved_utc": "2026-12-31T00:24:02+00:00",
+      "sha256": "d91a2c5d12e08f26ccd4f373b05490135279e8f7617ff561fe7088ea79c1ed09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834419011668/0001398344-19-011668-index.html"
+    },
+    "pt_ann2020": {
+      "bytes": 4494847,
+      "retrieved_utc": "2026-12-31T00:20:48+00:00",
+      "sha256": "dbdc6c1b6d57c4a173a905582d84016976c965e7c68ae98e3cbca2d542fa2771",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834420013455/fp0054195_ncsr.htm"
+    },
+    "pt_ann2020_index": {
+      "bytes": 43385,
+      "retrieved_utc": "2026-12-31T00:24:10+00:00",
+      "sha256": "2482a300949d5469972feb34e12749c4e010fa43a05ba6aa35df8f21ef741145",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834420013455/0001398344-20-013455-index.html"
+    },
+    "pt_ann2021": {
+      "bytes": 7680295,
+      "retrieved_utc": "2026-12-31T00:21:14+00:00",
+      "sha256": "3d2238f6f3be158566f2eeabed6f88ec850b62a669055f413fcbacd8d8ebc667",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834421014146/fp0066631_ncsr.htm"
+    },
+    "pt_ann2021_index": {
+      "bytes": 47896,
+      "retrieved_utc": "2026-12-31T00:24:21+00:00",
+      "sha256": "a63eabe59ea591e6df9db9a89ec6302bf5026f981449d1b365607c1015948667",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834421014146/0001398344-21-014146-index.html"
+    },
+    "pt_half2018": {
+      "bytes": 5225143,
+      "retrieved_utc": "2026-12-31T00:26:52+00:00",
+      "sha256": "e7ac80ed325e7d40d19095db4c3d790ff8b59f76ed3ff43ea25289aaa79bc9a9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853119000010/petf-ncsrs.htm"
+    },
+    "pt_half2018_index": {
+      "bytes": 32456,
+      "retrieved_utc": "2026-12-31T00:26:53+00:00",
+      "sha256": "85e7f30199385b7f06b2c1559c02f55548501f0f19b5dfc99be23fe329d75967",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089853119000010/0000898531-19-000010-index.html"
+    },
+    "pt_half2019": {
+      "bytes": 6054744,
+      "retrieved_utc": "2026-12-31T00:26:57+00:00",
+      "sha256": "c1e34b4309881cd62d5b9e860d659f90fa8cc6a5059013f9801029220d7630f5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834420000497/fp0048559_ncsrs.htm"
+    },
+    "pt_half2019_index": {
+      "bytes": 40880,
+      "retrieved_utc": "2026-12-31T00:26:58+00:00",
+      "sha256": "b6d38d38935486ee621133e326428be20aca1f93ee1410dfbdb242219d5e1c37",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834420000497/0001398344-20-000497-index.html"
+    },
+    "pt_half2020": {
+      "bytes": 7412154,
+      "retrieved_utc": "2026-12-31T00:27:02+00:00",
+      "sha256": "ee12bc6237b0a06006c7ab2b4cbfa00323d3b2821160349148ca0cead67a93bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834421000213/fp0060499_ncsrs.htm"
+    },
+    "pt_half2020_index": {
+      "bytes": 46926,
+      "retrieved_utc": "2026-12-31T00:27:04+00:00",
+      "sha256": "9a09ad33df4de4179ab1e998aa2982e389537825a73918081b5ae337f282add0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000139834421000213/0001398344-21-000213-index.html"
+    },
+    "pt_k20150611": {
+      "bytes": 55910,
+      "retrieved_utc": "2026-12-31T00:19:55+00:00",
+      "sha256": "0ca41914a3a9e06394c1b15a10084300d3faa5fd4d1d1c5ed8cbf20ed4717a3a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418915002897/pacer-750_497k.htm"
+    },
+    "pt_k20150611_index": {
+      "bytes": 9025,
+      "retrieved_utc": "2026-12-31T00:23:47+00:00",
+      "sha256": "8b0c2505f486067ce8f95ab71f2b56efc34e7c493335aa95afa0bfac8b14a3c1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418915002897/0000894189-15-002897-index.html"
+    },
+    "pt_k20160831": {
+      "bytes": 51507,
+      "retrieved_utc": "2026-12-31T00:20:04+00:00",
+      "sha256": "e141185cdaf89c78e028c759de9d8f760bffdae82eab8e43a5e530d8d6f15453",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418916011663/pacer-750_497k.htm"
+    },
+    "pt_k20160831_index": {
+      "bytes": 9005,
+      "retrieved_utc": "2026-12-31T00:23:51+00:00",
+      "sha256": "ef10bcd9b4a06f17a40dfde3f4bc967e355f3527bf3b8d32f6780c4506ac47c8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418916011663/0000894189-16-011663-index.html"
+    },
+    "pt_k20170831": {
+      "bytes": 55388,
+      "retrieved_utc": "2026-12-31T00:20:15+00:00",
+      "sha256": "4c22b5c46ff5414fad3efe05ef4de70abf962163c2ab11647a941a15a735dcf0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418917004683/pacer-750_497k.htm"
+    },
+    "pt_k20170831_index": {
+      "bytes": 9305,
+      "retrieved_utc": "2026-12-31T00:23:54+00:00",
+      "sha256": "eeec0ef5603a95767ffb4b3472371ac760a581c4301b7561434727cf78d4beb6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418917004683/0000894189-17-004683-index.html"
+    },
+    "pt_k20171101": {
+      "bytes": 54708,
+      "retrieved_utc": "2026-12-31T00:20:19+00:00",
+      "sha256": "a80b2392e6c6fb9b5e6c97627f97d16d5a25aa592b04af596466da3653b6e3ff",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418917005858/pacer-uslgcap_497k.htm"
+    },
+    "pt_k20171101_index": {
+      "bytes": 9326,
+      "retrieved_utc": "2026-12-31T00:23:55+00:00",
+      "sha256": "b10e35922184a0e3f25e2d310205177bde713320523cfc15c19443d86be73eaa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418917005858/0000894189-17-005858-index.html"
+    },
+    "pt_k20180831": {
+      "bytes": 52761,
+      "retrieved_utc": "2026-12-31T00:20:39+00:00",
+      "sha256": "2f111ce92adce81a3281ab63efefe8963e7aacacb205217e63b6eb6428419df2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418918005043/pacer-trendlargecap_497k.htm"
+    },
+    "pt_k20180831_index": {
+      "bytes": 9338,
+      "retrieved_utc": "2026-12-31T00:24:00+00:00",
+      "sha256": "09d9249dddbe64267b62860b5e869ffad51e2611f1292936c708f8bf0c8cee8f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418918005043/0000894189-18-005043-index.html"
+    },
+    "pt_k20190830": {
+      "bytes": 63364,
+      "retrieved_utc": "2026-12-31T00:20:54+00:00",
+      "sha256": "c5703fd38146de17edab79199d152cd27786e5674f15dbb51325950e013d7fc8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418919006045/pacertrendpilotlargecap497k.htm"
+    },
+    "pt_k20190830_index": {
+      "bytes": 9405,
+      "retrieved_utc": "2026-12-31T00:24:04+00:00",
+      "sha256": "37e211f0e55692bb020ad0b2c51e27f66dc2f253ab3d36a059050cff501ed2df",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418919006045/0000894189-19-006045-index.html"
+    },
+    "pt_k20200831": {
+      "bytes": 69846,
+      "retrieved_utc": "2026-12-31T00:20:58+00:00",
+      "sha256": "c16539a4bb8c3a4b7fa60a6f46dea0afb51d77ec40a9b48090857f3f8ed9f5ee",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920007409/pacerptlcsummary.htm"
+    },
+    "pt_k20200831_index": {
+      "bytes": 9388,
+      "retrieved_utc": "2026-12-31T00:24:12+00:00",
+      "sha256": "5ee19eec1fb3afd3d162d472c4c03bb4016c26c338a627f9b8fc15025b6382c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920007409/0000894189-20-007409-index.html"
+    },
+    "pt_k20210831": {
+      "bytes": 60644,
+      "retrieved_utc": "2026-12-31T00:21:16+00:00",
+      "sha256": "afb85095b363947fbf53fb24c067da95f87311423941d43a73ca01e5a57515c4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000162828021017830/pacerptlcsummary.htm"
+    },
+    "pt_k20210831_index": {
+      "bytes": 9364,
+      "retrieved_utc": "2026-12-31T00:24:23+00:00",
+      "sha256": "0363d1d47a16639cc115bcda2dc15e0dcb87f02aca9f8cfc48bc428464527f78",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000162828021017830/0001628280-21-017830-index.html"
+    },
+    "pt_nc2019": {
+      "bytes": 237297,
+      "retrieved_utc": "2026-12-31T00:20:45+00:00",
+      "sha256": "235135cd6adc0a08a492a2919d1c4ca72a648469e6ef338ef4fd7cc74bed0f22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554919021172/primary_doc.xml"
+    },
+    "pt_nc2019_index": {
+      "bytes": 25809,
+      "retrieved_utc": "2026-12-31T00:21:56+00:00",
+      "sha256": "3e68c6898fb77da7d641a14b44ee2cda2adbcd1454aa0e9ef795d8be0ba559d7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554919021172/0001145549-19-021172-index.html"
+    },
+    "pt_nc2020": {
+      "bytes": 352454,
+      "retrieved_utc": "2026-12-31T00:20:56+00:00",
+      "sha256": "02f61d5dd28f61136b2f2374e897bc0980019bd7df3ac1b7ed802322cfae4944",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920040333/primary_doc.xml"
+    },
+    "pt_nc2020_index": {
+      "bytes": 33960,
+      "retrieved_utc": "2026-12-31T00:22:30+00:00",
+      "sha256": "d20a94037ea3ed155aa81c619a3956494e08c4dc49095506fbd98056ecabd9d0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920040333/0001145549-20-040333-index.html"
+    },
+    "pt_nc2020a": {
+      "bytes": 352627,
+      "retrieved_utc": "2026-12-31T00:20:59+00:00",
+      "sha256": "692a5c05b76e0082743cabf34d9cde2239019e600241eae21d50051d056be5df",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920055586/primary_doc.xml"
+    },
+    "pt_nc2020a_index": {
+      "bytes": 34315,
+      "retrieved_utc": "2026-12-31T00:21:58+00:00",
+      "sha256": "e2ddd2aa6764bee9318b8433bde5bfb107a441c21b49158993adab3338f3179b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920055586/0001145549-20-055586-index.html"
+    },
+    "pt_nc2021": {
+      "bytes": 403998,
+      "retrieved_utc": "2026-12-31T00:21:06+00:00",
+      "sha256": "d09f294a692da2e0ada0402c3bbeb08c703b1f4495f9a7aa53ab34b2f7123ff7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921041041/primary_doc.xml"
+    },
+    "pt_nc2021_index": {
+      "bytes": 67769,
+      "retrieved_utc": "2026-12-31T00:22:00+00:00",
+      "sha256": "5bf432a57d9ff37b0668cda681118578893e30f9ea8d7f583ec02132f6974ce8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921041041/0001145549-21-041041-index.html"
+    },
+    "pt_q20191031": {
+      "bytes": 479919,
+      "retrieved_utc": "2026-12-31T00:20:49+00:00",
+      "sha256": "dd86af2e43172e3577236830b150602b72d36f90894e04a6a3807d7b9aa05273",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554919054466/primary_doc.xml"
+    },
+    "pt_q20191031_index": {
+      "bytes": 8980,
+      "retrieved_utc": "2026-12-31T00:24:05+00:00",
+      "sha256": "84d93d7c4867e6e01905b3c23a3430e2170ac6a0606a04f2fc223f49a5e2ad69",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554919054466/0001145549-19-054466-index.html"
+    },
+    "pt_q20200131": {
+      "bytes": 475978,
+      "retrieved_utc": "2026-12-31T00:20:51+00:00",
+      "sha256": "33d0c53210719dddb893799780a01b8dcbe99ec4bd664303cfef3d42b0ac293b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920018802/primary_doc.xml"
+    },
+    "pt_q20200131_index": {
+      "bytes": 9294,
+      "retrieved_utc": "2026-12-31T00:24:07+00:00",
+      "sha256": "c6e72e4be3388877e226f80948be5cbb48319eb46331966221f90ba2c49a99b0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920018802/0001145549-20-018802-index.html"
+    },
+    "pt_q20200430": {
+      "bytes": 7951,
+      "retrieved_utc": "2026-12-31T00:20:53+00:00",
+      "sha256": "ba95361faad92ce4606c3390af74342e4c7e01696435d1fd472a8a224a5a530e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920039047/primary_doc.xml"
+    },
+    "pt_q20200430_index": {
+      "bytes": 8974,
+      "retrieved_utc": "2026-12-31T00:24:08+00:00",
+      "sha256": "39232e60c98f61ee0e6925191424e31869133abde763cb51caabe6e1d21d49bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920039047/0001145549-20-039047-index.html"
+    },
+    "pt_q20200731": {
+      "bytes": 479270,
+      "retrieved_utc": "2026-12-31T00:21:01+00:00",
+      "sha256": "816a7506f4e35dbc58e4f0550e5aabfefed9328466a4f78d2bd7c5416a5a1150",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920059341/primary_doc.xml"
+    },
+    "pt_q20200731_index": {
+      "bytes": 9295,
+      "retrieved_utc": "2026-12-31T00:24:13+00:00",
+      "sha256": "0065184aacb556c0735428e942f0c0cd9228db90bb6a89eee3171137d224ca57",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920059341/0001145549-20-059341-index.html"
+    },
+    "pt_q20201031": {
+      "bytes": 476032,
+      "retrieved_utc": "2026-12-31T00:21:15+00:00",
+      "sha256": "a977965337136fba82a6e3142ec79c9c6c06e60ee6e0554727e3263748aecc05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920077703/primary_doc.xml"
+    },
+    "pt_q20201031_index": {
+      "bytes": 8980,
+      "retrieved_utc": "2026-12-31T00:24:16+00:00",
+      "sha256": "028de6fca2dac7691baf0ae03027d52766a8c5ff9ae4793d7459e3b43a7e989b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554920077703/0001145549-20-077703-index.html"
+    },
+    "pt_q20210131": {
+      "bytes": 476320,
+      "retrieved_utc": "2026-12-31T00:21:07+00:00",
+      "sha256": "0d00e4bb9b86a45d03cbcd6cdad4ca47e7f6f4e87c7c90de3d8691d0e1217331",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921018876/primary_doc.xml"
+    },
+    "pt_q20210131_index": {
+      "bytes": 9294,
+      "retrieved_utc": "2026-12-31T00:24:18+00:00",
+      "sha256": "9bfd3da547124fc65e9743fb1c5a4d1887df5857f379f75ba55f2c8666bc7be0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921018876/0001145549-21-018876-index.html"
+    },
+    "pt_q20210430": {
+      "bytes": 475763,
+      "retrieved_utc": "2026-12-31T00:21:09+00:00",
+      "sha256": "17394aa8273b17ed4c29a9c0c8d64361926e6bdb9be3671cfc595afdaa845ae5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921039930/primary_doc.xml"
+    },
+    "pt_q20210430_index": {
+      "bytes": 8980,
+      "retrieved_utc": "2026-12-31T00:24:20+00:00",
+      "sha256": "50f7120bf1522be61d8c40e3e6e0fc65a11d50ecc5cb00b67874fd8859babafa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921039930/0001145549-21-039930-index.html"
+    },
+    "pt_q20210731": {
+      "bytes": 477944,
+      "retrieved_utc": "2026-12-31T00:21:18+00:00",
+      "sha256": "55501d1d90715df7edf568e3b7b4543c04311ead1f123c9a1cf8ef49f7cf3182",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921058794/primary_doc.xml"
+    },
+    "pt_q20210731_index": {
+      "bytes": 9295,
+      "retrieved_utc": "2026-12-31T00:24:26+00:00",
+      "sha256": "81d74608f9171437a03c261ad0effaba36c8c5cb0b4ecf48bbb632c9f3499bcf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921058794/0001145549-21-058794-index.html"
+    },
+    "pt_q20211031": {
+      "bytes": 476478,
+      "retrieved_utc": "2026-12-31T00:21:26+00:00",
+      "sha256": "4ccacf442abe45d19f759cc435b036154410e298b4e69e76e23c5b8cc0bab4fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921077890/primary_doc.xml"
+    },
+    "pt_q20211031_index": {
+      "bytes": 8974,
+      "retrieved_utc": "2026-12-31T00:24:28+00:00",
+      "sha256": "bbf239e357210a48187002c00ff75d3240ccf24915ddffdd07ef176f4ff98882",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000114554921077890/0001145549-21-077890-index.html"
+    },
+    "pt_rbs162": {
+      "bytes": 1088,
+      "retrieved_utc": "2026-12-31T00:21:29+00:00",
+      "sha256": "8d10735b16621ad1d70b62ef470bd9321d494217c4c4a89bdf8c31ba11e39c7c",
+      "url": "https://www.sec.gov/Archives/edgar/data/897878/000114336215000162/primary_doc.xml"
+    },
+    "pt_rbs2010": {
+      "bytes": 1087461,
+      "retrieved_utc": "2026-12-31T00:22:17+00:00",
+      "sha256": "ef0eb9c536da05762a8baef461eb1d8b4bc0566d563a264bf2ba8649b1665975",
+      "url": "https://www.sec.gov/Archives/edgar/data/897878/000095010310003659/dp20231_424b5.htm"
+    },
+    "pt_rbs2012b": {
+      "bytes": 1203078,
+      "retrieved_utc": "2026-12-31T00:22:22+00:00",
+      "sha256": "25fb5da4e186bc73b000609c95bfe8e9225ff3269100ffd4711f9cbb557ac981",
+      "url": "https://www.sec.gov/Archives/edgar/data/729153/000095010312006665/dp34799_424b5-trnd.htm"
+    },
+    "pt_s20201015": {
+      "bytes": 22503,
+      "retrieved_utc": "2026-12-31T00:21:02+00:00",
+      "sha256": "08a87f0a2997c37f1d09c184c3702a88fd141b30bc80728bf7f8caddebcadbfc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920008361/pacertrendpilot497eind.htm"
+    },
+    "pt_s20201015_index": {
+      "bytes": 13333,
+      "retrieved_utc": "2026-12-31T00:24:15+00:00",
+      "sha256": "669c4a885354c866523b616a9c3fb07c261467fb52dac22b23bd2b0605d815c2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920008361/0000894189-20-008361-index.html"
+    },
+    "pt_sai2019": {
+      "bytes": 5296729,
+      "retrieved_utc": "2026-12-31T00:22:59+00:00",
+      "sha256": "cefb555f398d8f531206d8f47ec9365dfbe0856045f6b9cac6f50ce5c28b9eaf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418919005887/pacer2019annualupdate485doc.htm"
+    },
+    "pt_sai2019_index": {
+      "bytes": 44219,
+      "retrieved_utc": "2026-12-31T00:24:30+00:00",
+      "sha256": "d0a8d4cd12aa3b524bdb9cd91ef3e1676c57661f0483e2a73407f3654e6bb00d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418919005887/0000894189-19-005887-index.html"
+    },
+    "pt_sai2020": {
+      "bytes": 6638933,
+      "retrieved_utc": "2026-12-31T00:22:55+00:00",
+      "sha256": "5fd6ff8f85845a878838e97f1a8cdaafea16c8f91451bcfecd35cc8aca02ba7b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920007111/ck0001616668-20200430.htm"
+    },
+    "pt_sai2020_index": {
+      "bytes": 52808,
+      "retrieved_utc": "2026-12-31T00:24:31+00:00",
+      "sha256": "8a1e62e79b6d3107531962e01b4a5509fb4167fde468b3bffaf7ea79c50537c6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418920007111/0000894189-20-007111-index.html"
+    },
+    "pt_sai2021": {
+      "bytes": 5675902,
+      "retrieved_utc": "2026-12-31T00:22:50+00:00",
+      "sha256": "0bbac3b641fd43a07e4c173693a32c7794ccee831130fe4e86e955a3360e6881",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418921006008/ck0001616668-20210430.htm"
+    },
+    "pt_sai2021_index": {
+      "bytes": 57689,
+      "retrieved_utc": "2026-12-31T00:24:33+00:00",
+      "sha256": "ff002e10135c3621aa47efaf9f7cc1e8f8dbb50a95d741ce24af218bfba7b362",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418921006008/0000894189-21-006008-index.html"
+    },
+    "pt_trnd2019": {
+      "bytes": 71887,
+      "retrieved_utc": "2026-12-31T00:23:00+00:00",
+      "sha256": "7169bc0316e6d8f1cdd2d579fb8d4eead948e7cdee6fd5edca7fc5043b8d3d6c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1616668/000089418919002627/pft-fof_497k.htm"
+    },
+    "pt_trnd_6k": {
+      "bytes": 22663,
+      "retrieved_utc": "2026-12-31T00:18:51+00:00",
+      "sha256": "f5d6df82bcd0df6232ededa747687e28f3ee0fa175d434e9fee1006c1b1e03a4",
+      "url": "https://www.sec.gov/Archives/edgar/data/844150/000095010315004947/dp57252_6k.htm"
     },
     "pub_mom_Asia_Pacific_ex_Japan_cells": {
       "bytes": 29338,

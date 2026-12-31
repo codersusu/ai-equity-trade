@@ -277,7 +277,53 @@ def profit_inputs():
         yield key + "_10k", urljoin(index, doc)
 
 
+# Historical PTLC disclosures. K = 497K, s = supplement, q = N-PORT,
+# ann = N-CSR, nc = N-CEN, sai = annual registration statement.
+PTLC_FILINGS = {
+    # Six-month reports are a predeclared follow-up, not part of the initial case.
+    "pt_half2018": ("0000898531-19-000010", "petf-ncsrs.htm"),
+    "pt_half2019": ("0001398344-20-000497", "fp0048559_ncsrs.htm"),
+    "pt_half2020": ("0001398344-21-000213", "fp0060499_ncsrs.htm"),
+    "pt_k20150611": ("0000894189-15-002897", "pacer-750_497k.htm"),
+    "pt_ann2016": ("0000898531-16-000865", "petf-ncsra.htm"),
+    "pt_k20160831": ("0000894189-16-011663", "pacer-750_497k.htm"),
+    "pt_ann2017": ("0000898531-17-000342", "petf-ncsra.htm"),
+    "pt_k20170831": ("0000894189-17-004683", "pacer-750_497k.htm"),
+    "pt_k20171101": ("0000894189-17-005858", "pacer-uslgcap_497k.htm"),
+    "pt_ann2018": ("0000898531-18-000378", "petf-ncsra.htm"),
+    "pt_ann2018a": ("0000898531-18-000414", "petf-ncsraa.htm"),
+    "pt_k20180831": ("0000894189-18-005043", "pacer-trendlargecap_497k.htm"),
+    "pt_ann2019": ("0001398344-19-011668", "fp0042510_ncsr.htm"),
+    "pt_nc2019": ("0001145549-19-021172", "primary_doc.xml"),
+    "pt_k20190830": ("0000894189-19-006045", "pacertrendpilotlargecap497k.htm"),
+    "pt_q20191031": ("0001145549-19-054466", "primary_doc.xml"),
+    "pt_q20200131": ("0001145549-20-018802", "primary_doc.xml"),
+    "pt_q20200430": ("0001145549-20-039047", "primary_doc.xml"),
+    "pt_ann2020": ("0001398344-20-013455", "fp0054195_ncsr.htm"),
+    "pt_nc2020": ("0001145549-20-040333", "primary_doc.xml"),
+    "pt_k20200831": ("0000894189-20-007409", "pacerptlcsummary.htm"),
+    "pt_nc2020a": ("0001145549-20-055586", "primary_doc.xml"),
+    "pt_q20200731": ("0001145549-20-059341", "primary_doc.xml"),
+    "pt_s20201015": ("0000894189-20-008361", "pacertrendpilot497eind.htm"),
+    "pt_q20201031": ("0001145549-20-077703", "primary_doc.xml"),
+    "pt_q20210131": ("0001145549-21-018876", "primary_doc.xml"),
+    "pt_q20210430": ("0001145549-21-039930", "primary_doc.xml"),
+    "pt_ann2021": ("0001398344-21-014146", "fp0066631_ncsr.htm"),
+    "pt_nc2021": ("0001145549-21-041041", "primary_doc.xml"),
+    "pt_k20210831": ("0001628280-21-017830", "pacerptlcsummary.htm"),
+    "pt_q20210731": ("0001145549-21-058794", "primary_doc.xml"),
+    "pt_q20211031": ("0001145549-21-077890", "primary_doc.xml"),
+    "pt_sai2019": ("0000894189-19-005887", "pacer2019annualupdate485doc.htm"),
+    "pt_sai2020": ("0000894189-20-007111", "ck0001616668-20200430.htm"),
+    "pt_sai2021": ("0000894189-21-006008", "ck0001616668-20210430.htm"),
+}
+
 URLS = {
+    "pt_rbs2010": f"{SEC}/data/897878/000095010310003659/dp20231_424b5.htm",
+    "pt_rbs2012b": f"{SEC}/data/729153/000095010312006665/dp34799_424b5-trnd.htm",
+    "pt_trnd_6k": f"{SEC}/data/844150/000095010315004947/dp57252_6k.htm",
+    "pt_rbs162": f"{SEC}/data/897878/000114336215000162/primary_doc.xml",
+    "pt_trnd2019": f"{SEC}/data/1616668/000089418919002627/pft-fof_497k.htm",
     **dict(profit_inputs()),
     **{
         f"qqq_annual_{y}": f"{SEC}/data/1067839/{a.replace('-', '')}/{f}"
@@ -488,6 +534,11 @@ URLS = {
     "penney_8k": f"{SEC}/data/1166126/000119312521023867/d123081d8k.htm",
     "hertz_8k": f"{SEC}/data/1657853/000110465921089858/tm2121430d1_8k.htm",
 }
+
+
+for label, (acc, file) in PTLC_FILINGS.items():
+    URLS[label] = f"{SEC}/data/1616668/{acc.replace('-', '')}/{file}"
+    URLS[label + "_index"] = filing_index(1616668, acc)
 
 
 for label, acc in MOMENTUM_REPORTS.items():

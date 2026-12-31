@@ -35,6 +35,7 @@ from . import (
     profit_review,
     settlement,
     stress,
+    trend_fund,
     valuation,
 )
 from .sources import CACHE, REFERENCE, URLS, fetch, inputs, require, save_json
@@ -75,6 +76,7 @@ def evaluate(index):
             "paired_nav_unit_checks": fund_units.audit(files),
             "momentum_fund_directory": fund_benchmarks.audit(files),
             "momentum_fund_holdings": momentum_holdings.audit(files),
+            "large_cap_trend_fund": trend_fund.audit(files),
             "tse_dec_2019": jpx,
             "market_clocks": timing,
             "overseas_review_clock": overseas.audit(files),
