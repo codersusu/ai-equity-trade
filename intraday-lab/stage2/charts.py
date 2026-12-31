@@ -268,6 +268,66 @@ def persistence(out, periods=None):
     save(fig, out, "selection.png")
 
 
+def triples(out):
+    """Same annualized scales, colour-restricted highlighting, no data-dependent pruning."""
+    data = pd.read_csv(TEST/"trio_paths.csv.gz")
+    selected = pd.read_csv(HOME/"trio_choice.csv").set_index("family").basket
+    windows = ["develop", "validate", "test"]
+    groups = [("replace", "替换   /   任意三只同涨，买其中最强者"),
+              ("add", "追加   /   原三只同涨，再从六只里择强")]
+    days = np.array([1258, 756, 813])
+    total = data.pivot(index="basket", columns="window", values="total_pct")[windows]
+    annual = np.expm1(np.log1p(total/100)*(252/days))*100
+    assert annual.shape == (16279, 3) and np.isfinite(annual).all().all()
+    assert annual.to_numpy().min() > -20
+    fig = new((12.6, 8.15))
+    label(fig, .035, .951, "换三只基金，开发期的盈利延续到了留出期吗？", 18.5, INK, True)
+    label(fig, .035, .891, "每个点是一份名单。横轴为 2015–2019 年费后净年化，纵轴为 2023 年至 2026 年一季度净年化。", 11.3, MUTED)
+    for j, (mode, title) in enumerate(groups):
+        x = .075+.493*j
+        z = annual.loc[annual.index.str.startswith(mode+".")]
+        a = fig.add_axes([x, .177, .393, .607])
+        a.set_aspect("equal")
+        for axis in (a.xaxis, a.yaxis):
+            axis.set_major_formatter(FuncFormatter(lambda v, p: f"{v:g}%".replace("-", "−")))
+            axis.set_ticks([-10, -5, 0, 5, 10])
+        a.set_xlim(-14, 11)
+        a.set_ylim(-14, 11)
+        assert z[["develop", "test"]].min().min() > -14 and z[["develop", "test"]].max().max() < 11
+        a.grid(color=GRID, lw=.5)
+        a.tick_params(labelsize=9.4, pad=5)
+        a.axhline(0, color=MID, lw=1.1)
+        a.axvline(0, color=MID, lw=1.1)
+        a.plot([-14, 11], [-14, 11], ls=(0, (3, 3)), color=MID, lw=.8)
+        a.set_axisbelow(True)
+        positive = z.gt(0.).all(axis=1)
+        assert positive.sum() == (14 if mode == "replace" else 0)
+        a.scatter(z.develop, z.test, s=5.8, alpha=.18, color="#426386", edgecolors="none", zorder=2)
+        if positive.any():
+            good = z.loc[positive]
+            a.scatter(good.develop, good.test, s=29, color=OBS, edgecolors="white", lw=.38, zorder=4)
+        choice = z.loc[selected.at[mode]]
+        a.scatter(choice.develop, choice.test, marker="D", s=69, color=MINUS,
+                  edgecolors="white", lw=1., zorder=5)
+        label(fig, x-.027, .824, title, 11.8, INK, True)
+        label(fig, x+.393, .824, f"{len(z):,} 种", 11.0, NAVY, True, "right")
+        counts = 0
+        for posx, posy, description in [(False, True, "留出转盈"), (True, True, "两段均赚"),
+                                       (False, False, "两段均亏"), (True, False, "留出转亏")]:
+            yes = (z.develop.gt(0) == posx) & (z.test.gt(0) == posy)
+            n = yes.sum()
+            counts += int(n)
+            a.text(10.55 if posx else -13.6, 9.72 if posy else -12.64,
+                   f"{description}   {n:,}", color=INK, fontsize=10.4,
+                   fontproperties=letter(True), ha="right" if posx else "left", va="center",
+                   bbox=dict(facecolor="white", alpha=.85, edgecolor="none", pad=1.8))
+        assert counts == len(z)
+    label(fig, .035, .09, "绿色圆点   开发、验证和留出三段均盈利的 14 组", 10.8, OBS, True)
+    label(fig, .508, .09, "棕色菱形   按开发期净夏普选定的名单", 10.8, MINUS, True)
+    label(fig, .035, .039, "斜虚线表示两段净年化相同。四角数字只比较开发和留出。验证期为 2020–2022 年。各名单共享成分，校正时保留同日相关性。", 10, MUTED)
+    save(fig, out, "triples.png")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--out", type=Path, default=OUT)
@@ -277,3 +337,4 @@ if __name__ == "__main__":
     intervals(options.out, ranks=True)
     availability(options.out)
     persistence(options.out)
+    triples(options.out)
