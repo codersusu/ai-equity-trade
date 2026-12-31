@@ -38,7 +38,7 @@ def targets():
     return frame, unique
 
 
-def scan(source, meta):
+def scan(source, meta, *, folder=CACHE):
     frames, unique = targets()
     wanted = dict(zip(unique.accession, unique.date, strict=True))
     found, exceptions = set(), {}
@@ -73,16 +73,16 @@ def scan(source, meta):
     joined = frames.merge(unique, validate="m:1")
     counts = joined.groupby(["kind", joined.date.str[:4]]).agg(records=("accession", "size"),
         matched=("observed", "sum"), flagged=("unusual", "sum")).reset_index()
-    counts.to_csv(CACHE/"owner_coverage.csv", index=False)
+    counts.to_csv(folder/"owner_coverage.csv", index=False)
     print(counts.to_string(index=False), flush=True)
     print(len(found), "found", len(exceptions), "exceptions", flush=True)
     tmp = pd.DataFrame([(k, *v) for k, v in exceptions.items()],
                      columns=["accession", "sec_filed", "sec_when", "local"])
     tmp = tmp.merge(unique[["accession", "date", "cik"]], validate="1:1").sort_values("accession")
-    tmp.to_csv(CACHE/"owner_exceptions.csv", index=False)
-    unique[~unique.observed].to_csv(CACHE/"owner_missing.csv", index=False)
+    tmp.to_csv(folder/"owner_exceptions.csv", index=False)
+    unique[~unique.observed].to_csv(folder/"owner_missing.csv", index=False)
     meta.update(targets=for_print, matched=len(found), exceptions=len(exceptions))
-    (CACHE/"owner_meta.json").write_text(json.dumps(meta, indent=2))
+    (folder/"owner_meta.json").write_text(json.dumps(meta, indent=2))
 
 
 def check(download):

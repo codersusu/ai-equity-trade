@@ -277,6 +277,14 @@ N.up 看前一完整交易日 16:00 到当日 09:15 之间由 SEC 受理的 8-K 
 
 **登记日也会比受理更早。** 反查发现 [15 条](results/test/publication_prior.csv)登记日早于受理日，其中 10 条早一天、3 条早三天、2 条早四天。逐份核对表头后，两列均与 SEC 页面一致，原因没有定论。主时段 9 条中有 3 条通过流动性门槛，全部 15 条均不在这次重排与邻近阈值检查的下单集合中。始终等到受理后才允许使用，没有按登记日提前交易。
 
+### 如果明天重下同一份 SEC 文件，会得到同样的历史吗？
+
+[两份实际下载的目录](sec_versions.csv)只隔约 7 小时，压缩包大小与校验值已经不同。把 2014 年 10 月至 2026 年 4 月 4 日的 8-K、10-Q、10-K 按发行人、申报号、登记日、受理时间、表单、项目及主文件名逐行规范化，再排序比较，1,146,677 行连同重复行完全相同。984,221 份持股申报的覆盖数、71 份时间例外和 13 份缺失的清单也一致。这只能确认抽取的字段和分类，不能推出所有原文、所有持股人的受理时刻或以后的数据版本都不会变。
+
+同期发行人目录虽都是 76,883 行，却有 [5 个标识的资料改变](sec_identity_changes.csv)。其中 4 个代码字段改变，3 个涉及代码集合变化，另 1 个只是排序。五家中仅一家出现在这里的六段披露候选中，合计 43 个股日。没有一家进入主时段三条 2.02 规则的基准成交。历史筛选用当时已经提交的代码关联，不用下载日的公司名称和交易代码。
+
+在登记日口径下，2015 年至 2026 年一季度有 206,935 行含 2.02。去掉同一条完全重复的申报后为 206,934 份。对照信号源，3,120 份没有记录，其中只有 [2 份](results/recovered.csv)在整个历史上出现过代码关联。换用受理年份汇总还会造成[四条边界差异](sec_boundaries.csv)。一条在 2023 年末受理、2024 年初登记，只改变年度分布。另外三条在 2026 年 3 月 31 日晚受理、4 月 1 日登记，当季已经不能据此交易。
+
 ### 后续两个财报季
 
 主分钟档止于 3 月底。采用另一来源的历史五分钟快照，7 至 8 月共 43 个交易日，9 月 1 日至 12 月 22 日共 79 个。每段从 3 万美元重新开始。沿用信号，09:50 入场、15:55 出场。延迟改为 09:55 入场、出场不变。7 至 8 月冻结在一季度身份表，后续分批换用二、三季度资料。缺少从 4 月连续跟到 6 月的同口径数据。两段均为看过主结果后的检验，频率、数据源和投资范围也有差别，不拼接、不给短样本年化。
@@ -558,6 +566,8 @@ python reproduce_stage.py full --download --out .cache/rebuilt-full
 - 若已在本机完成 `primary` 并保留 `.cache/runs/` 内的[11 张本地决策与成交表](local_run.sha256)，可在 `full` 命令后加 `--from-primary .cache/rebuilt-primary`。先核对 11 张表和完整的 55 个主输出文件。只将后者复制到新的输出目录，并在新位置复算准入。换机器或清理过中间文件时请省略这个选项，直接运行完整流程。五项盘初检验[共用一次按月读入](replay_mornings.py)，仍分别做条件筛选和资金记账。可单独运行 [news_pools.py](news_pools.py)、[gap_edges.py](gap_edges.py)、[opening_capacity.py](opening_capacity.py)、[availability.py](availability.py)、[pool_components.py](pool_components.py)，用 `--out` 指向已有所需对照的重建副本。
 - 公开文件的人工标注和滚动快照按取证时的输入冻结。要另查原件，可用 `python notices.py --fetch`（系统需 pdftotext）、`python clock_audit.py --download`、`python document_check.py --download` 和 `python threshold_check.py --download`。[SEC 夜间 ZIP](results/sec_meta.json)会替换，逐日新版本不能充当前一版。个别时钟例外可按[持股文件地址](owner_review.csv)和[业绩文件地址](results/filing_conflicts.csv)逐一检查。
 - 取数目录、原始 SHA-256 和缩减档摘要见[分钟与公告](hf_inputs.csv)、[分钟核查](minute_audit.csv)、[ETF 日线](etf_inputs.csv)、[小时线](hourly_inputs.csv)、[个股日线](stock_daily_input.json)、[申报](insider_inputs.csv)、[财报](financial_inputs.csv)、[历史普通股名单](midas_inputs.csv)、[执行质量](quality_inputs.csv)、[中间文件](cache_inputs.csv)、[验证成交](validation_print_inputs.csv)、[留出成交](print_inputs.csv)、[四处成交](venue_inputs.csv)。日线与小时线按取用字段规范化后校验。上游撤档、修订、重新打包或软件版本改变都可能阻断复建。应找回原快照或另建版本，不要覆盖原指纹。原行情、完整申报文本、个人信息和本地缓存不再分发。
+
+**SEC 文件版本。** `python3 -I -S verify_sec.py` 不联网，核对十份归档证据间的数量、时钟、金额、覆盖和例外关系。它不能还原未分发的原件。另备[版本复查脚本](sec_history.py)。在主试验的本地季度缩减档与公告数据准备好后，可用 `python sec_history.py --zip /path/to/submissions.zip --reverse` 读取已有批量档，也可用 `python sec_history.py --download --reverse --pages` 另取 SEC 当前版本并核对 6 份异常申报原页。这是可选原件核查，需要额外约 1.59 GB 传输和数 GB 内存。只保留输出的临时核查目录。后一次用 `--previous 先前目录` 可对照发行人代码，用 `--observations 核查目录` 可复用已处理的版本。版本不同会列出各项摘要差异，若原登记数量或反向覆盖发生变化，核对会失败，不替换原研究依据。
 
 ### 输入证据索引
 
