@@ -1,0 +1,241 @@
+{
+  "2010_one_to_2020_ten": {
+    "bounds": {
+      "100pct": {
+        "known_hits": 0,
+        "max_count": 2597,
+        "min_count": 0
+      },
+      "50pct": {
+        "known_hits": 0,
+        "max_count": 2597,
+        "min_count": 0
+      },
+      "known": 1959,
+      "start": 4556,
+      "unknown": 2597
+    },
+    "earlier_one_year": {
+      "0_to_10": {
+        "start": 1611,
+        "status": {
+          "class_absent": 30,
+          "matched": 559,
+          "no_dated_one_year": 225,
+          "no_eligible_scn": 84,
+          "series_absent": 713
+        }
+      },
+      "10_to_20": {
+        "start": 1763,
+        "status": {
+          "class_absent": 26,
+          "matched": 818,
+          "no_dated_one_year": 213,
+          "no_eligible_scn": 71,
+          "no_ten_in_first_dated": 2,
+          "series_absent": 633
+        }
+      },
+      "20_to_50": {
+        "start": 829,
+        "status": {
+          "class_absent": 8,
+          "matched": 422,
+          "no_dated_one_year": 109,
+          "no_eligible_scn": 36,
+          "series_absent": 254
+        }
+      },
+      "50_plus": {
+        "start": 11,
+        "status": {
+          "matched": 6,
+          "series_absent": 5
+        }
+      },
+      "below_zero": {
+        "start": 342,
+        "status": {
+          "class_absent": 4,
+          "matched": 154,
+          "no_dated_one_year": 33,
+          "no_eligible_scn": 23,
+          "series_absent": 128
+        }
+      }
+    },
+    "earlier_ten_year": {
+      "false": {
+        "start": 2235,
+        "status": {
+          "class_absent": 30,
+          "matched": 983,
+          "no_dated_one_year": 247,
+          "no_eligible_scn": 80,
+          "no_ten_in_first_dated": 2,
+          "series_absent": 893
+        }
+      },
+      "true": {
+        "start": 2321,
+        "status": {
+          "class_absent": 38,
+          "matched": 976,
+          "no_dated_one_year": 333,
+          "no_eligible_scn": 134,
+          "series_absent": 840
+        }
+      }
+    },
+    "labels_among_strict": {
+      "class": {
+        "different": 637,
+        "same": 1322
+      },
+      "series": {
+        "different": 952,
+        "same": 1007
+      },
+      "ticker": {
+        "blank_at_start": 162,
+        "both_blank": 508,
+        "different": 45,
+        "same": 1244
+      }
+    },
+    "other_year_representative": {
+      "different_class": 222,
+      "exact": 1793,
+      "selected_without_ten": 13,
+      "series_not_selected": 2528
+    },
+    "start": 4556,
+    "status": {
+      "class_absent": 68,
+      "matched": 1959,
+      "no_dated_one_year": 580,
+      "no_eligible_scn": 214,
+      "no_ten_in_first_dated": 2,
+      "series_absent": 1733
+    },
+    "strict_match_by_other_choice": {
+      "different_class": 156,
+      "exact": 1793,
+      "selected_without_ten": 10
+    }
+  },
+  "2020_ten_to_2010_one": {
+    "labels_among_strict": {
+      "class": {
+        "different": 639,
+        "same": 1312
+      },
+      "series": {
+        "different": 955,
+        "same": 996
+      },
+      "ticker": {
+        "blank_at_end": 156,
+        "both_blank": 488,
+        "different": 46,
+        "same": 1261
+      }
+    },
+    "other_year_representative": {
+      "different_class": 222,
+      "exact": 1793,
+      "series_not_selected": 2464
+    },
+    "start": 4479,
+    "status": {
+      "class_absent": 82,
+      "matched": 1951,
+      "no_dated_one_year": 1730,
+      "no_eligible_scn": 110,
+      "registrant_mismatch": 3,
+      "series_absent": 603
+    },
+    "strict_match_by_other_choice": {
+      "different_class": 158,
+      "exact": 1793
+    }
+  },
+  "interpretation": "Two filing years. Absence of a report is not fund death, zeros or known underperformance. Matches do not establish economic continuity or availability to retail investors.",
+  "plan_sha256": "cbc5b163e1df497a5e9cea15542ccae7881ab3e273516f5010517a8bc0e91ece",
+  "reference_sha256": "eaa7433a8483d71d5388ac7a0fc37adf1281d33164b190012867596e034e5ca4",
+  "scn": {
+    "all": {
+      "2011_to_2021": {
+        "pair_absent_series_absent": 11211,
+        "pair_absent_series_present": 2339,
+        "same_pair": 15314,
+        "same_pair_with_common_cik": 15290,
+        "same_series": 6177,
+        "same_series_with_common_cik": 6169,
+        "start": {
+          "invalid_class_given_series": 0,
+          "invalid_series": 0,
+          "pairs": 28864,
+          "pairs_with_several_registrants": 575,
+          "rows": 40412,
+          "series": 10564,
+          "series_with_several_registrants": 152
+        }
+      },
+      "2021_to_2011": {
+        "pair_absent_series_absent": 14673,
+        "pair_absent_series_present": 4313,
+        "same_pair": 15314,
+        "same_pair_with_common_cik": 15290,
+        "same_series": 6177,
+        "same_series_with_common_cik": 6169,
+        "start": {
+          "invalid_class_given_series": 0,
+          "invalid_series": 0,
+          "pairs": 34300,
+          "pairs_with_several_registrants": 1023,
+          "rows": 55911,
+          "series": 12454,
+          "series_with_several_registrants": 383
+        }
+      }
+    },
+    "eligible": {
+      "2011_to_2021": {
+        "pair_absent_series_absent": 12985,
+        "pair_absent_series_present": 1987,
+        "same_pair": 13148,
+        "same_pair_with_common_cik": 13148,
+        "same_series": 5382,
+        "same_series_with_common_cik": 5382,
+        "start": {
+          "invalid_class_given_series": 0,
+          "invalid_series": 0,
+          "pairs": 28120,
+          "pairs_with_several_registrants": 0,
+          "rows": 38496,
+          "series": 10266,
+          "series_with_several_registrants": 0
+        }
+      },
+      "2021_to_2011": {
+        "pair_absent_series_absent": 12708,
+        "pair_absent_series_present": 3630,
+        "same_pair": 13148,
+        "same_pair_with_common_cik": 13148,
+        "same_series": 5382,
+        "same_series_with_common_cik": 5382,
+        "start": {
+          "invalid_class_given_series": 0,
+          "invalid_series": 0,
+          "pairs": 29486,
+          "pairs_with_several_registrants": 0,
+          "rows": 43115,
+          "series": 10973,
+          "series_with_several_registrants": 0
+        }
+      }
+    }
+  }
+}

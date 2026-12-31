@@ -1,0 +1,12 @@
+{
+  "follows": "R1-RR-continuity",
+  "status": "A post-result check, separate from the disclosure audit. The 4,556 starting reports lost 1,733 series and 68 more classes before any date or value tests. Past checks used the 2019-2021 SEC class directories to study 48 ETF classes, selected funds and collisions, not the broad RR cohort.",
+  "question": "Can the already archived SEC Series and Class Report give a counterexample to treating either absence from an annual prospectus sample or a surviving ticker as known fund survival?",
+  "inputs": ["series_2019","series_2020","series_2021"],
+  "dates": "Use only the frozen 2019-07-09, 2020-07-13, 2021-07-12 CSV editions. The published file dates can fall months before or after individual filings. Never infer the precise effective date of a fund closure. No new extraction of RR numbers, market data, or strategy calculation.",
+  "checks": [
+    "For all 4,556 earlier one-year representatives, count exact same-CIK-series-class presence at each published snapshot and joint presence patterns. Also check how often the early series alone is present when the pair is not. Preserve malformed and conflicting records. Cross-tab by first RR failure, including matched cases. Preserve same-ID appearances after an intervening miss. Count earlier series and pairs missing from the later annual RR table but present in at least one of the later directories and in the last one.",
+    "Use only the 2011 SCN ticker on the frozen representative record. Count nonblank and unique tickers, normalized only by case and whitespace. Compare exact ID linkage to requiring the ticker to match in the 2021 directory. Report blank, unavailable, multiple, wrong-identity-only, and correct-only matches separately. Count all later IDs associated with such strings before any provider mapping, delisted filtering or manual correction. Do not select any instrument by ticker.",
+    "Use the same identity checks on the 4,479 later ten-year selections as a time-alignment control. No liquidation, continuity, performance, fill or investability estimates. Stop after three directory comparisons and an independent recomputation."
+  ]
+}

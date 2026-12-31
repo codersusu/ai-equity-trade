@@ -200,7 +200,8 @@ def numeric_facts(z, approved, labels, end):
     return (dict(raw), dict(reasons)), facts, benchmarks, bars, newest
 
 
-def choose(end, approved, years, facts, benchmarks, bars, newest):
+def choose(end, approved, years, facts, benchmarks, bars, newest, *, class_trace=None):
+    """Keep the original sampling rule even when tracing eligible class alternatives."""
     reasons = Counter()
     duplicate = Counter()
     candidates = defaultdict(list)
@@ -225,6 +226,8 @@ def choose(end, approved, years, facts, benchmarks, bars, newest):
             continue
         ready += len(eligible)
         reasons["eligible_doc"] += 1
+        if class_trace is not None:
+            class_trace.extend((approved[a], s, doc, c, obs) for c, obs in eligible.items())
         cl = min(eligible)
         peers = {h: [v[h].value for v in eligible.values() if h in v] for h in (1, 5, 10)}
         market = {}
@@ -252,7 +255,7 @@ def choose(end, approved, years, facts, benchmarks, bars, newest):
     }, records
 
 
-def sample(path, archive):
+def sample(path, archive, *, class_trace=None):
     require(archive in ARCHIVES, "out of scope")
     end = str(int(archive) - 1)
     with ZipFile(path) as z:
@@ -262,7 +265,9 @@ def sample(path, archive):
         filings, approved, labels = documents(z, archive)
         years = named_years(z)
         (raw, counts), facts, benchmarks, bars, newest = numeric_facts(z, approved, labels, end)
-    docs, records = choose(end, approved, years, facts, benchmarks, bars, newest)
+    docs, records = choose(
+        end, approved, years, facts, benchmarks, bars, newest, class_trace=class_trace
+    )
     return {
         "year_end": int(end),
         "filing_partition": filings,
