@@ -106,6 +106,7 @@
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/5e32bcaa5903c6ed4029ce1e4738faf35ea2d686", "kind": "git_revision", "commit": "5e32bcaa5903c6ed4029ce1e4738faf35ea2d686"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/6193fac001630559b9f15a03b6ff1b9bf8db7acb", "kind": "git_revision", "commit": "6193fac001630559b9f15a03b6ff1b9bf8db7acb"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/71546f64fd5cbeb9ee4a337f941d64ce43db0251", "kind": "git_revision", "commit": "71546f64fd5cbeb9ee4a337f941d64ce43db0251"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/72fa2eec69072c1560892a5ea51977ae542b417d", "kind": "git_revision", "commit": "72fa2eec69072c1560892a5ea51977ae542b417d"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/7453a0e046d93d580d794052266d9590e0d0b22d", "kind": "git_revision", "commit": "7453a0e046d93d580d794052266d9590e0d0b22d"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/76881ab49b2ba07563a1737069483fb1d83ad615", "kind": "git_revision", "commit": "76881ab49b2ba07563a1737069483fb1d83ad615"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/7758262a52cba6b301031421d8ec6986ecaee8ae", "kind": "git_revision", "commit": "7758262a52cba6b301031421d8ec6986ecaee8ae"}
@@ -144,11 +145,14 @@
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/f2dd9178cf1faf7a9157dc49009d5488866210e4", "kind": "git_revision", "commit": "f2dd9178cf1faf7a9157dc49009d5488866210e4"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/f4741e3242e614ecc9e26237294d233665721163", "kind": "git_revision", "commit": "f4741e3242e614ecc9e26237294d233665721163"}
 {"url": "https://github.com/codersusu/ai-equity-trade/commit/f8834ac332cc22ae5441978f4bf94570f0319e4d", "kind": "git_revision", "commit": "f8834ac332cc22ae5441978f4bf94570f0319e4d"}
+{"url": "https://github.com/codersusu/ai-equity-trade/commit/fa390160a01638450f499e06b9b338cb59fab4e7", "kind": "git_revision", "commit": "fa390160a01638450f499e06b9b338cb59fab4e7"}
 {"url": "https://github.com/gerrymanoim/exchange_calendars/blob/eb6e13dbd430ab3dfc9770d19a419defa99b626f/exchange_calendars/exchange_calendar_xtse.py", "kind": "git_revision", "commit": "eb6e13dbd430ab3dfc9770d19a419defa99b626f"}
 {"url": "https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources", "kind": "git_revision", "commit": "eb6e13dbd430ab3dfc9770d19a419defa99b626f"}
 {"url": "https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/qlib/contrib/strategy/signal_strategy.py", "kind": "git_revision", "commit": "8a165037314818e6d6b93dc165841e5582063a74"}
 {"url": "https://help.selfwealth.com.au/hc/en-au/articles/360031496691-What-is-the-minimum-trade-value-I-can-buy", "kind": "public_document", "bytes": 22410, "sha256": "57c964d6cae757312220d233ea7cfbbce895ca0e755be7a071733a9b0b457ffc", "retrieved_utc": "2026-12-31T04:47:21+00:00"}
 {"url": "https://help.selfwealth.com.au/hc/en-au/articles/360040402972-Am-I-an-Australian-Resident-for-tax-purposes", "kind": "public_document", "bytes": 22597, "sha256": "9d03d3c344ceae4f19274b602a5080587276f38e34004f8aecba001173b5d311", "retrieved_utc": "2026-12-31T04:48:05+00:00"}
+{"url": "https://help.selfwealth.com.au/hc/en-au/articles/360060071111-Why-are-my-funds-not-available-for-withdrawal", "kind": "public_document", "bytes": 25530, "sha256": "f28b24feead2dc598205938fa4280d84c3436704afd8e88cf86e3bcc776b3dc8", "retrieved_utc": "2026-12-31T04:47:45+00:00"}
+{"url": "https://help.selfwealth.com.au/hc/en-au/articles/6479992466317-What-order-types-does-Selfwealth-offer-for-Australian-markets", "kind": "public_document", "bytes": 24411, "sha256": "db923fdb9807675266f1fd1c698442983b54d71f0bd48cfd5fc9dc80780d6248", "retrieved_utc": "2026-12-31T04:47:44+00:00"}
 {"url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2019", "kind": "public_document", "bytes": 76406, "sha256": "7027b5448c5ef10cb083b96d850808ef5400ac662236528d4df452c1b10e8d19", "retrieved_utc": "2026-12-30T20:03:10+00:00"}
 {"url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&page&_format=csv", "kind": "audit_input", "key": "bill"}
 {"url": "https://ideas.repec.org/a/bes/jnlbes/v23y2005p365-380.html", "kind": "public_document", "bytes": 27964, "sha256": "f2256038de313589268e19140033194664b08ba1eaa2e4732326c458e113fd03", "retrieved_utc": "2026-12-30T20:24:01+00:00"}
@@ -290,6 +294,7 @@
 {"url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/qqq.zip", "kind": "audit_input", "key": "bars_qqq"}
 {"url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/daily/spy.zip", "kind": "audit_input", "key": "bars_spy"}
 {"url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv", "kind": "audit_input", "key": "qqq_map"}
+{"url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xasx.csv", "kind": "audit_input", "key": "cal_XASX"}
 {"url": "https://raw.githubusercontent.com/gerrymanoim/exchange_calendars/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources/xnys.csv", "kind": "audit_input", "key": "cal_XNYS"}
 {"url": "https://registers.esma.europa.eu/publication/helpApp", "kind": "public_document", "bytes": 177117, "sha256": "3a3a624722a568060d891ba3f7ef93b28172ee1f26dc7f5b5b3684d20d8250b7", "retrieved_utc": "2026-12-30T23:40:20+00:00"}
 {"url": "https://registers.esma.europa.eu/publication/legalNoticePage", "kind": "public_document", "bytes": 16278, "sha256": "65cf6b23c1c5f969ace6403dab8cf730a0946a0c79bc5416594a4dba89cb7c73", "retrieved_utc": "2026-12-30T23:39:43+00:00"}
@@ -339,10 +344,19 @@
 {"url": "https://www.federalreserve.gov/econres/feds/files/2020039pap.pdf", "kind": "public_document", "bytes": 1119289, "sha256": "fc2b69280ad19593cd3a3d8b2260f36f1d683f97a93ea785d404afa98a5af6ed", "retrieved_utc": "2026-12-30T20:09:32+00:00"}
 {"url": "https://www.federalreserve.gov/frrs/regulations/section-2208-cash-account.htm", "kind": "public_document", "bytes": 906541, "sha256": "bb5db5d12e81b2da6398859fed1d353ac45f1d8f7322ffe9eea20edc93f97a90", "retrieved_utc": "2026-12-30T20:03:11+00:00"}
 {"url": "https://www.federalreserve.gov/releases/h10/", "kind": "public_document", "bytes": 78936, "sha256": "0efc1274d3f1127fdd4016d342a78416feb85aa9196d08e6f1c7ee894c00cb08", "retrieved_utc": "2026-12-30T23:21:46+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/20100524/", "kind": "public_document", "bytes": 9268, "sha256": "82f88818ec8eca2b1f3c771d74129d22115c0d6eec3e32161f09784292dce643", "retrieved_utc": "2026-12-31T04:50:41+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/20101025/", "kind": "public_document", "bytes": 9237, "sha256": "41e36167c24bfe4f767508ecef727f9798c60baa3f5bcee396e45e453b1ede23", "retrieved_utc": "2026-12-31T04:50:48+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/20101227/", "kind": "public_document", "bytes": 8757, "sha256": "8d84cc8a9d553b344f0e2a73ab7ff7155e60181fd9b445b3c2f6316b60c32306", "retrieved_utc": "2026-12-31T04:50:50+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/20121029/", "kind": "public_document", "bytes": 19066, "sha256": "edcdd95d1655e5be9ce023f0d0545c47d7500dd801cd20d764773afef0a17e03", "retrieved_utc": "2026-12-31T04:51:19+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/20180730/", "kind": "public_document", "bytes": 74734, "sha256": "f607f317eab5e92a6101cab6ed9b622eb261a835b0cf1c933f18a8d7b25049a6", "retrieved_utc": "2026-12-31T04:52:52+00:00"}
 {"url": "https://www.federalreserve.gov/releases/h10/20191125/", "kind": "audit_input", "key": "h10_20191125"}
 {"url": "https://www.federalreserve.gov/releases/h10/20191202/", "kind": "audit_input", "key": "h10_20191202"}
 {"url": "https://www.federalreserve.gov/releases/h10/20191223/", "kind": "audit_input", "key": "h10_20191223"}
+{"url": "https://www.federalreserve.gov/releases/h10/20200427/", "kind": "public_document", "bytes": 72358, "sha256": "373aa2d966aa7024409827855fcad5f229ecac979d24e40e3e4ffbf336a9c68d", "retrieved_utc": "2026-12-31T04:53:19+00:00"}
 {"url": "https://www.federalreserve.gov/releases/h10/about.htm", "kind": "public_document", "bytes": 83906, "sha256": "53e98001842427de5321c9a923b8c6b84193f30195583605a5ae267a492ad7ef", "retrieved_utc": "2026-12-31T04:47:06+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/default.htm", "kind": "public_document", "bytes": 78936, "sha256": "0efc1274d3f1127fdd4016d342a78416feb85aa9196d08e6f1c7ee894c00cb08", "retrieved_utc": "2026-12-31T04:47:42+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm", "kind": "public_document", "bytes": 1137968, "sha256": "cf6ce88e4f2fef8a0c7a41ed79e4c7e5aca89c377f81e41c9875b3d786ccd56e", "retrieved_utc": "2026-12-31T04:46:42+00:00"}
+{"url": "https://www.federalreserve.gov/releases/h10/releaseDates.json", "kind": "public_document", "bytes": 73525, "sha256": "a91e6a42dabb3896db1efa1a53c7f56702054c20392399cee5b4b59ff1a3856d", "retrieved_utc": "2026-12-31T04:48:05+00:00"}
 {"url": "https://www.fidelity.com/learning-center/trading-investing/trading/avoiding-cash-trading-violations", "kind": "public_document", "bytes": 341672, "sha256": "3ea64d3a12b4832c87cc284c0ca709aa117071f8d40b8c5547245a51fb5cb0b8", "retrieved_utc": "2026-12-30T20:03:14+00:00"}
 {"url": "https://www.fidelity.com/trading/fractional-shares", "kind": "public_document", "bytes": 283113, "sha256": "0876b236618198504eecb91a2ef93be8a5473e0dddb6dabb689462eb77c6a471", "retrieved_utc": "2026-12-30T21:00:22+00:00"}
 {"url": "https://www.finra.org/terms-of-use", "kind": "public_document", "bytes": 89461, "sha256": "8d7e06635b662aaf19b7adc8ae0c367cbf36d6c95d96f0719402eaa73413a1e6", "retrieved_utc": "2026-12-30T21:29:32+00:00"}
@@ -754,6 +768,7 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015279/0001752724-20-015279-index.html", "kind": "audit_input", "key": "intl_ewc_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015279/primary_doc.xml", "kind": "audit_input", "key": "intl_ewc"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015309/0001752724-20-015309-index.html", "kind": "audit_input", "key": "intl_ewa_index"}
+{"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015309/primary_doc.xml", "kind": "audit_input", "key": "intl_ewa"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015319/0001752724-20-015319-index.html", "kind": "audit_input", "key": "intl_ewg_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015379/0001752724-20-015379-index.html", "kind": "audit_input", "key": "intl_ewq_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/930667/000175272420015386/0001752724-20-015386-index.html", "kind": "audit_input", "key": "intl_eusa_index"}
@@ -839,6 +854,7 @@
 {"url": "https://www.sec.gov/rules/2022/12/disclosure-order-execution-information", "kind": "public_document", "bytes": 76066, "sha256": "929b41a7a06cf545e143bd0f0ee1a3af1cc2b4bce49caf2220e7e7a0e448d0d7", "retrieved_utc": "2026-12-30T20:31:36+00:00"}
 {"url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces", "kind": "public_document", "bytes": 68752, "sha256": "11954cb18fd37ee0089bb2d22eec9230fe6e82fe2ead26411fc1c1b93ef17e9b", "retrieved_utc": "2026-12-30T20:01:57+00:00"}
 {"url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data", "kind": "public_document", "bytes": 80101, "sha256": "87645231ac98b627f8a656c937ec0579b5677c63f7f9e66e9b7e18e30304134b", "retrieved_utc": "2026-12-30T20:03:13+00:00"}
+{"url": "https://www.selfwealth.com.au/pricing", "kind": "public_document", "bytes": 723385, "sha256": "fb0e3e9e9461c8853044f4ee7083a9fa620a74358fdbdce71764e6cede8c7354", "retrieved_utc": "2026-12-31T04:47:22+00:00"}
 {"url": "https://www.sharadar.com/blog/posts/corporate-actions-data", "kind": "public_document", "bytes": 101004, "sha256": "be8339322c3bec8cd0286bb283e60c88038af95535920512c9fbab29516bd3f1", "retrieved_utc": "2026-12-30T20:05:36+00:00"}
 {"url": "https://www.sharadar.com/blog/posts/point-in-time-fundamentals-data", "kind": "public_document", "bytes": 95278, "sha256": "627cfef6eb9e0814f9f9344ae359d62c2b18f470c467bf61a7b856db646ee806", "retrieved_utc": "2026-12-30T20:05:38+00:00"}
 {"url": "https://www.sharadar.com/docs/actions", "kind": "public_document", "bytes": 152260, "sha256": "e2c23fc6a22644716dd291ec67887e6604b9cfc34e5b6cde6eb1de7edf5d8f3b", "retrieved_utc": "2026-12-30T20:05:30+00:00"}

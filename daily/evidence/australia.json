@@ -1,0 +1,4888 @@
+{
+  "clocks": {
+    "country_weekdays": 3131,
+    "missing_daily_observations": 130,
+    "months_reviewed": 144,
+    "release_conflicts": {
+      "2010-05-31": {
+        "USD_per_AUD": {
+          "2010-05-17": "0.8735",
+          "2010-05-18": "0.8727",
+          "2010-05-19": "0.8380",
+          "2010-05-20": "0.8250",
+          "2010-05-21": "0.8302"
+        },
+        "directory": "2010-05-24",
+        "release": "2010-05-26",
+        "update": "2010-05-26"
+      },
+      "2016-05-31": {
+        "USD_per_AUD": {
+          "2016-05-16": "0.7300",
+          "2016-05-17": "0.7352",
+          "2016-05-18": "0.7285",
+          "2016-05-19": "0.7213",
+          "2016-05-20": "0.7215"
+        },
+        "directory": "2016-05-24",
+        "release": "2016-05-23",
+        "update": "2016-05-23"
+      },
+      "2016-08-31": {
+        "USD_per_AUD": {
+          "2016-08-22": "0.7629",
+          "2016-08-23": "0.7632",
+          "2016-08-24": "0.7605",
+          "2016-08-25": "0.7611",
+          "2016-08-26": "0.7614"
+        },
+        "directory": "2016-08-30",
+        "release": "2016-08-29",
+        "update": "2016-08-29"
+      },
+      "2017-08-31": {
+        "USD_per_AUD": {
+          "2017-08-21": "0.7936",
+          "2017-08-22": "0.7913",
+          "2017-08-23": "0.7893",
+          "2017-08-24": "0.7905",
+          "2017-08-25": "0.7929"
+        },
+        "directory": "2017-08-29",
+        "release": "2017-08-28",
+        "update": "2017-08-28"
+      },
+      "2018-05-31": {
+        "USD_per_AUD": {
+          "2018-05-21": "0.7565",
+          "2018-05-22": "0.7595",
+          "2018-05-23": "0.7534",
+          "2018-05-24": "0.7567",
+          "2018-05-25": "0.7558"
+        },
+        "directory": "2018-05-28",
+        "release": "2018-05-29",
+        "update": "2018-05-29"
+      },
+      "2018-07-31": {
+        "USD_per_AUD": {
+          "2018-07-23": "0.7383",
+          "2018-07-24": "0.7416",
+          "2018-07-25": "0.7412",
+          "2018-07-26": "0.7384",
+          "2018-07-27": "0.7410"
+        },
+        "directory": "2018-07-30",
+        "release": "2018-07-31",
+        "update": "2018-07-31"
+      },
+      "2019-02-28": {
+        "USD_per_AUD": {
+          "2019-02-18": null,
+          "2019-02-19": "0.7146",
+          "2019-02-20": null,
+          "2019-02-21": "0.7080",
+          "2019-02-22": "0.7138"
+        },
+        "directory": "2019-02-25",
+        "release": "2019-02-27",
+        "update": "2019-02-27"
+      },
+      "2019-05-31": {
+        "USD_per_AUD": {
+          "2019-05-20": "0.6913",
+          "2019-05-21": "0.6876",
+          "2019-05-22": "0.6880",
+          "2019-05-23": "0.6896",
+          "2019-05-24": "0.6914"
+        },
+        "directory": "2019-05-27",
+        "release": "2019-05-28",
+        "update": "2019-05-28"
+      },
+      "2019-08-30": {
+        "USD_per_AUD": {
+          "2019-08-19": "0.6772",
+          "2019-08-20": "0.6777",
+          "2019-08-21": "0.6792",
+          "2019-08-22": "0.6764",
+          "2019-08-23": "0.6749"
+        },
+        "directory": "2019-08-27",
+        "release": "2019-08-26",
+        "update": "2019-08-26"
+      }
+    },
+    "rows": {
+      "2010-01-29": {
+        "history_same_date": "0.9050",
+        "issue": "2010-01-25",
+        "later_history_usd_per_aud": "0.9024",
+        "latest_observation": "2010-01-28",
+        "observation_minus_release_bp": "-28.729282",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2010-01-22",
+        "release_age_dates": 4,
+        "review_et": "2010-01-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.9050",
+        "sydney": "2010-01-29T23:30:00+11:00",
+        "updated": "2010-01-25",
+        "updated_before_review_et_date": true
+      },
+      "2010-02-26": {
+        "history_same_date": "0.8954",
+        "issue": "2010-02-22",
+        "later_history_usd_per_aud": "0.8811",
+        "latest_observation": "2010-02-25",
+        "observation_minus_release_bp": "-159.705160",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2010-02-19",
+        "release_age_dates": 4,
+        "review_et": "2010-02-26T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8954",
+        "sydney": "2010-02-26T23:30:00+11:00",
+        "updated": "2010-02-24",
+        "updated_before_review_et_date": true
+      },
+      "2010-03-31": {
+        "history_same_date": "0.9042",
+        "issue": "2010-03-29",
+        "later_history_usd_per_aud": "0.9183",
+        "latest_observation": "2010-03-30",
+        "observation_minus_release_bp": "155.938952",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2010-03-26",
+        "release_age_dates": 2,
+        "review_et": "2010-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9042",
+        "sydney": "2010-03-31T23:30:00+11:00",
+        "updated": "2010-03-29",
+        "updated_before_review_et_date": true
+      },
+      "2010-04-30": {
+        "history_same_date": "0.9229",
+        "issue": "2010-04-26",
+        "later_history_usd_per_aud": "0.9277",
+        "latest_observation": "2010-04-29",
+        "observation_minus_release_bp": "52.009969",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2010-04-23",
+        "release_age_dates": 4,
+        "review_et": "2010-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9229",
+        "sydney": "2010-04-30T23:30:00+10:00",
+        "updated": "2010-04-26",
+        "updated_before_review_et_date": true
+      },
+      "2010-06-30": {
+        "history_same_date": "0.8682",
+        "issue": "2010-06-28",
+        "later_history_usd_per_aud": "0.8525",
+        "latest_observation": "2010-06-29",
+        "observation_minus_release_bp": "-180.833909",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2010-06-25",
+        "release_age_dates": 2,
+        "review_et": "2010-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.8682",
+        "sydney": "2010-06-30T23:30:00+10:00",
+        "updated": "2010-06-28",
+        "updated_before_review_et_date": true
+      },
+      "2010-07-30": {
+        "history_same_date": "0.8946",
+        "issue": "2010-07-26",
+        "later_history_usd_per_aud": "0.8981",
+        "latest_observation": "2010-07-29",
+        "observation_minus_release_bp": "39.123631",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2010-07-23",
+        "release_age_dates": 4,
+        "review_et": "2010-07-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.8946",
+        "sydney": "2010-07-30T23:30:00+10:00",
+        "updated": "2010-07-26",
+        "updated_before_review_et_date": true
+      },
+      "2010-08-31": {
+        "history_same_date": "0.8979",
+        "issue": "2010-08-30",
+        "later_history_usd_per_aud": "0.8940",
+        "latest_observation": "2010-08-30",
+        "observation_minus_release_bp": "-43.434681",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2010-08-27",
+        "release_age_dates": 1,
+        "review_et": "2010-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.8979",
+        "sydney": "2010-08-31T23:30:00+10:00",
+        "updated": "2010-08-30",
+        "updated_before_review_et_date": true
+      },
+      "2010-09-30": {
+        "history_same_date": "0.9584",
+        "issue": "2010-09-27",
+        "later_history_usd_per_aud": "0.9714",
+        "latest_observation": "2010-09-29",
+        "observation_minus_release_bp": "135.642738",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2010-09-24",
+        "release_age_dates": 3,
+        "review_et": "2010-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9584",
+        "sydney": "2010-09-30T23:30:00+10:00",
+        "updated": "2010-09-27",
+        "updated_before_review_et_date": true
+      },
+      "2010-10-29": {
+        "history_same_date": "0.9784",
+        "issue": "2010-10-25",
+        "later_history_usd_per_aud": "0.9787",
+        "latest_observation": "2010-10-28",
+        "observation_minus_release_bp": "-26.495465",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2010-10-22",
+        "release_age_dates": 4,
+        "review_et": "2010-10-29T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9813",
+        "sydney": "2010-10-29T23:30:00+11:00",
+        "updated": "2010-10-25",
+        "updated_before_review_et_date": true
+      },
+      "2010-11-30": {
+        "history_same_date": "0.9640",
+        "issue": "2010-11-29",
+        "later_history_usd_per_aud": "0.9594",
+        "latest_observation": "2010-11-29",
+        "observation_minus_release_bp": "-47.717842",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2010-11-26",
+        "release_age_dates": 1,
+        "review_et": "2010-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.9640",
+        "sydney": "2010-11-30T23:30:00+11:00",
+        "updated": "2010-11-29",
+        "updated_before_review_et_date": true
+      },
+      "2010-12-31": {
+        "history_same_date": "1.0051",
+        "issue": "2010-12-27",
+        "later_history_usd_per_aud": "1.0122",
+        "latest_observation": "2010-12-30",
+        "observation_minus_release_bp": "70.639737",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 8,
+        "quoted": "2010-12-23",
+        "release_age_dates": 4,
+        "review_et": "2010-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0051",
+        "sydney": "2010-12-31T23:30:00+11:00",
+        "updated": "2010-12-27",
+        "updated_before_review_et_date": true
+      },
+      "2011-01-31": {
+        "history_same_date": "0.9892",
+        "issue": "2011-01-24",
+        "later_history_usd_per_aud": "0.9926",
+        "latest_observation": "2011-01-28",
+        "observation_minus_release_bp": "34.371209",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2011-01-21",
+        "release_age_dates": 7,
+        "review_et": "2011-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.9892",
+        "sydney": "2011-01-31T23:30:00+11:00",
+        "updated": "2011-01-24",
+        "updated_before_review_et_date": true
+      },
+      "2011-02-28": {
+        "history_same_date": "1.0144",
+        "issue": "2011-02-22",
+        "later_history_usd_per_aud": "1.0155",
+        "latest_observation": "2011-02-25",
+        "observation_minus_release_bp": "10.843849",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 10,
+        "quoted": "2011-02-18",
+        "release_age_dates": 6,
+        "review_et": "2011-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0144",
+        "sydney": "2011-02-28T23:30:00+11:00",
+        "updated": "2011-02-22",
+        "updated_before_review_et_date": true
+      },
+      "2011-03-31": {
+        "history_same_date": "1.0282",
+        "issue": "2011-03-28",
+        "later_history_usd_per_aud": "1.0319",
+        "latest_observation": "2011-03-30",
+        "observation_minus_release_bp": "35.985217",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2011-03-25",
+        "release_age_dates": 3,
+        "review_et": "2011-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0282",
+        "sydney": "2011-03-31T23:30:00+11:00",
+        "updated": "2011-03-28",
+        "updated_before_review_et_date": true
+      },
+      "2011-04-29": {
+        "history_same_date": "1.0735",
+        "issue": "2011-04-25",
+        "later_history_usd_per_aud": "1.0893",
+        "latest_observation": "2011-04-28",
+        "observation_minus_release_bp": "147.182115",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2011-04-22",
+        "release_age_dates": 4,
+        "review_et": "2011-04-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0735",
+        "sydney": "2011-04-29T23:30:00+10:00",
+        "updated": "2011-04-25",
+        "updated_before_review_et_date": true
+      },
+      "2011-05-31": {
+        "history_same_date": "1.0644",
+        "issue": "2011-05-23",
+        "later_history_usd_per_aud": "1.0711",
+        "latest_observation": "2011-05-27",
+        "observation_minus_release_bp": "62.946261",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 11,
+        "quoted": "2011-05-20",
+        "release_age_dates": 8,
+        "review_et": "2011-05-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0644",
+        "sydney": "2011-05-31T23:30:00+10:00",
+        "updated": "2011-05-23",
+        "updated_before_review_et_date": true
+      },
+      "2011-06-30": {
+        "history_same_date": "1.0523",
+        "issue": "2011-06-27",
+        "later_history_usd_per_aud": "1.0673",
+        "latest_observation": "2011-06-29",
+        "observation_minus_release_bp": "142.544902",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2011-06-24",
+        "release_age_dates": 3,
+        "review_et": "2011-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0523",
+        "sydney": "2011-06-30T23:30:00+10:00",
+        "updated": "2011-06-27",
+        "updated_before_review_et_date": true
+      },
+      "2011-07-29": {
+        "history_same_date": "1.0851",
+        "issue": "2011-07-25",
+        "later_history_usd_per_aud": "1.1025",
+        "latest_observation": "2011-07-28",
+        "observation_minus_release_bp": "160.353884",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2011-07-22",
+        "release_age_dates": 4,
+        "review_et": "2011-07-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0851",
+        "sydney": "2011-07-29T23:30:00+10:00",
+        "updated": "2011-07-25",
+        "updated_before_review_et_date": true
+      },
+      "2011-08-31": {
+        "history_same_date": "1.0573",
+        "issue": "2011-08-29",
+        "later_history_usd_per_aud": "1.0676",
+        "latest_observation": "2011-08-30",
+        "observation_minus_release_bp": "97.417951",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2011-08-26",
+        "release_age_dates": 2,
+        "review_et": "2011-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0573",
+        "sydney": "2011-08-31T23:30:00+10:00",
+        "updated": "2011-08-29",
+        "updated_before_review_et_date": true
+      },
+      "2011-09-30": {
+        "history_same_date": "0.9784",
+        "issue": "2011-09-26",
+        "later_history_usd_per_aud": "0.9818",
+        "latest_observation": "2011-09-29",
+        "observation_minus_release_bp": "34.750613",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2011-09-23",
+        "release_age_dates": 4,
+        "review_et": "2011-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9784",
+        "sydney": "2011-09-30T23:30:00+10:00",
+        "updated": "2011-09-26",
+        "updated_before_review_et_date": true
+      },
+      "2011-10-31": {
+        "history_same_date": "1.0330",
+        "issue": "2011-10-24",
+        "later_history_usd_per_aud": "1.0707",
+        "latest_observation": "2011-10-28",
+        "observation_minus_release_bp": "364.956438",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2011-10-21",
+        "release_age_dates": 7,
+        "review_et": "2011-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0330",
+        "sydney": "2011-10-31T23:30:00+11:00",
+        "updated": "2011-10-25",
+        "updated_before_review_et_date": true
+      },
+      "2011-11-30": {
+        "history_same_date": "0.9737",
+        "issue": "2011-11-28",
+        "later_history_usd_per_aud": "1.0018",
+        "latest_observation": "2011-11-29",
+        "observation_minus_release_bp": "288.589915",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2011-11-25",
+        "release_age_dates": 2,
+        "review_et": "2011-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.9737",
+        "sydney": "2011-11-30T23:30:00+11:00",
+        "updated": "2011-11-28",
+        "updated_before_review_et_date": true
+      },
+      "2011-12-30": {
+        "history_same_date": "1.0148",
+        "issue": "2011-12-27",
+        "later_history_usd_per_aud": "1.0134",
+        "latest_observation": "2011-12-29",
+        "observation_minus_release_bp": "-13.795822",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2011-12-23",
+        "release_age_dates": 3,
+        "review_et": "2011-12-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0148",
+        "sydney": "2011-12-30T23:30:00+11:00",
+        "updated": "2011-12-27",
+        "updated_before_review_et_date": true
+      },
+      "2012-01-31": {
+        "history_same_date": "1.0645",
+        "issue": "2012-01-30",
+        "later_history_usd_per_aud": "1.0590",
+        "latest_observation": "2012-01-30",
+        "observation_minus_release_bp": "-51.667450",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2012-01-27",
+        "release_age_dates": 1,
+        "review_et": "2012-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0645",
+        "sydney": "2012-01-31T23:30:00+11:00",
+        "updated": "2012-01-30",
+        "updated_before_review_et_date": true
+      },
+      "2012-02-29": {
+        "history_same_date": "1.0707",
+        "issue": "2012-02-27",
+        "later_history_usd_per_aud": "1.0765",
+        "latest_observation": "2012-02-28",
+        "observation_minus_release_bp": "54.170169",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2012-02-24",
+        "release_age_dates": 2,
+        "review_et": "2012-02-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0707",
+        "sydney": "2012-02-29T23:30:00+11:00",
+        "updated": "2012-02-27",
+        "updated_before_review_et_date": true
+      },
+      "2012-03-30": {
+        "history_same_date": "1.0456",
+        "issue": "2012-03-26",
+        "later_history_usd_per_aud": "1.0326",
+        "latest_observation": "2012-03-29",
+        "observation_minus_release_bp": "-124.330528",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2012-03-23",
+        "release_age_dates": 4,
+        "review_et": "2012-03-30T08:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0456",
+        "sydney": "2012-03-30T23:30:00+11:00",
+        "updated": "2012-03-26",
+        "updated_before_review_et_date": true
+      },
+      "2012-04-30": {
+        "history_same_date": "1.0375",
+        "issue": "2012-04-23",
+        "later_history_usd_per_aud": "1.0447",
+        "latest_observation": "2012-04-27",
+        "observation_minus_release_bp": "69.397590",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2012-04-20",
+        "release_age_dates": 7,
+        "review_et": "2012-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0375",
+        "sydney": "2012-04-30T23:30:00+10:00",
+        "updated": "2012-04-23",
+        "updated_before_review_et_date": true
+      },
+      "2012-05-31": {
+        "history_same_date": "0.9778",
+        "issue": "2012-05-29",
+        "later_history_usd_per_aud": "0.9733",
+        "latest_observation": "2012-05-30",
+        "observation_minus_release_bp": "-46.021681",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 6,
+        "quoted": "2012-05-25",
+        "release_age_dates": 2,
+        "review_et": "2012-05-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9778",
+        "sydney": "2012-05-31T23:30:00+10:00",
+        "updated": "2012-05-29",
+        "updated_before_review_et_date": true
+      },
+      "2012-06-29": {
+        "history_same_date": "1.0059",
+        "issue": "2012-06-25",
+        "later_history_usd_per_aud": "1.0025",
+        "latest_observation": "2012-06-28",
+        "observation_minus_release_bp": "-33.800577",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2012-06-22",
+        "release_age_dates": 4,
+        "review_et": "2012-06-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0059",
+        "sydney": "2012-06-29T23:30:00+10:00",
+        "updated": "2012-06-25",
+        "updated_before_review_et_date": true
+      },
+      "2012-07-31": {
+        "history_same_date": "1.0441",
+        "issue": "2012-07-30",
+        "later_history_usd_per_aud": "1.0489",
+        "latest_observation": "2012-07-30",
+        "observation_minus_release_bp": "45.972608",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2012-07-27",
+        "release_age_dates": 1,
+        "review_et": "2012-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0441",
+        "sydney": "2012-07-31T23:30:00+10:00",
+        "updated": "2012-07-30",
+        "updated_before_review_et_date": true
+      },
+      "2012-08-31": {
+        "history_same_date": "1.0411",
+        "issue": "2012-08-27",
+        "later_history_usd_per_aud": "1.0301",
+        "latest_observation": "2012-08-30",
+        "observation_minus_release_bp": "-105.657478",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2012-08-24",
+        "release_age_dates": 4,
+        "review_et": "2012-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0411",
+        "sydney": "2012-08-31T23:30:00+10:00",
+        "updated": "2012-08-27",
+        "updated_before_review_et_date": true
+      },
+      "2012-09-28": {
+        "history_same_date": "1.0469",
+        "issue": "2012-09-24",
+        "later_history_usd_per_aud": "1.0440",
+        "latest_observation": "2012-09-27",
+        "observation_minus_release_bp": "-27.700831",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2012-09-21",
+        "release_age_dates": 4,
+        "review_et": "2012-09-28T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0469",
+        "sydney": "2012-09-28T23:30:00+10:00",
+        "updated": "2012-09-24",
+        "updated_before_review_et_date": true
+      },
+      "2012-10-31": {
+        "history_same_date": "1.0358",
+        "issue": "2012-10-29",
+        "later_history_usd_per_aud": "1.0370",
+        "latest_observation": "2012-10-30",
+        "observation_minus_release_bp": "11.585248",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2012-10-26",
+        "release_age_dates": 2,
+        "review_et": "2012-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0358",
+        "sydney": "2012-10-31T23:30:00+11:00",
+        "updated": "2012-11-01",
+        "updated_before_review_et_date": false
+      },
+      "2012-11-30": {
+        "history_same_date": "1.0451",
+        "issue": "2012-11-26",
+        "later_history_usd_per_aud": "1.0423",
+        "latest_observation": "2012-11-29",
+        "observation_minus_release_bp": "-26.791695",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2012-11-23",
+        "release_age_dates": 4,
+        "review_et": "2012-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0451",
+        "sydney": "2012-11-30T23:30:00+11:00",
+        "updated": "2012-11-26",
+        "updated_before_review_et_date": true
+      },
+      "2012-12-31": {
+        "history_same_date": "1.0420",
+        "issue": "2012-12-26",
+        "later_history_usd_per_aud": "1.0384",
+        "latest_observation": "2012-12-28",
+        "observation_minus_release_bp": "-34.548944",
+        "publication_lag_dates": 5,
+        "quote_age_dates": 10,
+        "quoted": "2012-12-21",
+        "release_age_dates": 5,
+        "review_et": "2012-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0420",
+        "sydney": "2012-12-31T23:30:00+11:00",
+        "updated": "2012-12-26",
+        "updated_before_review_et_date": true
+      },
+      "2013-01-31": {
+        "history_same_date": "1.0421",
+        "issue": "2013-01-28",
+        "later_history_usd_per_aud": "1.0422",
+        "latest_observation": "2013-01-30",
+        "observation_minus_release_bp": "0.959601",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2013-01-25",
+        "release_age_dates": 3,
+        "review_et": "2013-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0421",
+        "sydney": "2013-01-31T23:30:00+11:00",
+        "updated": "2013-01-28",
+        "updated_before_review_et_date": true
+      },
+      "2013-02-28": {
+        "history_same_date": "1.0318",
+        "issue": "2013-02-25",
+        "later_history_usd_per_aud": "1.0202",
+        "latest_observation": "2013-02-27",
+        "observation_minus_release_bp": "-112.424889",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2013-02-22",
+        "release_age_dates": 3,
+        "review_et": "2013-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "1.0318",
+        "sydney": "2013-02-28T23:30:00+11:00",
+        "updated": "2013-02-25",
+        "updated_before_review_et_date": true
+      },
+      "2013-03-28": {
+        "history_same_date": "1.0447",
+        "issue": "2013-03-25",
+        "later_history_usd_per_aud": "1.0435",
+        "latest_observation": "2013-03-27",
+        "observation_minus_release_bp": "-11.486551",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2013-03-22",
+        "release_age_dates": 3,
+        "review_et": "2013-03-28T08:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0447",
+        "sydney": "2013-03-28T23:30:00+11:00",
+        "updated": "2013-03-25",
+        "updated_before_review_et_date": true
+      },
+      "2013-04-30": {
+        "history_same_date": "1.0275",
+        "issue": "2013-04-29",
+        "later_history_usd_per_aud": "1.0348",
+        "latest_observation": "2013-04-29",
+        "observation_minus_release_bp": "71.046229",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2013-04-26",
+        "release_age_dates": 1,
+        "review_et": "2013-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "1.0275",
+        "sydney": "2013-04-30T23:30:00+10:00",
+        "updated": "2013-04-29",
+        "updated_before_review_et_date": true
+      },
+      "2013-05-31": {
+        "history_same_date": "0.9675",
+        "issue": "2013-05-28",
+        "later_history_usd_per_aud": "0.9662",
+        "latest_observation": "2013-05-30",
+        "observation_minus_release_bp": "-13.436693",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2013-05-24",
+        "release_age_dates": 3,
+        "review_et": "2013-05-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9675",
+        "sydney": "2013-05-31T23:30:00+10:00",
+        "updated": "2013-05-28",
+        "updated_before_review_et_date": true
+      },
+      "2013-06-28": {
+        "history_same_date": "0.9191",
+        "issue": "2013-06-24",
+        "later_history_usd_per_aud": "0.9282",
+        "latest_observation": "2013-06-27",
+        "observation_minus_release_bp": "99.009901",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2013-06-21",
+        "release_age_dates": 4,
+        "review_et": "2013-06-28T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9191",
+        "sydney": "2013-06-28T23:30:00+10:00",
+        "updated": "2013-06-24",
+        "updated_before_review_et_date": true
+      },
+      "2013-07-31": {
+        "history_same_date": "0.9242",
+        "issue": "2013-07-29",
+        "later_history_usd_per_aud": "0.9060",
+        "latest_observation": "2013-07-30",
+        "observation_minus_release_bp": "-196.927072",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2013-07-26",
+        "release_age_dates": 2,
+        "review_et": "2013-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9242",
+        "sydney": "2013-07-31T23:30:00+10:00",
+        "updated": "2013-07-29",
+        "updated_before_review_et_date": true
+      },
+      "2013-08-30": {
+        "history_same_date": "0.9038",
+        "issue": "2013-08-26",
+        "later_history_usd_per_aud": "0.8924",
+        "latest_observation": "2013-08-29",
+        "observation_minus_release_bp": "-126.134100",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2013-08-23",
+        "release_age_dates": 4,
+        "review_et": "2013-08-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9038",
+        "sydney": "2013-08-30T23:30:00+10:00",
+        "updated": "2013-08-26",
+        "updated_before_review_et_date": true
+      },
+      "2013-09-30": {
+        "history_same_date": "0.9397",
+        "issue": "2013-09-23",
+        "later_history_usd_per_aud": "0.9324",
+        "latest_observation": "2013-09-27",
+        "observation_minus_release_bp": "-77.684367",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2013-09-20",
+        "release_age_dates": 7,
+        "review_et": "2013-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9397",
+        "sydney": "2013-09-30T23:30:00+10:00",
+        "updated": "2013-09-23",
+        "updated_before_review_et_date": true
+      },
+      "2013-10-31": {
+        "history_same_date": "0.9578",
+        "issue": "2013-10-28",
+        "later_history_usd_per_aud": "0.9491",
+        "latest_observation": "2013-10-30",
+        "observation_minus_release_bp": "-90.833159",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2013-10-25",
+        "release_age_dates": 3,
+        "review_et": "2013-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9578",
+        "sydney": "2013-10-31T23:30:00+11:00",
+        "updated": "2013-10-28",
+        "updated_before_review_et_date": true
+      },
+      "2013-11-29": {
+        "history_same_date": "0.9163",
+        "issue": "2013-11-25",
+        "later_history_usd_per_aud": "0.9072",
+        "latest_observation": "2013-11-27",
+        "observation_minus_release_bp": "-99.312452",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2013-11-22",
+        "release_age_dates": 4,
+        "review_et": "2013-11-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.9163",
+        "sydney": "2013-11-29T23:30:00+11:00",
+        "updated": "2013-11-25",
+        "updated_before_review_et_date": true
+      },
+      "2013-12-31": {
+        "history_same_date": "0.8886",
+        "issue": "2013-12-30",
+        "later_history_usd_per_aud": "0.8922",
+        "latest_observation": "2013-12-30",
+        "observation_minus_release_bp": "40.513167",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2013-12-27",
+        "release_age_dates": 1,
+        "review_et": "2013-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8886",
+        "sydney": "2013-12-31T23:30:00+11:00",
+        "updated": "2013-12-30",
+        "updated_before_review_et_date": true
+      },
+      "2014-01-31": {
+        "history_same_date": "0.8715",
+        "issue": "2014-01-27",
+        "later_history_usd_per_aud": "0.8771",
+        "latest_observation": "2014-01-30",
+        "observation_minus_release_bp": "64.257028",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2014-01-24",
+        "release_age_dates": 4,
+        "review_et": "2014-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8715",
+        "sydney": "2014-01-31T23:30:00+11:00",
+        "updated": "2014-01-27",
+        "updated_before_review_et_date": true
+      },
+      "2014-02-28": {
+        "history_same_date": "0.8961",
+        "issue": "2014-02-24",
+        "later_history_usd_per_aud": "0.8960",
+        "latest_observation": "2014-02-27",
+        "observation_minus_release_bp": "-1.115947",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2014-02-21",
+        "release_age_dates": 4,
+        "review_et": "2014-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8961",
+        "sydney": "2014-02-28T23:30:00+11:00",
+        "updated": "2014-02-24",
+        "updated_before_review_et_date": true
+      },
+      "2014-03-31": {
+        "history_same_date": "0.9090",
+        "issue": "2014-03-24",
+        "later_history_usd_per_aud": "0.9239",
+        "latest_observation": "2014-03-28",
+        "observation_minus_release_bp": "163.916392",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2014-03-21",
+        "release_age_dates": 7,
+        "review_et": "2014-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9090",
+        "sydney": "2014-03-31T23:30:00+11:00",
+        "updated": "2014-03-24",
+        "updated_before_review_et_date": true
+      },
+      "2014-04-30": {
+        "history_same_date": "0.9272",
+        "issue": "2014-04-28",
+        "later_history_usd_per_aud": "0.9266",
+        "latest_observation": "2014-04-29",
+        "observation_minus_release_bp": "-6.471096",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2014-04-25",
+        "release_age_dates": 2,
+        "review_et": "2014-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9272",
+        "sydney": "2014-04-30T23:30:00+10:00",
+        "updated": "2014-04-28",
+        "updated_before_review_et_date": true
+      },
+      "2014-05-30": {
+        "history_same_date": "0.9235",
+        "issue": "2014-05-27",
+        "later_history_usd_per_aud": "0.9289",
+        "latest_observation": "2014-05-29",
+        "observation_minus_release_bp": "58.473200",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2014-05-23",
+        "release_age_dates": 3,
+        "review_et": "2014-05-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9235",
+        "sydney": "2014-05-30T23:30:00+10:00",
+        "updated": "2014-05-27",
+        "updated_before_review_et_date": true
+      },
+      "2014-06-30": {
+        "history_same_date": "0.9387",
+        "issue": "2014-06-23",
+        "later_history_usd_per_aud": "0.9413",
+        "latest_observation": "2014-06-27",
+        "observation_minus_release_bp": "27.697880",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2014-06-20",
+        "release_age_dates": 7,
+        "review_et": "2014-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9387",
+        "sydney": "2014-06-30T23:30:00+10:00",
+        "updated": "2014-06-23",
+        "updated_before_review_et_date": true
+      },
+      "2014-07-31": {
+        "history_same_date": "0.9404",
+        "issue": "2014-07-28",
+        "later_history_usd_per_aud": "0.9315",
+        "latest_observation": "2014-07-30",
+        "observation_minus_release_bp": "-94.640578",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2014-07-25",
+        "release_age_dates": 3,
+        "review_et": "2014-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9404",
+        "sydney": "2014-07-31T23:30:00+10:00",
+        "updated": "2014-07-28",
+        "updated_before_review_et_date": true
+      },
+      "2014-08-29": {
+        "history_same_date": "0.9309",
+        "issue": "2014-08-25",
+        "later_history_usd_per_aud": "0.9352",
+        "latest_observation": "2014-08-28",
+        "observation_minus_release_bp": "46.191857",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2014-08-22",
+        "release_age_dates": 4,
+        "review_et": "2014-08-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.9309",
+        "sydney": "2014-08-29T23:30:00+10:00",
+        "updated": "2014-08-25",
+        "updated_before_review_et_date": true
+      },
+      "2014-09-30": {
+        "history_same_date": "0.8761",
+        "issue": "2014-09-29",
+        "later_history_usd_per_aud": "0.8738",
+        "latest_observation": "2014-09-29",
+        "observation_minus_release_bp": "-26.252711",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2014-09-26",
+        "release_age_dates": 1,
+        "review_et": "2014-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.8761",
+        "sydney": "2014-09-30T23:30:00+10:00",
+        "updated": "2014-09-29",
+        "updated_before_review_et_date": true
+      },
+      "2014-10-31": {
+        "history_same_date": "0.8812",
+        "issue": "2014-10-27",
+        "later_history_usd_per_aud": "0.8825",
+        "latest_observation": "2014-10-30",
+        "observation_minus_release_bp": "14.752610",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2014-10-24",
+        "release_age_dates": 4,
+        "review_et": "2014-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.8812",
+        "sydney": "2014-10-31T23:30:00+11:00",
+        "updated": "2014-10-27",
+        "updated_before_review_et_date": true
+      },
+      "2014-11-28": {
+        "history_same_date": "0.8674",
+        "issue": "2014-11-24",
+        "later_history_usd_per_aud": "0.8534",
+        "latest_observation": "2014-11-26",
+        "observation_minus_release_bp": "-161.401891",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2014-11-21",
+        "release_age_dates": 4,
+        "review_et": "2014-11-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8674",
+        "sydney": "2014-11-28T23:30:00+11:00",
+        "updated": "2014-11-24",
+        "updated_before_review_et_date": true
+      },
+      "2014-12-31": {
+        "history_same_date": "0.8109",
+        "issue": "2014-12-29",
+        "later_history_usd_per_aud": "0.8199",
+        "latest_observation": "2014-12-30",
+        "observation_minus_release_bp": "110.987791",
+        "publication_lag_dates": 5,
+        "quote_age_dates": 7,
+        "quoted": "2014-12-24",
+        "release_age_dates": 2,
+        "review_et": "2014-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8109",
+        "sydney": "2014-12-31T23:30:00+11:00",
+        "updated": "2014-12-29",
+        "updated_before_review_et_date": true
+      },
+      "2015-01-30": {
+        "history_same_date": "0.7935",
+        "issue": "2015-01-26",
+        "later_history_usd_per_aud": "0.7758",
+        "latest_observation": "2015-01-29",
+        "observation_minus_release_bp": "-223.062382",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2015-01-23",
+        "release_age_dates": 4,
+        "review_et": "2015-01-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7935",
+        "sydney": "2015-01-30T23:30:00+11:00",
+        "updated": "2015-01-26",
+        "updated_before_review_et_date": true
+      },
+      "2015-02-27": {
+        "history_same_date": "0.7833",
+        "issue": "2015-02-23",
+        "later_history_usd_per_aud": "0.7816",
+        "latest_observation": "2015-02-26",
+        "observation_minus_release_bp": "-21.703051",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2015-02-20",
+        "release_age_dates": 4,
+        "review_et": "2015-02-27T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7833",
+        "sydney": "2015-02-27T23:30:00+11:00",
+        "updated": "2015-02-23",
+        "updated_before_review_et_date": true
+      },
+      "2015-03-31": {
+        "history_same_date": "0.7754",
+        "issue": "2015-03-30",
+        "later_history_usd_per_aud": "0.7645",
+        "latest_observation": "2015-03-30",
+        "observation_minus_release_bp": "-140.572608",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2015-03-27",
+        "release_age_dates": 1,
+        "review_et": "2015-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7754",
+        "sydney": "2015-03-31T23:30:00+11:00",
+        "updated": "2015-03-30",
+        "updated_before_review_et_date": true
+      },
+      "2015-04-30": {
+        "history_same_date": "0.7825",
+        "issue": "2015-04-27",
+        "later_history_usd_per_aud": "0.8065",
+        "latest_observation": "2015-04-29",
+        "observation_minus_release_bp": "306.709265",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2015-04-24",
+        "release_age_dates": 3,
+        "review_et": "2015-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7825",
+        "sydney": "2015-04-30T23:30:00+10:00",
+        "updated": "2015-04-27",
+        "updated_before_review_et_date": true
+      },
+      "2015-05-29": {
+        "history_same_date": "0.7828",
+        "issue": "2015-05-26",
+        "later_history_usd_per_aud": "0.7631",
+        "latest_observation": "2015-05-28",
+        "observation_minus_release_bp": "-251.660705",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2015-05-22",
+        "release_age_dates": 3,
+        "review_et": "2015-05-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7828",
+        "sydney": "2015-05-29T23:30:00+10:00",
+        "updated": "2015-05-26",
+        "updated_before_review_et_date": true
+      },
+      "2015-06-30": {
+        "history_same_date": "0.7650",
+        "issue": "2015-06-29",
+        "later_history_usd_per_aud": "0.7677",
+        "latest_observation": "2015-06-29",
+        "observation_minus_release_bp": "35.294118",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2015-06-26",
+        "release_age_dates": 1,
+        "review_et": "2015-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7650",
+        "sydney": "2015-06-30T23:30:00+10:00",
+        "updated": "2015-06-29",
+        "updated_before_review_et_date": true
+      },
+      "2015-07-31": {
+        "history_same_date": "0.7279",
+        "issue": "2015-07-27",
+        "later_history_usd_per_aud": "0.7278",
+        "latest_observation": "2015-07-30",
+        "observation_minus_release_bp": "-1.373815",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2015-07-24",
+        "release_age_dates": 4,
+        "review_et": "2015-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7279",
+        "sydney": "2015-07-31T23:30:00+10:00",
+        "updated": "2015-07-27",
+        "updated_before_review_et_date": true
+      },
+      "2015-08-31": {
+        "history_same_date": "0.7343",
+        "issue": "2015-08-24",
+        "later_history_usd_per_aud": "0.7129",
+        "latest_observation": "2015-08-28",
+        "observation_minus_release_bp": "-291.434019",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2015-08-21",
+        "release_age_dates": 7,
+        "review_et": "2015-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7343",
+        "sydney": "2015-08-31T23:30:00+10:00",
+        "updated": "2015-08-24",
+        "updated_before_review_et_date": true
+      },
+      "2015-09-30": {
+        "history_same_date": "0.7014",
+        "issue": "2015-09-28",
+        "later_history_usd_per_aud": "0.7007",
+        "latest_observation": "2015-09-29",
+        "observation_minus_release_bp": "-9.980040",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2015-09-25",
+        "release_age_dates": 2,
+        "review_et": "2015-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7014",
+        "sydney": "2015-09-30T23:30:00+10:00",
+        "updated": "2015-09-28",
+        "updated_before_review_et_date": true
+      },
+      "2015-10-30": {
+        "history_same_date": "0.7215",
+        "issue": "2015-10-26",
+        "later_history_usd_per_aud": "0.7081",
+        "latest_observation": "2015-10-29",
+        "observation_minus_release_bp": "-185.724186",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2015-10-23",
+        "release_age_dates": 4,
+        "review_et": "2015-10-30T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7215",
+        "sydney": "2015-10-30T23:30:00+11:00",
+        "updated": "2015-10-26",
+        "updated_before_review_et_date": true
+      },
+      "2015-11-30": {
+        "history_same_date": "0.7233",
+        "issue": "2015-11-23",
+        "later_history_usd_per_aud": "0.7192",
+        "latest_observation": "2015-11-27",
+        "observation_minus_release_bp": "-56.684640",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2015-11-20",
+        "release_age_dates": 7,
+        "review_et": "2015-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7233",
+        "sydney": "2015-11-30T23:30:00+11:00",
+        "updated": "2015-11-23",
+        "updated_before_review_et_date": true
+      },
+      "2015-12-31": {
+        "history_same_date": "0.7269",
+        "issue": "2015-12-28",
+        "later_history_usd_per_aud": "0.7284",
+        "latest_observation": "2015-12-30",
+        "observation_minus_release_bp": "20.635576",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2015-12-24",
+        "release_age_dates": 3,
+        "review_et": "2015-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7269",
+        "sydney": "2015-12-31T23:30:00+11:00",
+        "updated": "2015-12-28",
+        "updated_before_review_et_date": true
+      },
+      "2016-01-29": {
+        "history_same_date": "0.7014",
+        "issue": "2016-01-27",
+        "later_history_usd_per_aud": "0.7085",
+        "latest_observation": "2016-01-28",
+        "observation_minus_release_bp": "101.226119",
+        "publication_lag_dates": 5,
+        "quote_age_dates": 7,
+        "quoted": "2016-01-22",
+        "release_age_dates": 2,
+        "review_et": "2016-01-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7014",
+        "sydney": "2016-01-29T23:30:00+11:00",
+        "updated": "2016-01-27",
+        "updated_before_review_et_date": true
+      },
+      "2016-02-29": {
+        "history_same_date": "0.7125",
+        "issue": "2016-02-22",
+        "later_history_usd_per_aud": "0.7130",
+        "latest_observation": "2016-02-26",
+        "observation_minus_release_bp": "7.017544",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2016-02-19",
+        "release_age_dates": 7,
+        "review_et": "2016-02-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7125",
+        "sydney": "2016-02-29T23:30:00+11:00",
+        "updated": "2016-02-22",
+        "updated_before_review_et_date": true
+      },
+      "2016-03-31": {
+        "history_same_date": "0.7518",
+        "issue": "2016-03-28",
+        "later_history_usd_per_aud": "0.7667",
+        "latest_observation": "2016-03-30",
+        "observation_minus_release_bp": "198.191008",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2016-03-25",
+        "release_age_dates": 3,
+        "review_et": "2016-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7518",
+        "sydney": "2016-03-31T23:30:00+11:00",
+        "updated": "2016-03-30",
+        "updated_before_review_et_date": true
+      },
+      "2016-04-29": {
+        "history_same_date": "0.7713",
+        "issue": "2016-04-25",
+        "later_history_usd_per_aud": "0.7635",
+        "latest_observation": "2016-04-28",
+        "observation_minus_release_bp": "-101.127966",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2016-04-22",
+        "release_age_dates": 4,
+        "review_et": "2016-04-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7713",
+        "sydney": "2016-04-29T23:30:00+10:00",
+        "updated": "2016-04-25",
+        "updated_before_review_et_date": true
+      },
+      "2016-06-30": {
+        "history_same_date": "0.7451",
+        "issue": "2016-06-27",
+        "later_history_usd_per_aud": "0.7444",
+        "latest_observation": "2016-06-29",
+        "observation_minus_release_bp": "-9.394712",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2016-06-24",
+        "release_age_dates": 3,
+        "review_et": "2016-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7451",
+        "sydney": "2016-06-30T23:30:00+10:00",
+        "updated": "2016-06-27",
+        "updated_before_review_et_date": true
+      },
+      "2016-07-29": {
+        "history_same_date": "0.7453",
+        "issue": "2016-07-25",
+        "later_history_usd_per_aud": "0.7511",
+        "latest_observation": "2016-07-28",
+        "observation_minus_release_bp": "77.821012",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2016-07-22",
+        "release_age_dates": 4,
+        "review_et": "2016-07-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7453",
+        "sydney": "2016-07-29T23:30:00+10:00",
+        "updated": "2016-07-25",
+        "updated_before_review_et_date": true
+      },
+      "2016-09-30": {
+        "history_same_date": "0.7621",
+        "issue": "2016-09-26",
+        "later_history_usd_per_aud": "0.7676",
+        "latest_observation": "2016-09-29",
+        "observation_minus_release_bp": "72.169007",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2016-09-23",
+        "release_age_dates": 4,
+        "review_et": "2016-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7621",
+        "sydney": "2016-09-30T23:30:00+10:00",
+        "updated": "2016-09-26",
+        "updated_before_review_et_date": true
+      },
+      "2016-10-31": {
+        "history_same_date": "0.7597",
+        "issue": "2016-10-24",
+        "later_history_usd_per_aud": "0.7578",
+        "latest_observation": "2016-10-28",
+        "observation_minus_release_bp": "-25.009872",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2016-10-21",
+        "release_age_dates": 7,
+        "review_et": "2016-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7597",
+        "sydney": "2016-10-31T23:30:00+11:00",
+        "updated": "2016-10-24",
+        "updated_before_review_et_date": true
+      },
+      "2016-11-30": {
+        "history_same_date": "0.7425",
+        "issue": "2016-11-28",
+        "later_history_usd_per_aud": "0.7469",
+        "latest_observation": "2016-11-29",
+        "observation_minus_release_bp": "59.259259",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2016-11-25",
+        "release_age_dates": 2,
+        "review_et": "2016-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7425",
+        "sydney": "2016-11-30T23:30:00+11:00",
+        "updated": "2016-11-28",
+        "updated_before_review_et_date": true
+      },
+      "2016-12-30": {
+        "history_same_date": "0.7174",
+        "issue": "2016-12-27",
+        "later_history_usd_per_aud": "0.7220",
+        "latest_observation": "2016-12-29",
+        "observation_minus_release_bp": "64.120435",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2016-12-23",
+        "release_age_dates": 3,
+        "review_et": "2016-12-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7174",
+        "sydney": "2016-12-30T23:30:00+11:00",
+        "updated": "2016-12-27",
+        "updated_before_review_et_date": true
+      },
+      "2017-01-31": {
+        "history_same_date": "0.7549",
+        "issue": "2017-01-30",
+        "later_history_usd_per_aud": "0.7556",
+        "latest_observation": "2017-01-30",
+        "observation_minus_release_bp": "9.272751",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2017-01-27",
+        "release_age_dates": 1,
+        "review_et": "2017-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7549",
+        "sydney": "2017-01-31T23:30:00+11:00",
+        "updated": "2017-01-30",
+        "updated_before_review_et_date": true
+      },
+      "2017-02-28": {
+        "history_same_date": "0.7681",
+        "issue": "2017-02-27",
+        "later_history_usd_per_aud": "0.7693",
+        "latest_observation": "2017-02-27",
+        "observation_minus_release_bp": "15.622966",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2017-02-24",
+        "release_age_dates": 1,
+        "review_et": "2017-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7681",
+        "sydney": "2017-02-28T23:30:00+11:00",
+        "updated": "2017-02-27",
+        "updated_before_review_et_date": true
+      },
+      "2017-03-31": {
+        "history_same_date": "0.7619",
+        "issue": "2017-03-27",
+        "later_history_usd_per_aud": "0.7666",
+        "latest_observation": "2017-03-30",
+        "observation_minus_release_bp": "61.687886",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2017-03-24",
+        "release_age_dates": 4,
+        "review_et": "2017-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7619",
+        "sydney": "2017-03-31T23:30:00+11:00",
+        "updated": "2017-03-27",
+        "updated_before_review_et_date": true
+      },
+      "2017-04-28": {
+        "history_same_date": "0.7539",
+        "issue": "2017-04-24",
+        "later_history_usd_per_aud": "0.7452",
+        "latest_observation": "2017-04-27",
+        "observation_minus_release_bp": "-115.399920",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2017-04-21",
+        "release_age_dates": 4,
+        "review_et": "2017-04-28T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7539",
+        "sydney": "2017-04-28T23:30:00+10:00",
+        "updated": "2017-04-24",
+        "updated_before_review_et_date": true
+      },
+      "2017-05-31": {
+        "history_same_date": "0.7440",
+        "issue": "2017-05-30",
+        "later_history_usd_per_aud": "0.7465",
+        "latest_observation": "2017-05-30",
+        "observation_minus_release_bp": "33.602151",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 5,
+        "quoted": "2017-05-26",
+        "release_age_dates": 1,
+        "review_et": "2017-05-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7440",
+        "sydney": "2017-05-31T23:30:00+10:00",
+        "updated": "2017-05-30",
+        "updated_before_review_et_date": true
+      },
+      "2017-06-30": {
+        "history_same_date": "0.7578",
+        "issue": "2017-06-26",
+        "later_history_usd_per_aud": "0.7680",
+        "latest_observation": "2017-06-29",
+        "observation_minus_release_bp": "134.600158",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2017-06-23",
+        "release_age_dates": 4,
+        "review_et": "2017-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7578",
+        "sydney": "2017-06-30T23:30:00+10:00",
+        "updated": "2017-06-26",
+        "updated_before_review_et_date": true
+      },
+      "2017-07-31": {
+        "history_same_date": "0.7911",
+        "issue": "2017-07-24",
+        "later_history_usd_per_aud": "0.7991",
+        "latest_observation": "2017-07-28",
+        "observation_minus_release_bp": "101.125016",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2017-07-21",
+        "release_age_dates": 7,
+        "review_et": "2017-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7911",
+        "sydney": "2017-07-31T23:30:00+10:00",
+        "updated": "2017-07-24",
+        "updated_before_review_et_date": true
+      },
+      "2017-09-29": {
+        "history_same_date": "0.7975",
+        "issue": "2017-09-25",
+        "later_history_usd_per_aud": "0.7831",
+        "latest_observation": "2017-09-28",
+        "observation_minus_release_bp": "-180.564263",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2017-09-22",
+        "release_age_dates": 4,
+        "review_et": "2017-09-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7975",
+        "sydney": "2017-09-29T23:30:00+10:00",
+        "updated": "2017-09-25",
+        "updated_before_review_et_date": true
+      },
+      "2017-10-31": {
+        "history_same_date": "0.7660",
+        "issue": "2017-10-30",
+        "later_history_usd_per_aud": "0.7678",
+        "latest_observation": "2017-10-30",
+        "observation_minus_release_bp": "23.498695",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2017-10-27",
+        "release_age_dates": 1,
+        "review_et": "2017-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7660",
+        "sydney": "2017-10-31T23:30:00+11:00",
+        "updated": "2017-10-30",
+        "updated_before_review_et_date": true
+      },
+      "2017-11-30": {
+        "history_same_date": "0.7619",
+        "issue": "2017-11-27",
+        "later_history_usd_per_aud": "0.7572",
+        "latest_observation": "2017-11-29",
+        "observation_minus_release_bp": "-61.687886",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2017-11-24",
+        "release_age_dates": 3,
+        "review_et": "2017-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7619",
+        "sydney": "2017-11-30T23:30:00+11:00",
+        "updated": "2017-11-27",
+        "updated_before_review_et_date": true
+      },
+      "2017-12-29": {
+        "history_same_date": "0.7713",
+        "issue": "2017-12-26",
+        "later_history_usd_per_aud": "0.7793",
+        "latest_observation": "2017-12-28",
+        "observation_minus_release_bp": "103.720991",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2017-12-22",
+        "release_age_dates": 3,
+        "review_et": "2017-12-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7713",
+        "sydney": "2017-12-29T23:30:00+11:00",
+        "updated": "2017-12-26",
+        "updated_before_review_et_date": true
+      },
+      "2018-01-31": {
+        "history_same_date": "0.8105",
+        "issue": "2018-01-29",
+        "later_history_usd_per_aud": "0.8076",
+        "latest_observation": "2018-01-30",
+        "observation_minus_release_bp": "-35.780382",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2018-01-26",
+        "release_age_dates": 2,
+        "review_et": "2018-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.8105",
+        "sydney": "2018-01-31T23:30:00+11:00",
+        "updated": "2018-01-29",
+        "updated_before_review_et_date": true
+      },
+      "2018-02-28": {
+        "history_same_date": "0.7827",
+        "issue": "2018-02-26",
+        "later_history_usd_per_aud": "0.7804",
+        "latest_observation": "2018-02-27",
+        "observation_minus_release_bp": "-29.385461",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2018-02-23",
+        "release_age_dates": 2,
+        "review_et": "2018-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7827",
+        "sydney": "2018-02-28T23:30:00+11:00",
+        "updated": "2018-02-26",
+        "updated_before_review_et_date": true
+      },
+      "2018-03-29": {
+        "history_same_date": "0.7721",
+        "issue": "2018-03-26",
+        "later_history_usd_per_aud": "0.7681",
+        "latest_observation": "2018-03-28",
+        "observation_minus_release_bp": "-51.806761",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2018-03-23",
+        "release_age_dates": 3,
+        "review_et": "2018-03-29T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7721",
+        "sydney": "2018-03-29T23:30:00+11:00",
+        "updated": "2018-03-26",
+        "updated_before_review_et_date": true
+      },
+      "2018-04-30": {
+        "history_same_date": "0.7671",
+        "issue": "2018-04-23",
+        "later_history_usd_per_aud": "0.7566",
+        "latest_observation": "2018-04-27",
+        "observation_minus_release_bp": "-136.879155",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2018-04-20",
+        "release_age_dates": 7,
+        "review_et": "2018-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7671",
+        "sydney": "2018-04-30T23:30:00+10:00",
+        "updated": "2018-04-23",
+        "updated_before_review_et_date": true
+      },
+      "2018-06-29": {
+        "history_same_date": "0.7424",
+        "issue": "2018-06-25",
+        "later_history_usd_per_aud": "0.7355",
+        "latest_observation": "2018-06-28",
+        "observation_minus_release_bp": "-92.941810",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2018-06-22",
+        "release_age_dates": 4,
+        "review_et": "2018-06-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7424",
+        "sydney": "2018-06-29T23:30:00+10:00",
+        "updated": "2018-06-25",
+        "updated_before_review_et_date": true
+      },
+      "2018-08-31": {
+        "history_same_date": "0.7332",
+        "issue": "2018-08-28",
+        "later_history_usd_per_aud": "0.7262",
+        "latest_observation": "2018-08-30",
+        "observation_minus_release_bp": "-95.471904",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2018-08-24",
+        "release_age_dates": 3,
+        "review_et": "2018-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7332",
+        "sydney": "2018-08-31T23:30:00+10:00",
+        "updated": "2018-08-28",
+        "updated_before_review_et_date": true
+      },
+      "2018-09-28": {
+        "history_same_date": "0.7278",
+        "issue": "2018-09-24",
+        "later_history_usd_per_aud": "0.7218",
+        "latest_observation": "2018-09-27",
+        "observation_minus_release_bp": "-82.440231",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2018-09-21",
+        "release_age_dates": 4,
+        "review_et": "2018-09-28T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7278",
+        "sydney": "2018-09-28T23:30:00+10:00",
+        "updated": "2018-09-24",
+        "updated_before_review_et_date": true
+      },
+      "2018-10-31": {
+        "history_same_date": "0.7088",
+        "issue": "2018-10-29",
+        "later_history_usd_per_aud": "0.7112",
+        "latest_observation": "2018-10-30",
+        "observation_minus_release_bp": "33.860045",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2018-10-26",
+        "release_age_dates": 2,
+        "review_et": "2018-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7088",
+        "sydney": "2018-10-31T23:30:00+11:00",
+        "updated": "2018-10-29",
+        "updated_before_review_et_date": true
+      },
+      "2018-11-30": {
+        "history_same_date": "0.7225",
+        "issue": "2018-11-26",
+        "later_history_usd_per_aud": "0.7314",
+        "latest_observation": "2018-11-29",
+        "observation_minus_release_bp": "123.183391",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2018-11-23",
+        "release_age_dates": 4,
+        "review_et": "2018-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7225",
+        "sydney": "2018-11-30T23:30:00+11:00",
+        "updated": "2018-11-26",
+        "updated_before_review_et_date": true
+      },
+      "2018-12-31": {
+        "history_same_date": "0.7072",
+        "issue": "2018-12-26",
+        "later_history_usd_per_aud": "0.7044",
+        "latest_observation": "2018-12-28",
+        "observation_minus_release_bp": "-39.592760",
+        "publication_lag_dates": 5,
+        "quote_age_dates": 10,
+        "quoted": "2018-12-21",
+        "release_age_dates": 5,
+        "review_et": "2018-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7072",
+        "sydney": "2018-12-31T23:30:00+11:00",
+        "updated": "2018-12-26",
+        "updated_before_review_et_date": true
+      },
+      "2019-01-31": {
+        "history_same_date": "0.7172",
+        "issue": "2019-01-28",
+        "later_history_usd_per_aud": "0.7196",
+        "latest_observation": "2019-01-30",
+        "observation_minus_release_bp": "33.463469",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2019-01-25",
+        "release_age_dates": 3,
+        "review_et": "2019-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7172",
+        "sydney": "2019-01-31T23:30:00+11:00",
+        "updated": "2019-01-28",
+        "updated_before_review_et_date": true
+      },
+      "2019-03-29": {
+        "history_same_date": "0.7091",
+        "issue": "2019-03-25",
+        "later_history_usd_per_aud": "0.7079",
+        "latest_observation": "2019-03-28",
+        "observation_minus_release_bp": "-16.922860",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2019-03-22",
+        "release_age_dates": 4,
+        "review_et": "2019-03-29T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7091",
+        "sydney": "2019-03-29T23:30:00+11:00",
+        "updated": "2019-03-25",
+        "updated_before_review_et_date": true
+      },
+      "2019-04-30": {
+        "history_same_date": "0.7044",
+        "issue": "2019-04-29",
+        "later_history_usd_per_aud": "0.7054",
+        "latest_observation": "2019-04-29",
+        "observation_minus_release_bp": "14.196479",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2019-04-26",
+        "release_age_dates": 1,
+        "review_et": "2019-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7044",
+        "sydney": "2019-04-30T23:30:00+10:00",
+        "updated": "2019-04-29",
+        "updated_before_review_et_date": true
+      },
+      "2019-06-28": {
+        "history_same_date": "0.6920",
+        "issue": "2019-06-24",
+        "later_history_usd_per_aud": "0.6998",
+        "latest_observation": "2019-06-27",
+        "observation_minus_release_bp": "112.716763",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2019-06-21",
+        "release_age_dates": 4,
+        "review_et": "2019-06-28T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6920",
+        "sydney": "2019-06-28T23:30:00+10:00",
+        "updated": "2019-06-24",
+        "updated_before_review_et_date": true
+      },
+      "2019-07-31": {
+        "history_same_date": "0.6908",
+        "issue": "2019-07-29",
+        "later_history_usd_per_aud": "0.6872",
+        "latest_observation": "2019-07-30",
+        "observation_minus_release_bp": "-52.113492",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2019-07-26",
+        "release_age_dates": 2,
+        "review_et": "2019-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6908",
+        "sydney": "2019-07-31T23:30:00+10:00",
+        "updated": "2019-07-29",
+        "updated_before_review_et_date": true
+      },
+      "2019-09-30": {
+        "history_same_date": "0.6770",
+        "issue": "2019-09-23",
+        "later_history_usd_per_aud": "0.6764",
+        "latest_observation": "2019-09-27",
+        "observation_minus_release_bp": "-8.862629",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2019-09-20",
+        "release_age_dates": 7,
+        "review_et": "2019-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6770",
+        "sydney": "2019-09-30T23:30:00+10:00",
+        "updated": "2019-09-23",
+        "updated_before_review_et_date": true
+      },
+      "2019-10-31": {
+        "history_same_date": "0.6829",
+        "issue": "2019-10-28",
+        "later_history_usd_per_aud": "0.6872",
+        "latest_observation": "2019-10-30",
+        "observation_minus_release_bp": "62.966759",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2019-10-25",
+        "release_age_dates": 3,
+        "review_et": "2019-10-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6829",
+        "sydney": "2019-10-31T23:30:00+11:00",
+        "updated": "2019-10-28",
+        "updated_before_review_et_date": true
+      },
+      "2019-11-29": {
+        "history_same_date": "0.6784",
+        "issue": "2019-11-25",
+        "later_history_usd_per_aud": "0.6780",
+        "latest_observation": "2019-11-27",
+        "observation_minus_release_bp": "-5.896226",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2019-11-22",
+        "release_age_dates": 4,
+        "review_et": "2019-11-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.6784",
+        "sydney": "2019-11-29T23:30:00+11:00",
+        "updated": "2019-11-25",
+        "updated_before_review_et_date": true
+      },
+      "2019-12-31": {
+        "history_same_date": "0.6978",
+        "issue": "2019-12-30",
+        "later_history_usd_per_aud": "0.7004",
+        "latest_observation": "2019-12-30",
+        "observation_minus_release_bp": "37.259960",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2019-12-27",
+        "release_age_dates": 1,
+        "review_et": "2019-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.6978",
+        "sydney": "2019-12-31T23:30:00+11:00",
+        "updated": "2019-12-30",
+        "updated_before_review_et_date": true
+      },
+      "2020-01-31": {
+        "history_same_date": "0.6824",
+        "issue": "2020-01-27",
+        "later_history_usd_per_aud": "0.6715",
+        "latest_observation": "2020-01-30",
+        "observation_minus_release_bp": "-159.730363",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2020-01-24",
+        "release_age_dates": 4,
+        "review_et": "2020-01-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.6824",
+        "sydney": "2020-01-31T23:30:00+11:00",
+        "updated": "2020-01-27",
+        "updated_before_review_et_date": true
+      },
+      "2020-02-28": {
+        "history_same_date": "0.6632",
+        "issue": "2020-02-24",
+        "later_history_usd_per_aud": "0.6582",
+        "latest_observation": "2020-02-27",
+        "observation_minus_release_bp": "-75.392039",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2020-02-21",
+        "release_age_dates": 4,
+        "review_et": "2020-02-28T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.6632",
+        "sydney": "2020-02-28T23:30:00+11:00",
+        "updated": "2020-02-24",
+        "updated_before_review_et_date": true
+      },
+      "2020-03-31": {
+        "history_same_date": "0.6126",
+        "issue": "2020-03-30",
+        "later_history_usd_per_aud": "0.6145",
+        "latest_observation": "2020-03-30",
+        "observation_minus_release_bp": "31.015344",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2020-03-27",
+        "release_age_dates": 1,
+        "review_et": "2020-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6126",
+        "sydney": "2020-03-31T23:30:00+11:00",
+        "updated": "2020-03-30",
+        "updated_before_review_et_date": true
+      },
+      "2020-04-30": {
+        "history_same_date": "0.6377",
+        "issue": "2020-04-27",
+        "later_history_usd_per_aud": "0.6536",
+        "latest_observation": "2020-04-29",
+        "observation_minus_release_bp": "249.333542",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2020-04-24",
+        "release_age_dates": 3,
+        "review_et": "2020-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6377",
+        "sydney": "2020-04-30T23:30:00+10:00",
+        "updated": "2020-04-27",
+        "updated_before_review_et_date": true
+      },
+      "2020-05-29": {
+        "history_same_date": "0.6528",
+        "issue": "2020-05-26",
+        "later_history_usd_per_aud": "0.6664",
+        "latest_observation": "2020-05-28",
+        "observation_minus_release_bp": "208.333333",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 7,
+        "quoted": "2020-05-22",
+        "release_age_dates": 3,
+        "review_et": "2020-05-29T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6528",
+        "sydney": "2020-05-29T23:30:00+10:00",
+        "updated": "2020-05-26",
+        "updated_before_review_et_date": true
+      },
+      "2020-06-30": {
+        "history_same_date": "0.6861",
+        "issue": "2020-06-29",
+        "later_history_usd_per_aud": "0.6851",
+        "latest_observation": "2020-06-29",
+        "observation_minus_release_bp": "-14.575135",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2020-06-26",
+        "release_age_dates": 1,
+        "review_et": "2020-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.6861",
+        "sydney": "2020-06-30T23:30:00+10:00",
+        "updated": "2020-06-29",
+        "updated_before_review_et_date": true
+      },
+      "2020-07-31": {
+        "history_same_date": "0.7094",
+        "issue": "2020-07-27",
+        "later_history_usd_per_aud": "0.7139",
+        "latest_observation": "2020-07-30",
+        "observation_minus_release_bp": "63.433888",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2020-07-24",
+        "release_age_dates": 4,
+        "review_et": "2020-07-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7094",
+        "sydney": "2020-07-31T23:30:00+10:00",
+        "updated": "2020-07-27",
+        "updated_before_review_et_date": true
+      },
+      "2020-08-31": {
+        "history_same_date": "0.7156",
+        "issue": "2020-08-24",
+        "later_history_usd_per_aud": "0.7352",
+        "latest_observation": "2020-08-28",
+        "observation_minus_release_bp": "273.896031",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2020-08-21",
+        "release_age_dates": 7,
+        "review_et": "2020-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7156",
+        "sydney": "2020-08-31T23:30:00+10:00",
+        "updated": "2020-08-24",
+        "updated_before_review_et_date": true
+      },
+      "2020-09-30": {
+        "history_same_date": "0.7012",
+        "issue": "2020-09-28",
+        "later_history_usd_per_aud": "0.7109",
+        "latest_observation": "2020-09-29",
+        "observation_minus_release_bp": "138.334284",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2020-09-25",
+        "release_age_dates": 2,
+        "review_et": "2020-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7012",
+        "sydney": "2020-09-30T23:30:00+10:00",
+        "updated": "2020-09-28",
+        "updated_before_review_et_date": true
+      },
+      "2020-10-30": {
+        "history_same_date": "0.7118",
+        "issue": "2020-10-26",
+        "later_history_usd_per_aud": "0.7006",
+        "latest_observation": "2020-10-29",
+        "observation_minus_release_bp": "-157.347570",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2020-10-23",
+        "release_age_dates": 4,
+        "review_et": "2020-10-30T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7118",
+        "sydney": "2020-10-30T23:30:00+11:00",
+        "updated": "2020-10-26",
+        "updated_before_review_et_date": true
+      },
+      "2020-11-30": {
+        "history_same_date": "0.7315",
+        "issue": "2020-11-23",
+        "later_history_usd_per_aud": "0.7360",
+        "latest_observation": "2020-11-25",
+        "observation_minus_release_bp": "61.517430",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2020-11-20",
+        "release_age_dates": 7,
+        "review_et": "2020-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7315",
+        "sydney": "2020-11-30T23:30:00+11:00",
+        "updated": "2020-11-23",
+        "updated_before_review_et_date": true
+      },
+      "2020-12-31": {
+        "history_same_date": "0.7587",
+        "issue": "2020-12-28",
+        "later_history_usd_per_aud": "0.7682",
+        "latest_observation": "2020-12-30",
+        "observation_minus_release_bp": "125.214182",
+        "publication_lag_dates": 5,
+        "quote_age_dates": 8,
+        "quoted": "2020-12-23",
+        "release_age_dates": 3,
+        "review_et": "2020-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7587",
+        "sydney": "2020-12-31T23:30:00+11:00",
+        "updated": "2020-12-28",
+        "updated_before_review_et_date": true
+      },
+      "2021-01-29": {
+        "history_same_date": "0.7728",
+        "issue": "2021-01-25",
+        "later_history_usd_per_aud": "0.7674",
+        "latest_observation": "2021-01-28",
+        "observation_minus_release_bp": "-69.875776",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2021-01-22",
+        "release_age_dates": 4,
+        "review_et": "2021-01-29T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7728",
+        "sydney": "2021-01-29T23:30:00+11:00",
+        "updated": "2021-01-25",
+        "updated_before_review_et_date": true
+      },
+      "2021-02-26": {
+        "history_same_date": "0.7873",
+        "issue": "2021-02-22",
+        "later_history_usd_per_aud": "0.7953",
+        "latest_observation": "2021-02-25",
+        "observation_minus_release_bp": "101.613108",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2021-02-19",
+        "release_age_dates": 4,
+        "review_et": "2021-02-26T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7873",
+        "sydney": "2021-02-26T23:30:00+11:00",
+        "updated": "2021-02-22",
+        "updated_before_review_et_date": true
+      },
+      "2021-03-31": {
+        "history_same_date": "0.7629",
+        "issue": "2021-03-29",
+        "later_history_usd_per_aud": "0.7607",
+        "latest_observation": "2021-03-30",
+        "observation_minus_release_bp": "-28.837331",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2021-03-26",
+        "release_age_dates": 2,
+        "review_et": "2021-03-31T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7629",
+        "sydney": "2021-03-31T23:30:00+11:00",
+        "updated": "2021-03-29",
+        "updated_before_review_et_date": true
+      },
+      "2021-04-30": {
+        "history_same_date": "0.7739",
+        "issue": "2021-04-26",
+        "later_history_usd_per_aud": "0.7759",
+        "latest_observation": "2021-04-29",
+        "observation_minus_release_bp": "25.843132",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2021-04-23",
+        "release_age_dates": 4,
+        "review_et": "2021-04-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7739",
+        "sydney": "2021-04-30T23:30:00+10:00",
+        "updated": "2021-04-26",
+        "updated_before_review_et_date": true
+      },
+      "2021-05-31": {
+        "history_same_date": "0.7731",
+        "issue": "2021-05-24",
+        "later_history_usd_per_aud": "0.7706",
+        "latest_observation": "2021-05-28",
+        "observation_minus_release_bp": "-32.337343",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 10,
+        "quoted": "2021-05-21",
+        "release_age_dates": 7,
+        "review_et": "2021-05-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7731",
+        "sydney": "2021-05-31T23:30:00+10:00",
+        "updated": "2021-05-24",
+        "updated_before_review_et_date": true
+      },
+      "2021-06-30": {
+        "history_same_date": "0.7595",
+        "issue": "2021-06-28",
+        "later_history_usd_per_aud": "0.7517",
+        "latest_observation": "2021-06-29",
+        "observation_minus_release_bp": "-102.699144",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 5,
+        "quoted": "2021-06-25",
+        "release_age_dates": 2,
+        "review_et": "2021-06-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7595",
+        "sydney": "2021-06-30T23:30:00+10:00",
+        "updated": "2021-06-28",
+        "updated_before_review_et_date": true
+      },
+      "2021-07-30": {
+        "history_same_date": "0.7364",
+        "issue": "2021-07-26",
+        "later_history_usd_per_aud": "0.7400",
+        "latest_observation": "2021-07-29",
+        "observation_minus_release_bp": "48.886475",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2021-07-23",
+        "release_age_dates": 4,
+        "review_et": "2021-07-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7364",
+        "sydney": "2021-07-30T23:30:00+10:00",
+        "updated": "2021-07-26",
+        "updated_before_review_et_date": true
+      },
+      "2021-08-31": {
+        "history_same_date": "0.7309",
+        "issue": "2021-08-30",
+        "later_history_usd_per_aud": "0.7295",
+        "latest_observation": "2021-08-30",
+        "observation_minus_release_bp": "-19.154467",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2021-08-27",
+        "release_age_dates": 1,
+        "review_et": "2021-08-31T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7309",
+        "sydney": "2021-08-31T23:30:00+10:00",
+        "updated": "2021-08-30",
+        "updated_before_review_et_date": true
+      },
+      "2021-09-30": {
+        "history_same_date": "0.7258",
+        "issue": "2021-09-27",
+        "later_history_usd_per_aud": "0.7190",
+        "latest_observation": "2021-09-29",
+        "observation_minus_release_bp": "-93.689722",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 6,
+        "quoted": "2021-09-24",
+        "release_age_dates": 3,
+        "review_et": "2021-09-30T09:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7258",
+        "sydney": "2021-09-30T23:30:00+10:00",
+        "updated": "2021-09-27",
+        "updated_before_review_et_date": true
+      },
+      "2021-10-29": {
+        "history_same_date": "0.7463",
+        "issue": "2021-10-25",
+        "later_history_usd_per_aud": "0.7547",
+        "latest_observation": "2021-10-28",
+        "observation_minus_release_bp": "112.555273",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 7,
+        "quoted": "2021-10-22",
+        "release_age_dates": 4,
+        "review_et": "2021-10-29T08:30:00-04:00",
+        "scheduled_usd_per_aud": "0.7463",
+        "sydney": "2021-10-29T23:30:00+11:00",
+        "updated": "2021-10-25",
+        "updated_before_review_et_date": true
+      },
+      "2021-11-30": {
+        "history_same_date": "0.7124",
+        "issue": "2021-11-29",
+        "later_history_usd_per_aud": "0.7119",
+        "latest_observation": "2021-11-29",
+        "observation_minus_release_bp": "-7.018529",
+        "publication_lag_dates": 3,
+        "quote_age_dates": 4,
+        "quoted": "2021-11-26",
+        "release_age_dates": 1,
+        "review_et": "2021-11-30T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7124",
+        "sydney": "2021-11-30T23:30:00+11:00",
+        "updated": "2021-11-29",
+        "updated_before_review_et_date": true
+      },
+      "2021-12-31": {
+        "history_same_date": "0.7240",
+        "issue": "2021-12-27",
+        "later_history_usd_per_aud": "0.7260",
+        "latest_observation": "2021-12-30",
+        "observation_minus_release_bp": "27.624309",
+        "publication_lag_dates": 4,
+        "quote_age_dates": 8,
+        "quoted": "2021-12-23",
+        "release_age_dates": 4,
+        "review_et": "2021-12-31T07:30:00-05:00",
+        "scheduled_usd_per_aud": "0.7240",
+        "sydney": "2021-12-31T23:30:00+11:00",
+        "updated": "2021-12-27",
+        "updated_before_review_et_date": true
+      }
+    }
+  },
+  "earlier_update_only": {
+    "absolute_observed_difference_bp": {
+      "maximum": "364.956438",
+      "median": "61.687886",
+      "minimum": "0.959601"
+    },
+    "age": {
+      "publication_lag_dates": {
+        "maximum": 5,
+        "median": "3.000000",
+        "minimum": 3
+      },
+      "quote_age_dates": {
+        "maximum": 11,
+        "median": "7.000000",
+        "minimum": 4
+      },
+      "release_age_dates": {
+        "maximum": 8,
+        "median": "4.000000",
+        "minimum": 1
+      }
+    },
+    "annual_10000_30": {
+      "2010": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 11,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2011": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2012": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 11,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2013": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2014": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2015": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2016": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 10,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2017": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 11,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2018": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 10,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2019": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 9,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2020": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 8,
+          "short_scheduled": 8,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 1,
+          "short_ex_post": 11,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 1,
+          "short_ex_post": 10,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2021": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      }
+    },
+    "by_capital": {
+      "1000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.904934"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.190493"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.063498"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.038099"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": "2.000000",
+            "minimum": 1
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "2.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.200000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.066667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.040000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": "2.000000",
+            "minimum": 1
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.923983"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.192398"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.064133"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.038480"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": "2.000000",
+            "minimum": 1
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.962709"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.196271"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.065424"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.039254"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": "2.000000",
+            "minimum": 1
+          }
+        }
+      },
+      "10000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.049341"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.904934"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 133,
+              "short_scheduled": 133,
+              "threshold_usd_per_aud": "0.634978"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.380987"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 31,
+            "median": "24.000000",
+            "minimum": 17
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "20.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "2.000000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 130,
+              "short_scheduled": 130,
+              "threshold_usd_per_aud": "0.666667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.400000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 32,
+            "median": "25.000000",
+            "minimum": 18
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.239834"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.923983"
+            },
+            "30": {
+              "changed_direction": 1,
+              "short_ex_post": 133,
+              "short_scheduled": 132,
+              "threshold_usd_per_aud": "0.641328"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.384797"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 31,
+            "median": "24.000000",
+            "minimum": 17
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.627085"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.962709"
+            },
+            "30": {
+              "changed_direction": 1,
+              "short_ex_post": 132,
+              "short_scheduled": 131,
+              "threshold_usd_per_aud": "0.654236"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.392542"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 32,
+            "median": "25.000000",
+            "minimum": 18
+          }
+        }
+      },
+      "100000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "190.493407"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.049341"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.349780"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.809868"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 310,
+            "median": "244.000000",
+            "minimum": 175
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "200.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "20.000000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.666667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "4.000000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 326,
+            "median": "256.000000",
+            "minimum": 184
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "192.398342"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.239834"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.413278"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.847967"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 314,
+            "median": "246.500000",
+            "minimum": 177
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "196.270854"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.627085"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.542362"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.925417"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 320,
+            "median": "251.500000",
+            "minimum": 180
+          }
+        }
+      }
+    },
+    "months": 134,
+    "observed_difference_bp": {
+      "maximum": "364.956438",
+      "median": "3.988572",
+      "minimum": "-291.434019"
+    },
+    "release_not_matched_in_history": [
+      "2010-10-25"
+    ],
+    "releases_updated_later": [
+      "2010-02-22",
+      "2011-10-24",
+      "2016-03-28"
+    ]
+  },
+  "ewa_example": {
+    "above_one_thirtieth_by_capital": {
+      "1000": {
+        "continuous": 62,
+        "whole": 62
+      },
+      "10000": {
+        "continuous": 62,
+        "whole": 62
+      },
+      "100000": {
+        "continuous": 0,
+        "whole": 0
+      }
+    },
+    "accepted_et": "2020-01-28T16:46:39-05:00",
+    "example_350_minimum_topup_aud": "150.000000",
+    "overshoot_above_500_aud": {
+      "maximum": "201.970000",
+      "median": "7.820000",
+      "minimum": "0.480000"
+    },
+    "protected_continuous_usd": "352.601792",
+    "protected_continuous_x30_usd": "10578.053760",
+    "protected_whole_usd": {
+      "maximum": "492.428447",
+      "median": "358.015687",
+      "minimum": "352.934103"
+    },
+    "protected_whole_x30_usd": {
+      "maximum": "14772.853424",
+      "median": "10740.470619",
+      "minimum": "10588.023087"
+    },
+    "reference_usd_per_aud": "0.678400",
+    "reported_aud_per_usd": "1.478415",
+    "used": 62,
+    "whole_units": {
+      "maximum": 288,
+      "median": "30.000000",
+      "minimum": 2
+    }
+  },
+  "matched_schedule": {
+    "absolute_observed_difference_bp": {
+      "maximum": "364.956438",
+      "median": "61.687886",
+      "minimum": "0.959601"
+    },
+    "age": {
+      "publication_lag_dates": {
+        "maximum": 5,
+        "median": 3,
+        "minimum": 3
+      },
+      "quote_age_dates": {
+        "maximum": 11,
+        "median": 7,
+        "minimum": 4
+      },
+      "release_age_dates": {
+        "maximum": 8,
+        "median": 4,
+        "minimum": 1
+      }
+    },
+    "annual_10000_30": {
+      "2010": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 11,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2011": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2012": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2013": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2014": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2015": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2016": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 10,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2017": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 11,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2018": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 10,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 10,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2019": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 9,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 9,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2020": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 11,
+          "short_scheduled": 11,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 8,
+          "short_scheduled": 8,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 1,
+          "short_ex_post": 11,
+          "short_scheduled": 10,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 1,
+          "short_ex_post": 10,
+          "short_scheduled": 9,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      },
+      "2021": {
+        "currency_stress": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.634978"
+        },
+        "minimum": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.666667"
+        },
+        "months": 12,
+        "protected": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.641328"
+        },
+        "with_brokerage": {
+          "changed_direction": 0,
+          "short_ex_post": 12,
+          "short_scheduled": 12,
+          "threshold_usd_per_aud": "0.654236"
+        }
+      }
+    },
+    "by_capital": {
+      "1000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.904934"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.190493"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.063498"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.038099"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": 2,
+            "minimum": 1
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "2.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.200000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.066667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.040000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": 2,
+            "minimum": 1
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.923983"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.192398"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.064133"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.038480"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": 2,
+            "minimum": 1
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.962709"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.196271"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.065424"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.039254"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 3,
+            "median": 2,
+            "minimum": 1
+          }
+        }
+      },
+      "10000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.049341"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.904934"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 134,
+              "short_scheduled": 134,
+              "threshold_usd_per_aud": "0.634978"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.380987"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 31,
+            "median": 24,
+            "minimum": 17
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "20.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "2.000000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 131,
+              "short_scheduled": 131,
+              "threshold_usd_per_aud": "0.666667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.400000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 32,
+            "median": 25,
+            "minimum": 18
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.239834"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.923983"
+            },
+            "30": {
+              "changed_direction": 1,
+              "short_ex_post": 134,
+              "short_scheduled": 133,
+              "threshold_usd_per_aud": "0.641328"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.384797"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 31,
+            "median": 24,
+            "minimum": 17
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.627085"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "1.962709"
+            },
+            "30": {
+              "changed_direction": 1,
+              "short_ex_post": 133,
+              "short_scheduled": 132,
+              "threshold_usd_per_aud": "0.654236"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 135,
+              "short_scheduled": 135,
+              "threshold_usd_per_aud": "0.392542"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 32,
+            "median": 25,
+            "minimum": 18
+          }
+        }
+      },
+      "100000": {
+        "currency_stress": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "190.493407"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.049341"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.349780"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.809868"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 310,
+            "median": 243,
+            "minimum": 175
+          }
+        },
+        "minimum": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "200.000000"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "20.000000"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.666667"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "4.000000"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 326,
+            "median": 255,
+            "minimum": 184
+          }
+        },
+        "protected": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "192.398342"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.239834"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.413278"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.847967"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 314,
+            "median": 245,
+            "minimum": 177
+          }
+        },
+        "with_brokerage": {
+          "by_target": {
+            "1": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "196.270854"
+            },
+            "10": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "19.627085"
+            },
+            "30": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "6.542362"
+            },
+            "50": {
+              "changed_direction": 0,
+              "short_ex_post": 0,
+              "short_scheduled": 0,
+              "threshold_usd_per_aud": "3.925417"
+            }
+          },
+          "maximum_continuous_slots": {
+            "maximum": 320,
+            "median": 250,
+            "minimum": 180
+          }
+        }
+      }
+    },
+    "months": 135,
+    "observed_difference_bp": {
+      "maximum": "364.956438",
+      "median": "7.017544",
+      "minimum": "-291.434019"
+    },
+    "release_not_matched_in_history": [
+      "2010-10-25"
+    ],
+    "releases_updated_later": [
+      "2010-02-22",
+      "2011-10-24",
+      "2012-10-29",
+      "2016-03-28"
+    ]
+  },
+  "normalized_sha256": {
+    "2010-01-25": "4ac2ef2c78394c85dd0851e8e5ff8dc60aef3564036c548463d79edfaba5efe0",
+    "2010-02-22": "28c20afffd34e5754beb564b78514aa1b4cc3a0261288428e580e65c091d102f",
+    "2010-03-29": "f9694ef14c777326485cac605adb1b0b3f8b2a7a3d1d6c12f60d376d26c58571",
+    "2010-04-26": "5fa9af96ffac73f821e1390b4c41b89a45e24cc5fbc15bdf80eade9f130cb531",
+    "2010-05-24": "8faa1c63216adec49554887afdb78c8069e7dd3513a8188bb82a9cd0eafcfad8",
+    "2010-06-28": "1da93be08a6f6c980915154f0478fa2fb9512414fb1f7374ef397c9aaa4a2dfc",
+    "2010-07-26": "528ec0d323c78e4821baa6eaa39750f003ff6e2e88a68c2f2adcdcf24a95c2d8",
+    "2010-08-30": "058b82353a4a2ca6401c7554b981a926eef9ddd9ee512f75d98572cad8857627",
+    "2010-09-27": "24c8e1fed0dfebafb2edff37b5600a214d6a4db0122ece24af0984998adafe88",
+    "2010-10-25": "8ddf5a2273a532239dd7d12681e158534b06b43fb8ccd52e14b117cc94334c11",
+    "2010-11-29": "c6d68534e98ca7aaf8fdff77ab4b3362f8c0a312e8896879d3341f3183736ae5",
+    "2010-12-27": "d7c11bea72b33347e1888750b9dcf1b587bf513100de0f181721f930e4cff110",
+    "2011-01-24": "307b04056f19d998b141f1f4ab7e42ed54d2489b39852b4b68825452ee5b052c",
+    "2011-02-22": "fd940b549dad4ad3317869cf0687adfd899cd238cdadf5ebc7af1b37c4b292b0",
+    "2011-03-28": "f3af6cc492998ca1e0a1da750f8a6a9b092e9adde6ec60eff042a9fd78c406f2",
+    "2011-04-25": "01c4e4adc8d3844b601f4f600d783386494e4429d5f1ab29d106bd719bcc2fd8",
+    "2011-05-23": "b6e45e30409316d4443c793e51f3fa742a608538bcf5d928410354a5a8d51ef3",
+    "2011-06-27": "d9f052d04ebe5824bc0190f1c2d0307a7416fd0ed093f7867914c09f0fe27a90",
+    "2011-07-25": "210b0c9847431fb5b185c3fc23c1dac8b788699ca2a6a2380243e4fe02213fab",
+    "2011-08-29": "9023d5176e08ec6844d7f0e2208170af43b7911a453da3cc28fc18f117cba0d9",
+    "2011-09-26": "4bf3ccbaf57e9240669628be8bf79180e168bad017c76add503c64cf49e076c6",
+    "2011-10-24": "2bbd583ce21ab10a104a3c887c658371b715af8865095012ae4f268c53a746d7",
+    "2011-11-28": "f9d4c242171add4137fb8ac538862fb02d3ed51a9f70c49714a4696add858343",
+    "2011-12-27": "0d79536df308a33e558dd444514a58453271ade845edec744d470a658a8e5f95",
+    "2012-01-30": "8515f5e4e788361f7636c94d249eba7d337f475ba009c1a55d9b248f7435684a",
+    "2012-02-27": "d3a3e8c4fb92c6e7c0dcad1fb34fd6bc2cdf181472b83ef147703b163d34cf51",
+    "2012-03-26": "7b20768e6c1b5454dad0148304c0827c873618fcce68b8ce4d4221c4e204d759",
+    "2012-04-23": "428dcf3726a27e0daf86781a8b7dfcc8c8cec0a1080c8549247d837aaa64feea",
+    "2012-05-29": "79d490aedf4d9ccfd5ba71efa3e816dc8a6c867a9318fa34ab5d8b87ca2a1ba1",
+    "2012-06-25": "5eb7430ac1db3188cda19cc4bfacfdc6313c5f5a0034d42a4b4d3b9cc088b887",
+    "2012-07-30": "bd3dd9a68187009e1eb501bbdc1f74e8f00a2bb01d5633ba03d782b06aa54d93",
+    "2012-08-27": "976543c75ecad7be74eaabb37fd5d2a3c742fa5cc9e00c5adcbb3c6cea34c960",
+    "2012-09-24": "3006f4ed02d2e425152129746bc71982f91ba171648e1a99779a4429911a509e",
+    "2012-10-29": "60569719f7672264dd95d42652ad8e04273966133d1b4d55ddad2034ba6fceb5",
+    "2012-11-26": "3602f4c1cff3d98eba921e5701f4ec168d793bbac214ad21691fc35431341608",
+    "2012-12-26": "ca158a8c052291ff272a515cef8888b95df753730585fb68cc4c1ebd3c7a6988",
+    "2013-01-28": "ce8ec3e0e764e14ac7411f0e2c4348676fefafb56da4d953682c4ca937d13bd3",
+    "2013-02-25": "8f7867a3bdbaa8e5bb4afcd9069582d9c1cb9fd1c59a3806e48ee867603da089",
+    "2013-03-25": "31b75df9ce77a5bc11873efee159bf5572136070fb1b5d2c8b5d3742df67729f",
+    "2013-04-29": "2e727daeff07a1b1bf8040865ffa8f4dbe2de57fcd481ff5fd63a9ce561881ab",
+    "2013-05-28": "2d2bf2ecc8d200992a16abf511fc9f0459b3a1fc2d4da776f72ea90d8f7a6138",
+    "2013-06-24": "ff0dbf66db66b013c8e4d325cf4c20856a5bc76d9c9ca853737add7de41962fc",
+    "2013-07-29": "6df83fa55235fa8eca81db4176bbae28aa8c445cbc67de6f2d6ee1faa64c9a66",
+    "2013-08-26": "43bf7eb7d1569fc22f0d8a77a9fa73a961da13d6b4869484dcf17613202560b7",
+    "2013-09-23": "9e166fad02000b92a9eb9fe7bdcfffb7e77bd710b58d04312912782c35c6f06c",
+    "2013-10-28": "bd59c7ece834067a384d6e768c2d2aec870750956963586f1ba13b20751c840f",
+    "2013-11-25": "ea178da280295f5e28315ffa9b1d12e3b6c7ec89058940296f417790130cb8a4",
+    "2013-12-30": "74c54310947417e6782e38579cf9a5fafdedda0df41b940aa03f307902536f61",
+    "2014-01-27": "28457ce5db84904b16b505ef4c10edb94800e2547414c15bf7b18200a77f396a",
+    "2014-02-24": "28c5b731e9f513dc2a9dd1c2632ca8c869d38e55de03e392fbc67ce8cb9e004d",
+    "2014-03-24": "2de9bfe48a97f3461a101a4ba1dcc998cb0549d500dc2ebda818aed11d2dd48f",
+    "2014-04-28": "50e1381a8022970e1ccc4e1556a8ba343886cdfc3554968251d15aa8eb5810f6",
+    "2014-05-27": "6122eda3c947a842b241320f6070642eddcde12ab6e89c0c9747be9321ab25a5",
+    "2014-06-23": "0ca5eca5f2ed36a5ffbb21d609459f0884866bbb6d249254f35af79890e6533b",
+    "2014-07-28": "effae80c884cce4321456dcf9420e398114b6004ffa84488f6362ec672ceccf0",
+    "2014-08-25": "4bdc6587e628d8a01c2a63f4f8e6b29164d76b5d6757a63590a240028b6296ee",
+    "2014-09-29": "d3caee59f8a35aa1fd4af86411290f0c55ab792dc4a3d317a2df6c1a4bcaf2be",
+    "2014-10-27": "6538a6d1e6695085e51fcb706e61072c8d79716a914c5f623d71e1c6f956cc71",
+    "2014-11-24": "a1857658002485ceb05497db77add4575a3a201909a3be048c2b2a4267eec9ab",
+    "2014-12-29": "0f2d3d8bbce276a4a2a0e9437b5f7bba7e994722cbeba116292fb187b858ecd2",
+    "2015-01-26": "191af0c05ad3c2252b344c6bfae0e4bfbb880ba448ade1b41bb2018ddec53646",
+    "2015-02-23": "9d82deb3136a2902db1f6aa688b51cbfbff3dab550b1962c8b9732235022592d",
+    "2015-03-30": "a92d8a16bf1b22879241a04973d6ca536daa2c092bb7ae5ab64dbb6904ba8f3a",
+    "2015-04-27": "2c2ddf1d521291c1e1567fe3c836a9cf3dbf4e926dd620e2baaf180b60a92d3c",
+    "2015-05-26": "5eb535ec030ab9b78bb0c70000e30d92f6c760a641791b0e5f080a1b07299ebf",
+    "2015-06-29": "5dfaa28a60700191b31b7396b4f7dd5e885315958cd9d9a277ce0e9d40025fb9",
+    "2015-07-27": "18d90adf7b44f656183082e70c2a8b5d5f35e76b0aa4f6cd1b08b7901296dfbe",
+    "2015-08-24": "88943ccc1ec6958d07e704777ff42b1238576883f3fe4049707b5482d37ba0af",
+    "2015-09-28": "95a2aed801868173b69fa24a823cb6be927c61f803c79419d9feaf9c6408372b",
+    "2015-10-26": "28d53bcac49f1eefc29dafab97eb9420aecf2b73a18eb7473721179fb683866b",
+    "2015-11-23": "8515c9dbb036b4f07c05bef872c9cd9fb6fbb7a8b12bee5543b3f6461e331fd4",
+    "2015-12-28": "7f84388bae906f1682d3569c9f7f64abdf42c867d62915a187c1d81aa4755d29",
+    "2016-01-27": "8e4acfe779d09d05af31bf5a041540e45070c2678f5f59a639833d79bd86bc3f",
+    "2016-02-22": "ec6318c94f341b2cd2c164ac94426415273bf829ca0467183406a7b70abd4dca",
+    "2016-03-28": "b1cbca0064cf9a013977e83fd1aa32a9dedc5c034d0c12f6cd082453973dbd5c",
+    "2016-04-25": "b3d01e21b2522e38811cffd782375fdc804bbdbc9d0cba03917a0afd3b4160e7",
+    "2016-05-24": "4fa47086cda38bdeaa537b013267b7ebc72cf61afa5b5a424a6f18e08bf82a67",
+    "2016-06-27": "ad04682da4f23b42e47e818be40670246deec03a5afbbbec852e25cd03b07cb5",
+    "2016-07-25": "2875020d6b3b4fabe01d3856a13e268ef5a1f2811f817d3b7b9d4ef4b9a9a4a5",
+    "2016-08-30": "95c71eb9cfe17fdee92ca1e1830386f2ca7705f8659013bb84fc99529218cdde",
+    "2016-09-26": "1b5263f223ff4905d19e953be0b76888651451bb975be77a2ebe2a11e9fa4b19",
+    "2016-10-24": "cbb69b3c93acaf55d2db78598712bbe4b077d0c2186c1f584fd0cb0d98a09408",
+    "2016-11-28": "7ff45dd5198a584aa7a93cd403cadc64f319860482668b74757b2a3d53851151",
+    "2016-12-27": "49d39b4682bb9c173f5100f60a5b8061405fd5562bae372ffc016794e9b3c585",
+    "2017-01-30": "4175b2faf678cfa612139fba2ab97b81f9dd943e0b48f547addaac3423aa53ff",
+    "2017-02-27": "dcd95fbba56e7066329dd03b1826849450143f9cb1d3656481cccb95b1b5f9c8",
+    "2017-03-27": "3bdffeceb21fbb17f72c06e2f9807404e998b3f2bfd6f5675eb05c91a6bc4104",
+    "2017-04-24": "3645a56dbb48b3f9a56b1f8003a27fad1e0bbc24e29e8777c069ef4553a103a9",
+    "2017-05-30": "ea9e37eae862a88ecf94b26dc4306480450f0b5ac1023ea8c408549fe394776d",
+    "2017-06-26": "84ecdcef318be99e48b65ac4bf8adc8dfd4c46dfdb8100208a82f3b9db18e31f",
+    "2017-07-24": "130c59ee282048d82c2b619f15fd3ddf4c510d49c5d24614248bb2602cb4e719",
+    "2017-08-29": "b25bff03c9559fd0b94235fd6aa58d4451539465ff6c075888e1f85e4844a0d0",
+    "2017-09-25": "4aadb166fb8e2335249b4f530e4480e763fad7b971b1a9820749c7031ea25c72",
+    "2017-10-30": "677fecabbd94c092bdb14a0f60c32afd852836f344def2ac2d18e3b365657233",
+    "2017-11-27": "0f863b726c061192b6a40af3e7c9b2e58fa3ee174b0656252366ef46903b7d9a",
+    "2017-12-26": "c1755aa4aa4265a46f78d70dd004adb193b0d880c921c1b6a67770313d5f60e0",
+    "2018-01-29": "0cd985ae0dabf8dda086216b7d438b310b1eb411cb1b4721d9b2471675831bd7",
+    "2018-02-26": "c8777aaaf62172fcf74c6666ae1d00ef01c394a1d19f0b0d73bb2f3e9cec6abe",
+    "2018-03-26": "a2cae89f9c52bbd2793bb7e0231406e6c824b41667df9d0d1e4131ee3e7605c8",
+    "2018-04-23": "87e60b40f7aad3987c69878eb293f73dc215d134ebf428754458d9064afbc0e2",
+    "2018-05-28": "59eeab589137cf260bf2f82dfa32cbd2eb158c50e0f3f29c4f42d16a17be37a7",
+    "2018-06-25": "4c67f1ab764a46538009413eff0123642306c8c27ac99994139200337beb6b96",
+    "2018-07-30": "dfdfe0049b080bd57887183a07582929f3557743e79dd1b9944ac3710c41ef4f",
+    "2018-08-28": "f63b923291f1f568717f13554b178a909350f15edaa811ed9170c103d7cd0da9",
+    "2018-09-24": "ee6341a16226d6e754e647de81aea6eab4b7e08c15fc72f3ef70aa1c7d09ddb0",
+    "2018-10-29": "5c9dd901a86ccd8839645ec90052037908365fe3b6509d1ac6ec6352d1e0ff13",
+    "2018-11-26": "156f2eeb24359eae01fc34b809edf4be166ddf7a36f945a8dddf1e23d7d7d0ad",
+    "2018-12-26": "73f422ec2000c602b39b6790f3ef4d7757357eac89dfd9aafeed706a019533d6",
+    "2019-01-28": "53eaf03840b72d99ac8f071aa4f7df59cd74ea10fc5a2a81b85a98619cc8080a",
+    "2019-02-25": "3f2ebbb9ca3b107f5a1cd96f827282dc5e8a8cbea0a3a766b7811bbcc3c24d62",
+    "2019-03-25": "1a6d7abf289f81c9fe34075b11a0c2ba8d10905782306ca8aa7206633d34beca",
+    "2019-04-29": "beb676b84c31732fb6007c3b95b2f9544d1384636ca6998634ae791ad36c748a",
+    "2019-05-27": "761fa897d1e753a2278afe917fdde2818c00340dc7d778b671deacbe3dedf661",
+    "2019-06-24": "4802d815c0f1890898b3318d2c50f01c31afeb5e75aa2e72b85357fb6b65133f",
+    "2019-07-29": "8e53a73adab493dca6da94d0b704d2d5eca140de9b9ea6e56ec9ea6f45bef9e9",
+    "2019-08-27": "4ed50d930bdcde4c7e3e3577fa3cee5a9cf5fc5acec64e78080790382df774da",
+    "2019-09-23": "2bab1ec6aa176cb771d9b0ef83cdc6ceb52afea1369ae33904224b8248846f3a",
+    "2019-10-28": "edd0ac84c40735d12fea037c78ade069a75b50f96f189634bfdaa849bc53010a",
+    "2019-11-25": "5f32ef8b53330e7b7c80fb4182b62ad676c443cf36f3d9aff4d025013ea205f1",
+    "2019-12-30": "438f9a2df10b6c12c2571471db929296e7f52bb4dc56a459ef61ea1231db3311",
+    "2020-01-27": "94ec0ffc358e9c6aa2a3ef19b8602908d663a76859c6eb04c6d381b5bf172dbf",
+    "2020-02-24": "167cd6252999ac38f6021e414a7da07b6ad2c0a14dabf9b7c8804886a8788326",
+    "2020-03-30": "69643d55e2727e1645151e0f527c50117875e916e2febe297e70590959678ad8",
+    "2020-04-27": "006f2f996ff55c899295d9372afdd109930cf5477f0571623c1d7f9b6a53a9db",
+    "2020-05-26": "6977de871a86acf80047e838b48d4f0c9c790dc398f9462c166883035e8d1815",
+    "2020-06-29": "3acc103456ebbf4c6d16705d564fb073e53048a03bc91a96c0be6f67e1d1c682",
+    "2020-07-27": "682d89dd4115c587986ecd8877b4580836986c30a112a82bc6b975b97556051f",
+    "2020-08-24": "605fab7ee834c1f70c559e6a9b6bf5abdc2c8c1a705d3fba173580d287251c5e",
+    "2020-09-28": "fc4f7928d53442cc18c81183ba12e640e011d467705936c13896dcb08ef1b890",
+    "2020-10-26": "fa805770c0b7a1aeb5779979060f9377b42e605a1529136ed5fb56715e14e101",
+    "2020-11-23": "f9ccdf666f210baed64c97b4f48881ee6c3722d0db91c588ff999e21e53a7a5b",
+    "2020-12-28": "4dfa5332c5bc174b2e81a4ec229256c11bb153391cd30fb5f8850887b6cb1a1c",
+    "2021-01-25": "8f69b6ccef39ea6b0b39f0932c5b7d6d9892b1490eaec8329fa0e38284774eb0",
+    "2021-02-22": "25690f7e6fda1f7150710f176268a0dc51b5e9dadfa79ad1509c790b1d0ec9c5",
+    "2021-03-29": "5b9f405766be5d94615298cf7e42c6922064edda31a2582e042d9e1f2eb2723e",
+    "2021-04-26": "9a3703e94648f2ce02a5206c8b09268d4e9e8c84160d01bfd0f2fa9ea5693c63",
+    "2021-05-24": "c14097285f6f0ac60f379efa312d515dbf4d34aea533f33d482f89910c48b3c1",
+    "2021-06-28": "cf01dd96e287bdb236949bdfa9aab661b3f1b0c6c8732072cf21acf3cfb1baca",
+    "2021-07-26": "7290a59534e7a346f02ed384eedc82d78fd8caf0368332cba59a34d0adf37278",
+    "2021-08-30": "c972e2f7fba8c3d25d01b1fe797d190e9aa216397249398f7e4f7fda458180d9",
+    "2021-09-27": "9608a1bfbac63e8d5f7c10b2819f0c3e69908c865159d6c71c10392afabf1d97",
+    "2021-10-25": "1fde7f7f8285a2ecbbc5eedf08b150d29b750c979ebe5f9f830c8e2c882cbe52",
+    "2021-11-29": "a3c6d76502886148db6e842fd5ec73c95b7949dce6180b89b785a4c4b7d05611",
+    "2021-12-27": "362f6f89d40cfb5e1ed69453eaac1756fd024eb5671ef2e814b8fe8d6a65843b",
+    "dates": "a81db26fd32b69abe50fb8f33fca5c20b361d315b1bcf41490074fd12ae81163",
+    "history": "f32eb0fc37af3f0a1f1294b9fadb49a561e9909e00c2c21a906e07cda6ebfae2"
+  },
+  "primary_sha256": {
+    "cal_XASX": "b2c7f5c90fecc74c22ee4cd83d61af3e5765ab11e6ffb4ce58efcc3fbc2baad2",
+    "h10_20191125": "bd28451df0e620dec9daffeba90990fba8e9bea85af7c59c9c5aa26a02c8f926",
+    "intl_ewa": "e47d3c1b35be49f22f27fd3feb6d4e4046dbb1a3ddd9d71176cf62fe8c3c2b48",
+    "intl_ewa_index": "d36cca24f1a63ecdc6c6b5ed89379d5a1eb83cb9a72f855d86114b7a2f6e645e"
+  },
+  "scope": "Current Selfwealth conditions applied to historical reference rates. No account eligibility, original receipt time, execution prices or investment results inferred.",
+  "sources": {
+    "2010-01-25": {
+      "bytes": 8709,
+      "retrieved_utc": "2026-12-31T04:50:36+00:00",
+      "sha256": "ee54f9941d090568c39013b3f706aca80087a110874d9348f1bc046b4a8639fb",
+      "url": "https://www.federalreserve.gov/releases/h10/20100125/"
+    },
+    "2010-02-22": {
+      "bytes": 8874,
+      "retrieved_utc": "2026-12-31T04:50:37+00:00",
+      "sha256": "c943c5cae282cd396b437eab3c1f0d77aaced558ba1e938c376c44129615736e",
+      "url": "https://www.federalreserve.gov/releases/h10/20100222/"
+    },
+    "2010-03-29": {
+      "bytes": 8823,
+      "retrieved_utc": "2026-12-31T04:50:38+00:00",
+      "sha256": "f9af896907fe41cf349894b426d8ffdb6ba1fc82ba811c527d0f2dfc0cb9d52c",
+      "url": "https://www.federalreserve.gov/releases/h10/20100329/"
+    },
+    "2010-04-26": {
+      "bytes": 8680,
+      "retrieved_utc": "2026-12-31T04:50:40+00:00",
+      "sha256": "51436bf4145ab5b3fbb7ffcef2647ee34914fd9ca63f110ef30d1287b8c7b245",
+      "url": "https://www.federalreserve.gov/releases/h10/20100426/"
+    },
+    "2010-05-24": {
+      "bytes": 9268,
+      "retrieved_utc": "2026-12-31T04:50:41+00:00",
+      "sha256": "82f88818ec8eca2b1f3c771d74129d22115c0d6eec3e32161f09784292dce643",
+      "url": "https://www.federalreserve.gov/releases/h10/20100524/"
+    },
+    "2010-06-28": {
+      "bytes": 9225,
+      "retrieved_utc": "2026-12-31T04:50:42+00:00",
+      "sha256": "1be8c59c0370dc0bbc26acda3e53d857c60870064b95fd6e36f9ce6866eb8684",
+      "url": "https://www.federalreserve.gov/releases/h10/20100628/"
+    },
+    "2010-07-26": {
+      "bytes": 9225,
+      "retrieved_utc": "2026-12-31T04:50:44+00:00",
+      "sha256": "80f4e3efa369174e07424d828511f5610d2c4dbbffcf319bf9869c536a7e66b5",
+      "url": "https://www.federalreserve.gov/releases/h10/20100726/"
+    },
+    "2010-08-30": {
+      "bytes": 9233,
+      "retrieved_utc": "2026-12-31T04:50:45+00:00",
+      "sha256": "2ebd2f74a60896b5b39bf0fb1efad4d2864ee917cb5a7da684450adf7d0cc1cd",
+      "url": "https://www.federalreserve.gov/releases/h10/20100830/"
+    },
+    "2010-09-27": {
+      "bytes": 9098,
+      "retrieved_utc": "2026-12-31T04:50:46+00:00",
+      "sha256": "277b810477d8807e313d983c439309bce3cdd2b07ccc060ffd52c1dec80e3e1b",
+      "url": "https://www.federalreserve.gov/releases/h10/20100927/"
+    },
+    "2010-10-25": {
+      "bytes": 9237,
+      "retrieved_utc": "2026-12-31T04:50:48+00:00",
+      "sha256": "41e36167c24bfe4f767508ecef727f9798c60baa3f5bcee396e45e453b1ede23",
+      "url": "https://www.federalreserve.gov/releases/h10/20101025/"
+    },
+    "2010-11-29": {
+      "bytes": 9242,
+      "retrieved_utc": "2026-12-31T04:50:49+00:00",
+      "sha256": "a668c45a8df362667afc36640f8a4234599d25e58271009983a5456469d3fa3a",
+      "url": "https://www.federalreserve.gov/releases/h10/20101129/"
+    },
+    "2010-12-27": {
+      "bytes": 8757,
+      "retrieved_utc": "2026-12-31T04:50:50+00:00",
+      "sha256": "8d84cc8a9d553b344f0e2a73ab7ff7155e60181fd9b445b3c2f6316b60c32306",
+      "url": "https://www.federalreserve.gov/releases/h10/20101227/"
+    },
+    "2011-01-24": {
+      "bytes": 9238,
+      "retrieved_utc": "2026-12-31T04:50:52+00:00",
+      "sha256": "a127a7559341f71b236685ae271ea1fd29f7ecb4d6ee42a6b3842d7e2ed7bb09",
+      "url": "https://www.federalreserve.gov/releases/h10/20110124/"
+    },
+    "2011-02-22": {
+      "bytes": 9242,
+      "retrieved_utc": "2026-12-31T04:50:53+00:00",
+      "sha256": "db453b8639cf659ffb4b2c44f9fa1c26c1fd460631e8447d28004bc8399e5909",
+      "url": "https://www.federalreserve.gov/releases/h10/20110222/"
+    },
+    "2011-03-28": {
+      "bytes": 9230,
+      "retrieved_utc": "2026-12-31T04:50:54+00:00",
+      "sha256": "57f15a49a5d371a46b1b81eb64c9cbae0baff01d49067da053518721c47b2cf7",
+      "url": "https://www.federalreserve.gov/releases/h10/20110328/"
+    },
+    "2011-04-25": {
+      "bytes": 9230,
+      "retrieved_utc": "2026-12-31T04:50:56+00:00",
+      "sha256": "3e5aa70b971895bd9cf67867b229046163cde03acbf207e20cbf99fc29fcf26f",
+      "url": "https://www.federalreserve.gov/releases/h10/20110425/"
+    },
+    "2011-05-23": {
+      "bytes": 9222,
+      "retrieved_utc": "2026-12-31T04:50:57+00:00",
+      "sha256": "99e748fc55790fb57ea0de1dedac273b8bc507af3cf05a8a2785d0d4a78b7b3c",
+      "url": "https://www.federalreserve.gov/releases/h10/20110523/"
+    },
+    "2011-06-27": {
+      "bytes": 19241,
+      "retrieved_utc": "2026-12-31T04:50:58+00:00",
+      "sha256": "ba54c3f04c8ed55a41b12823131845856f96483934389781fcfca8df7e902a13",
+      "url": "https://www.federalreserve.gov/releases/h10/20110627/"
+    },
+    "2011-07-25": {
+      "bytes": 19134,
+      "retrieved_utc": "2026-12-31T04:51:00+00:00",
+      "sha256": "68b64937b35ffd21fa66450b8d4709a47349fa90747e8f9043dc18347a43ef90",
+      "url": "https://www.federalreserve.gov/releases/h10/20110725/"
+    },
+    "2011-08-29": {
+      "bytes": 19134,
+      "retrieved_utc": "2026-12-31T04:51:01+00:00",
+      "sha256": "9fcaf2fa5ec00f39d36d023c71d6b02a409e71767ec676b5b6b921770f9645f5",
+      "url": "https://www.federalreserve.gov/releases/h10/20110829/"
+    },
+    "2011-09-26": {
+      "bytes": 19140,
+      "retrieved_utc": "2026-12-31T04:51:02+00:00",
+      "sha256": "52fe9658534f263cfd34a85924567fd8aee51861b0e65e786b7262d18fac2720",
+      "url": "https://www.federalreserve.gov/releases/h10/20110926/"
+    },
+    "2011-10-24": {
+      "bytes": 19137,
+      "retrieved_utc": "2026-12-31T04:51:04+00:00",
+      "sha256": "140184d075e67670eb0f5c87add16e0760c77001f114181acceb30cca95b86f8",
+      "url": "https://www.federalreserve.gov/releases/h10/20111024/"
+    },
+    "2011-11-28": {
+      "bytes": 19139,
+      "retrieved_utc": "2026-12-31T04:51:05+00:00",
+      "sha256": "ab5ea4bed58f236bfedfcede38b861e7cb57e1745dd9069bc7ffd5b96f8d33c2",
+      "url": "https://www.federalreserve.gov/releases/h10/20111128/"
+    },
+    "2011-12-27": {
+      "bytes": 18599,
+      "retrieved_utc": "2026-12-31T04:51:06+00:00",
+      "sha256": "44aabf27cc43a4bf22246c165bb2fb992004582d6e501c27fc0f502fb6f09725",
+      "url": "https://www.federalreserve.gov/releases/h10/20111227/"
+    },
+    "2012-01-30": {
+      "bytes": 19182,
+      "retrieved_utc": "2026-12-31T04:51:08+00:00",
+      "sha256": "2050100eefe8966452e664ba472c59bfc8f2a88a80729ab7290ca82ed4d4619f",
+      "url": "https://www.federalreserve.gov/releases/h10/20120130/"
+    },
+    "2012-02-27": {
+      "bytes": 19184,
+      "retrieved_utc": "2026-12-31T04:51:09+00:00",
+      "sha256": "4b1885472c2b23eccc3f129c86d71102f456bce51a06d9194fa474fe4803a374",
+      "url": "https://www.federalreserve.gov/releases/h10/20120227/"
+    },
+    "2012-03-26": {
+      "bytes": 19178,
+      "retrieved_utc": "2026-12-31T04:51:10+00:00",
+      "sha256": "f9a7a5e44bca1ba1b0b686ed2122c0cb66a766b9d8b2ac145d5e876a6ff155eb",
+      "url": "https://www.federalreserve.gov/releases/h10/20120326/"
+    },
+    "2012-04-23": {
+      "bytes": 19178,
+      "retrieved_utc": "2026-12-31T04:51:12+00:00",
+      "sha256": "e95aeba697d791c237a9b4db0f1e9bbb9f8f2cddc91eb24d4584f8da574a0956",
+      "url": "https://www.federalreserve.gov/releases/h10/20120423/"
+    },
+    "2012-05-29": {
+      "bytes": 18633,
+      "retrieved_utc": "2026-12-31T04:51:13+00:00",
+      "sha256": "08a3eb8133dfff5c0a309f09d8ab8a80b9d94fe2f9e2fc0caffb231a1749fde2",
+      "url": "https://www.federalreserve.gov/releases/h10/20120529/"
+    },
+    "2012-06-25": {
+      "bytes": 18635,
+      "retrieved_utc": "2026-12-31T04:51:14+00:00",
+      "sha256": "7755a0c078069cda0dff7c50830e62aedf4cf422f42f3f12ece78277f9a84f3b",
+      "url": "https://www.federalreserve.gov/releases/h10/20120625/"
+    },
+    "2012-07-30": {
+      "bytes": 19176,
+      "retrieved_utc": "2026-12-31T04:51:16+00:00",
+      "sha256": "bf3c79407c1bbbc5ae7b48fc24b6dbc4c331f59c90f8ee45d234b858b98b6cd5",
+      "url": "https://www.federalreserve.gov/releases/h10/20120730/"
+    },
+    "2012-08-27": {
+      "bytes": 19180,
+      "retrieved_utc": "2026-12-31T04:51:17+00:00",
+      "sha256": "ae8f92372997c56f92780ce280813112a3e2237f6daff6188cd2286f73a6ae6c",
+      "url": "https://www.federalreserve.gov/releases/h10/20120827/"
+    },
+    "2012-09-24": {
+      "bytes": 20268,
+      "retrieved_utc": "2026-12-31T04:51:18+00:00",
+      "sha256": "540cd010566c7d87c35a5f8dd83945b75f78a84f009d3942118bf2147bb245e6",
+      "url": "https://www.federalreserve.gov/releases/h10/20120924/"
+    },
+    "2012-10-29": {
+      "bytes": 19066,
+      "retrieved_utc": "2026-12-31T04:51:19+00:00",
+      "sha256": "edcdd95d1655e5be9ce023f0d0545c47d7500dd801cd20d764773afef0a17e03",
+      "url": "https://www.federalreserve.gov/releases/h10/20121029/"
+    },
+    "2012-11-26": {
+      "bytes": 19068,
+      "retrieved_utc": "2026-12-31T04:51:21+00:00",
+      "sha256": "1fb7f56b28cd95948f2a14bb9e90afaf7fc1b59af7be59f19d26c8f6663218c3",
+      "url": "https://www.federalreserve.gov/releases/h10/20121126/"
+    },
+    "2012-12-26": {
+      "bytes": 19068,
+      "retrieved_utc": "2026-12-31T04:51:22+00:00",
+      "sha256": "5086a8935b6790a9fb69ab5dac7562dacd912f7143c227dbe8ad803d2737fc7a",
+      "url": "https://www.federalreserve.gov/releases/h10/20121226/"
+    },
+    "2013-01-28": {
+      "bytes": 19066,
+      "retrieved_utc": "2026-12-31T04:51:24+00:00",
+      "sha256": "a0c65b5f9371292adaa89864076255aa355b5a4ac9e66d00d2dbf9093491b25e",
+      "url": "https://www.federalreserve.gov/releases/h10/20130128/"
+    },
+    "2013-02-25": {
+      "bytes": 19068,
+      "retrieved_utc": "2026-12-31T04:51:25+00:00",
+      "sha256": "c243f81fd6aa6142fc69c1dc633505fb9d8450393f1166f61011f99fd2b3b6b4",
+      "url": "https://www.federalreserve.gov/releases/h10/20130225/"
+    },
+    "2013-03-25": {
+      "bytes": 19062,
+      "retrieved_utc": "2026-12-31T04:51:26+00:00",
+      "sha256": "eb4db399d155242097a65b52c3012b43a9bf846e612406c9ce1598cc2cadfddc",
+      "url": "https://www.federalreserve.gov/releases/h10/20130325/"
+    },
+    "2013-04-29": {
+      "bytes": 19062,
+      "retrieved_utc": "2026-12-31T04:51:28+00:00",
+      "sha256": "2131767ba1905260a89924c4ed4f43d4107b34eda2e9110036f2a0e1ac41f381",
+      "url": "https://www.federalreserve.gov/releases/h10/20130429/"
+    },
+    "2013-05-28": {
+      "bytes": 18521,
+      "retrieved_utc": "2026-12-31T04:51:29+00:00",
+      "sha256": "837b8c80b82fa52b0acb0c971e7ded861b61e819cbd1935c47d9cce13488ee8c",
+      "url": "https://www.federalreserve.gov/releases/h10/20130528/"
+    },
+    "2013-06-24": {
+      "bytes": 19060,
+      "retrieved_utc": "2026-12-31T04:51:30+00:00",
+      "sha256": "7ff9b9189ff5e7e5d3ec03c525fa29d9e6b7a85a83d5c1e5019fed0c4618cc86",
+      "url": "https://www.federalreserve.gov/releases/h10/20130624/"
+    },
+    "2013-07-29": {
+      "bytes": 19060,
+      "retrieved_utc": "2026-12-31T04:51:32+00:00",
+      "sha256": "2b0e5a637513c1e6abc802ee75d312ff8cfff8d1a273680686ed2d3eb97f2111",
+      "url": "https://www.federalreserve.gov/releases/h10/20130729/"
+    },
+    "2013-08-26": {
+      "bytes": 19064,
+      "retrieved_utc": "2026-12-31T04:51:33+00:00",
+      "sha256": "bba9d02837acf63c90884632897ef55f5f1f2fd53eb734d4a4c74db1e9110411",
+      "url": "https://www.federalreserve.gov/releases/h10/20130826/"
+    },
+    "2013-09-23": {
+      "bytes": 19070,
+      "retrieved_utc": "2026-12-31T04:51:34+00:00",
+      "sha256": "88a975a05816993174eb5e22e9b5c38c40da6576a26de6cec392e970f18d6043",
+      "url": "https://www.federalreserve.gov/releases/h10/20130923/"
+    },
+    "2013-10-28": {
+      "bytes": 19066,
+      "retrieved_utc": "2026-12-31T04:51:36+00:00",
+      "sha256": "197b1acb17564c21766e12e385a26f59ddc8ca5e7eb3b9c42464d0f25d5f76d0",
+      "url": "https://www.federalreserve.gov/releases/h10/20131028/"
+    },
+    "2013-11-25": {
+      "bytes": 19068,
+      "retrieved_utc": "2026-12-31T04:51:37+00:00",
+      "sha256": "1130940bbd5d8d3589849a578a9426e2b7e68554c6d3449dc10343260d467c58",
+      "url": "https://www.federalreserve.gov/releases/h10/20131125/"
+    },
+    "2013-12-30": {
+      "bytes": 19069,
+      "retrieved_utc": "2026-12-31T04:51:38+00:00",
+      "sha256": "2303029fba88b5c3bb78fcc76fed8eb61c9e42eaabf4d451548daa0129834fbb",
+      "url": "https://www.federalreserve.gov/releases/h10/20131230/"
+    },
+    "2014-01-27": {
+      "bytes": 18770,
+      "retrieved_utc": "2026-12-31T04:51:40+00:00",
+      "sha256": "51fdf5d7316e3d1d69c52a3d36770da1c96ad067062c615d8d8cf1d5fac8454a",
+      "url": "https://www.federalreserve.gov/releases/h10/20140127/"
+    },
+    "2014-02-24": {
+      "bytes": 18355,
+      "retrieved_utc": "2026-12-31T04:51:41+00:00",
+      "sha256": "fc7c9fa2c19c061fa2403bd0f9dbef67895bc473e3aff8eefc47b46f204c6dc2",
+      "url": "https://www.federalreserve.gov/releases/h10/20140224/"
+    },
+    "2014-03-24": {
+      "bytes": 18766,
+      "retrieved_utc": "2026-12-31T04:51:42+00:00",
+      "sha256": "f6ce9e117d32d94e42d62145d8e72e7308575c04f73d7f43a18ebb3e14846dbe",
+      "url": "https://www.federalreserve.gov/releases/h10/20140324/"
+    },
+    "2014-04-28": {
+      "bytes": 18526,
+      "retrieved_utc": "2026-12-31T04:51:44+00:00",
+      "sha256": "2bd79ec5a569bc27d16ea447fedbd5c97419aca73af220bf3f7d45498c4dd038",
+      "url": "https://www.federalreserve.gov/releases/h10/20140428/"
+    },
+    "2014-05-27": {
+      "bytes": 18522,
+      "retrieved_utc": "2026-12-31T04:51:45+00:00",
+      "sha256": "2c4234cb7588d637d7f3b02e12f78801076bc637f7062f3cf2c4bc8685b598dc",
+      "url": "https://www.federalreserve.gov/releases/h10/20140527/"
+    },
+    "2014-06-23": {
+      "bytes": 18524,
+      "retrieved_utc": "2026-12-31T04:51:46+00:00",
+      "sha256": "820c7b357cd8a1688f04a1370a05bc923f4b2ab366786c3131ab206ceb619b40",
+      "url": "https://www.federalreserve.gov/releases/h10/20140623/"
+    },
+    "2014-07-28": {
+      "bytes": 18524,
+      "retrieved_utc": "2026-12-31T04:51:48+00:00",
+      "sha256": "e09e9ce452e3a340abcc3fd18959471f2bdec4c1f4cd05e15e36594003b399a2",
+      "url": "https://www.federalreserve.gov/releases/h10/20140728/"
+    },
+    "2014-08-25": {
+      "bytes": 18528,
+      "retrieved_utc": "2026-12-31T04:51:49+00:00",
+      "sha256": "2b34330441fbda2363344d2d607032cef2dd1a8035373db56e6afcd2424bd090",
+      "url": "https://www.federalreserve.gov/releases/h10/20140825/"
+    },
+    "2014-09-29": {
+      "bytes": 18534,
+      "retrieved_utc": "2026-12-31T04:51:50+00:00",
+      "sha256": "84b076ad7b1dc1f6a99e2ad1fb2feeb6ed516327075445d5aa5fe46ea2a645ad",
+      "url": "https://www.federalreserve.gov/releases/h10/20140929/"
+    },
+    "2014-10-27": {
+      "bytes": 18732,
+      "retrieved_utc": "2026-12-31T04:51:52+00:00",
+      "sha256": "925a55ce1b36009cdd074576ec4223f4561a0da6b7543624b4e6b936ba5d8a18",
+      "url": "https://www.federalreserve.gov/releases/h10/20141027/"
+    },
+    "2014-11-24": {
+      "bytes": 18532,
+      "retrieved_utc": "2026-12-31T04:51:53+00:00",
+      "sha256": "bd932616094f0388dcdbd79469cd1dd3263f978e2d701886d51d3c5b0bc4e9ec",
+      "url": "https://www.federalreserve.gov/releases/h10/20141124/"
+    },
+    "2014-12-29": {
+      "bytes": 18772,
+      "retrieved_utc": "2026-12-31T04:51:54+00:00",
+      "sha256": "7e93cf62a93bd83ac9bdfb273b880e5a258aa3ed45e349b275be0e8eae22826a",
+      "url": "https://www.federalreserve.gov/releases/h10/20141229/"
+    },
+    "2015-01-26": {
+      "bytes": 18770,
+      "retrieved_utc": "2026-12-31T04:51:56+00:00",
+      "sha256": "072db7c4ace5971f4107dd0df1619075f0ff7d269ba8ddfa0da5bf0005ac25af",
+      "url": "https://www.federalreserve.gov/releases/h10/20150126/"
+    },
+    "2015-02-23": {
+      "bytes": 18772,
+      "retrieved_utc": "2026-12-31T04:51:57+00:00",
+      "sha256": "b1aed52370adf776bf65f51e3a83832af7cfe5cb3fee0ae13bd4dfbb34fd2f42",
+      "url": "https://www.federalreserve.gov/releases/h10/20150223/"
+    },
+    "2015-03-30": {
+      "bytes": 18766,
+      "retrieved_utc": "2026-12-31T04:51:58+00:00",
+      "sha256": "ddcc65adf1fb24b8c2ef42481ff277497bd8505d8b463a95f94ec3f8947ab2ef",
+      "url": "https://www.federalreserve.gov/releases/h10/20150330/"
+    },
+    "2015-04-27": {
+      "bytes": 18766,
+      "retrieved_utc": "2026-12-31T04:52:00+00:00",
+      "sha256": "8fec0bf07e3498fb3ed508266daf344e2be2a1b10a053094e24da52f05c39efe",
+      "url": "https://www.federalreserve.gov/releases/h10/20150427/"
+    },
+    "2015-05-26": {
+      "bytes": 18762,
+      "retrieved_utc": "2026-12-31T04:52:01+00:00",
+      "sha256": "b3dd7ff29460b0bf159d632237218327b6d1ec1f5d2cdfdae22c8f592e5ae786",
+      "url": "https://www.federalreserve.gov/releases/h10/20150526/"
+    },
+    "2015-06-29": {
+      "bytes": 18764,
+      "retrieved_utc": "2026-12-31T04:52:02+00:00",
+      "sha256": "15d12a6f14970500612e97a7f3fab7a1f3e94db57e84f909224c861a0c24d946",
+      "url": "https://www.federalreserve.gov/releases/h10/20150629/"
+    },
+    "2015-07-27": {
+      "bytes": 18764,
+      "retrieved_utc": "2026-12-31T04:52:04+00:00",
+      "sha256": "873ecd1770be71986a7ac3959fde38a7699914c89c54b2c292e3021f6695c7ab",
+      "url": "https://www.federalreserve.gov/releases/h10/20150727/"
+    },
+    "2015-08-24": {
+      "bytes": 18768,
+      "retrieved_utc": "2026-12-31T04:52:05+00:00",
+      "sha256": "51e0d6a6a840a2f72107c0939b8a28709d7b6d767a3120de54afd9eba0e328ef",
+      "url": "https://www.federalreserve.gov/releases/h10/20150824/"
+    },
+    "2015-09-28": {
+      "bytes": 18774,
+      "retrieved_utc": "2026-12-31T04:52:06+00:00",
+      "sha256": "f74e9e1951f2eb8f3d80c1043c6653f26cfdc48565e22e3cefaa7d37715779f6",
+      "url": "https://www.federalreserve.gov/releases/h10/20150928/"
+    },
+    "2015-10-26": {
+      "bytes": 18770,
+      "retrieved_utc": "2026-12-31T04:52:08+00:00",
+      "sha256": "eb75624b587fcdf223dacf429150a7356fd4d9ca1fe46590cd79aa496a28d417",
+      "url": "https://www.federalreserve.gov/releases/h10/20151026/"
+    },
+    "2015-11-23": {
+      "bytes": 18772,
+      "retrieved_utc": "2026-12-31T04:52:09+00:00",
+      "sha256": "6d6d13d3ff0ae63d55427cb90b54886db83dfbab0cfbee72024e759190efd592",
+      "url": "https://www.federalreserve.gov/releases/h10/20151123/"
+    },
+    "2015-12-28": {
+      "bytes": 18657,
+      "retrieved_utc": "2026-12-31T04:52:10+00:00",
+      "sha256": "eabd38127be3cc496b1377b6ed8a0aa15bc9fc7421166b8eb4ee4207e709bf96",
+      "url": "https://www.federalreserve.gov/releases/h10/20151228/"
+    },
+    "2016-01-27": {
+      "bytes": 18770,
+      "retrieved_utc": "2026-12-31T04:52:12+00:00",
+      "sha256": "ef54e5417243b0b3a7789fda666410267326f24d3ba0b22ef2cd5a89608a33b5",
+      "url": "https://www.federalreserve.gov/releases/h10/20160127/"
+    },
+    "2016-02-22": {
+      "bytes": 18772,
+      "retrieved_utc": "2026-12-31T04:52:13+00:00",
+      "sha256": "5d8770aff88cbf50b19db50027ed7e15c6641393447d0994b86fbf1af65be7eb",
+      "url": "https://www.federalreserve.gov/releases/h10/20160222/"
+    },
+    "2016-03-28": {
+      "bytes": 18801,
+      "retrieved_utc": "2026-12-31T04:52:14+00:00",
+      "sha256": "bb116cd538fcd43d840a65baa4785d79bb38d02f90c9038e60c370b9325c2c73",
+      "url": "https://www.federalreserve.gov/releases/h10/20160328/"
+    },
+    "2016-04-25": {
+      "bytes": 18688,
+      "retrieved_utc": "2026-12-31T04:52:16+00:00",
+      "sha256": "9eff539c5b7485c33057492840d8ee2da8ea574b3108f00cdfb9ca89393d03e0",
+      "url": "https://www.federalreserve.gov/releases/h10/20160425/"
+    },
+    "2016-05-24": {
+      "bytes": 18684,
+      "retrieved_utc": "2026-12-31T04:52:17+00:00",
+      "sha256": "629198dcf537fdfcbbc649799c30febf7948ca24d847acddeb6c4a0215f93d91",
+      "url": "https://www.federalreserve.gov/releases/h10/20160524/"
+    },
+    "2016-06-27": {
+      "bytes": 18686,
+      "retrieved_utc": "2026-12-31T04:52:18+00:00",
+      "sha256": "b6decfedb15ad18018cb6941d8c2d33d15d949ea524002cb2ffe7474b5affb8e",
+      "url": "https://www.federalreserve.gov/releases/h10/20160627/"
+    },
+    "2016-07-25": {
+      "bytes": 18686,
+      "retrieved_utc": "2026-12-31T04:52:20+00:00",
+      "sha256": "5450ab84542ff3f1fdc65f3ecff27ce6a054fe4fe17de0c9d2bc9393b53f3e5e",
+      "url": "https://www.federalreserve.gov/releases/h10/20160725/"
+    },
+    "2016-08-30": {
+      "bytes": 18690,
+      "retrieved_utc": "2026-12-31T04:52:21+00:00",
+      "sha256": "af4292aefe87d9017b85312d9d9ee5551eeab707a0685cc361ce957913422010",
+      "url": "https://www.federalreserve.gov/releases/h10/20160830/"
+    },
+    "2016-09-26": {
+      "bytes": 18698,
+      "retrieved_utc": "2026-12-31T04:52:22+00:00",
+      "sha256": "b36fa1fdab5373d17931db5607207e7d6a5b8236ce1e1b550a27b44f695de65f",
+      "url": "https://www.federalreserve.gov/releases/h10/20160926/"
+    },
+    "2016-10-24": {
+      "bytes": 18694,
+      "retrieved_utc": "2026-12-31T04:52:24+00:00",
+      "sha256": "1814a5f61a3a31a6dc09cf5f9b3458546adb4c6fe7b6faf36e045c2da730ca70",
+      "url": "https://www.federalreserve.gov/releases/h10/20161024/"
+    },
+    "2016-11-28": {
+      "bytes": 18696,
+      "retrieved_utc": "2026-12-31T04:52:25+00:00",
+      "sha256": "5367f27a2e88044005a0181ad31e3fcbbef5ee58cc889ba49e242334f077eb68",
+      "url": "https://www.federalreserve.gov/releases/h10/20161128/"
+    },
+    "2016-12-27": {
+      "bytes": 18696,
+      "retrieved_utc": "2026-12-31T04:52:26+00:00",
+      "sha256": "a1fbe1b090c08e372e1c73e3169804ad7880564c7e76d7926e82fa48d96f5e08",
+      "url": "https://www.federalreserve.gov/releases/h10/20161227/"
+    },
+    "2017-01-30": {
+      "bytes": 18694,
+      "retrieved_utc": "2026-12-31T04:52:28+00:00",
+      "sha256": "772f5aba5955a9a8671fd49135352735aa50eab4e2f21ad0d576b9ba575db699",
+      "url": "https://www.federalreserve.gov/releases/h10/20170130/"
+    },
+    "2017-02-27": {
+      "bytes": 18696,
+      "retrieved_utc": "2026-12-31T04:52:29+00:00",
+      "sha256": "8c98c592475e87d721546a89125a79aa3ef115cf5f768fa70beb9372b7f0e921",
+      "url": "https://www.federalreserve.gov/releases/h10/20170227/"
+    },
+    "2017-03-27": {
+      "bytes": 18690,
+      "retrieved_utc": "2026-12-31T04:52:30+00:00",
+      "sha256": "eb4989ee8f8672cb8590126e59a8766c0ab7d26dabb5e493a3e71c29262b1401",
+      "url": "https://www.federalreserve.gov/releases/h10/20170327/"
+    },
+    "2017-04-24": {
+      "bytes": 74216,
+      "retrieved_utc": "2026-12-31T04:52:32+00:00",
+      "sha256": "768266a6e53e50c6c143b2e27f17245dfdca3c6c6d63e4009dc9f39425d6abcb",
+      "url": "https://www.federalreserve.gov/releases/h10/20170424/"
+    },
+    "2017-05-30": {
+      "bytes": 73657,
+      "retrieved_utc": "2026-12-31T04:52:33+00:00",
+      "sha256": "736202a727ea45d53fc576cac4a0cb6e07789a7cf93361dbcc9db0ef27236327",
+      "url": "https://www.federalreserve.gov/releases/h10/20170530/"
+    },
+    "2017-06-26": {
+      "bytes": 73658,
+      "retrieved_utc": "2026-12-31T04:52:34+00:00",
+      "sha256": "5b8d8518ed1ef3aeac23b06d1bffd6c0e0f81c95df967330982f9f11da8b8b63",
+      "url": "https://www.federalreserve.gov/releases/h10/20170626/"
+    },
+    "2017-07-24": {
+      "bytes": 73658,
+      "retrieved_utc": "2026-12-31T04:52:36+00:00",
+      "sha256": "f2ef91b1ad79f04f5103f1a1be15c6d80f0c7fec68afd898c69cd7ebf1e3222d",
+      "url": "https://www.federalreserve.gov/releases/h10/20170724/"
+    },
+    "2017-08-29": {
+      "bytes": 73663,
+      "retrieved_utc": "2026-12-31T04:52:37+00:00",
+      "sha256": "7e525029199976cca13a7c470ff6281690536d195ab90b75762d580d7f654672",
+      "url": "https://www.federalreserve.gov/releases/h10/20170829/"
+    },
+    "2017-09-25": {
+      "bytes": 73668,
+      "retrieved_utc": "2026-12-31T04:52:38+00:00",
+      "sha256": "ba57dc44159c03b528fa97e973c7bae565f851eabf137c5051f1bff0960ddc0a",
+      "url": "https://www.federalreserve.gov/releases/h10/20170925/"
+    },
+    "2017-10-30": {
+      "bytes": 73664,
+      "retrieved_utc": "2026-12-31T04:52:40+00:00",
+      "sha256": "6daef5c262592c5bbc20ed1ecdff5779fec5b74e64f416fcf220f549277dd752",
+      "url": "https://www.federalreserve.gov/releases/h10/20171030/"
+    },
+    "2017-11-27": {
+      "bytes": 73676,
+      "retrieved_utc": "2026-12-31T04:52:41+00:00",
+      "sha256": "4cdc6d9f4da417cc6dedfae6c627ec6ed55c50b72144bfe4ec9bac6bac0c12c3",
+      "url": "https://www.federalreserve.gov/releases/h10/20171127/"
+    },
+    "2017-12-26": {
+      "bytes": 73677,
+      "retrieved_utc": "2026-12-31T04:52:42+00:00",
+      "sha256": "2ae0450ff2e9effcdd84b12040d1a3dad7702a99331de40d32bc2ba43f6439b6",
+      "url": "https://www.federalreserve.gov/releases/h10/20171226/"
+    },
+    "2018-01-29": {
+      "bytes": 73675,
+      "retrieved_utc": "2026-12-31T04:52:44+00:00",
+      "sha256": "97c3054cc6bbd8eaea8644dd39117c45af17d4fa4baa7101d2a775ed25e8323f",
+      "url": "https://www.federalreserve.gov/releases/h10/20180129/"
+    },
+    "2018-02-26": {
+      "bytes": 74742,
+      "retrieved_utc": "2026-12-31T04:52:45+00:00",
+      "sha256": "5dae426c5627895a68503bfdea65ebfe553e6385f00693b70f9358d7e4efd9b8",
+      "url": "https://www.federalreserve.gov/releases/h10/20180226/"
+    },
+    "2018-03-26": {
+      "bytes": 74736,
+      "retrieved_utc": "2026-12-31T04:52:46+00:00",
+      "sha256": "260c0150976deb4711d47f58addc83d5a34a4f962a2e7737e610d4517c5bea61",
+      "url": "https://www.federalreserve.gov/releases/h10/20180326/"
+    },
+    "2018-04-23": {
+      "bytes": 74736,
+      "retrieved_utc": "2026-12-31T04:52:48+00:00",
+      "sha256": "0418a65b94b2180290e3f18357f9499e5a9beed74660284cd2c331b42e5223f5",
+      "url": "https://www.federalreserve.gov/releases/h10/20180423/"
+    },
+    "2018-05-28": {
+      "bytes": 74732,
+      "retrieved_utc": "2026-12-31T04:52:49+00:00",
+      "sha256": "a5ef0ebeb254f4da187062edfd06dd9a0c3fcd737544604d97cc8b7a60fac913",
+      "url": "https://www.federalreserve.gov/releases/h10/20180528/"
+    },
+    "2018-06-25": {
+      "bytes": 74734,
+      "retrieved_utc": "2026-12-31T04:52:51+00:00",
+      "sha256": "cbc63b68aa49ec400d56dcd597f79ac7681e019a3168ad7d61fbd0fafe590d0b",
+      "url": "https://www.federalreserve.gov/releases/h10/20180625/"
+    },
+    "2018-07-30": {
+      "bytes": 74734,
+      "retrieved_utc": "2026-12-31T04:52:52+00:00",
+      "sha256": "f607f317eab5e92a6101cab6ed9b622eb261a835b0cf1c933f18a8d7b25049a6",
+      "url": "https://www.federalreserve.gov/releases/h10/20180730/"
+    },
+    "2018-08-28": {
+      "bytes": 74738,
+      "retrieved_utc": "2026-12-31T04:52:53+00:00",
+      "sha256": "56b6acef936cb6d26a56fe0caf0d5506a2a8ebf6b2ac348c42cb0f88392c8c1c",
+      "url": "https://www.federalreserve.gov/releases/h10/20180828/"
+    },
+    "2018-09-24": {
+      "bytes": 74744,
+      "retrieved_utc": "2026-12-31T04:52:55+00:00",
+      "sha256": "efdf201beba3eae3db6a2da072060ced2ff0e73facc8f5eec5f9803b3d1f8662",
+      "url": "https://www.federalreserve.gov/releases/h10/20180924/"
+    },
+    "2018-10-29": {
+      "bytes": 75287,
+      "retrieved_utc": "2026-12-31T04:52:56+00:00",
+      "sha256": "8d81a62d9850417ce5877610a04ac2b03860a9133422c8079a19baf514b1507a",
+      "url": "https://www.federalreserve.gov/releases/h10/20181029/"
+    },
+    "2018-11-26": {
+      "bytes": 75289,
+      "retrieved_utc": "2026-12-31T04:52:57+00:00",
+      "sha256": "cf62a1da495e9d958015a433773a966a9e2f474da3c77936b9bb4a7ece8a0019",
+      "url": "https://www.federalreserve.gov/releases/h10/20181126/"
+    },
+    "2018-12-26": {
+      "bytes": 80651,
+      "retrieved_utc": "2026-12-31T04:52:59+00:00",
+      "sha256": "d999f925a05ffd0b52dd1927da1aeb1e4457a98ad15675548fa1d0b408b34463",
+      "url": "https://www.federalreserve.gov/releases/h10/20181226/"
+    },
+    "2019-01-28": {
+      "bytes": 82786,
+      "retrieved_utc": "2026-12-31T04:53:00+00:00",
+      "sha256": "33ba8e008a39b0c5908b84d1b177b26a973ccf3aa68e9deee00e8ae94730afd0",
+      "url": "https://www.federalreserve.gov/releases/h10/20190128/"
+    },
+    "2019-02-25": {
+      "bytes": 81891,
+      "retrieved_utc": "2026-12-31T04:53:01+00:00",
+      "sha256": "1c0e7de7d5b5714de81e79e44b77f9ac156283279ba979a4a79f38a28e9a025e",
+      "url": "https://www.federalreserve.gov/releases/h10/20190225/"
+    },
+    "2019-03-25": {
+      "bytes": 81885,
+      "retrieved_utc": "2026-12-31T04:53:03+00:00",
+      "sha256": "4879838a1a7463079e9a996e8a8f71315a71bd3db42d77955531ed81d5370940",
+      "url": "https://www.federalreserve.gov/releases/h10/20190325/"
+    },
+    "2019-04-29": {
+      "bytes": 81885,
+      "retrieved_utc": "2026-12-31T04:53:04+00:00",
+      "sha256": "c6f14797d751640cf875dd55b1f3ad87b0d45475586e569cae113439e17aef40",
+      "url": "https://www.federalreserve.gov/releases/h10/20190429/"
+    },
+    "2019-05-27": {
+      "bytes": 83342,
+      "retrieved_utc": "2026-12-31T04:53:05+00:00",
+      "sha256": "e98dee0fc1a8d090e6767d418c5a1792139334d5fb4cb23912a15d74c515ae3f",
+      "url": "https://www.federalreserve.gov/releases/h10/20190527/"
+    },
+    "2019-06-24": {
+      "bytes": 82009,
+      "retrieved_utc": "2026-12-31T04:53:07+00:00",
+      "sha256": "80e4cac80d84a14206d5e7f337fa78c32399df5f833caa1e89db23303d8d0fed",
+      "url": "https://www.federalreserve.gov/releases/h10/20190624/"
+    },
+    "2019-07-29": {
+      "bytes": 82009,
+      "retrieved_utc": "2026-12-31T04:53:08+00:00",
+      "sha256": "d2eb2fccc4fa54a9df5d6dae467b30779bc5730a6a49b0c39de48d7b35866037",
+      "url": "https://www.federalreserve.gov/releases/h10/20190729/"
+    },
+    "2019-08-27": {
+      "bytes": 82013,
+      "retrieved_utc": "2026-12-31T04:53:09+00:00",
+      "sha256": "901414f6d12497d7687eb9fbf1fc056c2d42fdef12cf0547eea741ee7adacf31",
+      "url": "https://www.federalreserve.gov/releases/h10/20190827/"
+    },
+    "2019-09-23": {
+      "bytes": 82019,
+      "retrieved_utc": "2026-12-31T04:53:11+00:00",
+      "sha256": "2560a330e2a31c216a57d6343bc4cda4faf67beb6eb6fd56ed7a7fda2b353f9d",
+      "url": "https://www.federalreserve.gov/releases/h10/20190923/"
+    },
+    "2019-10-28": {
+      "bytes": 82015,
+      "retrieved_utc": "2026-12-31T04:53:12+00:00",
+      "sha256": "01ad8d54dbc1a98f6a0e2eab0303b1071b36f982b8d36e9101821967cb58aca6",
+      "url": "https://www.federalreserve.gov/releases/h10/20191028/"
+    },
+    "2019-12-30": {
+      "bytes": 74462,
+      "retrieved_utc": "2026-12-31T04:53:13+00:00",
+      "sha256": "1e3d9a81af3473599f2f09c0f8b8fc990b00091a2d7148bee00d7eb1bba2bc8a",
+      "url": "https://www.federalreserve.gov/releases/h10/20191230/"
+    },
+    "2020-01-27": {
+      "bytes": 72155,
+      "retrieved_utc": "2026-12-31T04:53:15+00:00",
+      "sha256": "c79f366a9a223577249e72616eaa2cdec03ff7127a99546fa6ad70b2606df4f5",
+      "url": "https://www.federalreserve.gov/releases/h10/20200127/"
+    },
+    "2020-02-24": {
+      "bytes": 85458,
+      "retrieved_utc": "2026-12-31T04:53:16+00:00",
+      "sha256": "17cfcbc1c72cbb192f1503e0b67b1256c1f2519a9f274ff5c69bb911c01cf5dc",
+      "url": "https://www.federalreserve.gov/releases/h10/20200224/"
+    },
+    "2020-03-30": {
+      "bytes": 72358,
+      "retrieved_utc": "2026-12-31T04:53:17+00:00",
+      "sha256": "c89debd57e4d1a0b9b190f2f5f34d6b0bcc106fd7ba14d6af2dd81417feeeb04",
+      "url": "https://www.federalreserve.gov/releases/h10/20200330/"
+    },
+    "2020-04-27": {
+      "bytes": 72358,
+      "retrieved_utc": "2026-12-31T04:53:19+00:00",
+      "sha256": "373aa2d966aa7024409827855fcad5f229ecac979d24e40e3e4ffbf336a9c68d",
+      "url": "https://www.federalreserve.gov/releases/h10/20200427/"
+    },
+    "2020-05-26": {
+      "bytes": 72354,
+      "retrieved_utc": "2026-12-31T04:53:20+00:00",
+      "sha256": "d174496d82e71caf171500fdf935965c49b32a0d0baed124e8411a712f14c835",
+      "url": "https://www.federalreserve.gov/releases/h10/20200526/"
+    },
+    "2020-06-29": {
+      "bytes": 72356,
+      "retrieved_utc": "2026-12-31T04:53:21+00:00",
+      "sha256": "a90fd4104fb44fb81856af1f85afc6a763ce605eb61a3c57f03dcf26c4f025f2",
+      "url": "https://www.federalreserve.gov/releases/h10/20200629/"
+    },
+    "2020-07-27": {
+      "bytes": 72356,
+      "retrieved_utc": "2026-12-31T04:53:23+00:00",
+      "sha256": "ab5e087331cb7acf97d20e3ab69c3d0ec1f22c4066492187e49066120d5a4631",
+      "url": "https://www.federalreserve.gov/releases/h10/20200727/"
+    },
+    "2020-08-24": {
+      "bytes": 73456,
+      "retrieved_utc": "2026-12-31T04:53:24+00:00",
+      "sha256": "5a2d1d597fe7d0c1e3c30a01ee95fdbb9aa729ebf62f7e10ca51c260d14628a6",
+      "url": "https://www.federalreserve.gov/releases/h10/20200824/"
+    },
+    "2020-09-28": {
+      "bytes": 73462,
+      "retrieved_utc": "2026-12-31T04:53:25+00:00",
+      "sha256": "a5006e19b02c1b9d3eb552d3e02b72e5b89b0fead0c12549521f09248fe53ad2",
+      "url": "https://www.federalreserve.gov/releases/h10/20200928/"
+    },
+    "2020-10-26": {
+      "bytes": 73458,
+      "retrieved_utc": "2026-12-31T04:53:27+00:00",
+      "sha256": "7793edf0eb5760a9d8789c9aa7ad73b27744f28c1f8648ffd6407dfb044027da",
+      "url": "https://www.federalreserve.gov/releases/h10/20201026/"
+    },
+    "2020-11-23": {
+      "bytes": 73460,
+      "retrieved_utc": "2026-12-31T04:53:28+00:00",
+      "sha256": "5aee04df0d6ee68e8b4f71f85687c7cb8e882bf2e4a4051d9f087071fbe5621c",
+      "url": "https://www.federalreserve.gov/releases/h10/20201123/"
+    },
+    "2020-12-28": {
+      "bytes": 73460,
+      "retrieved_utc": "2026-12-31T04:53:30+00:00",
+      "sha256": "43e290e4b2aa1359963f28c907d2278506ec04dbca1e883ffc7adad05b19836a",
+      "url": "https://www.federalreserve.gov/releases/h10/20201228/"
+    },
+    "2021-01-25": {
+      "bytes": 73458,
+      "retrieved_utc": "2026-12-31T04:53:31+00:00",
+      "sha256": "a7a85e25231c9aa272536f63ec008e0b71feaa73707eab7a27dea89a6aa728a0",
+      "url": "https://www.federalreserve.gov/releases/h10/20210125/"
+    },
+    "2021-02-22": {
+      "bytes": 73460,
+      "retrieved_utc": "2026-12-31T04:53:32+00:00",
+      "sha256": "634565d23bb2c429a8b4c08cf0e338891609fde741598bf2d4cf30aedc71a8bb",
+      "url": "https://www.federalreserve.gov/releases/h10/20210222/"
+    },
+    "2021-03-29": {
+      "bytes": 73454,
+      "retrieved_utc": "2026-12-31T04:53:34+00:00",
+      "sha256": "9d1aa55a21e0b417bfde78bfd7e2f8e5b75ef68258aef6a5c43ba4a791c089ac",
+      "url": "https://www.federalreserve.gov/releases/h10/20210329/"
+    },
+    "2021-04-26": {
+      "bytes": 74170,
+      "retrieved_utc": "2026-12-31T04:53:35+00:00",
+      "sha256": "2779433aced832759f647e91a8d720e7635314e4e8c43a8a2c5e48636de7667d",
+      "url": "https://www.federalreserve.gov/releases/h10/20210426/"
+    },
+    "2021-05-24": {
+      "bytes": 76296,
+      "retrieved_utc": "2026-12-31T04:53:36+00:00",
+      "sha256": "a5cde202b538351c049f42e60fc64debe8eaeebe3f87683e7ca929d9d6738aec",
+      "url": "https://www.federalreserve.gov/releases/h10/20210524/"
+    },
+    "2021-06-28": {
+      "bytes": 74168,
+      "retrieved_utc": "2026-12-31T04:53:38+00:00",
+      "sha256": "5864288892d124ae88c2a28fec4b8523904ad9cda301267a19e715f91133e52e",
+      "url": "https://www.federalreserve.gov/releases/h10/20210628/"
+    },
+    "2021-07-26": {
+      "bytes": 74160,
+      "retrieved_utc": "2026-12-31T04:53:39+00:00",
+      "sha256": "ac4b160ddf188755463ff47c757f93ade3173524fe546b5f91c721b029ed14b4",
+      "url": "https://www.federalreserve.gov/releases/h10/20210726/"
+    },
+    "2021-08-30": {
+      "bytes": 74164,
+      "retrieved_utc": "2026-12-31T04:53:40+00:00",
+      "sha256": "8817cf6886709cda275647bd4ce329fca7affaef7b60b4a614a1a68a6329589e",
+      "url": "https://www.federalreserve.gov/releases/h10/20210830/"
+    },
+    "2021-09-27": {
+      "bytes": 74170,
+      "retrieved_utc": "2026-12-31T04:53:42+00:00",
+      "sha256": "eaa374d32da49493bbd76b6a177face8a0fe820288ad68549bbe85faebe8ee90",
+      "url": "https://www.federalreserve.gov/releases/h10/20210927/"
+    },
+    "2021-10-25": {
+      "bytes": 74166,
+      "retrieved_utc": "2026-12-31T04:53:43+00:00",
+      "sha256": "41bd8e33d1de7fb29fa037e81b748f8437fb1cf83cd2fe14dbc7449b3db45a1b",
+      "url": "https://www.federalreserve.gov/releases/h10/20211025/"
+    },
+    "2021-11-29": {
+      "bytes": 74168,
+      "retrieved_utc": "2026-12-31T04:53:44+00:00",
+      "sha256": "305e908b546615bb5869a6857002f2cb21c833f2275cfcc3c80975c20cd4260e",
+      "url": "https://www.federalreserve.gov/releases/h10/20211129/"
+    },
+    "2021-12-27": {
+      "bytes": 74168,
+      "retrieved_utc": "2026-12-31T04:53:46+00:00",
+      "sha256": "b303acc800c7b69bc3ecb6d49fb099a906a188fb06717b02c32373ac78e7c989",
+      "url": "https://www.federalreserve.gov/releases/h10/20211227/"
+    },
+    "dates": {
+      "bytes": 73525,
+      "retrieved_utc": "2026-12-31T04:48:05+00:00",
+      "sha256": "a91e6a42dabb3896db1efa1a53c7f56702054c20392399cee5b4b59ff1a3856d",
+      "url": "https://www.federalreserve.gov/releases/h10/releaseDates.json"
+    },
+    "history": {
+      "bytes": 1137968,
+      "retrieved_utc": "2026-12-31T04:46:42+00:00",
+      "sha256": "cf6ce88e4f2fef8a0c7a41ed79e4c7e5aca89c377f81e41c9875b3d786ccd56e",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm"
+    }
+  },
+  "spec_sha256": "49d99f870c614195c2861e7a4f0dc57ae387c5867be5317fa03ac14f8e694f53",
+  "time_spec_sha256": "86c56f0fe077d8576d92c2418741b3741835621f00e8115377d46516c28211f3"
+}
