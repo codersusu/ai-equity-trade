@@ -11,7 +11,7 @@ body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.6 "Noto Sans CJK
 main{width:min(1190px,96%);margin:0 auto 34px}
 a{color:var(--pos);text-underline-offset:3px}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3vw,34px);line-height:1.35;letter-spacing:.02em}
-h2{font-size:20px;line-height:1.45}h3{font-size:16px}
+h2{font-size:20px;line-height:1.45}h3{font-size:16px}#reportEvidence{margin-top:24px}
 header{padding:27px 2px 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .meta{color:var(--pos);font-size:13px;font-weight:600;letter-spacing:.105em;margin-bottom:6px}
 .note,small,footer,summary{font-size:13.5px;color:var(--muted)}
@@ -161,6 +161,14 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <div class="hscroll" tabindex="0" aria-label="不同数据粒度与成交时钟，窄屏可横向滚动"><table id="gridResults">
 <thead><tr><th>信号和成交</th><th>基准累计</th><th>往返</th><th>加压并延迟</th><th>去五日</th><th>去首位公司</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
 <p class="note">去首位公司指去掉对日收益正贡献合计最多的发行人，不补仓。去五日和去首位公司分别按基准账户计算。五分钟信号对历史成交频率的要求更宽，可能换掉大部分候选。</p>
+<div id="reportEvidence" hidden>
+<h3>这批一分钟订单能在场外成交报告里找到几笔？</h3>
+<p class="note" id="reportNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="单一报告设施的订单核对，窄屏可横向滚动"><table id="reportResults">
+<thead><tr><th>订单分组</th><th>能配对 / 总数</th><th>够量 12 秒</th><th>够量 60 秒</th><th>配对原净额</th><th>配对重估</th><th>未配对原净额</th><th>价差补扣</th></tr></thead><tbody></tbody></table></div>
+<p class="note">只看模拟买卖两端均有价格的原订单。配对要求 NYSE TRF 在两端的对应分钟都有卖空成交报告。重估使用各端最早有报告的秒内价格中位数，保留费用和股数。够量要求两端的报告股数都至少等于该订单股数。这些报告只覆盖部分市场，不能证明个人能按该价格成交。</p>
+<p class="note">净额与补扣均为美元。最后一列单独估算全部订单在同月 Rule 605 市价单价差较高时的额外成本，尚未从前几列扣除。最佳五日及其余日期是一种分组，超量与未超量是另一种分组，两种不能相加。</p>
+</div>
 </details>
 <details class="panel audit" id="thresholds" hidden><summary>高开与低开信号对参数有多敏感？</summary>
 <p class="note">每行只改一个条件，重新选择前三名。新增与移除均为相对原设定发生改变的订单计划数。最后一列将加压并延迟后的最好五日收益改为零。</p>
@@ -372,6 +380,7 @@ function auditTables(){
  const currency=x=>html("td",pct(x),color(x));
  const periods={develop:"开发 2015–19",validate:"验证 2020–22",test:"留出 2023–26 Q1"};
  const tags={"N.up":"披露后高开延续","N.down":"披露后低开修复","N.break":"披露后放量突破","X.sec":"个股开盘突破",B:"首小时共振择强",M:"换月",F:"议息前"};
+ tags["C.public"]="其他披露后放量突破";
  const rosters={"B.3":"核心三只","B.39":"固定 39 只","B.liquid":"核心加滚动前 36","B.all":"核心加全部滚动名单",original:"原申报股池",member:"原池内标普股",outside:"原池内非标普股",thin:"低成交额",union:"成交额两档合并",opening:"只要求开盘历史",capacity:"原池加容量要求",combined:"开盘历史加容量要求"};
  for(const name of ["M","F"]){
   Object.assign(rosters,{[name+".core"]:"核心三只",[name+".sector"]:"固定行业九只",[name+".alt3"]:"滚动排名前三",[name+".alt9"]:"滚动排名前九"});
@@ -384,6 +393,7 @@ function auditTables(){
   function showPools(){
    const k=$("rosterRule").value,w=$("rosterPeriod").value;
    $("rosterNote").textContent=k.length===1?"滚动名单按月重建，按此前交易额排序。首小时择强始终保留三只核心基金。换月与议息前的滚动组只买核心以外的基金。":"原池要求有充分的全天记录且日成交额中位数至少为 2,000 万美元。低成交额组也要求全天记录。只要求开盘历史时，仍须通过原有身份、价格和开盘量价条件。容量要求检查此前五分钟成交量的 1% 能否覆盖 9,000 美元的整股订单。";
+   if(k==="C.public")$("rosterNote").textContent="在开盘突破候选中，保留前一完整交易日 16:00 至当天 09:15 有 7.01 或 8.01 披露、且没有 2.02 业绩披露的公司。按开盘放量倍数挑前三。此补测受已知赢家启发。";
    tableBody("poolResults").innerHTML=Object.entries(db.comparisons[k]).map(([id,z])=>{
     const r=z[w];
     return "<tr>"+html("td",rosters[id])+Object.keys(periods).map(p=>currency(z[p][0])).join("")+r.slice(1,4).map(currency).join("")+html("td",r[4])+html("td",r[5])+"</tr>";
@@ -404,6 +414,17 @@ function auditTables(){
    tableBody("gridResults").innerHTML=rows.map((r,i)=>{
     return "<tr>"+html("td",names[i])+currency(r[0])+html("td",r[1])+r.slice(2,5).map(currency).join("")+html("td",r[8])+"</tr>";
    }).join("");
+   const detail=db.stockReports?.[k]?.[p];
+   $("reportEvidence").hidden=!detail;
+   if(detail){
+    const groups=["完整往返","最佳五日","其余日期","至少一端超 1%","两端均未超 1%"];
+    const first=detail[0];
+    $("reportNote").textContent=first[0]===0?"这组没有可供核对的完整往返。":first[0]+" 笔完整往返中，"+first[1]+" 笔在两端都有报告。按原订单统计，"+first[4]+" 笔能查到至少一家交易中心的同月同股数档价差。超量指订单超过原行情对应分钟成交量的 1%。";
+    tableBody("reportResults").innerHTML=detail.map((r,i)=>{
+     const dollars=r.slice(5,9).map((v,j)=>html("td",v==null||!r[0]||(j===3&&!r[4])?"—":cash(v),j===3?"":color(v))).join("");
+     return "<tr>"+html("td",groups[i])+html("td",r[1]+" / "+r[0])+html("td",r[2])+html("td",r[3])+dollars+"</tr>";
+    }).join("");
+   }
   }
   $("gridRule").onchange=showGrids;$("gridRoster").onchange=showGrids;showGrids();
  }

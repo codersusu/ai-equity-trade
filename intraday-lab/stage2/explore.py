@@ -94,6 +94,10 @@ def comparisons():
         keys = "original member outside thin union opening capacity combined".split()
         for name in ("N.up", "N.down", "N.break", "X.sec"):
             outputs[name] = {k: extract(y[y.rule.eq(name) & y.pool.eq(k)]) for k in keys}
+    if published("material"):
+        y = pd.read_csv(folder/"material_summary.csv")
+        x = y[y.rule.eq("C.public")]
+        outputs["C.public"] = {p: extract(x[x.pool.eq(p)]) for p in ("original", "thin", "union")}
     return outputs
 
 
@@ -137,6 +141,27 @@ def time_grids():
     return data
 
 
+def stock_reports():
+    """Linked evidence for the original one-minute orders in each clock comparison."""
+    manifest = (HOME/"results.sha256").read_text()
+    if "  test/turnover_summary.csv\n" not in manifest:
+        return {}
+    source = pd.read_csv(RESULTS/"test"/"turnover_summary.csv")
+    output = {}
+    for (name, pool), t in source.groupby(["rule", "pool"]):
+        x = t.set_index("subset", verify_integrity=True)
+        assert len(t) == 6
+        rows = []
+        for key in ("complete", "best5", "ex5", "over1", "at_most1"):
+            q = x.loc[key]
+            row = [int(q[c]) for c in ("trades", "pairs", "qty12", "qty60", "either0")]
+            row += [None if pd.isna(q[c]) else round(float(q[c]), 2)
+                    for c in ("matched_usd", "first_usd", "unmatched_usd", "cost0")]
+            rows.append(row)
+        output.setdefault(name, {})[pool] = rows
+    return output
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -148,6 +173,8 @@ def payload(upto=False):
         result["comparisons"] = comparisons()
         result["edges"] = sensitivity()
         result["grids"] = time_grids()
+        if result["grids"]:
+            result["stockReports"] = stock_reports()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")
         test = pd.read_csv(src/"inference.csv").query('family == "primary"').set_index("rule")
