@@ -1,0 +1,63 @@
+{
+  "id": "R1-listed-share-tax",
+  "scope": "Illustrative transaction levies for taxable shares only, no fees or P&L. Rates and worked examples already known. Do not assign taxability by country, order venue, symbol or present-day membership.",
+  "common": "Constant USD capital and FX. Replace two different 8% slots with two other securities. No crossing, no French netting for these four names. Translate each notional to the nearest local cent half up using the 2019-11-22 H.10 USD per unit to eight decimals. Not actual lots, fills, FX costs, tax bills or tax advice.",
+  "events": [1, 4, 12, 52],
+  "levies": {
+    "GB_2019_SDRT": [
+      "GBP",
+      "0.005",
+      "penny_half_up",
+      2
+    ],
+    "FR_2019_FTT": [
+      "EUR",
+      "0.003",
+      "pro_rata",
+      2
+    ],
+    "FR_from_2025_04_FTT": [
+      "EUR",
+      "0.004",
+      "pro_rata",
+      2
+    ],
+    "HK_2019_variable": [
+      "HKD",
+      "0.001",
+      "dollar_up",
+      4
+    ]
+  },
+  "FR": "In the illustration each French notional is the tax base, before intermediary rounding. Separately reproduce examples from BOI-TCA-FIN-10-30. Use the specified settlement buckets as hypothetical groups, not a calendar. Each row is [intermediary, principal, security, settlement group, signed quantity, buy price in euros or null on sale, excluded]. Excluded includes associated exempt sales.",
+  "fr_p133": [
+    ["P", "own", "A", "a", 30, "1", false],
+    ["P", "own", "A", "b", 20, "1", false],
+    ["P", "own", "A", "a", -50, null, false]
+  ],
+  "fr_p139": [
+    ["P", "own", "A", "a", 1000, "50", true],
+    ["P", "own", "A", "a", 500, "49", false],
+    ["P", "own", "A", "a", -800, null, true],
+    ["P", "X", "A", "a", 100, "50", false],
+    ["P", "X", "A", "a", 50, "49", false],
+    ["P", "Y", "B", "a", 1500, "12", false],
+    ["P", "Y", "A", "a", -80, null, false],
+    ["P", "Y", "B", "a", -1000, null, false]
+  ],
+  "HK": "Each trade produces a separate note. Assume consideration equals value. Only proportional contract note duty. Separate transfer instruments and associated fixed duty are excluded.",
+  "attribution": "UK legislation, Crown copyright, Open Government Licence v3.0. France, Ministeres economiques et financiers / DGFiP, BOFiP Impots publications en vigueur, dataset updated 2026-12-24, Licence Ouverte v2.0 Etalab.",
+  "manual_references": [
+    ["https://www.legislation.gov.uk/ukpga/1986/41/section/87/2019-11-30", "2020f2bed396f8b668f888a54c4f1774bd5f9eaa2be20b9608c4c058a3415d51", "Finance Act 1986 s.87(1),(6) at 2019-11-30"],
+    ["https://www.legislation.gov.uk/ukpga/1986/41/section/99/2019-11-30", "492abaed707b462ccc11b42f78313b616a23af216663c5a8db5776776e8d6634", "s.99(4),(4B),(13), including nearest penny and halves up"],
+    ["https://www.legislation.gov.uk/uksi/2014/911/2019-11-30", "9aeb7ea1cc54264ab0bb06672ace6c6b6be4351feab9e613f7d707153fe1c239", "SI 2014/911 regs.3,5 as at that date"],
+    ["https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/bofip-vigueur/records?where=identifiant_juridique%20%3D%20'BOI-TCA-FIN-10-10'&limit=1", "b5c1a76f1bc07f15a98f867ff6233598d98247310e2c865d4570168fc52d7374", "BOI-TCA-FIN-10-10 starting 2015-12-21, scope and excluded instruments"],
+    ["https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/bofip-vigueur/records?where=identifiant_juridique%20%3D%20'BOI-TCA-FIN-10-30'&limit=1", "1fddf6f0f8919ac5ffe72b86b5dbcccfca524e97034724ace0e2205beef05622", "BOI-TCA-FIN-10-30 starting 2025-05-28, paragraphs 133 to 139 and rate change"],
+    ["https://www.sec.gov/Archives/edgar/data/879764/000163462119000019/total-form20f.htm", "075b967c6670db663aaf4b37ac569a599cf40d99a1f869755726b4f83c60c925", "TOTAL 2018 20-F, Financial Transaction Tax for 2019"],
+    ["https://www.sec.gov/Archives/edgar/data/1041934/000117184319002377/f20f_041219p.htm", "b8e393ce68c0a2a736217ff2f3127e3d4f9c785beb3f8528623a11d2420506c6", "EDAP 2018 20-F, not on the same initial list"],
+    ["https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm", "870cfbb594a883339e105d27b94fd83935783f12df38b38c63d4c12b99f58236", "TotalEnergies 2024 20-F, section 10.5, note 19, rate only"],
+    ["https://www.sec.gov/Archives/edgar/data/1117795/000119312519123895/d657194d20f.htm", "dbf24257ea8168742733ce66f954c8ed2ec26fcd938cfb3b0c7fba4a11dec3c1", "China Mobile 2018 20-F, Stamp Duty per HK$1000 or part thereof"],
+    ["https://www.sec.gov/Archives/edgar/data/1113866/000119312519114225/d638738d20f.htm", "e5c41169b926d45e4581b098611678c54121bccaaf8f46b2a65769812e053676", "China Unicom 2018 20-F, Stamp Duty, buyer and seller"],
+    ["https://www.sec.gov/Archives/edgar/data/1116578/000104746919001527/a2238062z20-f.htm", "19b300df8dacaba137183a6bf010e9f65e3616cfb571d67f4011f912fc4dfe51", "Prudential 2018 20-F, Hong Kong registration condition"]
+  ]
+}

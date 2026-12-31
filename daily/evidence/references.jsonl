@@ -6,6 +6,10 @@
 {"url": "https://arxiv.org/pdf/2309.17322", "kind": "public_document", "bytes": 714572, "sha256": "dfc8bb59818864672db9368a5cc964e1ce9ceeb1ea92e235b4e72fc44700fa99", "retrieved_utc": "2026-12-30T20:03:32+00:00"}
 {"url": "https://data-api.ecb.europa.eu/service/data/EXR/D.AUD+CAD+GBP+HKD+JPY+USD.EUR.SP00.A?startPeriod=2019-11-25&endPeriod=2019-12-03&format=csvdata", "kind": "audit_input", "key": "ecb_eur_week"}
 {"url": "https://data.ecb.europa.eu/help/api/data", "kind": "public_document", "bytes": 72093, "sha256": "5fff59ab93e591bb18fa2bafca7f8d7a395e8a05cd248fad1eb880bb03f761cb", "retrieved_utc": "2026-12-30T23:22:12+00:00"}
+{"url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/bofip-vigueur/records?where=identifiant_juridique%20%3D%20'ACTU-2018-00144'&limit=1", "kind": "public_document", "bytes": 2904, "sha256": "319fa30877a3d473205f665a286d71bf52fbc996ac47517bcb06f8b5962bba74", "retrieved_utc": "2026-12-31T00:31:53+00:00"}
+{"url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/bofip-vigueur/records?where=identifiant_juridique%20%3D%20'BOI-TCA-FIN-10-10'&limit=1", "kind": "public_document", "bytes": 30394, "sha256": "b5c1a76f1bc07f15a98f867ff6233598d98247310e2c865d4570168fc52d7374", "retrieved_utc": "2026-12-31T00:32:00+00:00"}
+{"url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/bofip-vigueur/records?where=identifiant_juridique%20%3D%20'BOI-TCA-FIN-10-30'&limit=1", "kind": "public_document", "bytes": 45233, "sha256": "1fddf6f0f8919ac5ffe72b86b5dbcccfca524e97034724ace0e2205beef05622", "retrieved_utc": "2026-12-31T00:32:04+00:00"}
+{"url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets?where=search%28%22bofip%22%29", "kind": "public_document", "bytes": 9193, "sha256": "780c241a8fb8bff391bec047009b2c6a96692e698f80a3e0e01ec5c274e67366", "retrieved_utc": "2026-12-31T00:31:10+00:00"}
 {"url": "https://data.jkpfactors.com/documents/Documentation.pdf", "kind": "public_document", "bytes": 644240, "sha256": "141c9571f00445937356328e22fd030e69dea4b68dea986f85dda6859ca3cc7d", "retrieved_utc": "2026-12-30T20:03:26+00:00"}
 {"url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json", "kind": "audit_input", "key": "ms_facts"}
 {"url": "https://data.sec.gov/submissions/CIK0000093751-submissions-001.json", "kind": "public_document", "bytes": 297545, "sha256": "d8fdbff8b10314fe14462c0062126b949d44fb3fab31da42c5d45bde70c24934", "retrieved_utc": "2026-12-30T21:03:21+00:00"}
@@ -226,6 +230,7 @@
 {"url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-52-suspension-and-removal", "kind": "public_document", "bytes": 55952, "sha256": "92eff31a827691c0602d846c8d2f1cf5fd534fbf2c944f0bb499ab1d0bf1d117", "retrieved_utc": "2026-12-30T23:46:57+00:00"}
 {"url": "https://www.esma.europa.eu/sites/default/files/2023-12/ESMA65-8-5240_FIRDS_Transparency_Download_Instructions.pdf", "kind": "public_document", "bytes": 853798, "sha256": "663baa3814f2ae9d32586ec578cd1c3acb442568979458fd60f82cf198b6db8d", "retrieved_utc": "2026-12-30T23:40:45+00:00"}
 {"url": "https://www.esma.europa.eu/sites/default/files/library/esma65-11-1193_firds_reference_data_reporting_instructions_v2.1.pdf", "kind": "public_document", "bytes": 1721687, "sha256": "3adf857d5b81e759a98a5c8e42f30617a306ed21f83de560f0aff55b1be901dc", "retrieved_utc": "2026-12-30T23:42:05+00:00"}
+{"url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf", "kind": "public_document", "bytes": 237693, "sha256": "df600a2fd08b887716612ac57fffbbe10c9e678961064c72214cebb89c90cbb6", "retrieved_utc": "2026-12-31T00:31:39+00:00"}
 {"url": "https://www.federalreserve.gov/econres/feds/files/2020039pap.pdf", "kind": "public_document", "bytes": 1119289, "sha256": "fc2b69280ad19593cd3a3d8b2260f36f1d683f97a93ea785d404afa98a5af6ed", "retrieved_utc": "2026-12-30T20:09:32+00:00"}
 {"url": "https://www.federalreserve.gov/frrs/regulations/section-2208-cash-account.htm", "kind": "public_document", "bytes": 906541, "sha256": "bb5db5d12e81b2da6398859fed1d353ac45f1d8f7322ffe9eea20edc93f97a90", "retrieved_utc": "2026-12-30T20:03:11+00:00"}
 {"url": "https://www.federalreserve.gov/releases/h10/", "kind": "public_document", "bytes": 78936, "sha256": "0efc1274d3f1127fdd4016d342a78416feb85aa9196d08e6f1c7ee894c00cb08", "retrieved_utc": "2026-12-30T23:21:46+00:00"}
@@ -288,6 +293,9 @@
 {"url": "https://www.jpx.co.jp/english/term-of-use/index.html", "kind": "public_document", "bytes": 48012, "sha256": "3988e116cb9de86b724ad6952d865ce0e1fb33958aafad3ecf11dc356f087fd8", "retrieved_utc": "2026-12-30T20:26:21+00:00"}
 {"url": "https://www.kentdaniel.net/papers/published/jfe_16.pdf", "kind": "public_document", "bytes": 3402992, "sha256": "e262c26de63add1e9eadf70a3c440157f572f64e1f75a2948f7426f84aa60075", "retrieved_utc": "2026-12-30T20:03:18+00:00"}
 {"url": "https://www.law.cornell.edu/cfr/text/17/240.12d2-2", "kind": "public_document", "bytes": 53545, "sha256": "db2351e8a852f4aff7bcf2fa5142612d3cb19609182ae4a57eaaefca79fd8706", "retrieved_utc": "2026-12-30T20:54:31+00:00"}
+{"url": "https://www.legislation.gov.uk/ukpga/1986/41/section/87/2019-11-30", "kind": "public_document", "bytes": 48954, "sha256": "2020f2bed396f8b668f888a54c4f1774bd5f9eaa2be20b9608c4c058a3415d51", "retrieved_utc": "2026-12-31T00:31:38+00:00"}
+{"url": "https://www.legislation.gov.uk/ukpga/1986/41/section/99/2019-11-30", "kind": "public_document", "bytes": 90768, "sha256": "492abaed707b462ccc11b42f78313b616a23af216663c5a8db5776776e8d6634", "retrieved_utc": "2026-12-31T00:31:34+00:00"}
+{"url": "https://www.legislation.gov.uk/uksi/2014/911/2019-11-30", "kind": "public_document", "bytes": 40936, "sha256": "9aeb7ea1cc54264ab0bb06672ace6c6b6be4351feab9e613f7d707153fe1c239", "retrieved_utc": "2026-12-31T00:31:31+00:00"}
 {"url": "https://www.man.com/insights/the-impact-of-volatility-targeting", "kind": "public_document", "bytes": 182323, "sha256": "99887519ffb680f814ff5fb80d99bd825f380e8abe56d3b279b5c71e3d08cf4b", "retrieved_utc": "2026-12-30T20:08:40+00:00"}
 {"url": "https://www.microsoft.com/investor/reports/ar18/index.html", "kind": "public_document", "bytes": 754504, "sha256": "f87bdac0d22dbe6118b27b71336828c4c65d3ee943ae90b26ce4be9bc58d3065", "retrieved_utc": "2026-12-30T20:05:14+00:00"}
 {"url": "https://www.nasdaqtrader.com/Trader.aspx?id=TradingHaltSearch", "kind": "public_document", "bytes": 88044, "sha256": "2ea1994dbcaa67766cc27f4eb5ac2d5d7c730e8eb28fcb58f385c6c04a74cb74", "retrieved_utc": "2026-12-30T20:11:15+00:00"}
@@ -308,6 +316,7 @@
 {"url": "https://www.quantrocket.com/pricing/", "kind": "public_document", "bytes": 104287, "sha256": "45d6e88774f359757fdbed98fc0f935278882725a9162e5688b4c78ead6df670", "retrieved_utc": "2026-12-30T20:04:41+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/daily-index/2021/QTR3/master.20210702.idx", "kind": "audit_input", "key": "hertz_daily_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1023364/000165495419002411/autoweb_10k.htm", "kind": "audit_input", "key": "gp_1023364_19_10k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1041934/000117184319002377/f20f_041219p.htm", "kind": "public_document", "bytes": 1428981, "sha256": "b8e393ce68c0a2a736217ff2f3127e3d4f9c785beb3f8528623a11d2420506c6", "retrieved_utc": "2026-12-31T00:33:02+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312519317490/d827180d497.htm", "kind": "audit_input", "key": "splg_mandate"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm", "kind": "audit_input", "key": "splg_ticker"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1064642/000175272420111552/primary_doc.xml", "kind": "audit_input", "key": "nport_splg_2020-03-31"}
@@ -342,6 +351,9 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272420272872/primary_doc.xml", "kind": "audit_input", "key": "momentum_mtum_2020-10-31"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421068093/primary_doc.xml", "kind": "audit_input", "key": "momentum_mtum_2021-01-31"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272421217558/primary_doc.xml", "kind": "audit_input", "key": "ncen_mtum_2021"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1113866/000119312519114225/d638738d20f.htm", "kind": "public_document", "bytes": 2937774, "sha256": "e5c41169b926d45e4581b098611678c54121bccaaf8f46b2a65769812e053676", "retrieved_utc": "2026-12-31T00:34:38+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1116578/000104746919001527/a2238062z20-f.htm", "kind": "public_document", "bytes": 19642461, "sha256": "19b300df8dacaba137183a6bf010e9f65e3616cfb571d67f4011f912fc4dfe51", "retrieved_utc": "2026-12-31T00:34:37+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1117795/000119312519123895/d657194d20f.htm", "kind": "public_document", "bytes": 2587141, "sha256": "dbf24257ea8168742733ce66f954c8ed2ec26fcd938cfb3b0c7fba4a11dec3c1", "retrieved_utc": "2026-12-31T00:34:23+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1143313/000087666119001026/primary_doc.xml", "kind": "audit_input", "key": "american_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1143362/000087666119001171/primary_doc.xml", "kind": "audit_input", "key": "arca_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1166126/000119312521023867/0001193125-21-023867-index.html", "kind": "audit_input", "key": "exit_penney_index"}
@@ -436,6 +448,7 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785321000074/htz-20210630.htm", "kind": "audit_input", "key": "hertz_quarter"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810519000005/tlnd-20181231x10k.htm", "kind": "audit_input", "key": "gp_1668105_19_10k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810520000035/tlnd-20191231x10k.htm", "kind": "audit_input", "key": "gp_1668105_20_10k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/1674657/000110465919021186/a19-2933_120f.htm", "kind": "public_document", "bytes": 3302349, "sha256": "06fcff04e98e4e771dff68b01ffee36ce8917804ccf3a3eac0d0cea31e9f722a", "retrieved_utc": "2026-12-31T00:33:19+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/1682149/000114420419016754/tv517167_10k.htm", "kind": "audit_input", "key": "gp_1682149_19_10k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/19617/000001961720000205/0000019617-20-000205-index.html", "kind": "audit_input", "key": "form13_jpmorgan_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000010/0000320193-19-000010-index.html", "kind": "audit_input", "key": "apple_q"}
@@ -449,6 +462,7 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/belfb-20181231.xml", "kind": "audit_input", "key": "gp_729580_19_xml"}
 {"url": "https://www.sec.gov/Archives/edgar/data/729580/000143774920006060/belfb20191231_10k.htm", "kind": "audit_input", "key": "gp_729580_20_10k"}
 {"url": "https://www.sec.gov/Archives/edgar/data/730272/000119312519060645/d682580d10k.htm", "kind": "audit_input", "key": "gp_730272_19_10k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/756620/000119312519154789/d738563d20f.htm", "kind": "public_document", "bytes": 355095, "sha256": "2bcfd368e37dec3f4e370b80a7db97f8511d62a0f138e0c004f4daacfdd1d359", "retrieved_utc": "2026-12-31T00:33:16+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516651176/0001193125-16-651176-index.html", "kind": "audit_input", "key": "ms_2016_8k_index"}
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516651176/d232602dex991.htm", "kind": "audit_input", "key": "ms_2016_8k_ex99"}
 {"url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/0001193125-16-662209-index.html", "kind": "audit_input", "key": "ms_fy2016"}
@@ -468,6 +482,8 @@
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000114420419000539/tv510358_ex2-1.htm", "kind": "audit_input", "key": "celgene_contract"}
 {"url": "https://www.sec.gov/Archives/edgar/data/816284/000135445719000613/primary_doc.xml", "kind": "audit_input", "key": "celgene_25"}
 {"url": "https://www.sec.gov/Archives/edgar/data/844150/000095010315004947/dp57252_6k.htm", "kind": "audit_input", "key": "pt_trnd_6k"}
+{"url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm", "kind": "public_document", "bytes": 19597962, "sha256": "870cfbb594a883339e105d27b94fd83935783f12df38b38c63d4c12b99f58236", "retrieved_utc": "2026-12-31T00:33:14+00:00"}
+{"url": "https://www.sec.gov/Archives/edgar/data/879764/000163462119000019/total-form20f.htm", "kind": "public_document", "bytes": 389330, "sha256": "075b967c6670db663aaf4b37ac569a599cf40d99a1f869755726b4f83c60c925", "retrieved_utc": "2026-12-31T00:32:57+00:00"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012309001337/y00878ae485bpos.htm", "kind": "audit_input", "key": "spy_prospectus_2009"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012309003326/y01192be485bpos.htm", "kind": "audit_input", "key": "spy_prospectus_2009b"}
 {"url": "https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt", "kind": "audit_input", "key": "spy_annual_2009"}

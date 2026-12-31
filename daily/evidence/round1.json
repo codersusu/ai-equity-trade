@@ -9579,6 +9579,164 @@
       "2007": "QQQQ",
       "2012": "QQQ"
     },
+    "transaction_taxes": {
+      "fr_worked_examples": {
+        "para133_units_different_settlements": 20,
+        "para133_units_same_settlement": 0,
+        "para139_base_eur": "37950.50",
+        "para139_before_rounding_eur": "151.80200",
+        "para139_principals": {
+          "P/X/A/a": [
+            150,
+            "49.67",
+            "7450.50"
+          ],
+          "P/Y/B/a": [
+            500,
+            "12.00",
+            "6000.00"
+          ],
+          "P/own/A/a": [
+            500,
+            "49.00",
+            "24500.00"
+          ]
+        },
+        "para139_printed_whole_eur": 152
+      },
+      "fx_reference": "2019-11-22",
+      "isolated_tax": {
+        "FR_2019_FTT": {
+          "1000": {
+            "base_per_note_local": "72.54",
+            "bp_of_start_by_events": {
+              "1": "4.8003",
+              "12": "57.6031",
+              "4": "19.2010",
+              "52": "249.6136"
+            },
+            "levy_per_note_local": "0.21762"
+          },
+          "10000": {
+            "base_per_note_local": "725.36",
+            "bp_of_start_by_events": {
+              "1": "4.8000",
+              "12": "57.6000",
+              "4": "19.2000",
+              "52": "249.5999"
+            },
+            "levy_per_note_local": "2.17608"
+          },
+          "100000": {
+            "base_per_note_local": "7253.60",
+            "bp_of_start_by_events": {
+              "1": "4.8000",
+              "12": "57.6000",
+              "4": "19.2000",
+              "52": "249.5999"
+            },
+            "levy_per_note_local": "21.76080"
+          }
+        },
+        "FR_from_2025_04_FTT": {
+          "1000": {
+            "base_per_note_local": "72.54",
+            "bp_of_start_by_events": {
+              "1": "6.4003",
+              "12": "76.8042",
+              "4": "25.6014",
+              "52": "332.8182"
+            },
+            "levy_per_note_local": "0.29016"
+          },
+          "10000": {
+            "base_per_note_local": "725.36",
+            "bp_of_start_by_events": {
+              "1": "6.4000",
+              "12": "76.8000",
+              "4": "25.6000",
+              "52": "332.7998"
+            },
+            "levy_per_note_local": "2.90144"
+          },
+          "100000": {
+            "base_per_note_local": "7253.60",
+            "bp_of_start_by_events": {
+              "1": "6.4000",
+              "12": "76.8000",
+              "4": "25.6000",
+              "52": "332.7998"
+            },
+            "levy_per_note_local": "29.01440"
+          }
+        },
+        "GB_2019_SDRT": {
+          "1000": {
+            "base_per_note_local": "62.36",
+            "bp_of_start_by_events": {
+              "1": "7.9540",
+              "12": "95.4478",
+              "4": "31.8159",
+              "52": "413.6070"
+            },
+            "levy_per_note_local": "0.31"
+          },
+          "10000": {
+            "base_per_note_local": "623.59",
+            "bp_of_start_by_events": {
+              "1": "8.0053",
+              "12": "96.0636",
+              "4": "32.0212",
+              "52": "416.2754"
+            },
+            "levy_per_note_local": "3.12"
+          },
+          "100000": {
+            "base_per_note_local": "6235.87",
+            "bp_of_start_by_events": {
+              "1": "8.0002",
+              "12": "96.0020",
+              "4": "32.0007",
+              "52": "416.0085"
+            },
+            "levy_per_note_local": "31.18"
+          }
+        },
+        "HK_2019_variable": {
+          "1000": {
+            "base_per_note_local": "625.94",
+            "bp_of_start_by_events": {
+              "1": "5.1123",
+              "12": "61.3481",
+              "4": "20.4494",
+              "52": "265.8419"
+            },
+            "levy_per_note_local": "1"
+          },
+          "10000": {
+            "base_per_note_local": "6259.36",
+            "bp_of_start_by_events": {
+              "1": "3.5786",
+              "12": "42.9437",
+              "4": "14.3146",
+              "52": "186.0893"
+            },
+            "levy_per_note_local": "7"
+          },
+          "100000": {
+            "base_per_note_local": "62593.60",
+            "bp_of_start_by_events": {
+              "1": "3.2208",
+              "12": "38.6493",
+              "4": "12.8831",
+              "52": "167.4804"
+            },
+            "levy_per_note_local": "63"
+          }
+        }
+      },
+      "plan_sha256": "71d794ba5cfb713fa17eb0ab3ca4d2a520337f0570126f849811bed868330bf3"
+    },
     "treasury_bill_auctions": {
       "13-Week": {
         "full": {
