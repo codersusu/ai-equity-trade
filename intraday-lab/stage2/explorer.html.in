@@ -417,14 +417,15 @@ function anchor(){
  if(same!=="base")ref.base="本策略基准";
  if(same!=="stress")ref.stress="本策略加压";
  if(other&&other!==chosen)ref.original=other+" 同成本";
+ if(db.cash?.[period])ref.cash="现金利率参照";
  if(follow)compare=ref.original?"original":same==="base"?"stress":"base";
  if(!Object.hasOwn(ref,compare))compare=Object.keys(ref)[0];
  opts($("compare"),ref,compare);
- return compare==="original"?[other,same]:[chosen,compare];
+ return compare==="cash"?["现金利率参照","cash"]:compare==="original"?[other,same]:[chosen,compare];
 }
 function draw(){
- const view=current(), alt=anchor(), mainIndex=slot(chosen,scenario()), refIndex=slot(...alt);
- const first=[0,...view.monthly[mainIndex]], second=[0,...view.monthly[refIndex]];
+ const view=current(), alt=anchor(), mainIndex=slot(chosen,scenario()), isCash=alt[1]==="cash";
+ const first=[0,...view.monthly[mainIndex]], second=[0,...(isCash?db.cash[period]:view.monthly[slot(...alt)])];
  const all=[...first,...second], n=first.length-1, box=$("chart");
  const w=Math.max(225,Math.floor(box.getBoundingClientRect().width)), h=w<390?205:237;
  const hi=Math.max(...all), lo=Math.min(...all);
@@ -451,12 +452,17 @@ function draw(){
  function curve(data,ink,style){return '<polyline fill="none" stroke="'+ink+'" stroke-width="2.35" stroke-linejoin="round" '+style+' points="'+data.map((v,i)=>xx(i)+","+yy(v)).join(" ")+'"/>'}
  svg+=curve(second,"#375887",'stroke-dasharray="6 4"')+curve(first,"#006858","");
  box.innerHTML=svg+'<g id="markers"></g>';
- $("legend").innerHTML=html("span",chosen+" · "+db.scenarios[scenario()],"primary")+html("span",alt[0]+" · "+db.scenarios[alt[1]],"peer");
+ const refLabel=isCash?"三个月期美债利率参照":alt[0]+" · "+db.scenarios[alt[1]];
+ $("legend").innerHTML=html("span",chosen+" · "+db.scenarios[scenario()],"primary")+html("span",refLabel,"peer");
  chartBox={first,second,xx,yy,n,ll,rr,h,w};
  const slider=$("month");slider.max=n;
  if(+slider.value>n||slider.dataset.period!==period){slider.value=n;slider.dataset.period=period}
  cursor();
  $("chartNote").textContent="拖动滑块查看任意月末。曲线按月末取值，最大回撤和夏普按日末净值计算。";
+ if(isCash){
+  const ahead=first.reduce((n,r,i)=>n+(r>second[i]?1:0),0);
+  $("chartNote").textContent=n+" 个月末中，累计收益高于现金参照的有 "+ahead+" 个。比较的是自期初以来的累计值，不代表当月胜率。参照按先前可见利率计息，不保证实际可得。交易账户闲钱无息。";
+ }
 }
 function cursor(){
  const {first,second,xx,yy,h}=chartBox, i=+$("month").value, x=xx(i);
@@ -598,7 +604,7 @@ function dayView(){
    const button=document.createElement("button");button.type="button";button.textContent=rule;
    button.setAttribute("aria-label","查看 "+ruleName(rule)+" 当天的计划");
    button.onclick=()=>{
-    chosen=rule;follow=true;syncOptions();repaint();
+    chosen=rule;follow=compare!=="cash";syncOptions();repaint();
     $("ticketDay").focus({preventScroll:true});$("book").scrollIntoView({block:"start"});
    };
    name.append(button);
@@ -701,7 +707,7 @@ function table(){
   for(const [text,cls] of [[db.rules[k],""],[pct(d.total_pct),color(d.total_pct)],[pct(d.cagr_pct),color(d.cagr_pct)],[display(d.sharpe),""],[pct(d.max_dd_pct),""],[d.active,""],[d.trades,""],[pct(d.ex_five_pct),color(d.ex_five_pct)]]){
    const cell=document.createElement("td");cell.className=cls;cell.textContent=text;row.append(cell);
   }
-  row.addEventListener("click",()=>{chosen=k;$("rule").value=k;follow=true;selection();table();$("focus").scrollIntoView({block:"start"});$("heading").tabIndex=-1;$("heading").focus({preventScroll:true})});
+  row.addEventListener("click",()=>{chosen=k;$("rule").value=k;follow=compare!=="cash";selection();table();$("focus").scrollIntoView({block:"start"});$("heading").tabIndex=-1;$("heading").focus({preventScroll:true})});
   body.append(row);
  }
 }
@@ -902,9 +908,9 @@ for(const s of stages){
  btn.onclick=()=>{period=s;repaint()};$("tabs").append(btn);
 }
 $("all").onclick=()=>{$("family").value="all";syncOptions();table()};
-$("family").onchange=()=>{syncOptions();follow=true;repaint()};
-$("rule").onchange=()=>{chosen=$("rule").value;follow=true;repaint()};
-$("cost").onchange=()=>{follow=true;repaint()};
+$("family").onchange=()=>{syncOptions();follow=compare!=="cash";repaint()};
+$("rule").onchange=()=>{chosen=$("rule").value;follow=compare!=="cash";repaint()};
+$("cost").onchange=()=>{follow=compare!=="cash";repaint()};
 $("sort").onchange=table;
 $("compare").onchange=()=>{follow=false;compare=$("compare").value;draw()};
 $("singleRule").onchange=funds;

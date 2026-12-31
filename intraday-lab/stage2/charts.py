@@ -104,6 +104,57 @@ def bounds(ax, array, gap=.1):
     ax.set_xlim(lo-padding, hi+padding)
 
 
+def paths(out):
+    """Compare actual held-out month ends with the frozen prior-rate reference."""
+    data = pd.read_csv(TEST/"test/daily.csv.gz", index_col="date", float_precision="round_trip")
+    factors = pd.read_csv(TEST/"cash_months.csv", float_precision="round_trip")
+    factors = factors.loc[factors.window.eq("test")].set_index("month")
+    cash = 100*((factors.first_100*factors.rest_100).cumprod()-1)
+    stats = pd.read_csv(TEST/"summary.csv").set_index(["rule", "scenario"])
+    checks = pd.read_csv(TEST/"opportunity.csv").set_index("benchmark")
+    assert len(data) == 813 and len(cash) == 39
+    assert abs(cash.iloc[-1]-checks.at["prior_DGS3MO", "total_pct"]) < 1e-6
+    panels = [
+        ("三只同涨后择强", "B.3/base", "B.39/base", "核心三只", "固定 39 只",
+         (-15, 31), [-10, 0, 10, 20, 30]),
+        ("披露后高开", "N.up/base", "N.up/stress_late", "基准", "加压并延迟",
+         (-10, 96), [0, 30, 60, 90]),
+        ("换月与披露后突破", "M.QQQ/base", "N.break/base", "换月买 QQQ", "披露后突破",
+         (-27, 21), [-20, -10, 0, 10, 20]),
+        ("开盘放量突破", "X.65/base", "X.sec/base", "原 65 股", "历史申报股池",
+         (-62, 22), [-60, -40, -20, 0, 20]),
+    ]
+    fig = new((12.6, 8.7))
+    label(fig, .035, .951, "留出期的 39 个月末，哪些账户跑赢了现金？", 18.5, INK, True)
+    label(fig, .035, .897, "2023 年 1 月至 2026 年 3 月。线条表示自期初以来的累计净收益，图例列期末值。纵轴刻度不同。", 11.3, MUTED)
+    for i, (title, first, second, name, alt, ylim, ticks) in enumerate(panels):
+        x, y = .074+.491*(i % 2), .554-.393*(i//2)
+        a = fig.add_axes([x, y, .391, .213])
+        a.set_xlim(0, 39)
+        a.set_ylim(*ylim)
+        a.set_yticks(ticks)
+        a.yaxis.set_major_formatter(FuncFormatter(lambda v, p: f"{v:g}%".replace("-", "−")))
+        a.set_xticks([0, 12, 24, 36], ["起点", "2023 年末", "2024 年末", "2025 年末"],
+                     fontproperties=letter())
+        a.tick_params(labelsize=9.6, pad=5)
+        a.set_axisbelow(True)
+        a.grid(color=GRID, lw=.58)
+        a.axhline(0, color=MID, lw=.9)
+        a.plot(range(40), np.r_[0., cash], color=MUTED, lw=1.35, ls=(0, (3, 2)))
+        label(fig, x-.029, y+.298, title, 13.2, INK, True)
+        for j, (column, short, tone) in enumerate(((first, name, OBS), (second, alt, SECOND))):
+            curve = 100*((1+data[column]).cumprod().groupby(data.index.str[:7]).last()-1)
+            assert curve.index.equals(cash.index) and curve.min() > ylim[0] and curve.max() < ylim[1]
+            assert abs(curve.iloc[-1]-stats.at[tuple(column.split("/")), "total_pct"]) < 1e-6
+            a.plot(range(40), np.r_[0., curve], lw=1.8, color=tone,
+                   ls="-" if not j else (0, (6, 1.8)))
+            label(fig, x-.029+j*.22, y+.254, short+"   "+signed(curve.iloc[-1], 2)+"%", 10.9, tone, True)
+    label(fig, .035, .068, "灰色短虚线   三个月期美债利率参照   "+signed(cash.iloc[-1], 2)+"%", 10.6, MUTED, True)
+    label(fig, .41, .068, "交易账户不计闲钱利息。利率参照按此前可见利率计息，不是券商承诺收益。", 10.1, MUTED)
+    label(fig, .035, .028, "除标明加压并延迟外，均为基准费用。月末曲线不显示月内回撤。每条曲线独立起算，不可相加。", 10.1, MUTED)
+    save(fig, out, "paths.png")
+
+
 def pools(out):
     blocks = [("首小时同涨后择强  /  每个信号日只买一只", OVERVIEW[:4]),
               ("开盘放量突破  /  每天最多买三只", OVERVIEW[4:]),
@@ -332,6 +383,7 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--out", type=Path, default=OUT)
     options = cli.parse_args()
+    paths(options.out)
     pools(options.out)
     intervals(options.out)
     intervals(options.out, ranks=True)

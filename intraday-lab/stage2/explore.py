@@ -317,6 +317,21 @@ def overhead():
     return result
 
 
+def cash_paths(view, overhead_data):
+    """Compound the frozen prior-rate factors on the exact portfolio month grid."""
+    data = pd.read_csv(RESULTS/"test/cash_months.csv", float_precision="round_trip")
+    assert len(data) == 135 and data.month.is_unique
+    result = {}
+    for window, state in view.items():
+        months = data.loc[data.window.eq(window)]
+        assert months.month.tolist() == state["labels"] and months.sessions.sum() == state["sessions"]
+        path = (months.first_100*months.rest_100).cumprod()
+        reference = overhead_data[window]["B.3"]["base"][0][2]
+        assert abs(30000*(path.iloc[-1]-1)-reference) < 1e-6
+        result[window] = (100*(path-1)).round(8).to_list()
+    return result
+
+
 def triples():
     """Keep every roster, with rates in hundredths and p-value counts in 20,001."""
     data = pd.read_csv(RESULTS/"test/trio_paths.csv.gz", float_precision="round_trip")
@@ -358,6 +373,7 @@ def payload(upto=False):
             from explore_book import ledger
             result["books"] = ledger(STAGES, RULES)
         result["overhead"] = overhead()
+        result["cash"] = cash_paths(view, result["overhead"])
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
         result["uniform"] = comparisons("uniform")
