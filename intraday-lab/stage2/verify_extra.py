@@ -618,6 +618,56 @@ def check_direct_quotes(root):
     print("Verified sample clocks, cohort denominators and national quote diagnostics")
 
 
+def check_inventory(root):
+    f = root/"test"
+    keys = ["source_row", "side", "symbol"]
+    original = read(HOME/"index_inputs.csv")
+    registered = original[original.flow_date.gt("2019-09-30")].set_index(keys)
+    manual = read(HOME/"fund_links.csv").set_index(keys)
+    expect = read(HOME/"fund_sources.csv").set_index("accession")
+    seen = read(HOME/"fund_inputs.csv").set_index("accession")
+    assert len(registered) == len(manual) == 170 and len(seen) == len(expect) == 82
+    pd.testing.assert_frame_equal(seen[["fund", "period", "form"]], expect[["fund", "period", "form"]])
+    assert (expect.filed > expect.period).all() and (seen.rows >= seen.equity).all()
+    assert manual.position.gt(0).all() and registered.index.equals(manual.index)
+    assert manual.before.lt(manual.flow_date).all() and manual.after.ge(manual.flow_date).all()
+    data = read(f/"passive_inventory.csv")
+    table = data[data.check.eq("primary")].set_index(keys)
+    assert len(table) == len(registered) and table.index.equals(registered.index)
+    assert table.prior.equals(manual.before) and table.end.equals(manual.after)
+    other = data[data.check.eq("boundary")]
+    assert len(other) == 3 and set(other.symbol) == set(table[table.date.eq(table.end)].reset_index().symbol)
+    assert other.prior.eq(other.date).all() and other.end.gt(other.prior).all()
+    assert data.priced.eq(data.large_usd.notna().astype(int)).all()
+    agree(data.large_usd+data.other_usd, data.net_usd, .0001)
+    for k in ["large", "other", "net"]:
+        agree(data[k+"_usd"]/data.liquidity, data[k+"_L"])
+    events = read(f/"rebalance_volume.csv").set_index(keys).loc[table.index]
+    agree(events.tail10_ratio, table.tail10_ratio)
+    agree(events.at1600_ratio, table.at1600_ratio)
+    agree(events.o331_bp.where(events.index.get_level_values("side") == "add", -events.o331_bp),
+          table.signed_bp)
+    out = read(f/"passive_summary.csv")
+    assert len(out) == 8
+    for row in out.itertuples():
+        t = table.xs(row.side, level="side")
+        if row.window != "all":
+            t = t[t.window.eq(row.window)]
+        z = t[t.priced.eq(1)]
+        agree([len(t), len(z), z.net_usd.lt(0.).sum(), z.offset.sum(), z.net_L.count()],
+              [row.events, row.priced, row.opposite_net, row.offset, row.liquid])
+        for k in ("large", "other", "net"):
+            a = z[k+"_L"].dropna()
+            agree(a.quantile(.5) if len(a) else np.nan, getattr(row, f"median_{k}_L"))
+        for k in ("tail10_ratio", "at1600_ratio", "signed_bp"):
+            a = z[["net_L", k]].dropna().rank().to_numpy()
+            n = len(a)
+            corr = np.corrcoef(a.T)[0, 1] if n >= 10 and np.std(a, axis=0).min() > 0 else np.nan
+            key = k.split("_")[0]
+            agree([n, corr], [getattr(row, key+"_n"), getattr(row, key+"_rho")])
+    print("Verified three-fund ledger, effective dates and passive inventory summaries")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -634,6 +684,7 @@ def verify(root):
     check_missing_exits(root)
     check_venues(root)
     check_direct_quotes(root)
+    check_inventory(root)
 
 
 if __name__ == "__main__":

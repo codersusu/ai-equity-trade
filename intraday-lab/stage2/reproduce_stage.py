@@ -112,6 +112,7 @@ def supplements(root, download, workers, reuse_prints):
                     "selection_review", "index_boundaries", "account_attribution",
                     "adverse", "precision_check", "cost_check"):
         execute(program+".py", "--out", root)
+    execute("passive.py", "--out", root, *extra)
     execute("retail.py", "--out", root, *extra)
     execute("bridge.py", "--out", root, *extra)
     execute("small_orders.py", "--out", root, *extra)
