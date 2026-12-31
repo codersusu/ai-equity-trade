@@ -180,6 +180,32 @@ def retail_sizes():
     return output
 
 
+def missing_entries():
+    if "  test/missed_evidence.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    summary = pd.read_csv(RESULTS/"test"/"fill_bounds.csv")
+    trials = pd.read_csv(RESULTS/"test"/"missed_entries.csv")
+    evidence = pd.read_csv(RESULTS/"test"/"missed_evidence.csv")
+    grouped = trials.groupby(["window", "rule"], sort=False)
+    assert len(summary) == len(grouped) == 126 and len(evidence) == 22
+    result = {}
+    for r in summary.itertuples():
+        f = grouped.get_group((r.window, r.rule))
+        assert f.target_pct.tolist() == [1, 5, 10]*2 and f.unit.tolist() == ["order"]*3+["day"]*3
+        cols = ["target_pct", "omitted", "actual_pct", "expected_usd", "worst_usd",
+                "worst_break_even_side_bp"]
+        record = dict(base=round(r.net_usd, 2), cost=round(r.applied_side_bp, 4),
+                      cap=round(r.break_even_side_bp, 4), orders=r.orders, active=r.active,
+                      critical=r.min_lost_order, criticalDays=r.min_lost_day,
+                      trials=json.loads(f[cols].to_json(orient="values", double_precision=4)))
+        if r.window == "test" and r.min_lost_order:
+            row = evidence.loc[evidence.rule.eq(r.rule) & evidence.subset.eq("highest")].iloc[0]
+            assert row.orders == r.min_lost_order
+            record["reports"] = [round(row.original_usd, 2), int(row.enough12), int(row.enough60)]
+        result.setdefault(r.window, {})[r.rule] = record
+    return result
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -188,6 +214,7 @@ def payload(upto=False):
                   pools={name: syms for name, syms in GROUPS.items() if name != "reference"},
                   version="第二阶段" if not upto else "开发和验证预览")
     if not upto:
+        result["misses"] = missing_entries()
         result["comparisons"] = comparisons()
         result["edges"] = sensitivity()
         result["grids"] = time_grids()

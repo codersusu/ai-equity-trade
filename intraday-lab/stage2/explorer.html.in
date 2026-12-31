@@ -87,6 +87,8 @@ tbody tr:hover td{background:#eff6f6}
 .audit .hscroll{margin-top:12px}
 .note.slide{margin:11px 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
 .slide+.hscroll{margin-top:0}
+#misses .slide[hidden]+.hscroll{margin-top:12px}
+@media(max-width:600px){#missTable :is(td,th){padding:8px 6px;font-size:13px}#missTable :is(td,th):first-child{min-width:88px;padding-left:0}}
 .panel>p.slide{padding-left:13px}
 .audit>p.slide,#singles>p.slide{padding-left:0}
 @media print{.note.slide{display:none}}
@@ -141,6 +143,14 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 </div></div>
 <p class="explain" id="caseNotes"></p>
 </section>
+<details class="panel audit" id="misses" hidden><summary id="missTitle">漏掉买入会怎样？</summary>
+<p id="missCost" aria-live="polite"></p>
+<p class="note" id="missSource"></p>
+<div class="hscroll" tabindex="0" aria-label="漏单压力测试，窄屏可横向滚动"><table id="missTable">
+<thead><tr><th>漏单压力</th><th>随机期望净额</th><th>最坏净额</th><th>遗漏数量</th><th>实际占比</th><th>最坏顺序成本上限</th></tr></thead><tbody></tbody></table></div>
+<p class="note">只看本账户的基准成交。固定后续股数，漏单不补。按笔或活跃日的 1%、5%、10% 向上取整，实际比例可能更高。金额为美元，成本上限为单边价差与滑点的基点数，保留原佣金、规费和中断罚金。负上限表示价差与滑点归零也无法回本。</p>
+<p class="note">随机遗漏假设每组同等可能。最坏顺序从净赚最多的开始漏，事前无法识别。两种假设均不能推算真实成交概率。</p>
+</details>
 <section class="panel" aria-labelledby="tableTitle">
 <div class="tableHead"><div><h2 id="tableTitle"></h2><p class="note">选一行查看账户。去五日指移除五个最赚钱交易日的贡献，其他日的收益保留。</p></div><button id="all">显示全部账户</button></div>
 <div class="hscroll" tabindex="0" aria-label="账户结果表，窄屏可横向滚动"><table id="accounts">
@@ -332,6 +342,23 @@ function universe(id){
  if(family==="P"&&key!=="end")return "只取提前查到公告且通过价格、流动性筛选的股票，按此前日成交额中位数排序。"+top;
  return "只买 "+(family==="P"||key==="panic"?"SPY":"QQQ")+"，使用已结算现金的 90%。";
 }
+function missingEntries(){
+ const a=db.misses?.[period]?.[chosen];
+ $("misses").hidden=!a;
+ if(!a)return;
+ $("missTitle").textContent=chosen+" · "+current().name+"期基准账户的漏单风险";
+ const claim=a.critical?"若从利润最高的开始，漏掉 "+a.critical+" 笔或 "+a.criticalDays+" 天就会失去利润。":"原账户已没有利润可抵消漏单损失。";
+ $("missCost").textContent=a.orders+" 笔，"+a.active+" 个活跃日，基准净额 "+cash(a.base)+" 美元。单边摩擦按成交额加权为 "+display(a.cost)+" 个基点，盈亏平衡为 "+display(a.cap)+" 个基点。"+claim;
+ $("missSource").hidden=!a.reports;
+ if(a.reports){
+  const [gain,brief,minute]=a.reports;
+  $("missSource").textContent="净额最高的 "+a.critical+" 笔赚了 "+cash(gain)+" 美元。四处场外报告中，买卖两端头 12 秒都有足量记录的有 "+brief+" 笔，整分钟有 "+minute+" 笔。报告不能证明能以该价格成交。";
+ }
+ tableBody("missTable").innerHTML=a.trials.map(([f,k,p,mean,worst,cap],i)=>
+  html("tr",html("td",(i<3?"按笔":"按日")+" · "+f+"%")+html("td",cash(mean),color(mean))+
+    html("td",cash(worst),color(worst))+html("td",k+(i<3?" 笔":" 天"))+html("td",display(p)+"%")+html("td",cap==null?"—":display(cap)+" bp"))
+ ).join("");
+}
 function selection(){
  const d=stats(chosen), v=current(), c=scenario();
  $("heading").textContent=ruleName(chosen);
@@ -356,6 +383,7 @@ function selection(){
   note.append(detail);
  }else note.textContent="本次预览仅含开发和验证数据。";
  $("caseNotes").textContent=db.scenarios[c]+"　"+notes[c]+" 1 bp 等于 0.01%。";
+ missingEntries();
  draw();
 }
 function table(){
