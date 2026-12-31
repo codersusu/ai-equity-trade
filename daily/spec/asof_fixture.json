@@ -1,0 +1,26 @@
+{
+  "id": "R1-artificial-observation-clock",
+  "stage": "Small software acceptance example, no historical facts taken from any issuer, portfolio or security. The dates and values are invented to stress the point-in-time contract. No investment experiments, real data, ML fitting or return calculation.",
+  "objective": "Select only the version that could have been used when a decision was made. Before accessing any content, distinguish publication, receipt, validation, economic time, withdrawal and the training boundary. Show why the same historical feature cannot be replaced with what is known at refit time.",
+  "rule": "Use affirmative version numbers, stable instrument identifiers, UTC-normalized offset timestamps, source identity and a fixed economic timestamp. Hide unseen deliveries. A received newer version blocks an old one while validation is pending. A confirmed withdrawal never falls back to the older version. Same-version conflicting bytes are an error. A late old delivery must not supersede a newer revision. Exclude exact cut-off ties. Do not mix the announcement of a future action with its economic effect.",
+  "sample": "Use the proposed US calendar-year divisions from round2.json. Illustrate successive Friday, daily and month-end cuts at 23:30 New York time across a daylight-saving transition. Compare all arrival order permutations of the metadata. Deliberately change unseen payloads. Validate against explicit expectations, keep missing and pending outcomes, reject disclosure of a restricted value and check an annual training boundary without reading any actual label.",
+  "limit": "This fixture only tests the metadata contract, not vendor accuracy or physical access controls. Validate production ingestion logs, business calendars, forecast embargo length, and out-of-sample sequestration separately.",
+  "example": {
+    "period_end": "2010-09-30T16:00:00-04:00",
+    "records": [
+      [1, "2010-10-29T16:05:00-04:00", "2010-11-01T09:00:00-04:00", "2010-11-01T09:05:00-04:00", "95"],
+      [2, "2010-11-05T16:05:00-04:00", "2010-11-05T18:00:00-04:00", "2010-11-05T23:30:00-04:00", "73"],
+      [1, "2010-10-29T16:05:00-04:00", "2010-11-08T09:00:00-05:00", "2010-11-08T09:15:00-05:00", "95"],
+      [3, "2010-11-15T16:05:00-05:00", "2010-11-15T17:00:00-05:00", "2010-11-15T17:30:00-05:00", null]
+    ],
+    "cuts": [
+      ["2010-10-29","unseen",null],
+      ["2010-11-01","available","95"],
+      ["2010-11-05","pending",null],
+      ["2010-11-08","available","73"],
+      ["2010-11-12","available","73"],
+      ["2010-11-15","withdrawn",null],
+      ["2010-11-30","withdrawn",null]
+    ]
+  }
+}
