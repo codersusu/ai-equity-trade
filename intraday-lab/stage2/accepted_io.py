@@ -25,6 +25,7 @@ from scoring import publish
 FOLDER = CACHE/"accepted"
 INDEX = HOME/"accepted_facts.csv.gz"
 DOCS = HOME/"accepted_documents.csv.gz"
+OTHER = HOME/"accepted_alternates.csv"
 SAMPLES = ("primary", "summer", "later")
 
 
@@ -156,6 +157,53 @@ def evidence(data, download):
     return pd.DataFrame(out)
 
 
+def enrich(facts, download=False, rebuild=False):
+    """Some original SEC .html indexes omit a document table.
+
+    Check .htm for *each* selected missing form or exhibit. Preserve the
+    original census. Only the links to the original filing can be added.
+    """
+    subset = facts[facts.review_id.gt(0) & (facts.exhibit.eq("") | facts.main.eq(""))]
+    source = known().set_index("accession").url
+    fields = ["detail_et", "cik", "accession", "items", "report_date", "lag_days"]
+    if rebuild or download:
+        rows = []
+        for r in subset.itertuples():
+            path = FOLDER/f"{r.accession}-other-index.htm.gz"
+            original = source.at[r.accession]
+            alt = original[:-1] if original.endswith(".html") else original+"l"
+            if not path.exists() and download:
+                body = document(alt)
+                if body is None:
+                    raise ValueError(f"{alt} no longer available")
+                path.write_bytes(gzip.compress(body, mtime=0))
+            raw = gzip.decompress(path.read_bytes())
+            info = report(raw, r)
+            assert all(info[k] == getattr(r, k) for k in fields)
+            rows.append(dict(**info, review_id=r.review_id, url=alt, bytes=len(raw),
+                             sha256=hashlib.sha256(raw).hexdigest()))
+        table = pd.DataFrame(rows)
+        publish(table, FOLDER/OTHER.name)
+        if OTHER.exists():
+            pd.testing.assert_frame_equal(table, read(OTHER))
+    else:
+        table = read(OTHER)
+    assert table.review_id.tolist() == subset.review_id.tolist()
+    assert table.sha256.str.fullmatch(r"[a-f0-9]{64}").all()
+    pd.testing.assert_frame_equal(table[fields], subset[fields].reset_index(drop=True))
+    out = facts.copy()
+    for r in table.itertuples():
+        idx = out.index[out.review_id.eq(r.review_id)].item()
+        assert r.url.rstrip("l") == source.at[r.accession].rstrip("l")
+        for key in ["main", "exhibit", "attachment"]:
+            value = getattr(r, key)
+            if out.at[idx, key]:
+                assert value == out.at[idx, key]
+            elif value:
+                out.at[idx, key] = value
+    return out
+
+
 def validate(d, docs):
     compare = known()
     cols = ["accession", "cik", "batch", "detail_et"]
@@ -186,12 +234,13 @@ def run(download=False, rebuild=False):
         if INDEX.exists():
             pd.testing.assert_frame_equal(a, read(INDEX))
         print("Fixed all review IDs before reading documents", flush=True)
+        a = enrich(a, download=download, rebuild=rebuild)
         b = evidence(a, download)
         publish(b, FOLDER/DOCS.name)
         if DOCS.exists():
             pd.testing.assert_frame_equal(b, read(DOCS))
     else:
-        a, b = read(INDEX), read(DOCS)
+        a, b = enrich(read(INDEX)), read(DOCS)
     validate(a, b)
     print("Verified", len(a), "filings", b.state.value_counts().to_dict(), flush=True)
 
