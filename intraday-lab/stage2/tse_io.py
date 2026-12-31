@@ -6,16 +6,18 @@ Needs pdftotext (Poppler) for an explicit --download. No credentials.
 """
 import argparse
 import hashlib
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import re
 import subprocess
 import time
+from urllib.request import Request, urlopen
 
 import numpy as np
 import pandas as pd
 
-from inputs import CACHE, HOME, read_url
+from inputs import CACHE, HOME, UA, read_url
 from pacific_io import TOKYO
 from scoring import OUT, publish
 
@@ -118,7 +120,45 @@ def parse(blob, day, targets):
     return page_rows(raw.stdout.decode().split("\f"), day, targets)
 
 
-def fetch_pdf(url, size):
+def pieces(url, expected, width):
+    """Some JPX downloads close without the final bytes. Check every range."""
+    with urlopen(Request(url, method="HEAD", headers={"User-Agent": UA}), timeout=90) as r:
+        count = int(r.headers["Content-Length"])
+        modified = r.headers["Last-Modified"]
+    if not modified or (expected is not None and count != expected):
+        raise ValueError(f"{url}: changed PDF metadata")
+    sections = []
+    for lo in range(0, count, width):
+        hi = min(count, lo+width)-1
+        span = f"{lo}-{hi}"
+        headers = {"User-Agent": UA, "Range": "bytes="+span, "If-Range": modified}
+        for pause in (1, 2, 5, 15):
+            time.sleep(pause)
+            try:
+                with urlopen(Request(url, headers=headers), timeout=90) as r:
+                    if (r.status != 206 or r.headers.get("Last-Modified") != modified
+                            or r.headers.get("Content-Range") != f"bytes {span}/{count}"):
+                        raise ValueError(f"{url}: inconsistent metadata for {span}")
+                    data = r.read()
+                    if len(data) == hi-lo+1:
+                        sections.append(data)
+                        break
+            except (OSError, IncompleteRead):
+                if pause == 15:
+                    raise
+        else:
+            raise OSError("Truncated section: "+span)
+    return b"".join(sections)
+
+
+def fetch_pdf(url, size, ranges=False):
+    if ranges:
+        data = pieces(url, size, 524_288)
+        # Before the initial hash is fixed, also assemble independently
+        # with different boundaries. Last-Modified is not a content hash.
+        if size is None and data != pieces(url, len(data), 450_000):
+            raise ValueError(f"{url}: independent assemblies differ")
+        return data
     for pause in (1, 5, 15, 30):
         time.sleep(pause)
         blob = read_url(url, size).getvalue()
@@ -137,7 +177,7 @@ def capture(day, url, targets, blob):
     print(day, len(targets), "requested", info["found"], "on the exchange report", flush=True)
 
 
-def run(root=OUT, download=False, resume=False):
+def run(root=OUT, download=False, resume=False, ranges=False):
     FOLDER.mkdir(exist_ok=True, parents=True)
     selected = requests(plans(root))
     references = pd.read_csv(PIN, dtype={"day": str}).set_index("day") if PIN.exists() else None
@@ -165,7 +205,7 @@ def run(root=OUT, download=False, resume=False):
                 url, size = index[day[:6]][day], None
             if not url.startswith(BASE+"/") or not url.endswith(f"stq_{day}.pdf"):
                 raise ValueError(url)
-            data = fetch_pdf(url, size)
+            data = fetch_pdf(url, size, ranges)
             if references is not None:
                 assert hashlib.sha256(data).hexdigest() == references.at[day, "sha256"]
             capture(day, url, targets, data)
@@ -188,5 +228,6 @@ if __name__ == "__main__":
     cli.add_argument("--out", type=Path, default=OUT)
     cli.add_argument("--download", action="store_true")
     cli.add_argument("--resume", action="store_true")
+    cli.add_argument("--ranges", action="store_true", help="Request smaller verified byte ranges")
     opt = cli.parse_args()
-    run(opt.out, opt.download, opt.resume)
+    run(opt.out, opt.download, opt.resume, opt.ranges)

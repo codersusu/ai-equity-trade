@@ -1,5 +1,7 @@
 """Synthetic tests for publication dates and Tokyo range checks."""
 import unittest
+from unittest.mock import patch
+from io import BytesIO
 
 import numpy as np
 import pandas as pd
@@ -8,11 +10,20 @@ from accepted import adjudicate, categories, compare_days, group
 from accepted_io import extract_links, is_document, stratify
 from availability import flags, eligible
 from availability_io import page_day
-from tse_io import COLS, page_rows
+from filing_exceptions import holiday
+from tse_io import COLS, page_rows, pieces
 from tse_prices import gap_kept, within, summarize
 
 
 class DisclosureDates(unittest.TestCase):
+    def test_sec_exceptions_are_observed_holidays(self):
+        for day in ("2012-11-12", "2017-11-10", "2026-11-11"):
+            self.assertEqual(holiday(pd.Timestamp(day)), "Veterans Day")
+        self.assertEqual(holiday(pd.Timestamp("2025-10-13")), "Columbus Day")
+        for day in ("2017-11-11", "2025-10-06", "2026-11-12"):
+            with self.assertRaises(ValueError):
+                holiday(pd.Timestamp(day))
+
     def test_index_filing_not_report_date(self):
         x = (b"act123 Filing Date 2025-11-12 Accepted 2025-11-10 18:05:00 "
              b"Period of Report 2025-11-03")
@@ -82,6 +93,24 @@ class DisclosureDates(unittest.TestCase):
 
 
 class TokyoRanges(unittest.TestCase):
+    def test_partial_download_identity(self):
+        def part(data, span, modified="day"):
+            stream = BytesIO(data)
+            stream.headers = {"Content-Length": "5", "Last-Modified": modified,
+                              "Content-Range": "bytes "+span+"/5"}
+            stream.status = 206
+            return stream
+        url = "https://example.test/regular"
+        def calls(segment):
+            return [part(b"", ""), part(b"abc", "0-2"), segment]
+        with patch("tse_io.time.sleep"), patch("tse_io.urlopen") as mock:
+            mock.side_effect = calls(part(b"de", "3-4"))
+            self.assertEqual(pieces(url, 5, 3), b"abcde")
+            for bad in [part(b"cd", "2-3"), part(b"de", "3-4", "revised")]:
+                mock.side_effect = calls(bad)
+                with self.assertRaises(ValueError):
+                    pieces(url, 5, 3)
+
     def test_regular_sessions_only(self):
         title = "Auction Trades Regular Way Final special quote morning trading session 2026年 9月 8日\n"
         # Fill the regular-way page with other names; skip the later off-exchange table.
