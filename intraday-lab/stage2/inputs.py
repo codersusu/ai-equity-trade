@@ -33,21 +33,45 @@ def sha(path):
 
 
 def read_url(url, size=None):
+    """Keep the received prefix on a dropped large public archive.
+
+    Only append for the same strong ETag and the exact missing byte range.
+    A server that sends a full 200 instead starts a new buffer. The caller
+    still checks the entire archive's frozen SHA-256 before processing it.
+    """
+    size = int(size) if size is not None else None
+    sink, tag = io.BytesIO(), None
     for i in range(5):
         try:
-            sink = io.BytesIO()
-            request = Request(url, headers={"User-Agent": UA})
+            headers = {"User-Agent": UA}
+            start = sink.tell()
+            if size and tag and 0 < start < size:
+                headers.update({"Range": f"bytes={start}-{size-1}", "If-Range": tag})
+            else:
+                start = 0
+            request = Request(url, headers=headers)
             with urlopen(request, timeout=300) as res:
+                etag = res.headers.get("ETag", "")
+                if res.status == 200:
+                    sink = io.BytesIO()
+                    tag = etag if etag.startswith('"') and etag.endswith('"') else None
+                elif not (res.status == 206 and start and tag == etag
+                          and res.headers.get("Content-Range") == f"bytes {start}-{size-1}/{size}"):
+                    tag = None
+                    raise IOError("Mismatch in resumed input")
                 while part := res.read(1024**2):
                     sink.write(part)
-            if size is not None and sink.tell() != int(size):
+                    if size is not None and sink.tell() > size:
+                        raise IOError("Longer than published input")
+            if size is not None and sink.tell() != size:
                 raise IOError("Truncated input")
             sink.seek(0)
             return sink
         except (OSError, IncompleteRead) as e:
             if i == 4:
                 raise
-            print("Retry", getattr(e, "code", "transport"), url.split("/")[-1], flush=True)
+            print("Retry", getattr(e, "code", "transport"), url.split("/")[-1],
+                  "at", sink.tell() if tag and size and sink.tell() < size else 0, flush=True)
             time.sleep(max(int(getattr(e, "headers", {}).get("Retry-After", "0")), 5*2**i))
 
 
