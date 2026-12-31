@@ -1,13 +1,34 @@
 """Synthetic CIK/time and release-ranking controls for PLAN §23."""
+import io
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
 
 import pandas as pd
+import release_check as detail
 
 from material_io import decision, possible, relevant
 from material import choose
 
 
 class DisclosureTests(unittest.TestCase):
+    def test_gateway_failure_retries_official_index_and_pins_url(self):
+        accession = "0000000000-23-000001"
+        url = detail.address(3, accession)
+        err = HTTPError(url, 503, "Unavailable", {}, None)
+        body = f"Accepted 2023-08-03 08:03:00 CIK: 3 {accession} Item 8.01:".encode()
+        with (TemporaryDirectory() as folder, patch.object(detail, "FOLDER", Path(folder)),
+              patch.object(detail, "urlopen", side_effect=[err, err, io.BytesIO(body)]) as sites,
+              patch.object(detail.time, "sleep"), patch("builtins.print")):
+            row = detail.fetch(3, accession)
+            self.assertEqual(row["detail_et"], "2023-08-03 08:03:00")
+            self.assertEqual(row["url"], url[:-1])
+            self.assertEqual(row, detail.fetch(3, accession, row["url"]))
+            self.assertEqual([x.args[0].full_url for x in sites.call_args_list], [url, url, url[:-1]])
+            self.assertEqual(sites.call_count, 3)
+
     def events(self):
         day = pd.Timestamp("2024-01-08")
         start = pd.Timestamp("2024-01-05")

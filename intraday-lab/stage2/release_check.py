@@ -91,7 +91,7 @@ def fetch(cik, accession, pinned=None):
                 # EDGAR exposes both .html and .htm index documents. Some
                 # older .html names return gateway errors. Use the other
                 # public index after a retry, and pin the URL actually used.
-                if i == 1 and pinned is None and getattr(err, "code", 0) in (500, 502, 504):
+                if i == 1 and pinned is None and getattr(err, "code", 0) in (500, 502, 503, 504):
                     print(accession, err, "checking alternate SEC index", flush=True)
                     url = base[:-1]
                     file = alternatives[url]
