@@ -1,0 +1,30 @@
+{
+  "id": "R1-gross-profit-data",
+  "status": "Coverage diagnostic only. Register before sourcing 2020 Q1 or computing these annual fields from the two numeric files. No market data or ranking.",
+  "question": "Can public SEC statements support an independent, low-turnover gross profitability hypothesis without silently substituting missing costs, alternative labels or later filings?",
+  "reference": "https://mysimon.rochester.edu/novy-marx/research/OSoV.pdf",
+  "known": "2019 Q1 Financial Statement Data Sets (FSD) metadata and master index have already been checked. The package has 3883 original 10-K rows versus 4621 distinct 10-K filings in the index. We have seen headers, field definitions, a Microsoft restatement and some specific filings. The EPS reading experiment uses different dates and concepts.",
+  "sources": [
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q1.zip"
+  ],
+  "target": "Start with 2019 Q1 original 10-K rows. Require fp=FY and rounded period=20181231. Retain one-registrant entries only (nciks=1), a positive SIC outside [6000,6999], and one surviving accession per CIK. Reconcile all exclusions. This is a filing cohort with no tradability claim. It omits companies filing in other quarters. Do not generalize to all stocks.",
+  "fields": {
+    "assets": ["Assets"],
+    "gross": ["GrossProfit"],
+    "revenue": ["Revenues","RevenueFromContractWithCustomerExcludingAssessedTax","RevenueFromContractWithCustomerIncludingAssessedTax","SalesRevenueNet"],
+    "cost": ["CostOfRevenue","CostOfGoodsAndServicesSold","CostOfGoodsSold"]
+  },
+  "method": "Read unsegmented USD facts with no co-registrant, standard us-gaap versions, ddate=20181231, and a non-parenthetical primary statement presentation link for the same tag and taxonomy. BS, qtrs=0 and positive for assets. IS and qtrs=4 for gross profit, revenue and costs. Preserve sign including losses. Do not infer missing as zero. Exactly one distinct source fact per category, even if different tags have the same value. Count missing, ambiguous and nonpositive asset groups. Fail on duplicate keys rather than resolve by filing order. Use decimals.",
+  "coverage": "Direct pair = GrossProfit and Assets. Candidate identity = one revenue less one cost, with assets. Compare only the overlap with gross profit exactly, then flag absolute gaps strictly greater than 1 bp of assets. Count added cases, not validated as replacements. Report by SIC division 0001-1999, 2000-3999, 4000-4999, 5000-5999, 7000-8999, 9000-9999. Keep empty groups and note SEC codes are approximations.",
+  "later": "In 2020 Q1 apply the same filter to period 20191231 and match on CIK only. Keep the first cohort denominator and unmatched observations. Read the prior-year comparative column of the later report, ddate=20181231. Count usable direct pairs in both, changes in either input, sign changes and absolute differences in GP/assets strictly above 1 and 100 bp. These are potential revisions or context or scope differences, not evidence of wrongdoing or a verified accounting restatement. No replacement using later values.",
+  "review": "For each non-overlapping group below take up to 3 with lowest SHA256 of the UTF-8 string R1-gp-v1| plus the original accession. No replacements on access failure. Seek the original and, where specified, later XBRL contexts and printed income lines in the filings. Show dates, units and exclusions. These diagnostic cases are not a population test.",
+  "ordered_groups": [
+    "Direct both years, GP/assets changes by more than 100 bp. Inspect both filings.",
+    "Direct and candidate in first filing, difference greater than 1 bp of assets.",
+    "No reported gross profit in first clean facts, unique candidate with positive assets.",
+    "Direct and candidate agree exactly in the first filing.",
+    "First filing has positive assets but neither a direct nor a candidate pair."
+  ],
+  "boundary": "Use the June 2012 working paper, not a reconstruction of its Compustat fields. SEC accounting costs may be defined differently and no security linkage or history is assumed. The package is a later rendering. Do not create a factor, investment universe, forward label, backtest or change A0/B0."
+}
