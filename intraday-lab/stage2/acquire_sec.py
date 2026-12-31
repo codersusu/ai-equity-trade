@@ -58,10 +58,10 @@ def ranges():
     return data, dict(url=BULK, size=size, sha256=h.hexdigest(), modified=modified, etag=etag)
 
 
-def extract(data, meta):
+def extract(data, meta, *, folder=CACHE, start=FIRST_DATE, end=LAST_DATE):
     with zipfile.ZipFile(data) as arc, \
-            gzip.open(CACHE/"filings.csv.gz", "wt", encoding="utf-8", newline="") as out, \
-            gzip.open(CACHE/"issuers.csv.gz", "wt", encoding="utf-8", newline="") as issue:
+            gzip.open(folder/"filings.csv.gz", "wt", encoding="utf-8", newline="") as out, \
+            gzip.open(folder/"issuers.csv.gz", "wt", encoding="utf-8", newline="") as issue:
         entries = csv.writer(out)
         labels = csv.writer(issue)
         fields = ["accessionNumber", "filingDate", "acceptanceDateTime", "form", "items", "primaryDocument"]
@@ -89,11 +89,11 @@ def extract(data, meta):
             for j, form in enumerate(records["form"]):
                 if form not in ("8-K", "10-Q", "10-K"):
                     continue
-                if FIRST_DATE <= records["filingDate"][j] <= LAST_DATE:
+                if start <= records["filingDate"][j] <= end:
                     entries.writerow([cik]+[records[f][j] for f in fields])
                     count += 1
     meta.update(issuer_rows=firms, filing_rows=count)
-    (CACHE/"sec_meta.json").write_text(json.dumps(meta, indent=2))
+    (folder/"sec_meta.json").write_text(json.dumps(meta, indent=2))
     print(meta, flush=True)
 
 

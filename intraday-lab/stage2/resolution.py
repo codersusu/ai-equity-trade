@@ -197,12 +197,12 @@ def check_control(ref, returns, orders, case):
         assert filled[sel].to_numpy().tolist() == actual.to_numpy().tolist()
 
 
-def summarize(r, orders):
-    cash = (1+r).cumprod().shift(1, fill_value=1.)*30000.
+def summarize(r, orders, capital=30000.):
+    cash = (1+r).cumprod().shift(1, fill_value=1.)*capital
     t = orders[orders.qty.gt(0)]
     pnl = t.pnl.sum()
     equity = np.cumprod(np.r_[1., 1+r.to_numpy()])
-    np.testing.assert_allclose((equity[-1]-1)*30000., pnl, atol=1e-6, rtol=1e-12)
+    np.testing.assert_allclose((equity[-1]-1)*capital, pnl, atol=1e-6, rtol=1e-12)
     lead, ex = 0, r
     if len(t):
         exposure = t.pnl/cash.loc[t.date].to_numpy()
