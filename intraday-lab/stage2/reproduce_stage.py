@@ -179,6 +179,9 @@ def supplements(root, download, workers, reuse_prints):
     execute("tokyo_news.py")
     execute("pacific_io.py", *extra)
     execute("pacific.py", "--out", root)
+    if (HOME/"direct_open_inputs.csv").exists():
+        execute("direct_open_io.py", *extra)
+        execute("direct_open.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
@@ -250,6 +253,8 @@ def budget():
         "Nasdaq annual transfer clocks": amount("ndx_inputs.csv"),
         "Tokyo and Toronto bar samples": amount("pacific_inputs.csv"),
     }
+    if (HOME/"direct_open_inputs.csv").exists():
+        full["Direct 15 minute clocks"] = amount("direct_open_inputs.csv")
     print("Estimated cold transfers (decimal GB). Repeated reads included. No downloads.")
     print("Verification: 0 GB once installed.")
     for label, totals in [("primary", primary), ("supplements", full)]:
