@@ -30,6 +30,7 @@ EXTRA = {
     "sector_transition": ("sector_transition",),
     "ownership": ("ownership_frame", "ownership"),
     "australia": ("australia",),
+    "etf_scale": ("etf_scale",),
     "asset_growth": ("asset_growth",),
     "asset_dates": ("asset_dates",),
     "eps_vintages": ("eps_vintages",),
@@ -43,6 +44,7 @@ LINKS = {
     "fund_marks": ("fund_marks", "anchor_hashes"),
     "removal": ("removal_frame", "anchor_hashes"),
     "market_horizons": ("market_horizons", "market_sha256"),
+    "etf_scale": ("etf_scale", "primary_sha256"),
     "asset_growth": ("asset_growth", "primary_sha256"),
     "asset_dates": ("asset_dates", "primary_sha256"),
     "risk_refresh": ("risk_refresh", "primary_sha256"),
@@ -105,6 +107,14 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
+    if name == "etf_scale":
+        previous = read("settlement_clock")["sources"]
+        archived = read(name)["settlement_hashes"]
+        for part, sha in archived.items():
+            meta = previous[part]
+            if meta["sha256"] != sha:
+                raise ValueError("different settlement reference file")
+            extra.append(meta)
     if name == "style_discrepancies":
         original = (ROOT / "evidence/published_styles.json").read_bytes()
         if hashlib.sha256(original).hexdigest() != read(name)["original_report_sha256"]:

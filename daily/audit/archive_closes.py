@@ -31,7 +31,7 @@ def members(period):
     return {f"cnsfails{period}.txt": settlement.span(period)}
 
 
-def member(stream, first, last):
+def member(stream, first, last, symbols=SYMBOLS):
     require(stream.readline().strip() == settlement.HEADER, "archive header")
     dates = {}
     selected = []
@@ -60,7 +60,7 @@ def member(stream, first, last):
             dates[stamp] = d
         records += 1
         total += int(qty)
-        if symbol not in SYMBOLS:
+        if symbol not in symbols:
             continue
         require(len(cells) == 6 and len(ident) == 9, "ambiguous selected row")
         px = D(cells[-1].decode("ascii")) if cells[-1] != b"." else None
@@ -80,7 +80,7 @@ def member(stream, first, last):
     )
 
 
-def read_archives(paths, names):
+def read_archives(paths, names, symbols=SYMBOLS):
     stats = Counter(archives=len(names))
     labels = set()
     selected = []
@@ -91,7 +91,7 @@ def read_archives(paths, names):
             for filename, (first, last) in plan.items():
                 require(z.getinfo(filename).file_size < 24 * MB, "oversize file")
                 with z.open(filename) as stream:
-                    row, dates, values = member(stream, first, last)
+                    row, dates, values = member(stream, first, last, symbols)
                 require(not labels.intersection(dates), "duplicate dates across inputs")
                 stats.update(row)
                 labels.update(dates)

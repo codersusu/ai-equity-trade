@@ -1,0 +1,872 @@
+{
+  "activity": {
+    "SPLG": {
+      "aggregate_odd_by_messages_pct": 15.142482,
+      "aggregate_odd_by_shares_pct": 0.707865,
+      "complete": 299,
+      "incomplete": 0,
+      "median_covered_daily_shares": 1443485.0,
+      "no_record": 0,
+      "zero_trade_days": 0,
+      "zero_volume_days": 0
+    },
+    "SPY": {
+      "aggregate_odd_by_messages_pct": 39.256593,
+      "aggregate_odd_by_shares_pct": 9.451605,
+      "complete": 299,
+      "incomplete": 0,
+      "median_covered_daily_shares": 43014672.0,
+      "no_record": 0,
+      "zero_trade_days": 0,
+      "zero_volume_days": 0
+    }
+  },
+  "caution": "No fills or return paths. CNS balances are disclosed with delay, prices may differ from closing quotes. MIDAS odd-lot denominators are not measures of opening auction or consolidated liquidity. Ratios describe order scale only.",
+  "comparison_bp": {
+    "SPLG": {
+      "issuer_nav": {
+        "all": {
+          "at_least_5bp": 55,
+          "max_absolute_bp": 46.177147,
+          "median_absolute_bp": 2.94333,
+          "median_signed_bp": 0.624181,
+          "observations": 230,
+          "same_amount": 0
+        },
+        "one_calendar_day": {
+          "at_least_5bp": 41,
+          "max_absolute_bp": 46.177147,
+          "median_absolute_bp": 2.924413,
+          "median_signed_bp": 0.786846,
+          "observations": 180,
+          "same_amount": 0
+        }
+      }
+    },
+    "SPY": {
+      "issuer_nav": {
+        "all": {
+          "at_least_5bp": 55,
+          "max_absolute_bp": 79.799599,
+          "median_absolute_bp": 2.250938,
+          "median_signed_bp": 0.263001,
+          "observations": 290,
+          "same_amount": 0
+        },
+        "one_calendar_day": {
+          "at_least_5bp": 41,
+          "max_absolute_bp": 39.394648,
+          "median_absolute_bp": 2.194362,
+          "median_signed_bp": 0.328947,
+          "observations": 231,
+          "same_amount": 0
+        }
+      },
+      "pinned_close": {
+        "all": {
+          "at_least_5bp": 0,
+          "max_absolute_bp": 0.0,
+          "median_absolute_bp": 0.0,
+          "median_signed_bp": 0.0,
+          "observations": 290,
+          "same_amount": 290
+        },
+        "one_calendar_day": {
+          "at_least_5bp": 0,
+          "max_absolute_bp": 0.0,
+          "median_absolute_bp": 0.0,
+          "median_signed_bp": 0.0,
+          "observations": 231,
+          "same_amount": 231
+        }
+      }
+    }
+  },
+  "coverage": {
+    "file_checks": {
+      "archives": 30,
+      "extra_fields": 0,
+      "members": 30,
+      "records": 1576127,
+      "without_trailer": 0
+    },
+    "funds": {
+      "SPLG": {
+        "one_calendar_day": 180,
+        "one_id": true,
+        "status": {
+          "no_calendar_label": 2,
+          "no_symbol": 67,
+          "one_price": 230
+        }
+      },
+      "SPY": {
+        "one_calendar_day": 231,
+        "one_id": true,
+        "status": {
+          "no_calendar_label": 2,
+          "no_symbol": 7,
+          "one_price": 290
+        }
+      }
+    },
+    "multiple_settlement_labels": 0,
+    "sessions": 299
+  },
+  "independent_budgets": {
+    "1000": {
+      "100": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 3,
+          "SPY": 1
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 11,
+            "SPY": 1,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 95.925,
+              "median_shares": 25.0,
+              "quantity_differs_from_nav": 1,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.003566,
+                "median_order_pct_of_lagged_shares": 0.001418,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 76.0505,
+              "median_shares": 2.5,
+              "quantity_differs_from_nav": 1,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 7e-06,
+                "median_order_pct_of_lagged_shares": 5e-06,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.006097,
+              "median_order_pct_of_lagged_shares": 0.001432,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.003566,
+              "median_order_pct_of_lagged_shares": 0.001403,
+              "over_one_thousandth": 0
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 8e-06,
+              "median_order_pct_of_lagged_shares": 5e-06,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 8e-06,
+              "median_order_pct_of_lagged_shares": 5e-06,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 209,
+            "SPY": 17,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 95.81,
+              "median_shares": 25.0,
+              "quantity_differs_from_nav": 3,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.006097,
+                "median_order_pct_of_lagged_shares": 0.00143,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 77.058,
+              "median_shares": 2.0,
+              "quantity_differs_from_nav": 1,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 8e-06,
+                "median_order_pct_of_lagged_shares": 5e-06,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      },
+      "50": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 0,
+          "SPY": 0
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 12,
+            "SPY": 0,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 47.1725,
+              "median_shares": 12.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.001783,
+                "median_order_pct_of_lagged_shares": 0.000683,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 32.4125,
+              "median_shares": 1.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 4e-06,
+                "median_order_pct_of_lagged_shares": 2e-06,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.002926,
+              "median_order_pct_of_lagged_shares": 0.000699,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.001783,
+              "median_order_pct_of_lagged_shares": 0.000675,
+              "over_one_thousandth": 0
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 4e-06,
+              "median_order_pct_of_lagged_shares": 2e-06,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 4e-06,
+              "median_order_pct_of_lagged_shares": 2e-06,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 225,
+            "SPY": 1,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 46.964,
+              "median_shares": 12.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.002926,
+                "median_order_pct_of_lagged_shares": 0.000697,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 33.445,
+              "median_shares": 1.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 4e-06,
+                "median_order_pct_of_lagged_shares": 2e-06,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      }
+    },
+    "10000": {
+      "100": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 22,
+          "SPY": 4
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 8,
+            "SPY": 4,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.2825,
+              "median_exposure_pct": 97.81705,
+              "median_shares": 256.5,
+              "quantity_differs_from_nav": 4,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.035981,
+                "median_order_pct_of_lagged_shares": 0.014392,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 97.2956,
+              "median_shares": 30.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.000103,
+                "median_order_pct_of_lagged_shares": 6.1e-05,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.062919,
+              "median_order_pct_of_lagged_shares": 0.014605,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.035981,
+              "median_order_pct_of_lagged_shares": 0.014279,
+              "over_one_thousandth": 0
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.000103,
+              "median_order_pct_of_lagged_shares": 6.1e-05,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.000103,
+              "median_order_pct_of_lagged_shares": 6.3e-05,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 214,
+            "SPY": 12,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.25,
+              "median_exposure_pct": 97.80915,
+              "median_shares": 250.0,
+              "quantity_differs_from_nav": 22,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.062919,
+                "median_order_pct_of_lagged_shares": 0.014533,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 96.4474,
+              "median_shares": 29.0,
+              "quantity_differs_from_nav": 3,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.000103,
+                "median_order_pct_of_lagged_shares": 6.1e-05,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      },
+      "50": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 11,
+          "SPY": 1
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 8,
+            "SPY": 4,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 48.78565,
+              "median_shares": 128.0,
+              "quantity_differs_from_nav": 2,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.017991,
+                "median_order_pct_of_lagged_shares": 0.007196,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 12,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 48.43195,
+              "median_shares": 15.0,
+              "quantity_differs_from_nav": 0,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 5.1e-05,
+                "median_order_pct_of_lagged_shares": 3.1e-05,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.03146,
+              "median_order_pct_of_lagged_shares": 0.007287,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.017991,
+              "median_order_pct_of_lagged_shares": 0.00714,
+              "over_one_thousandth": 0
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 5.1e-05,
+              "median_order_pct_of_lagged_shares": 3e-05,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 5.1e-05,
+              "median_order_pct_of_lagged_shares": 3.1e-05,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 217,
+            "SPY": 9,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 48.7735,
+              "median_shares": 125.0,
+              "quantity_differs_from_nav": 11,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.03146,
+                "median_order_pct_of_lagged_shares": 0.007259,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 226,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 47.2528,
+              "median_shares": 14.0,
+              "quantity_differs_from_nav": 1,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 5.1e-05,
+                "median_order_pct_of_lagged_shares": 3e-05,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      }
+    },
+    "100000": {
+      "100": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 149,
+          "SPY": 33
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 12,
+            "SPY": 0,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 12.855,
+              "median_exposure_pct": 97.980625,
+              "median_shares": 2571.0,
+              "quantity_differs_from_nav": 11,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.36127,
+                "median_order_pct_of_lagged_shares": 0.144026,
+                "over_one_thousandth": 10
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.51,
+              "median_exposure_pct": 97.80636,
+              "median_shares": 302.0,
+              "quantity_differs_from_nav": 2,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.001026,
+                "median_order_pct_of_lagged_shares": 0.000613,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.630168,
+              "median_order_pct_of_lagged_shares": 0.146149,
+              "over_one_thousandth": 241
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.360946,
+              "median_order_pct_of_lagged_shares": 0.143086,
+              "over_one_thousandth": 12
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.001026,
+              "median_order_pct_of_lagged_shares": 0.000619,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.001026,
+              "median_order_pct_of_lagged_shares": 0.00063,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 211,
+            "SPY": 15,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 12.52,
+              "median_exposure_pct": 97.97102,
+              "median_shares": 2504.0,
+              "quantity_differs_from_nav": 146,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.630412,
+                "median_order_pct_of_lagged_shares": 0.145704,
+                "over_one_thousandth": 180
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.47,
+              "median_exposure_pct": 97.81876,
+              "median_shares": 294.0,
+              "quantity_differs_from_nav": 26,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.001026,
+                "median_order_pct_of_lagged_shares": 0.000617,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      },
+      "50": {
+        "all_reference_dates_quantity_differs_from_nav": {
+          "SPLG": 94,
+          "SPY": 20
+        },
+        "month_end_reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 10,
+            "SPY": 2,
+            "equal": 0
+          },
+          "common_dates": 12,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 6.4275,
+              "median_exposure_pct": 48.97621,
+              "median_shares": 1285.5,
+              "quantity_differs_from_nav": 9,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.180554,
+                "median_order_pct_of_lagged_shares": 0.072013,
+                "over_one_thousandth": 4
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 48.89845,
+              "median_shares": 151.0,
+              "quantity_differs_from_nav": 1,
+              "relative_order_size": {
+                "available": 11,
+                "maximum_order_pct_of_lagged_shares": 0.000513,
+                "median_order_pct_of_lagged_shares": 0.000305,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        },
+        "nav_relative_order_size": {
+          "SPLG": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.315084,
+              "median_order_pct_of_lagged_shares": 0.073074,
+              "over_one_thousandth": 51
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.180392,
+              "median_order_pct_of_lagged_shares": 0.071527,
+              "over_one_thousandth": 4
+            }
+          },
+          "SPY": {
+            "all": {
+              "available": 279,
+              "maximum_order_pct_of_lagged_shares": 0.000513,
+              "median_order_pct_of_lagged_shares": 0.00031,
+              "over_one_thousandth": 0
+            },
+            "month_end": {
+              "available": 14,
+              "maximum_order_pct_of_lagged_shares": 0.000513,
+              "median_order_pct_of_lagged_shares": 0.000314,
+              "over_one_thousandth": 0
+            }
+          }
+        },
+        "reference_comparison": {
+          "closer_to_target": {
+            "SPLG": 211,
+            "SPY": 15,
+            "equal": 0
+          },
+          "common_dates": 226,
+          "funds": {
+            "SPLG": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 6.26,
+              "median_exposure_pct": 48.974355,
+              "median_shares": 1252.0,
+              "quantity_differs_from_nav": 93,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.315084,
+                "median_order_pct_of_lagged_shares": 0.072829,
+                "over_one_thousandth": 37
+              },
+              "zero": 0
+            },
+            "SPY": {
+              "between_1_and_99": 0,
+              "median_commission_at_cap_usd": 1.0,
+              "median_exposure_pct": 48.823925,
+              "median_shares": 147.0,
+              "quantity_differs_from_nav": 15,
+              "relative_order_size": {
+                "available": 208,
+                "maximum_order_pct_of_lagged_shares": 0.000513,
+                "median_order_pct_of_lagged_shares": 0.000308,
+                "over_one_thousandth": 0
+              },
+              "zero": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "month_ends": 15,
+  "plan_sha256": "c17012d060e7b0129603304187052c82dc850199ea01c2a62639fc2c1f641511",
+  "primary_sha256": {
+    "bars_spy": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "cns_202011a": "1a149e574dad29e39cf784c631d07c74546cac97fc7bef9ec9f378de39409434",
+    "cns_202102a": "44531d3f8f89182ea519eba8b9f19be56527175bdb4ab51349bcd1a1479e1c31",
+    "series_2019": "b675c5e4f027c0afc2cdf86df2275fbc0832a4106eb23c88e78e738572c59b5d",
+    "series_2020": "69d5c01312086c3f118c121738d97344c697daf057156b4a7956bce2754f7844",
+    "splg_mandate": "c1f1c559942ea259d5eb526d9aad32a29aaed9a7f3db1c9950a3c4be2b5d2424",
+    "splg_nav": "6bd3b142eeab45f32152cb0227c7d1c29298a1c138d53d8332f55a7e35b3f143",
+    "splg_ticker": "f8b329e811197b36aabebe801041e5b5ad33a85b724b64c9b510e7775b833a92",
+    "spot_202002a": "fba709477d426a3fa858b4b44c5c041730e3e80a20e6615397f268b792fdc2d2",
+    "spy_nav": "0081c9be454d8857130feaa07a3187dcca1363488392d4ef1e7a48c48ddab065"
+  },
+  "settlement_hashes": {
+    "202001b": "7ff3fbe6969ea0ab081e194f3651ffe8074ab8e25117bc215996d371f52c713c",
+    "202002b": "0087ff1b1164b1754c99895327c6ac37210edd35f994a3a41f20898103ec45fc",
+    "202003a": "d90bd33a5132c6d69500eca29a76f3bc1cd588437d37f3ab5e7f401283f26ff7",
+    "202003b": "e958c6a10660cbe5cdbfae87a03f460a8325af6119e1938bc5f52299c3555fca",
+    "202004a": "141a62e3890390c92a6814e07fc8cf41b81ec346edeffb3624a27677a1969331",
+    "202004b": "0c76d404fbd48726c22ea031092ec208fbf42fb41ca4128adaccfa493d6259e7",
+    "202005a": "bcfb6cacb42f70a28e20da11d2581d11ee88b12be9ab90b9e351e54fd7123bf7",
+    "202005b": "73d69a462f3ee211747a04f4af8260a59160bf7d1a33dde7064af03f66f18046",
+    "202006a": "d6f733ebc6c7b7435451114880fb7d59ca485e3ea1d9cf258a6b0944cb5bedc3",
+    "202006b": "e37a5c9c87903ff0cf32eec8342ce6eb6da499aceb30ee8120c1e18ca578bbd5",
+    "202007a": "0f37e14f6ee36dbe1efae19a3c913db3d0a07bf9752e2ae6f481cf4d782ee4c6",
+    "202007b": "6dcd2dba62bfd6f9edefbe89f0ca41c1a0269237dc7b7d190b2bb3029dddd4e2",
+    "202008a": "fa9aa05d95c5837293ddff5909c0121533294016e1bb18e46d19973787327577",
+    "202008b": "d59b02e98aaef48e8b294f42367406503757f0881f1414cea53730b705cc6885",
+    "202009a": "f6fdf98bed89c7be2e48441add3f2c6d84dbf45b03e5a07e15493e7a2015056b",
+    "202009b": "ccbd98fae8cc080a8760f47beb5e1b884120b5f053cb4dc69e0310dcbbfd3632",
+    "202010a": "3ac41fcdf65b60b978acb59fc1f25b07af0041dc70f8e41deac576d051dc2468",
+    "202010b": "2c0c524e92e99f0afdceef86c060e986523b16dd666e6abf6f11224358bacd31",
+    "202011b": "9511a35a0fa116a9184d93ce3ed67dc9bd58c06c0885ad2df310d7e9a71777fd",
+    "202012a": "ff85adab56db097689d90828e05a98ab7037e352cf7d3c77322b84368d752fc0",
+    "202012b": "bcfaa25613a57bc42eb0f7c2b605c80bae20bb1e20d12deecae51bc5ddd74517",
+    "202101a": "e3f3d6a465e786b8419283a5556181bffd1820f60993a698b160587fa69f506a",
+    "202101b": "40205f258e7151ec708c54a67a5313fe244f621e745c3998a1e338993d4a0f2c",
+    "202102b": "46bb2634cd7cbb37bf03c6024ddc2bb13de9c1e54dfb2b55906cb5784c6ee026",
+    "202103a": "fe8ec1c8dff448a8fabec0f95845d3d7a8288a5e805c45a620c1203b164e4605",
+    "202103b": "448490f9cdb66f5fc1af9a71fe8e6f346dde10133fc2d93c63349d5c70953f39",
+    "202104a": "9e83d0bdb61969c5cced8e3b08734ddc2f2494fd527e358f5d542b9d3afae379"
+  },
+  "sources": {
+    "2020_q1": {
+      "bytes": 17319860,
+      "retrieved_utc": "2026-12-31T06:00:28+00:00",
+      "sha256": "4943d02fc20cf63cf61f6202b5bc9209d63a851fb9c470ed7fcde76d0568bcd7",
+      "url": "https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/individual_security_2020_q1.zip"
+    },
+    "2020_q2": {
+      "bytes": 17771155,
+      "retrieved_utc": "2026-12-31T06:00:40+00:00",
+      "sha256": "b0ec4cb9ba2dbca51cd1bd1c6a078dade8d2afd2e16aa4e2f8d39308483017dd",
+      "url": "https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/individual_security_2020_q2.zip"
+    },
+    "2020_q3": {
+      "bytes": 18043612,
+      "retrieved_utc": "2026-12-31T06:00:52+00:00",
+      "sha256": "a5c42687379869439e58bba5ec0dbee1d4a67cc8349497566334fba2109a4274",
+      "url": "https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/individual_security_2020_q3.zip"
+    },
+    "2020_q4": {
+      "bytes": 18375542,
+      "retrieved_utc": "2026-12-31T06:01:04+00:00",
+      "sha256": "c08627aed760bea20675d2d09b4ae403fde98fd3b91887dea5936d217c52ef8a",
+      "url": "https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/individual_security_2020_q4.zip"
+    },
+    "2021_q1": {
+      "bytes": 18600504,
+      "retrieved_utc": "2026-12-31T06:01:16+00:00",
+      "sha256": "1f5ed4996f125faf6addb95ddd8397e17ae4bec89d77e46453df4f822efeaf12",
+      "url": "https://www.sec.gov/files/opa/data/market-structure/metrics-individual-security/individual_security_2021_q1.zip"
+    }
+  }
+}
