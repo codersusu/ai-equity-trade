@@ -5,7 +5,7 @@ import unittest
 
 import pandas as pd
 
-from taq_io import HEADER, NS, codes, extract
+from taq_io import HEADER, NS, codes, extract, trade_trailer
 from taq_check import KEY, mark, summary
 
 
@@ -20,6 +20,14 @@ def table(rows, count):
 
 
 class PublicTrades(unittest.TestCase):
+    def test_padded_trade_footer(self):
+        x = b"END|20260701|154938670|||||||||||||"
+        for raw in (x, x[:-1]+b"\r\n"):
+            self.assertEqual(trade_trailer(raw, "20260701"), 154938670)
+        for raw in (x+b"|", x+b"1", x[:-2], x.replace(b"701", b"702")):
+            with self.assertRaises(ValueError):
+                trade_trailer(raw, "20260701")
+
     def test_sip_symbols_not_guessed(self):
         def master(second):
             lines = ["Symbol|SIP_Symbol|Tape|Security_Type|Test_Symbol_Flag",

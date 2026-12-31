@@ -123,6 +123,15 @@ def reduce_block(body, extra=None):
     return pd.concat(compact, ignore_index=True), n, len(ids), len(valid)
 
 
+def trade_trailer(tail, day):
+    # The July 1 TRADE file has a 15-column header but a 16-field END
+    # line. Only a single trailing empty token is permitted. Keep the
+    # date, marker, declared record count and all other fields strict.
+    field_count = len(tail.rstrip().split(b"|"))
+    width = len(HEADER)+int(field_count == len(HEADER)+1)
+    return trailer(tail, width, day)
+
+
 def extract(raw, day, block=8*MB, *, extra=None):
     parts = []
     count = matched = valid = 0
@@ -143,7 +152,7 @@ def extract(raw, day, block=8*MB, *, extra=None):
             valid += v
             if data is not None:
                 parts.append(data)
-        assert count == trailer(tail, len(HEADER), day)
+        assert count == trade_trailer(tail, day)
     marks = pd.concat(parts, ignore_index=True).sort_values(INDEX+["stamp", "seq"], kind="stable")
     first = marks.drop_duplicates(INDEX).reset_index(drop=True)
     first["wait_s"] = first.stamp.mod(100*NS)/NS
