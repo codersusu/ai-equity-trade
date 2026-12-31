@@ -156,7 +156,9 @@ def totals(events, calendars):
                    cost_difference_bp=(x.rank_cost-x.draw_cost).sum()/unit,
                    net_difference_bp=net.mean(), order_day_difference_bp=net.sum()/len(x))
         for f in effects:
-            row[f+"_bp"] = x[f+"_effect"].sum(min_count=1)/unit
+            column = "rank_effect_bp" if f == "rank" else f+"_bp"
+            row[column] = x[f+"_effect"].sum(min_count=1)/unit
+        assert np.isclose(row["rank_bp"]-row["draw_bp"], row["net_difference_bp"], atol=1e-10)
         if period == "test":
             row.update(circular(net.to_numpy()/1e4))
         records.append(row)

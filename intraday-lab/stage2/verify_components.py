@@ -127,10 +127,11 @@ def verify(root):
             check((x["rank_"+m]-x["draw_"+m]).sum()/scale, a[m+"_difference_bp"])
         check(a.net_difference_bp, a.gross_difference_bp-a.cost_difference_bp)
         for f in FACTORS:
+            column = "rank_effect_bp" if f == "rank" else f+"_bp"
             if x[f+"_effect"].isna().all():
-                assert np.isnan(a[f+"_bp"])
+                assert np.isnan(a[column])
             else:
-                check(x[f+"_effect"].sum()/scale, a[f+"_bp"])
+                check(x[f+"_effect"].sum()/scale, a[column])
         if window == "test":
             t = x.set_index("date")
             diff = (t.rank_net-t.draw_net).reindex(dates, fill_value=0.)/30_000.

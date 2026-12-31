@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 import pandas as pd
 
-from pool_components import decisions, ticket, weights
+from pool_components import decisions, ticket, totals, weights
 from verify_components import decompose
 
 
@@ -32,6 +32,19 @@ class Components(unittest.TestCase):
         self.assertEqual((k, m), (2, 2))
         np.testing.assert_array_equal(w[0], w[1])
         self.assertFalse(w[2:].any())
+
+    def test_ranking_effect_is_separate_from_selected_return(self):
+        windows = ("earlier", "develop", "validate", "test", "summer", "later")
+        flags = list(itertools.product(windows, ("base", "stress_late"), ("N.up", "N.down", "N.break")))
+        events = pd.DataFrame(flags, columns=["window", "scenario", "rule"]).assign(
+            date=1, names=6, qualified=4, slots=3, rank_fills=3, draw_fills=3, rank_outages=0,
+            draw_outages=0, rank_net=30., draw_net=6., rank_gross=33., draw_gross=9.,
+            rank_cost=3., draw_cost=3., gap_effect=3., drift_effect=3., breakout_effect=np.nan,
+            volume_effect=6., rank_effect=12.)
+        out = totals(events, {w: pd.Index([1]) for w in windows})
+        self.assertTrue(out.rank_effect_bp.eq(4).all())
+        self.assertTrue(out.rank_bp.eq(10).all())
+        self.assertTrue(out.net_difference_bp.eq(8).all())
 
     def test_missing_gap_ties_and_unavailable_quotes(self):
         data = pd.DataFrame(dict(date=["D"]*4, symbol=list("BADC"), cik=[1, 2, 3, 4],
