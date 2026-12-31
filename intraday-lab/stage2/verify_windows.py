@@ -340,12 +340,48 @@ def analogues(root):
     print("Three matched control layers and 54 time-block intervals verified")
 
 
+def cases(root):
+    rows = read(root/"test/test/trades.csv.gz")
+    t = rows[rows.rule.eq("N.up")].copy()
+    daily = t.groupby("date").contribution.sum()
+    a = t.nlargest(5, "pnl").event.tolist()
+    b = t.nsmallest(5, "pnl").event.tolist()
+    days = t.date.isin([daily.idxmax(), daily.idxmin()])
+    sample = t[t.event.isin(a+b) | days].set_index("event")
+    report = read(root/"test/event_cases.csv").set_index("event")
+    raw = read(HOME/"case_documents.csv")
+    assert len(sample) == len(report) == 13 and report.index.is_unique
+    assert set(sample.index) == set(report.index) == set(raw.event)
+    for kind in ["8-K", "EX-99.1"]:
+        part = raw[raw.kind.eq(kind)].set_index("event").loc[report.index]
+        assert len(part) == len(report)
+        assert part.symbol.eq(report.symbol).all() and part["items"].eq(report["items"]).all()
+        assert part.time_et.eq(report.time_et).all()
+        if kind == "8-K":
+            assert part.url.eq(report.url).all()
+    for f in raw.itertuples():
+        expected = f"https://www.sec.gov/Archives/edgar/data/{f.cik}/{f.event.replace('-', '')}/"
+        assert f.url.startswith(expected) and f.bytes > 1_000
+    assert raw.sha256.str.fullmatch("[a-f0-9]{64}").all()
+    assert raw.url.is_unique and len(raw) == 26
+    for key in ["pnl", "qty", "contribution", "gross_bp", "net_bp"]:
+        agree(sample.loc[report.index, key], report[key])
+    assert report.nsmallest(5, "best").index.tolist() == a
+    assert report.nsmallest(5, "worst").index.tolist() == b
+    assert report.day.eq("best").eq(report.date.eq(daily.idxmax())).all()
+    assert report.day.eq("worst").eq(report.date.eq(daily.idxmin())).all()
+    assert report.groupby("date").spy_gross_bp.nunique().eq(1).all()
+    agree(report.gross_bp-report.spy_gross_bp, report.gross_less_spy_bp)
+    print("Both sides of the announced case sample verified")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
     historical(root)
     recent(root)
     analogues(root)
+    cases(root)
     for sample in ["primary", "later"]:
         documents(root, sample)
     tape(root)

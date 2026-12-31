@@ -143,6 +143,7 @@ def supplements(root, download, workers, reuse_prints):
     # EDGAR pages is a separate, optional source audit.
     for window in ("primary", "later"):
         execute("release_check.py", "--out", root, "--sample", window)
+    execute("case_evidence.py", "--out", root)
     execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     execute("holdout_tape.py", "--out", root)
