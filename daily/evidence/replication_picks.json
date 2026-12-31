@@ -1,0 +1,980 @@
+{
+  "sample_sha256": "e9afaee354d8f67be6d64607b55bb42c34e3a9b14a84bbb50da6e430c801763c",
+  "selections": {
+    "A02": {
+      "agreed_else_assistant": [
+        "005",
+        1
+      ],
+      "assistant": [
+        "286",
+        1
+      ],
+      "category": "diluted_total_after_discontinued",
+      "conditional_call": false,
+      "contextual": [
+        "005",
+        1
+      ],
+      "masked_sha256": "802dd921691b980d22695ecf633e0500bf7c9a8a61a1fe44280617003e091934",
+      "proximity": [
+        "005",
+        1
+      ]
+    },
+    "A04": {
+      "agreed_else_assistant": [
+        "141",
+        1
+      ],
+      "assistant": [
+        "141",
+        1
+      ],
+      "category": "income_statement_diluted",
+      "conditional_call": true,
+      "contextual": [
+        "062",
+        1
+      ],
+      "masked_sha256": "c941d3910e0e1b17581d89383ab949bcf8c139c82265b7f010143c553e630b4d",
+      "proximity": [
+        "019",
+        1
+      ]
+    },
+    "A08": {
+      "agreed_else_assistant": [
+        "012",
+        1
+      ],
+      "assistant": [
+        "012",
+        1
+      ],
+      "category": "reported_net_income_text",
+      "conditional_call": true,
+      "contextual": [
+        "012",
+        1
+      ],
+      "masked_sha256": "a407f6e28572038066052bf2400781b4ff7a2bc7e705d4055c51ad1d40c7fc79",
+      "proximity": [
+        "008",
+        1
+      ]
+    },
+    "A09": {
+      "agreed_else_assistant": [
+        "008",
+        1
+      ],
+      "assistant": [
+        "223",
+        1
+      ],
+      "category": "attributable_diluted_table",
+      "conditional_call": false,
+      "contextual": [
+        "008",
+        1
+      ],
+      "masked_sha256": "f5e54711d718a25ba266e6f03783d62c0c648ce6e46316043d647e432487e265",
+      "proximity": [
+        "008",
+        1
+      ]
+    },
+    "A12": {
+      "agreed_else_assistant": [
+        "054",
+        1
+      ],
+      "assistant": [
+        "054",
+        1
+      ],
+      "category": "net_income_diluted_summary",
+      "conditional_call": true,
+      "contextual": [
+        "019",
+        1
+      ],
+      "masked_sha256": "35522adc1c40696e4822d55fa4286e39235626c6fcb4e5076fcc9058668aaa72",
+      "proximity": [
+        "009",
+        1
+      ]
+    },
+    "A13": {
+      "agreed_else_assistant": [
+        "612",
+        1
+      ],
+      "assistant": [
+        "612",
+        1
+      ],
+      "category": "income_statement_diluted",
+      "conditional_call": true,
+      "contextual": [
+        "012",
+        1
+      ],
+      "masked_sha256": "8e46c74bba71d650c13ecfcd7b57a2907afb924c5099990fb212861a2c5dbb08",
+      "proximity": [
+        "010",
+        1
+      ]
+    },
+    "A17": {
+      "agreed_else_assistant": [
+        "011",
+        1
+      ],
+      "assistant": [
+        "127",
+        1
+      ],
+      "category": "joint_net_income_table",
+      "conditional_call": false,
+      "contextual": [
+        "011",
+        1
+      ],
+      "masked_sha256": "9511fad98f11cf25237b9eabfc04e1866b4480d50f3cc977a95ee1ac2638f6c6",
+      "proximity": [
+        "011",
+        1
+      ]
+    },
+    "A19": {
+      "agreed_else_assistant": [
+        "417",
+        1
+      ],
+      "assistant": [
+        "417",
+        1
+      ],
+      "category": "quarterly_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "026",
+        1
+      ],
+      "masked_sha256": "92204ac1a3796521334c4acb1b5aaaa0ee9c6f79f465f23e1a6400aa37736e97",
+      "proximity": [
+        "016",
+        1
+      ]
+    },
+    "A23": {
+      "agreed_else_assistant": [
+        "011",
+        1
+      ],
+      "assistant": [
+        "011",
+        1
+      ],
+      "category": "attributable_diluted_text",
+      "conditional_call": true,
+      "contextual": [
+        "013",
+        1
+      ],
+      "masked_sha256": "59a8149039c959c8465320336e30bc7ea9f21824d7e5264d6f1b1527f24c61f4",
+      "proximity": [
+        "011",
+        1
+      ]
+    },
+    "A24": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "dilution_unspecified",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "e7917b36641fa5128491d2fc23f6a5b81e92987a1da4cc9b758a36c939e4a0be",
+      "proximity": null
+    },
+    "B04": {
+      "agreed_else_assistant": [
+        "324",
+        1
+      ],
+      "assistant": null,
+      "category": "class_specific_partnership_units",
+      "conditional_call": false,
+      "contextual": [
+        "324",
+        1
+      ],
+      "masked_sha256": "c85ce4d7600445b9a10d874d84d286da6b29995efe7a328c9ec0cb20c6348468",
+      "proximity": [
+        "324",
+        1
+      ]
+    },
+    "B06": {
+      "agreed_else_assistant": [
+        "354",
+        -1
+      ],
+      "assistant": [
+        "354",
+        -1
+      ],
+      "category": "attributable_loss_table",
+      "conditional_call": true,
+      "contextual": [
+        "020",
+        1
+      ],
+      "masked_sha256": "f5b5e99c3947bf0555f53ac10c376aad29f0e9686d9dd33d80890dd9cfd2c8b9",
+      "proximity": [
+        "010",
+        1
+      ]
+    },
+    "B08": {
+      "agreed_else_assistant": [
+        "037",
+        1
+      ],
+      "assistant": [
+        "037",
+        1
+      ],
+      "category": "reported_net_income_table",
+      "conditional_call": true,
+      "contextual": [
+        "106",
+        1
+      ],
+      "masked_sha256": "57d47f35a4107b2f45e70f80bc45d15b4915f383832ccb4c39ec19c93fc1002a",
+      "proximity": [
+        "037",
+        1
+      ]
+    },
+    "B09": {
+      "agreed_else_assistant": [
+        "010",
+        1
+      ],
+      "assistant": [
+        "010",
+        1
+      ],
+      "category": "gaap_diluted_headline",
+      "conditional_call": false,
+      "contextual": [
+        "010",
+        1
+      ],
+      "masked_sha256": "e237c6a5b71028211b69ac5233c35587eb7ffbdd83345c9716ec0bcbc8362308",
+      "proximity": [
+        "010",
+        1
+      ]
+    },
+    "B11": {
+      "agreed_else_assistant": [
+        "106",
+        -1
+      ],
+      "assistant": [
+        "106",
+        -1
+      ],
+      "category": "ordinary_joint_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "106",
+        -1
+      ],
+      "masked_sha256": "77fea56eb223c96c4eece418f87648c356799a5ab54e69044b2e158f4e3102c8",
+      "proximity": [
+        "106",
+        -1
+      ]
+    },
+    "B12": {
+      "agreed_else_assistant": [
+        "016",
+        1
+      ],
+      "assistant": [
+        "016",
+        1
+      ],
+      "category": "net_income_diluted_text",
+      "conditional_call": true,
+      "contextual": [
+        "023",
+        1
+      ],
+      "masked_sha256": "8cbde9c13dfbfeea1677a081af3d91c7c58c5a0e8acb4d1378efff1d1c23fddf",
+      "proximity": [
+        "016",
+        1
+      ]
+    },
+    "B13": {
+      "agreed_else_assistant": [
+        "035",
+        1
+      ],
+      "assistant": [
+        "035",
+        1
+      ],
+      "category": "gaap_diluted_column",
+      "conditional_call": true,
+      "contextual": [
+        "069",
+        -1
+      ],
+      "masked_sha256": "c75e6dc07d864a282808f05eb2bdc5daf74318a6d54fe7c35f5a1039f704a377",
+      "proximity": [
+        "011",
+        1
+      ]
+    },
+    "B14": {
+      "agreed_else_assistant": [
+        "021",
+        1
+      ],
+      "assistant": [
+        "113",
+        -1
+      ],
+      "category": "attributable_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "021",
+        1
+      ],
+      "masked_sha256": "11f1522e5318a6d1d9cee028404c3d5e01baecf34c2a289f40b1d333569cb2e9",
+      "proximity": [
+        "021",
+        1
+      ]
+    },
+    "B15": {
+      "agreed_else_assistant": [
+        "201",
+        -1
+      ],
+      "assistant": [
+        "202",
+        -1
+      ],
+      "category": "diluted_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "201",
+        -1
+      ],
+      "masked_sha256": "ff08caa71ee7faccc5d487a6a80374ba44c34a4b383c719c995d1492049f7863",
+      "proximity": [
+        "201",
+        -1
+      ]
+    },
+    "B17": {
+      "agreed_else_assistant": [
+        "021",
+        1
+      ],
+      "assistant": [
+        "165",
+        1
+      ],
+      "category": "income_statement_diluted",
+      "conditional_call": false,
+      "contextual": [
+        "021",
+        1
+      ],
+      "masked_sha256": "27629408f25bc68ee79014568b11849ae75729e3d82b01eb3ce5f4df5cdaec3e",
+      "proximity": [
+        "021",
+        1
+      ]
+    },
+    "B18": {
+      "agreed_else_assistant": [
+        "124",
+        1
+      ],
+      "assistant": [
+        "124",
+        1
+      ],
+      "category": "common_diluted_text",
+      "conditional_call": true,
+      "contextual": [
+        "124",
+        1
+      ],
+      "masked_sha256": "84c052eacfa19710911801ecf38067f9670aeb4e626a53110c97dfe9459d8e06",
+      "proximity": [
+        "008",
+        1
+      ]
+    },
+    "B19": {
+      "agreed_else_assistant": [
+        "015",
+        1
+      ],
+      "assistant": [
+        "015",
+        1
+      ],
+      "category": "gaap_reported_diluted",
+      "conditional_call": false,
+      "contextual": [
+        "015",
+        1
+      ],
+      "masked_sha256": "16dedcf509cda8ddace52a949784e6a03515af0d1a8ef426adba1e9f6184b886",
+      "proximity": [
+        "015",
+        1
+      ]
+    },
+    "B20": {
+      "agreed_else_assistant": [
+        "241",
+        -1
+      ],
+      "assistant": [
+        "241",
+        -1
+      ],
+      "category": "net_loss_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "034",
+        -1
+      ],
+      "masked_sha256": "d11126b5251ab8def34edb78c0ba8a9ec193a4be71ac86aae098254a559fac75",
+      "proximity": [
+        "029",
+        1
+      ]
+    },
+    "B21": {
+      "agreed_else_assistant": [
+        "137",
+        -1
+      ],
+      "assistant": [
+        "138",
+        -1
+      ],
+      "category": "attributed_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "137",
+        -1
+      ],
+      "masked_sha256": "6bfb66311d722b84ef14859d1b5a1228c314d9ccdf1e75d5cf9de21f65a893c7",
+      "proximity": [
+        "137",
+        -1
+      ]
+    },
+    "B23": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "dilution_unspecified",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "d7e7c1249f0838d70ddc84413071686677ce850df4c7a4bc0d110c03c3bcb573",
+      "proximity": [
+        "017",
+        1
+      ]
+    },
+    "B24": {
+      "agreed_else_assistant": [
+        "251",
+        -1
+      ],
+      "assistant": [
+        "251",
+        -1
+      ],
+      "category": "loss_quarter_after_nine_months",
+      "conditional_call": true,
+      "contextual": [
+        "248",
+        1
+      ],
+      "masked_sha256": "a6d45705a4b3b014f3798a34e664c505b57e1f27ca1ed26aa4fc9aeb09307d61",
+      "proximity": [
+        "033",
+        1
+      ]
+    },
+    "C01": {
+      "agreed_else_assistant": [
+        "152",
+        -1
+      ],
+      "assistant": [
+        "152",
+        -1
+      ],
+      "category": "july_three_diluted_loss",
+      "conditional_call": true,
+      "contextual": [
+        "152",
+        -1
+      ],
+      "masked_sha256": "7f19c8f367306d0391e2d2378a46bba3d17de7ffdfd0fc4026b00335d312e191",
+      "proximity": [
+        "016",
+        1
+      ]
+    },
+    "C03": {
+      "agreed_else_assistant": [
+        "015",
+        -1
+      ],
+      "assistant": [
+        "165",
+        -1
+      ],
+      "category": "diluted_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "015",
+        -1
+      ],
+      "masked_sha256": "e1c2e1dcd43624094deb941cc0bcbdf420018f4abf75cd3e78415cd5721e8410",
+      "proximity": [
+        "015",
+        -1
+      ]
+    },
+    "C04": {
+      "agreed_else_assistant": [
+        "260",
+        1
+      ],
+      "assistant": [
+        "260",
+        1
+      ],
+      "category": "attributable_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "260",
+        1
+      ],
+      "masked_sha256": "01b344452721065cf180668adf022996b244dd5976787a16f93a8902de4f2615",
+      "proximity": [
+        "010",
+        1
+      ]
+    },
+    "C06": {
+      "agreed_else_assistant": [
+        "016",
+        1
+      ],
+      "assistant": [
+        "024",
+        1
+      ],
+      "category": "available_common_diluted_text",
+      "conditional_call": false,
+      "contextual": [
+        "016",
+        1
+      ],
+      "masked_sha256": "63cc3a32f0dd180674f841a700784b3e0baf7a36c54557d829e52a7ed8082399",
+      "proximity": [
+        "016",
+        1
+      ]
+    },
+    "C08": {
+      "agreed_else_assistant": [
+        "153",
+        1
+      ],
+      "assistant": [
+        "153",
+        1
+      ],
+      "category": "net_income_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "031",
+        1
+      ],
+      "masked_sha256": "3b72dc0d0e959632598e02df2244b2c5f79de940351f4e088ad496363df480ff",
+      "proximity": [
+        "017",
+        1
+      ]
+    },
+    "C09": {
+      "agreed_else_assistant": [
+        "005",
+        1
+      ],
+      "assistant": [
+        "005",
+        1
+      ],
+      "category": "common_diluted_headline",
+      "conditional_call": true,
+      "contextual": [
+        "007",
+        1
+      ],
+      "masked_sha256": "527279eb69225df2b397d24db4d834943a6e7abcfd3d74d8c1f067318b269594",
+      "proximity": [
+        "005",
+        1
+      ]
+    },
+    "C11": {
+      "agreed_else_assistant": [
+        "028",
+        1
+      ],
+      "assistant": [
+        "028",
+        1
+      ],
+      "category": "reported_gaap_net_income",
+      "conditional_call": true,
+      "contextual": [
+        "028",
+        1
+      ],
+      "masked_sha256": "a82176ff91a0dd52d4b661370187bb2a830e3e224db0939ac9bfa77a731d4c55",
+      "proximity": [
+        "013",
+        1
+      ]
+    },
+    "C12": {
+      "agreed_else_assistant": [
+        "204",
+        1
+      ],
+      "assistant": [
+        "205",
+        1
+      ],
+      "category": "june_twenty_eight_common_table",
+      "conditional_call": false,
+      "contextual": [
+        "204",
+        1
+      ],
+      "masked_sha256": "c4132657269c378ec24ec16086a9efc39a5c28a89baac169ddb81397027b7331",
+      "proximity": [
+        "204",
+        1
+      ]
+    },
+    "C13": {
+      "agreed_else_assistant": [
+        "146",
+        1
+      ],
+      "assistant": [
+        "146",
+        1
+      ],
+      "category": "thirteen_week_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "145",
+        1
+      ],
+      "masked_sha256": "e539fb0e08ae5e646fc0562165159e91ca24433daa7217c2f3d4a7b2e8fea208",
+      "proximity": [
+        "022",
+        1
+      ]
+    },
+    "C16": {
+      "agreed_else_assistant": [
+        "163",
+        1
+      ],
+      "assistant": [
+        "163",
+        1
+      ],
+      "category": "current_quarter_second_column",
+      "conditional_call": true,
+      "contextual": [
+        "161",
+        1
+      ],
+      "masked_sha256": "1e714f9465be4930b00ef412b2626828af594237c7d8cfd37095b05e8d4bb76d",
+      "proximity": [
+        "010",
+        1
+      ]
+    },
+    "C17": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "no_excerpt",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "proximity": null
+    },
+    "C19": {
+      "agreed_else_assistant": [
+        "019",
+        1
+      ],
+      "assistant": null,
+      "category": "estimate_only",
+      "conditional_call": false,
+      "contextual": [
+        "019",
+        1
+      ],
+      "masked_sha256": "45773a9e4fb3760542457f5bd97764527b4d0bfc663f601a09af11a43c0dd657",
+      "proximity": [
+        "019",
+        1
+      ]
+    },
+    "D02": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "dilution_unspecified",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "7f7542f185a0ac3fdba266a6ea793f9620963cac896aeffeaee952d433296552",
+      "proximity": null
+    },
+    "D03": {
+      "agreed_else_assistant": [
+        "262",
+        1
+      ],
+      "assistant": [
+        "262",
+        1
+      ],
+      "category": "available_common_diluted_table",
+      "conditional_call": true,
+      "contextual": [
+        "027",
+        1
+      ],
+      "masked_sha256": "0f18a7fa4bb637ac003755ef57661b2ad8d7fe66eb344b6bb6bbba3b3ca9c740",
+      "proximity": [
+        "007",
+        1
+      ]
+    },
+    "D04": {
+      "agreed_else_assistant": [
+        "110",
+        -1
+      ],
+      "assistant": [
+        "110",
+        -1
+      ],
+      "category": "common_net_loss_table",
+      "conditional_call": true,
+      "contextual": [
+        "110",
+        -1
+      ],
+      "masked_sha256": "7d2533ebc1cb73d10c9bdea677dc39d8271786a58c6130458e4fd1e1f4a7f43f",
+      "proximity": [
+        "024",
+        1
+      ]
+    },
+    "D10": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "no_excerpt",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "proximity": null
+    },
+    "D12": {
+      "agreed_else_assistant": [
+        "019",
+        1
+      ],
+      "assistant": [
+        "213",
+        -1
+      ],
+      "category": "diluted_loss_table",
+      "conditional_call": false,
+      "contextual": [
+        "019",
+        1
+      ],
+      "masked_sha256": "1fcce7779ac9935f2963e5f95e9181c79a65bab46c1e95dc20aecee8edf9341e",
+      "proximity": [
+        "019",
+        1
+      ]
+    },
+    "D13": {
+      "agreed_else_assistant": null,
+      "assistant": null,
+      "category": "class_specific_only",
+      "conditional_call": true,
+      "contextual": [
+        "086",
+        1
+      ],
+      "masked_sha256": "d442b9a66e48bbdad7f2d41e7d34940bf2b93b4dddf73dbf07b94c91a9879576",
+      "proximity": [
+        "007",
+        1
+      ]
+    },
+    "D14": {
+      "agreed_else_assistant": [
+        "163",
+        -1
+      ],
+      "assistant": [
+        "163",
+        -1
+      ],
+      "category": "diluted_loss_table",
+      "conditional_call": true,
+      "contextual": [
+        "162",
+        1
+      ],
+      "masked_sha256": "90b853b7f65576708c3fd6fdcedb1cb92153009b5f9b53881feba0a8ec9467e7",
+      "proximity": [
+        "022",
+        1
+      ]
+    },
+    "D16": {
+      "agreed_else_assistant": [
+        "041",
+        -1
+      ],
+      "assistant": [
+        "041",
+        -1
+      ],
+      "category": "joint_net_loss_text",
+      "conditional_call": true,
+      "contextual": [
+        "193",
+        -1
+      ],
+      "masked_sha256": "b7963d65a2a9bbdf41fadcae0d308eb998252d2ae8362da7f7fc038030bdd121",
+      "proximity": [
+        "041",
+        1
+      ]
+    },
+    "D17": {
+      "agreed_else_assistant": [
+        "113",
+        -1
+      ],
+      "assistant": [
+        "113",
+        -1
+      ],
+      "category": "joint_net_loss_table",
+      "conditional_call": true,
+      "contextual": [
+        "113",
+        -1
+      ],
+      "masked_sha256": "d496fb6215258336849c607b92071583a2dba9e1020755866f191d1a07160786",
+      "proximity": [
+        "052",
+        1
+      ]
+    },
+    "D19": {
+      "agreed_else_assistant": [
+        "070",
+        1
+      ],
+      "assistant": [
+        "070",
+        1
+      ],
+      "category": "attributable_diluted_text",
+      "conditional_call": true,
+      "contextual": [
+        "046",
+        1
+      ],
+      "masked_sha256": "ffe40982b0d609bf81e058c519467d813b6725351b17579b9bbf994b1750135b",
+      "proximity": [
+        "031",
+        1
+      ]
+    },
+    "D20": {
+      "agreed_else_assistant": [
+        "020",
+        1
+      ],
+      "assistant": [
+        "020",
+        1
+      ],
+      "category": "diluted_by_global_note",
+      "conditional_call": true,
+      "contextual": [
+        "214",
+        1
+      ],
+      "masked_sha256": "9c5ce6fbe8d7619443eebe5aaa54b61ce9b634b1394ead2d0d1ac833803fe54f",
+      "proximity": [
+        "015",
+        1
+      ]
+    },
+    "D23": {
+      "agreed_else_assistant": [
+        "088",
+        1
+      ],
+      "assistant": [
+        "088",
+        1
+      ],
+      "category": "attributable_global_dilution_note",
+      "conditional_call": true,
+      "contextual": null,
+      "masked_sha256": "fa2ac4396146d4e713b625a4d533e64bd7293049d182e075e7da3ca31eef7cf2",
+      "proximity": null
+    }
+  }
+}
