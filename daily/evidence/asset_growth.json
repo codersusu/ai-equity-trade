@@ -1,0 +1,1210 @@
+{
+  "by_sic_2019": {
+    "0001-1999": {
+      "as_shown_median_pct": 0.23941,
+      "comparable": 247,
+      "current_lease": {
+        "positive": 115,
+        "unavailable": 131,
+        "zero": 1
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 0.61184,
+        "alternative_minus_as_shown_median_pp": -2.7428,
+        "as_shown_median_pct": 4.15581,
+        "changed_value": 115,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.55471,
+        "observations": 115,
+        "still_flat": 0,
+        "up_to_down": 5
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 0.34579,
+        "alternative_minus_as_shown_median_pp": -3.3395,
+        "as_shown_median_pct": 4.74339,
+        "changed_value": 56,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.31192,
+        "observations": 56,
+        "still_flat": 0,
+        "up_to_down": 2
+      },
+      "original_links": {
+        "no_prior_filing": 36,
+        "paired": 210,
+        "prior_total_missing_or_nonpositive": 1
+      },
+      "prior_lease": {
+        "positive": 18,
+        "unavailable": 187,
+        "zero": 42
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 0.61184,
+        "alternative_minus_as_shown_median_pp": -0.91092,
+        "as_shown_median_pct": 2.90919,
+        "changed_value": 59,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 59,
+        "still_flat": 0,
+        "up_to_down": 3
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 0.09497,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 0.09497,
+        "changed_value": 10,
+        "comparative_difference_over_100bp_of_original": 4,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 210,
+        "still_flat": 0,
+        "up_to_down": 0
+      }
+    },
+    "2000-3999": {
+      "as_shown_median_pct": 5.35375,
+      "comparable": 1302,
+      "current_lease": {
+        "positive": 850,
+        "unavailable": 452
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 0.92805,
+        "alternative_minus_as_shown_median_pp": -3.69459,
+        "as_shown_median_pct": 5.57439,
+        "changed_value": 850,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.46734,
+        "observations": 850,
+        "still_flat": 0,
+        "up_to_down": 72
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 0.97235,
+        "alternative_minus_as_shown_median_pp": -3.62683,
+        "as_shown_median_pct": 5.57439,
+        "changed_value": 456,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.46097,
+        "observations": 456,
+        "still_flat": 0,
+        "up_to_down": 37
+      },
+      "original_links": {
+        "no_prior_filing": 169,
+        "paired": 1131,
+        "prior_total_missing_or_nonpositive": 2
+      },
+      "prior_lease": {
+        "at_or_above_total": 2,
+        "positive": 167,
+        "unavailable": 906,
+        "zero": 227
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 2.87631,
+        "alternative_minus_as_shown_median_pp": -2.01286,
+        "as_shown_median_pct": 5.57976,
+        "changed_value": 394,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 394,
+        "still_flat": 0,
+        "up_to_down": 24
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 4.36296,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 4.44032,
+        "changed_value": 92,
+        "comparative_difference_over_100bp_of_original": 41,
+        "down_to_up": 2,
+        "flat_changed": 0,
+        "observations": 1131,
+        "still_flat": 0,
+        "up_to_down": 4
+      }
+    },
+    "4000-4999": {
+      "as_shown_median_pct": 5.79584,
+      "comparable": 262,
+      "current_lease": {
+        "positive": 150,
+        "unavailable": 112
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 4.38022,
+        "alternative_minus_as_shown_median_pp": -2.89269,
+        "as_shown_median_pct": 7.83816,
+        "changed_value": 150,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.61512,
+        "observations": 150,
+        "still_flat": 0,
+        "up_to_down": 13
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 2.81577,
+        "alternative_minus_as_shown_median_pp": -3.30508,
+        "as_shown_median_pct": 6.93254,
+        "changed_value": 70,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.98829,
+        "observations": 70,
+        "still_flat": 0,
+        "up_to_down": 9
+      },
+      "original_links": {
+        "no_prior_filing": 23,
+        "paired": 238,
+        "prior_total_missing_or_nonpositive": 1
+      },
+      "prior_lease": {
+        "positive": 22,
+        "unavailable": 182,
+        "zero": 58
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 5.08151,
+        "alternative_minus_as_shown_median_pp": -1.13194,
+        "as_shown_median_pct": 8.29451,
+        "changed_value": 80,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 80,
+        "still_flat": 0,
+        "up_to_down": 3
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 6.08982,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 5.92732,
+        "changed_value": 15,
+        "comparative_difference_over_100bp_of_original": 4,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 238,
+        "still_flat": 0,
+        "up_to_down": 0
+      }
+    },
+    "5000-5999": {
+      "as_shown_median_pct": 15.96624,
+      "comparable": 166,
+      "current_lease": {
+        "positive": 128,
+        "unavailable": 38
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 0.91074,
+        "alternative_minus_as_shown_median_pp": -12.1163,
+        "as_shown_median_pct": 16.67303,
+        "changed_value": 128,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 9.4242,
+        "observations": 128,
+        "still_flat": 0,
+        "up_to_down": 41
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 0.98606,
+        "alternative_minus_as_shown_median_pp": -13.64067,
+        "as_shown_median_pct": 18.56958,
+        "changed_value": 61,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 10.56627,
+        "observations": 61,
+        "still_flat": 0,
+        "up_to_down": 19
+      },
+      "original_links": {
+        "no_prior_filing": 25,
+        "paired": 139,
+        "prior_total_missing_or_nonpositive": 2
+      },
+      "prior_lease": {
+        "positive": 19,
+        "unavailable": 99,
+        "zero": 48
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 4.64748,
+        "alternative_minus_as_shown_median_pp": -5.12122,
+        "as_shown_median_pct": 14.40313,
+        "changed_value": 67,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 67,
+        "still_flat": 0,
+        "up_to_down": 14
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 15.47412,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 15.47412,
+        "changed_value": 7,
+        "comparative_difference_over_100bp_of_original": 2,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 139,
+        "still_flat": 0,
+        "up_to_down": 0
+      }
+    },
+    "7000-8999": {
+      "as_shown_median_pct": 13.47643,
+      "comparable": 552,
+      "current_lease": {
+        "positive": 372,
+        "unavailable": 180
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 5.89135,
+        "alternative_minus_as_shown_median_pp": -5.9949,
+        "as_shown_median_pct": 15.95577,
+        "changed_value": 372,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 5.08091,
+        "observations": 372,
+        "still_flat": 0,
+        "up_to_down": 55
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 10.25588,
+        "alternative_minus_as_shown_median_pp": -6.16128,
+        "as_shown_median_pct": 18.23908,
+        "changed_value": 200,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 4.90068,
+        "observations": 200,
+        "still_flat": 0,
+        "up_to_down": 24
+      },
+      "original_links": {
+        "no_prior_filing": 113,
+        "paired": 439
+      },
+      "prior_lease": {
+        "positive": 57,
+        "unavailable": 380,
+        "zero": 115
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 5.16143,
+        "alternative_minus_as_shown_median_pp": -3.76718,
+        "as_shown_median_pct": 13.82148,
+        "changed_value": 172,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 172,
+        "still_flat": 0,
+        "up_to_down": 28
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 13.64634,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 13.15575,
+        "changed_value": 30,
+        "comparative_difference_over_100bp_of_original": 14,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 439,
+        "still_flat": 0,
+        "up_to_down": 1
+      }
+    },
+    "9000-9999": {
+      "as_shown_median_pct": null,
+      "comparable": 0,
+      "current_lease": {},
+      "ending_only_positive": {
+        "alternative_median_pct": null,
+        "alternative_minus_as_shown_median_pp": null,
+        "as_shown_median_pct": null,
+        "changed_value": 0,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": null,
+        "observations": 0,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": null,
+        "alternative_minus_as_shown_median_pp": null,
+        "as_shown_median_pct": null,
+        "changed_value": 0,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": null,
+        "observations": 0,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "original_links": {},
+      "prior_lease": {},
+      "two_explicit_lines": {
+        "alternative_median_pct": null,
+        "alternative_minus_as_shown_median_pp": null,
+        "as_shown_median_pct": null,
+        "changed_value": 0,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 0,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": null,
+        "alternative_minus_as_shown_median_pp": null,
+        "as_shown_median_pct": null,
+        "changed_value": 0,
+        "comparative_difference_over_100bp_of_original": 0,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 0,
+        "still_flat": 0,
+        "up_to_down": 0
+      }
+    }
+  },
+  "caution": "Issuer filings, rounded fiscal labels. A missing line is not zero. Removing ROU is a sensitivity, not a reconstruction of prior GAAP or evidence of causation. No prices.",
+  "common_filers_three_windows": {
+    "2018": {
+      "as_shown_median_pct": 4.27558,
+      "comparable": 1989,
+      "current_lease": {
+        "positive": 9,
+        "unavailable": 1980
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 55.35583,
+        "alternative_minus_as_shown_median_pp": -5.17473,
+        "as_shown_median_pct": 72.94901,
+        "changed_value": 9,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.00286,
+        "observations": 9,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 6.30676,
+        "alternative_minus_as_shown_median_pp": -1.02099,
+        "as_shown_median_pct": 7.32775,
+        "changed_value": 1,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 0.95128,
+        "observations": 1,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "original_links": {
+        "no_prior_filing": 205,
+        "paired": 1778,
+        "prior_total_missing_or_nonpositive": 6
+      },
+      "prior_lease": {
+        "positive": 6,
+        "unavailable": 1981,
+        "zero": 2
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 60.552,
+        "alternative_minus_as_shown_median_pp": -5.39622,
+        "as_shown_median_pct": 81.27227,
+        "changed_value": 8,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 8,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 3.529,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 3.42996,
+        "changed_value": 210,
+        "comparative_difference_over_100bp_of_original": 64,
+        "down_to_up": 6,
+        "flat_changed": 0,
+        "observations": 1778,
+        "still_flat": 1,
+        "up_to_down": 5
+      }
+    },
+    "2019": {
+      "as_shown_median_pct": 6.69022,
+      "comparable": 1989,
+      "current_lease": {
+        "positive": 1334,
+        "unavailable": 655
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 2.73135,
+        "alternative_minus_as_shown_median_pp": -4.15651,
+        "as_shown_median_pct": 8.79382,
+        "changed_value": 1334,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.78772,
+        "observations": 1334,
+        "still_flat": 0,
+        "up_to_down": 151
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 3.11129,
+        "alternative_minus_as_shown_median_pp": -4.17204,
+        "as_shown_median_pct": 10.13897,
+        "changed_value": 675,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.78519,
+        "observations": 675,
+        "still_flat": 0,
+        "up_to_down": 73
+      },
+      "original_links": {
+        "paired": 1989
+      },
+      "prior_lease": {
+        "at_or_above_total": 1,
+        "positive": 236,
+        "unavailable": 1328,
+        "zero": 424
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 3.74556,
+        "alternative_minus_as_shown_median_pp": -2.34478,
+        "as_shown_median_pct": 8.23548,
+        "changed_value": 659,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 659,
+        "still_flat": 0,
+        "up_to_down": 60
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 6.78226,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 6.69022,
+        "changed_value": 144,
+        "comparative_difference_over_100bp_of_original": 58,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 1989,
+        "still_flat": 0,
+        "up_to_down": 3
+      }
+    },
+    "2020": {
+      "as_shown_median_pct": 4.8994,
+      "comparable": 1989,
+      "current_lease": {
+        "positive": 1360,
+        "unavailable": 627,
+        "zero": 2
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 1.27737,
+        "alternative_minus_as_shown_median_pp": -3.78668,
+        "as_shown_median_pct": 6.40524,
+        "changed_value": 1360,
+        "down_to_up": 0,
+        "flat_changed": 1,
+        "median_lease_over_ending_assets_pct": 3.44457,
+        "observations": 1360,
+        "still_flat": 0,
+        "up_to_down": 165
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 19.88992,
+        "alternative_minus_as_shown_median_pp": -3.29077,
+        "as_shown_median_pct": 22.39092,
+        "changed_value": 14,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.94163,
+        "observations": 14,
+        "still_flat": 0,
+        "up_to_down": 1
+      },
+      "original_links": {
+        "paired": 1989
+      },
+      "prior_lease": {
+        "positive": 1342,
+        "unavailable": 637,
+        "zero": 10
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 6.70532,
+        "alternative_minus_as_shown_median_pp": 0.26729,
+        "as_shown_median_pct": 6.40524,
+        "changed_value": 1348,
+        "down_to_up": 16,
+        "flat_changed": 1,
+        "observations": 1348,
+        "still_flat": 0,
+        "up_to_down": 8
+      },
+      "using_earlier_original": {
+        "alternative_median_pct": 4.86453,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 4.8994,
+        "changed_value": 96,
+        "comparative_difference_over_100bp_of_original": 34,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 1989,
+        "still_flat": 1,
+        "up_to_down": 2
+      }
+    }
+  },
+  "inputs": {
+    "2017": {
+      "amounts": {
+        "Assets": {
+          "reported": 2463,
+          "unavailable": 23
+        },
+        "OperatingLeaseRightOfUseAsset": {
+          "reported": 1,
+          "unavailable": 2485
+        },
+        "prior_Assets": {
+          "reported": 2442,
+          "unavailable": 44
+        },
+        "prior_OperatingLeaseRightOfUseAsset": {
+          "reported": 1,
+          "unavailable": 2485
+        }
+      },
+      "blank_facts": {},
+      "flow": {
+        "excluded": {
+          "other_period_or_focus": 238,
+          "other_registrant_count": 114,
+          "repeated_cik_rows": 0,
+          "sic_6": 1105
+        },
+        "original_10k": 3943,
+        "retained": 2486
+      },
+      "fy_label_other": 1,
+      "fye_other_than_1231": 1
+    },
+    "2018": {
+      "amounts": {
+        "Assets": {
+          "reported": 2431,
+          "unavailable": 20
+        },
+        "OperatingLeaseRightOfUseAsset": {
+          "reported": 13,
+          "unavailable": 2438
+        },
+        "prior_Assets": {
+          "reported": 2423,
+          "unavailable": 28
+        },
+        "prior_OperatingLeaseRightOfUseAsset": {
+          "reported": 10,
+          "unavailable": 2441
+        }
+      },
+      "blank_facts": {
+        "Assets": 2,
+        "prior_Assets": 4,
+        "prior_OperatingLeaseRightOfUseAsset": 2
+      },
+      "flow": {
+        "excluded": {
+          "other_period_or_focus": 236,
+          "other_registrant_count": 112,
+          "repeated_cik_rows": 0,
+          "sic_6": 1083,
+          "unclassified": 1
+        },
+        "original_10k": 3883,
+        "retained": 2451
+      },
+      "fy_label_other": 0,
+      "fye_other_than_1231": 0
+    },
+    "2019": {
+      "amounts": {
+        "Assets": {
+          "reported": 2538,
+          "unavailable": 24
+        },
+        "OperatingLeaseRightOfUseAsset": {
+          "reported": 1618,
+          "unavailable": 944
+        },
+        "prior_Assets": {
+          "reported": 2538,
+          "unavailable": 24
+        },
+        "prior_OperatingLeaseRightOfUseAsset": {
+          "reported": 777,
+          "unavailable": 1785
+        }
+      },
+      "blank_facts": {
+        "Assets": 2,
+        "prior_OperatingLeaseRightOfUseAsset": 148
+      },
+      "flow": {
+        "excluded": {
+          "other_period_or_focus": 241,
+          "other_registrant_count": 114,
+          "repeated_cik_rows": 0,
+          "sic_6": 1109,
+          "unclassified": 1
+        },
+        "original_10k": 4027,
+        "retained": 2562
+      },
+      "fy_label_other": 0,
+      "fye_other_than_1231": 0
+    },
+    "2020": {
+      "amounts": {
+        "Assets": {
+          "reported": 2732,
+          "unavailable": 12
+        },
+        "OperatingLeaseRightOfUseAsset": {
+          "reported": 1744,
+          "unavailable": 1000
+        },
+        "prior_Assets": {
+          "reported": 2703,
+          "unavailable": 41
+        },
+        "prior_OperatingLeaseRightOfUseAsset": {
+          "reported": 1708,
+          "unavailable": 1036
+        }
+      },
+      "blank_facts": {
+        "OperatingLeaseRightOfUseAsset": 7,
+        "prior_Assets": 2,
+        "prior_OperatingLeaseRightOfUseAsset": 13
+      },
+      "flow": {
+        "excluded": {
+          "other_period_or_focus": 250,
+          "other_registrant_count": 108,
+          "repeated_cik_rows": 0,
+          "sic_6": 1232,
+          "unclassified": 1
+        },
+        "original_10k": 4335,
+        "retained": 2744
+      },
+      "fy_label_other": 0,
+      "fye_other_than_1231": 0
+    }
+  },
+  "primary_sha256": {
+    "edgar_fsd": "49f6f0a00b6f1792d22893a3e261f7a329377048eb826079f1a16c7895b76d9d",
+    "edgar_fsd_next": "48ed9834c66d565c21130d087eae941b25770e2d7cc8351d17652612289fcd67"
+  },
+  "review": {
+    "accessions": {
+      "0000070415-20-000036": {
+        "accepted": "2020-03-10T15:38:00",
+        "amounts": {
+          "Assets": "448902000.0000",
+          "OperatingLeaseRightOfUseAsset": "27251000.0000",
+          "prior_Assets": "434738000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+        },
+        "cik": 70415,
+        "digest": "0167b96bdd419c36eefcd66c688c3ae1d95d6c1a8c714f48660dbb8321463109",
+        "group": "endpoint_flip",
+        "year": 2019
+      },
+      "0001104659-21-044437": {
+        "accepted": "2021-03-31T10:00:00",
+        "amounts": {
+          "Assets": "7028091.0000",
+          "OperatingLeaseRightOfUseAsset": "415377.0000",
+          "prior_Assets": "7135246.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "688746.0000"
+        },
+        "cik": 719494,
+        "digest": "304a8e499622768169ab62e52d48d72baffc2b268a1ddc50baefdc6dd35c2b94",
+        "group": "both_flip",
+        "year": 2020
+      },
+      "0001213900-20-008016": {
+        "accepted": "2020-03-30T16:43:00",
+        "amounts": {
+          "Assets": "60828000.0000",
+          "OperatingLeaseRightOfUseAsset": "8695000.0000",
+          "prior_Assets": "60027000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1084577,
+        "digest": "024cb23c4a23168e3282060798aa8fd5647cfff348b80e984a125c515ae1d039",
+        "group": "endpoint_flip",
+        "year": 2019
+      },
+      "0001213900-20-008056": {
+        "accepted": "2020-03-30T17:16:00",
+        "amounts": {
+          "Assets": "49991591.0000",
+          "OperatingLeaseRightOfUseAsset": "302602.0000",
+          "prior_Assets": "47382685.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1590496,
+        "digest": "0022a21068f8c1d47ff752a59b78111ff1bf1fe0921991a27700a751500815a1",
+        "group": "endpoint_same",
+        "year": 2019
+      },
+      "0001213900-21-015763": {
+        "accepted": "2021-03-16T17:28:00",
+        "amounts": {
+          "Assets": "20896000.0000",
+          "OperatingLeaseRightOfUseAsset": "817000.0000",
+          "prior_Assets": "21280000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "1243000.0000"
+        },
+        "cik": 1638381,
+        "digest": "2609b61f667389126125bde127725980a10b9f50f7dc533cb1741e5bb3598b9e",
+        "group": "both_flip",
+        "year": 2020
+      },
+      "0001357204-20-000015": {
+        "accepted": "2020-02-24T16:18:00",
+        "amounts": {
+          "Assets": "3920024000.0000",
+          "OperatingLeaseRightOfUseAsset": "371264000.0000",
+          "prior_Assets": "3456581000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "388811000.0000"
+        },
+        "cik": 1357204,
+        "digest": "0022a2e52e78bb9f00afe85f42e304ef6a9cfeea1fa9cb68d08df9f5b61c121a",
+        "group": "endpoint_same",
+        "year": 2019
+      },
+      "0001436126-20-000018": {
+        "accepted": "2020-03-27T17:21:00",
+        "amounts": {
+          "Assets": "719878000.0000",
+          "OperatingLeaseRightOfUseAsset": null,
+          "prior_Assets": "694037000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1436126,
+        "digest": "001c65bed71292cfc3892f4491c2c87b452494a31b169e4da489b1ec21e6a866",
+        "group": "no_usable_line",
+        "year": 2019
+      },
+      "0001437749-20-005044": {
+        "accepted": "2020-03-13T07:31:00",
+        "amounts": {
+          "Assets": "18502746.0000",
+          "OperatingLeaseRightOfUseAsset": "618158.0000",
+          "prior_Assets": "18388376.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1497504,
+        "digest": "02aa1cd683178de6624999f21e1dadb1dfb58ef4099d7a50b2a18b6ee689a6eb",
+        "group": "endpoint_flip",
+        "year": 2019
+      },
+      "0001493152-20-005503": {
+        "accepted": "2020-03-31T17:27:00",
+        "amounts": {
+          "Assets": "2797024.0000",
+          "OperatingLeaseRightOfUseAsset": "93032.0000",
+          "prior_Assets": "15319902.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1460702,
+        "digest": "000a8723ccfde7eb6f39939cc7bed42d2cc803e009f063c2f5fe3fce24432b68",
+        "group": "endpoint_same",
+        "year": 2019
+      },
+      "0001525287-20-000012": {
+        "accepted": "2020-03-05T16:44:00",
+        "amounts": {
+          "Assets": "1275543000.0000",
+          "OperatingLeaseRightOfUseAsset": null,
+          "prior_Assets": "1245240000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1525287,
+        "digest": "0054e66f4d765ec9665161a768ad0931ea25819ba8519eab73865ae4ac967ba3",
+        "group": "no_usable_line",
+        "year": 2019
+      },
+      "0001564590-20-007393": {
+        "accepted": "2020-02-27T16:26:00",
+        "amounts": {
+          "Assets": "33876356000.0000",
+          "OperatingLeaseRightOfUseAsset": "4392481000.0000",
+          "prior_Assets": "30210706000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+        },
+        "cik": 789570,
+        "digest": "0118e26ac7d2f18afc2d287fd8c5947c85e3605223689881fa039db7355dada4",
+        "group": "endpoint_flip",
+        "year": 2019
+      },
+      "0001564590-20-011422": {
+        "accepted": "2020-03-17T16:33:00",
+        "amounts": {
+          "Assets": "380403000.0000",
+          "OperatingLeaseRightOfUseAsset": null,
+          "prior_Assets": "246085000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1426332,
+        "digest": "0071e4e5fed1870dcd63956effd5dbbdb333e4d9917df8caf6c5e4acb2106017",
+        "group": "no_usable_line",
+        "year": 2019
+      },
+      "0001564590-21-010511": {
+        "accepted": "2021-03-03T13:25:00",
+        "amounts": {
+          "Assets": "699994000.0000",
+          "OperatingLeaseRightOfUseAsset": "278607000.0000",
+          "prior_Assets": "688800000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "262588000.0000"
+        },
+        "cik": 1156388,
+        "digest": "0dd67e842bd170b4eefe4b015671036974cd7caef6a0e73655448ae01b95d369",
+        "group": "both_flip",
+        "year": 2020
+      },
+      "0001564590-21-010568": {
+        "accepted": "2021-03-03T16:06:00",
+        "amounts": {
+          "Assets": "2277391000.0000",
+          "OperatingLeaseRightOfUseAsset": "289173000.0000",
+          "prior_Assets": "2275609000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "268982000.0000"
+        },
+        "cik": 877422,
+        "digest": "202eb78e11e6e5e285514ad0c1378fcebd2e086a5456754bc26ea2ad0a1eaf7a",
+        "group": "both_flip",
+        "year": 2020
+      },
+      "0001572910-20-000007": {
+        "accepted": "2020-02-21T15:27:00",
+        "amounts": {
+          "Assets": "6961000000.0000",
+          "OperatingLeaseRightOfUseAsset": null,
+          "prior_Assets": "5819000000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": null
+        },
+        "cik": 1572910,
+        "digest": "0003df8a41ef0c99afacb699e9b4cb756756e86156fb1a524da166df9ea2d599",
+        "group": "no_usable_line",
+        "year": 2019
+      },
+      "0001596532-20-000024": {
+        "accepted": "2020-02-13T19:40:00",
+        "amounts": {
+          "Assets": "4185290000.0000",
+          "OperatingLeaseRightOfUseAsset": "87770000.0000",
+          "prior_Assets": "3081983000.0000",
+          "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+        },
+        "cik": 1596532,
+        "digest": "0050f35a0a202c04d0a7d0690b9d9cdd1a553683451505033ec785daef07f4e2",
+        "group": "endpoint_same",
+        "year": 2019
+      }
+    },
+    "strata": {
+      "both_flip": 32,
+      "endpoint_flip": 186,
+      "endpoint_same": 1429,
+      "no_usable_line": 913
+    }
+  },
+  "scope_sha256": "a02a0030fe1fc61865fa1819c569d8f8f2b76e9912399abe83507f6ba34bd547",
+  "sources": {
+    "2018": {
+      "bytes": 93176693,
+      "retrieved_utc": "2026-12-31T05:45:25+00:00",
+      "sha256": "f7f0083d28779ff373cd097ded88d5408eae9cc178f89014ca3ed8b24dc84185",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q1.zip"
+    },
+    "2021": {
+      "bytes": 97900752,
+      "retrieved_utc": "2026-12-31T05:46:22+00:00",
+      "sha256": "6a776a9fa3d974476101efa9a4bfc531b7cdc2763abd45a6f70dd240a223843b",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q1.zip"
+    }
+  },
+  "year": {
+    "2018": {
+      "as_shown_median_pct": 3.87271,
+      "comparable": 2417,
+      "current_lease": {
+        "positive": 12,
+        "unavailable": 2405
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 23.89733,
+        "alternative_minus_as_shown_median_pp": -4.02244,
+        "as_shown_median_pct": 27.21684,
+        "changed_value": 12,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 1.92455,
+        "observations": 12,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 5.67421,
+        "alternative_minus_as_shown_median_pp": -1.12958,
+        "as_shown_median_pct": 6.80379,
+        "changed_value": 2,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 1.05814,
+        "observations": 2,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "lease_all_end": {
+        "positive": 13,
+        "unavailable": 2438
+      },
+      "lease_all_previous": {
+        "positive": 8,
+        "unavailable": 2441,
+        "zero": 2
+      },
+      "nonpositive_ending": 4,
+      "original_links": {
+        "no_prior_filing": 278,
+        "paired": 2131,
+        "prior_total_missing_or_nonpositive": 8
+      },
+      "positive_ending_missing_comparative": 10,
+      "positive_ending_total": 2427,
+      "prior_lease": {
+        "positive": 8,
+        "unavailable": 2407,
+        "zero": 2
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 49.39006,
+        "alternative_minus_as_shown_median_pp": -3.47039,
+        "as_shown_median_pct": 57.54743,
+        "changed_value": 10,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 10,
+        "still_flat": 0,
+        "up_to_down": 0
+      },
+      "unique_filers": 2451,
+      "using_earlier_original": {
+        "alternative_median_pct": 3.03477,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 2.989,
+        "changed_value": 254,
+        "comparative_difference_over_100bp_of_original": 82,
+        "down_to_up": 7,
+        "flat_changed": 0,
+        "observations": 2131,
+        "still_flat": 1,
+        "up_to_down": 5
+      }
+    },
+    "2019": {
+      "as_shown_median_pct": 6.8073,
+      "comparable": 2529,
+      "current_lease": {
+        "positive": 1615,
+        "unavailable": 913,
+        "zero": 1
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 2.44122,
+        "alternative_minus_as_shown_median_pp": -4.21735,
+        "as_shown_median_pct": 8.74059,
+        "changed_value": 1615,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.87685,
+        "observations": 1615,
+        "still_flat": 0,
+        "up_to_down": 186
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 2.81075,
+        "alternative_minus_as_shown_median_pp": -4.31434,
+        "as_shown_median_pct": 9.94096,
+        "changed_value": 843,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 3.8905,
+        "observations": 843,
+        "still_flat": 0,
+        "up_to_down": 91
+      },
+      "lease_all_end": {
+        "no_total": 1,
+        "positive": 1616,
+        "unavailable": 944,
+        "zero": 1
+      },
+      "lease_all_previous": {
+        "at_or_above_total": 2,
+        "positive": 284,
+        "unavailable": 1785,
+        "zero": 491
+      },
+      "nonpositive_ending": 4,
+      "original_links": {
+        "no_prior_filing": 366,
+        "paired": 2157,
+        "prior_total_missing_or_nonpositive": 6
+      },
+      "positive_ending_missing_comparative": 5,
+      "positive_ending_total": 2534,
+      "prior_lease": {
+        "at_or_above_total": 2,
+        "positive": 283,
+        "unavailable": 1754,
+        "zero": 490
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 3.66624,
+        "alternative_minus_as_shown_median_pp": -2.22742,
+        "as_shown_median_pct": 8.0995,
+        "changed_value": 772,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 772,
+        "still_flat": 0,
+        "up_to_down": 72
+      },
+      "unique_filers": 2562,
+      "using_earlier_original": {
+        "alternative_median_pct": 6.21013,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 6.12428,
+        "changed_value": 154,
+        "comparative_difference_over_100bp_of_original": 65,
+        "down_to_up": 3,
+        "flat_changed": 0,
+        "observations": 2157,
+        "still_flat": 0,
+        "up_to_down": 5
+      }
+    },
+    "2020": {
+      "as_shown_median_pct": 6.59152,
+      "comparable": 2697,
+      "current_lease": {
+        "positive": 1737,
+        "unavailable": 954,
+        "zero": 6
+      },
+      "ending_only_positive": {
+        "alternative_median_pct": 2.5732,
+        "alternative_minus_as_shown_median_pp": -3.94821,
+        "as_shown_median_pct": 7.76084,
+        "changed_value": 1737,
+        "down_to_up": 0,
+        "flat_changed": 1,
+        "median_lease_over_ending_assets_pct": 3.33213,
+        "observations": 1737,
+        "still_flat": 0,
+        "up_to_down": 188
+      },
+      "ending_only_positive_without_prior_line": {
+        "alternative_median_pct": 48.97321,
+        "alternative_minus_as_shown_median_pp": -4.91803,
+        "as_shown_median_pct": 49.44765,
+        "changed_value": 45,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "median_lease_over_ending_assets_pct": 2.61864,
+        "observations": 45,
+        "still_flat": 0,
+        "up_to_down": 2
+      },
+      "lease_all_end": {
+        "no_total": 1,
+        "positive": 1737,
+        "unavailable": 1000,
+        "zero": 6
+      },
+      "lease_all_previous": {
+        "no_total": 1,
+        "positive": 1681,
+        "unavailable": 1036,
+        "zero": 26
+      },
+      "nonpositive_ending": 5,
+      "original_links": {
+        "no_prior_filing": 387,
+        "paired": 2302,
+        "prior_total_missing_or_nonpositive": 8
+      },
+      "positive_ending_missing_comparative": 30,
+      "positive_ending_total": 2727,
+      "prior_lease": {
+        "positive": 1681,
+        "unavailable": 990,
+        "zero": 26
+      },
+      "two_explicit_lines": {
+        "alternative_median_pct": 7.62373,
+        "alternative_minus_as_shown_median_pp": 0.32247,
+        "as_shown_median_pct": 7.52414,
+        "changed_value": 1698,
+        "down_to_up": 23,
+        "flat_changed": 1,
+        "observations": 1698,
+        "still_flat": 0,
+        "up_to_down": 9
+      },
+      "unique_filers": 2744,
+      "using_earlier_original": {
+        "alternative_median_pct": 5.47563,
+        "alternative_minus_as_shown_median_pp": 0.0,
+        "as_shown_median_pct": 5.54433,
+        "changed_value": 124,
+        "comparative_difference_over_100bp_of_original": 51,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 2302,
+        "still_flat": 1,
+        "up_to_down": 5
+      }
+    }
+  }
+}
