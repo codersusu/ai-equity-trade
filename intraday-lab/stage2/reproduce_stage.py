@@ -297,9 +297,13 @@ def supplements(root, download, workers, reuse_prints):
         execute("direct_open.py", "--out", root)
     if (HOME/"tse_relations.csv.gz").exists():
         execute("tse_prices.py", "--out", root)
+    if (HOME/"mark_checks.csv.gz").exists():
+        execute("verify_marks.py", "--out", root, "--build")
     compare_rebuild(root, OUT)
     execute("fill_bounds.py", "--out", root, "--verify")
     execute("verify_sec.py")
+    if (HOME/"ticket_checks.csv").exists():
+        execute("raw_tickets.py")
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
     execute("verify_dynamic.py", "--out", root)
@@ -411,12 +415,19 @@ def main():
             cli.error("Budget does not fetch files")
         budget()
         return
+    from quick_check import verify_evidence
+    verify_evidence()
     if args.scope == "verify":
         if args.download or args.out:
             cli.error("Verify reads only the checked-in outputs")
         execute("verify_stage.py")
+        execute("pool_accounting.py")
         execute("fill_bounds.py", "--verify")
         execute("verify_sec.py")
+        if (HOME/"ticket_checks.csv").exists():
+            execute("raw_tickets.py")
+        if (HOME/"mark_checks.csv.gz").exists():
+            execute("verify_marks.py")
         execute("verify_extra.py")
         execute("verify_hurdle.py")
         execute("verify_windows.py")

@@ -7,6 +7,18 @@ import { gunzipSync } from "node:zlib";
 import { createHash } from "node:crypto";
 
 const read = path => readFileSync(new URL(path, import.meta.url));
+const evidence = new Set();
+for (const line of read("evidence.sha256").toString().trimEnd().split("\n")) {
+  const [hex, name] = line.split("  ");
+  assert(/^[a-zA-Z0-9_.-]+\.(csv|csv\.gz|json|sha256)$/.test(name) && !evidence.has(name));
+  assert.equal(createHash("sha256").update(read(name)).digest("hex"), hex, name);
+  evidence.add(name);
+}
+assert.equal(evidence.size, 80);
+for (const name of ["mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"]) {
+  assert(evidence.has(name));
+}
+console.log("Evidence files and manifests checked:", evidence.size);
 const pins = new Map(read("results.sha256").toString().trim().split("\n").map(line => {
   const [hex, name] = line.split("  ");
   return [name, hex];
@@ -15,6 +27,10 @@ const pins = new Map(read("results.sha256").toString().trim().split("\n").map(li
 function rows(file) {
   const bytes = read("results/" + file);
   assert.equal(createHash("sha256").update(bytes).digest("hex"), pins.get(file), file);
+  return parse(file, bytes);
+}
+
+function parse(file, bytes) {
   const csv = (file.endsWith(".gz") ? gunzipSync(bytes) : bytes).toString("utf8").trimEnd();
   // These particular exports contain no quoted fields. Fail on schema changes.
   assert(!csv.includes('"'), "Quoted field in " + file);
@@ -60,6 +76,80 @@ function checkSummary(file, count) {
   }
   console.log(file, table.length, "summaries checked");
   return table;
+}
+
+// Daily intraday observations are a source ledger, not proof of executable prices.
+// Check each earlier high against every subsequent low, using the original
+// public cash returns for capital. Do not compare a later high to an earlier
+// low within a session. The ordered within-day loss is supplied separately.
+const marks = new Map(), risk = new Map();
+if (pins.has("test/mark_risk.csv")) {
+  for (const r of rows("test/mark_risk.csv")) {
+    const key = r.window + "/" + r.rule;
+    assert(!risk.has(key));
+    risk.set(key, r);
+  }
+  assert.equal(risk.size, 126);
+  for (const t of parse("mark_checks.csv.gz", read("mark_checks.csv.gz"))) {
+    const key = t.window + "/" + t.rule + "/" + t.date;
+    assert(!marks.has(key));
+    marks.set(key, t);
+  }
+}
+
+function checkObservations(r, orders, calendar) {
+  const key = r.window + "/" + r.rule;
+  const report = risk.get(key);
+  assert(report && risk.delete(key));
+  const groups = new Map();
+  for (const order of orders) {
+    if (!groups.has(order.date)) groups.set(order.date, []);
+    groups.get(order.date).push(order);
+  }
+  const list = [], formerHighs = [1];
+  let wealth = 1, dd = 0;
+  for (const day of calendar) {
+    const change = +day[r.rule + "/base"];
+    if (!groups.has(day.date)) {
+      assert.equal(change, 0);
+      continue;
+    }
+    const id = key + "/" + day.date;
+    const t = marks.get(id);
+    assert(t && marks.delete(id));
+    close(id, change, t.close, 2e-10);
+    const group = groups.get(day.date);
+    assert.equal(+t.fills, group.length);
+    const occupied = new Set();
+    for (const order of group) {
+      for (let k = +order.entry_min; k < +order.exit_min; k++) occupied.add(k);
+    }
+    assert.equal(+t.scheduled, occupied.size);
+    assert(+t.observed > 0 && +t.observed <= +t.scheduled);
+    const low = wealth * (1 + +t.low);
+    for (const higher of formerHighs) dd = Math.min(dd, low / higher - 1);
+    dd = Math.min(dd, +t.drawdown);
+    formerHighs.push(wealth * (1 + +t.high));
+    wealth *= 1 + change;
+    list.push(t);
+  }
+  assert.equal(list.length, +report.active);
+  assert.equal(orders.length, +report.fills);
+  assert.equal(sum(list, t => +t.scheduled), +report.scheduled_minutes);
+  assert.equal(sum(list, t => +t.observed), +report.observed_minutes);
+  assert.equal(list.filter(t => t.observed === t.scheduled).length, +report.complete_days);
+  close(key, 100 * (wealth - 1), report.total_pct);
+  close(key, 100 * dd, report.observed_dd_pct);
+  close(key, +r.max_dd_pct, report.close_dd_pct);
+  close(key, +r.max_dd_pct - 100 * dd, report.depth_added_pp);
+  close(key, 100 * Math.min(...list.map(x => +x.low)), report.worst_observation_pct);
+  for (const p of [1, 2]) {
+    const hit = list.filter(t => +t.low <= -p / 100);
+    const suffix = p + "pct";
+    assert.equal(hit.length, +report["down_" + suffix]);
+    assert.equal(hit.filter(t => +t.close > 0).length, +report["positive_close_after_" + suffix]);
+    assert.equal(list.filter(t => +t.close <= -p / 100).length, +report["close_down_" + suffix]);
+  }
 }
 
 function checkWindow(window, summary) {
@@ -125,6 +215,7 @@ function checkWindow(window, summary) {
     close(key + " ex year", (equity / capital / (1 + best / 100) - 1) * 100, r.ex_year_pct);
     if (r.scenario !== "base") continue;
     const orders = trades.filter(x => x.rule === r.rule);
+    if (pins.has("test/mark_risk.csv")) checkObservations(r, orders, daily);
     assert.equal(orders.length, +r.trades);
     assert.equal(missed.filter(x => x.rule === r.rule).length, +r.missed);
     assert.equal(new Set(orders.map(x => x.date)).size, +r.active);
@@ -140,6 +231,10 @@ const later = checkSummary("test/summary", 504);
 checkWindow("develop", prior);
 checkWindow("validate", prior);
 checkWindow("test", later);
+if (pins.has("test/mark_risk.csv")) {
+  assert.equal(risk.size + marks.size, 0);
+  console.log("Verified drawdown and holding-time summaries for all 126 account windows.");
+}
 checkSummary("test/rolling_summary", 864);
 checkSummary("test/resolution_summary", 480);
 checkSummary("test/joint_summary", 720);

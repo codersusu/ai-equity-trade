@@ -35,17 +35,31 @@ def records(path):
         yield from csv.DictReader(src)
 
 
-def fingerprint(base, file):
+def fingerprint(base, file, *, inputs=False):
     registered = {}
     for line in file.read_text(encoding="utf-8").splitlines():
         digest, name = line.split("  ", 1)
         check(name not in registered, f"Repeated record in {file}")
         registered[name] = digest
-    paths = {p.relative_to(base).as_posix(): p for p in base.rglob("*") if p.is_file()}
-    check(paths.keys() == registered.keys() and paths, f"Result file set differs in {base}")
+    if inputs:
+        # A reader may have their own files in this directory. Check only
+        # the release inventory, including the two subsidiary manifests.
+        required = {"mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"}
+        check(len(registered) == 80 and required <= registered.keys(), "Incomplete evidence inventory")
+        for name in registered:
+            check(Path(name).name == name and name.endswith((".csv", ".csv.gz", ".json", ".sha256")),
+                  f"Invalid evidence path {name}")
+        paths = {name: base/name for name in registered}
+    else:
+        paths = {p.relative_to(base).as_posix(): p for p in base.rglob("*") if p.is_file()}
+        check(paths.keys() == registered.keys() and paths, f"Result file set differs in {base}")
     for name, path in paths.items():
         check(hashlib.sha256(path.read_bytes()).hexdigest() == registered[name], f"Changed file {name}")
     return len(paths)
+
+
+def verify_evidence():
+    print("Checksummed evidence and manifests:", fingerprint(HOME, HOME/"evidence.sha256", inputs=True))
 
 
 def settlement_paused(d):
@@ -172,6 +186,7 @@ def screening(validation, test):
 
 
 def main():
+    verify_evidence()
     print("Checksummed files:", fingerprint(RESULTS, HOME/"results.sha256"))
     fingerprint(RESULTS/"validate", RESULTS/"validation.sha256")
     history("develop")

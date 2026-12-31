@@ -79,6 +79,12 @@ tbody tr:hover td{background:#eff6f6}
 #singles p{margin-top:7px}#singles select{width:auto;margin:9px 0 14px;display:inline}
 .audit{padding:18px 20px}
 .audit[hidden],.audit [hidden]{display:none}
+#markStats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,182px),1fr));gap:10px 24px;margin:12px 0}
+#markStats dt{font-size:14px;color:var(--muted)}
+#markStats dd{text-align:left;font:600 19px/1.5 Arial,sans-serif}
+#markCounts{max-width:760px;margin:12px 0 0;white-space:normal;table-layout:fixed}
+#markCounts :is(td,th){padding:8px 5px}
+#markCounts :is(td,th):first-child{position:static;width:20%}
 #breadth{margin-top:22px}
 #trios .local{align-items:flex-end}
 #trios label{flex:1 1 92px;max-width:145px}
@@ -107,6 +113,43 @@ tbody tr:hover td{background:#eff6f6}
 #cashRates{min-height:44px;font-size:16px}
 .audit td:first-child,.audit th:first-child{padding-left:0}
 .audit .hscroll{margin-top:12px}
+#book .local{align-items:flex-end;gap:8px}
+#book p{max-width:70em;text-wrap:pretty}
+#book button,#book select{font-size:15px;min-height:44px}
+#book button:disabled{opacity:.55;cursor:default}
+#book :is(th,td){white-space:normal;line-height:1.55}
+#dayNote{margin-top:16px}
+#book dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px 22px;margin-top:12px}
+#book dt{font-size:13px;color:var(--muted)}
+#book dd{text-align:left;font-size:18px;font-weight:600;line-height:1.6;margin:0}
+#book h3{margin-top:20px}
+#book table{width:100%;margin-top:10px;table-layout:fixed}
+#tickets :is(th,td):first-child{width:12%;min-width:0;position:static}
+#tickets td small{display:block;margin-top:3px;font-size:12px;line-height:1.5}
+#tickets td{vertical-align:top}
+#tickets :is(th,td){padding-inline:7px;overflow-wrap:anywhere}
+#tickets tbody td:first-child{max-width:none}
+#peers :is(th,td):first-child{width:21%;min-width:0;position:static}
+#peers :is(th,td):nth-child(2){width:53%;text-align:left}
+#peers button{padding:4px 8px;min-height:36px;font-size:14px}
+#peers tr.selected td{background:var(--sea);font-weight:600}
+@media(max-width:850px){
+ #book .local{display:grid;grid-template-columns:1fr 1fr}
+ #book dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+ #book dd{font-size:17px}
+ #book .local label{grid-column:span 2;max-width:none}
+ #book :is(select,button){font-size:16px;padding:7px 4px;min-height:44px}
+ #tickets,#tickets tbody,#tickets tr,#tickets td{display:block}
+ #tickets thead{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+ #tickets tr{border-top:1px solid var(--hair);padding:6px 0}
+ #tickets tbody td,#tickets tbody td:first-child{width:100%;border:0;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.4fr);gap:8px;padding:6px 0;text-align:right}
+ #tickets td::before{content:attr(data-caption);text-align:left;font-size:13px;color:var(--muted);font-weight:400}
+ #tickets tbody td:first-child{font-weight:600;font-size:16px}
+ #peers :is(td,th){padding:8px 3px;font-size:13px;overflow-wrap:anywhere}
+ #peers :is(th,td):first-child{width:28%;padding-left:0;min-width:0}
+ #peers :is(th,td):nth-child(2){width:46%}
+ #peers button{font-size:13px;padding:4px}
+}
 .note.slide{margin:11px 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
 .slide+.hscroll{margin-top:0}
 #misses .slide[hidden]+.hscroll,#costOfCash .slide[hidden]+.hscroll{margin-top:12px}
@@ -173,6 +216,34 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 </div></div>
 <p class="explain" id="caseNotes"></p>
 </section>
+<details class="panel audit" id="book" hidden><summary id="bookTitle">按日核对订单和同组账户</summary>
+<p class="note">只显示本账户有下单计划的日期，包括未买入。以下均为 3 万美元起步的基准账户，不随上方的成交情景切换。金额为美元，时间为纽约当地时间。</p>
+<div class="local">
+<label>交易日期与当日净收益<select id="ticketDay"></select></label>
+<button type="button" id="dayPrev">上一天</button><button type="button" id="dayNext">下一天</button>
+<button type="button" id="dayBest">最好一天</button><button type="button" id="dayWorst">最差一天</button>
+</div>
+<dl id="dayMetrics" aria-live="polite"></dl>
+<p id="dayNote" class="note"></p>
+<table id="tickets" aria-label="每笔模拟订单的费用、数量与结果">
+<thead><tr><th>标的</th><th>股数与仓位</th><th>买入与退出</th><th>毛盈亏</th><th>往返费用</th><th>净盈亏</th><th data-short="占分钟量 买 / 卖">占当分钟量<br>买入 / 卖出</th><th>场外记录</th></tr></thead>
+<tbody></tbody></table>
+<p class="note" id="ticketFilings"></p>
+<p class="note" id="ticketBasis"></p>
+<h3 id="peerHeading"></h3>
+<table id="peers" aria-label="同组账户在当天的基准交易"><thead><tr><th>账户</th><th>当日标的</th><th>日净收益</th></tr></thead><tbody></tbody></table>
+<p class="note">点账户编号，切换到该账户的同一天。每行沿用该账户自己的前收净值，含未成交及现金。不同规则可能在不同时间下单，不能把同日差额都归因于换池。</p>
+</details>
+<details class="panel audit" id="marks" hidden><summary id="markTitle">盘中估值与收盘后的回撤</summary>
+<p class="note">只用 3 万美元基准账户。与上方选定的账户和时期同步，切换成交情景不会改变此项。</p>
+<dl id="markStats" aria-live="polite"></dl>
+<p id="markEvent"></p>
+<table id="markCounts" aria-label="相对前收的跌幅和转盈天数"><thead>
+<tr><th>较前收下跌</th><th>当天到过</th><th>收盘达到</th><th>到过后转盈</th></tr>
+</thead><tbody></tbody></table>
+<p id="markCoverage" class="note"></p>
+<p class="note">当天到过包括收盘结算。每分钟结束时，只有全部未卖持仓都有该分钟的价格才估值。按收盘价标记持仓，不扣假设的提前卖出费用。缺价和分钟内的波动可能使实际回撤更深。</p>
+</details>
 <details class="panel audit" id="costOfCash" hidden><summary id="costTitle">每月固定支出和现金利息</summary>
 <p class="note">沿用上方的策略和时期，另列三种本金与执行条件。金额为美元，试算不影响主结果。</p>
 <div class="local"><label>每月固定支出（美元）<input type="number" id="monthlyCost" min="0" max="30000" step="0.01" value="99" inputmode="decimal" required aria-describedby="feeBudget"></label>
@@ -448,6 +519,117 @@ function overhead(){
  const later=r.limit<0?"即使不收月费也低于现金参照。":"追平参照的月费约为 "+cash(r.limit)+" 美元。";
  $("feeBudget").textContent="3 万美元基准账户"+(r.live?"扣费后比现金参照"+(r.diff>=0?"多 ":"少 ")+cash(Math.abs(r.diff))+" 美元。":"会耗尽余额。")+later;
 }
+let shownBook=null;
+function selectDay(index){
+ $("ticketDay").selectedIndex=index;
+ dayView();
+}
+function bookSelection(){
+ const account=db.books?.[period]?.[chosen];
+ $("book").hidden=!account;
+ if(!account)return;
+ $("bookTitle").textContent=chosen+" · "+current().name+"期逐日订单和同组账户";
+ if(!$("book").open || shownBook===account)return;
+ shownBook=account;
+ const day=$("ticketDay").value;
+ const dates=Object.keys(account);
+ opts($("ticketDay"),Object.fromEntries(dates.map(d=>[d,d+"　"+pct(account[d][0])])),day);
+ const extreme=sign=>dates.reduce((i,d,j)=>sign*(account[d][0]-account[dates[i]][0])>0?j:i,0);
+ $("dayBest").onclick=()=>selectDay(extreme(1));
+ $("dayWorst").onclick=()=>selectDay(extreme(-1));
+ $("dayPrev").onclick=()=>selectDay($("ticketDay").selectedIndex-1);
+ $("dayNext").onclick=()=>selectDay($("ticketDay").selectedIndex+1);
+ dayView();
+}
+function dayView(){
+ const pick=$("ticketDay"), day=pick.value;
+ const [change,equity,observed,plans]=shownBook[day];
+ $("dayPrev").disabled=pick.selectedIndex===0;
+ $("dayNext").disabled=pick.selectedIndex===pick.options.length-1;
+ const fills=plans.filter(t=>t[1]>0);
+ const total=j=>fills.reduce((v,t)=>v+t[j],0);
+ const metrics=[["前收净值",cash(equity)],["当日净额",cash(total(5)),color(total(5))],
+                ["当日净收益",pct(change),color(change)],["合计费用",cash(total(6))]];
+ $("dayMetrics").innerHTML=metrics.map(([k,v,c])=>html("div",html("dt",k)+html("dd",v,c))).join("");
+ $("dayNote").textContent=observed?
+  "相对前收，最低 "+pct(observed[0])+"，最高 "+pct(observed[1])+"。按时间顺序，日内最大回撤 "+pct(observed[2])+"。持仓 "+observed[4]+" 分钟，其中 "+observed[3]+" 分钟可同时估值。":
+  "当日所有计划均未买入，账户保持现金。";
+ const clock=m=>[Math.floor((m+570)/60),(m+570)%60].map(x=>String(x).padStart(2,"0")).join(":");
+ const share=x=>x==null?"—":x>0&&x<.01?"<0.01%":display(x)+"%";
+ const quotes=["缺一端或两端","整分钟不足","整分钟足量","前 12 秒足量"];
+ const heads=Array.from($("tickets").querySelectorAll("th"),n=>n.dataset.short||n.textContent);
+ const body=tableBody("tickets");
+ body.replaceChildren();
+ for(const [ticker,n,entry,end,plan,net,cost,buy,sell,report,,weight] of plans){
+  const row=body.insertRow();
+  const put=(value,cls="")=>{
+   const cell=row.insertCell();cell.dataset.caption=heads[cell.cellIndex];
+   const wrap=document.createElement("span");wrap.textContent=value;cell.append(wrap);cell.className=cls;
+   return wrap;
+  };
+  put(ticker);const size=put(n?String(n):"未买入");
+  if(!n){
+   put("计划 "+clock(entry)+(end==="size"?" · 股数不足":" · 缺价"));
+   for(let j=0;j<5;j++)put("—");
+   continue;
+  }
+  const fraction=document.createElement("small");fraction.textContent=share(weight);size.append(fraction);
+  const exit=put(clock(entry)+(end===390?" / 未确认":" / "+clock(end)));
+  if(end!==plan){
+   const label=document.createElement("small");
+   label.textContent="原定 "+clock(plan)+(end===390?" 退出":"，延后 "+(end-plan)+" 分钟");exit.append(label);
+  }
+  put(cash(net+cost),color(net+cost));put(cash(cost));put(cash(net),color(net));
+  put(share(buy)+" / "+share(sell));put(report==null?"—":quotes[report]);
+ }
+ const events=fills.filter(t=>t[10]).map(t=>t[0]+" "+t[10]);
+ $("ticketFilings").hidden=!events.length;
+ $("ticketFilings").textContent="8-K 受理时间　"+events.join("，")+"。受理时刻不能证明当时已经收到消息。";
+ $("ticketBasis").textContent="仓位为按入场参考价计算的金额占前收净值的比例。费用包括佣金、规费、估计的价差和滑点，以及无法确认退出时的罚金。逐笔金额四舍五入后相加可能略有差异。"+
+  (period==="test"?"场外记录按四处卖空报告核查，足量指买卖两端记录的股数均覆盖订单。它不能证明个人能成交。":"本段未做逐笔四处场外核查。");
+ const peers=tableBody("peers");
+ peers.replaceChildren();
+ $("peerHeading").textContent=day+" · "+groups[chosen[0]];
+ for(const rule of ids.filter(k=>k[0]===chosen[0])){
+  const other=db.books[period][rule][day], row=peers.insertRow(), name=row.insertCell();
+  if(rule===chosen){row.className="selected";name.textContent=rule}
+  else if(!other)name.textContent=rule;
+  else{
+   const button=document.createElement("button");button.type="button";button.textContent=rule;
+   button.setAttribute("aria-label","查看 "+ruleName(rule)+" 当天的计划");
+   button.onclick=()=>{
+    chosen=rule;follow=true;syncOptions();repaint();
+    $("ticketDay").focus({preventScroll:true});$("book").scrollIntoView({block:"start"});
+   };
+   name.append(button);
+  }
+  row.insertCell().textContent=other?other[3].map(t=>t[0]+(t[1]?"":"（未买）")).join("、"):"无计划";
+  const cell=row.insertCell(), value=other?.[0]??0;
+  cell.textContent=pct(value);cell.className=color(value);
+ }
+}
+function markedRisk(){
+ const a=db.marks?.[period]?.[chosen];
+ $("marks").hidden=!a;
+ if(!a)return;
+ const when=(date,m)=>{
+  if(m===-1)return date+" 交易前";
+  if(m===390)return date+" 结算后";
+  const end=571+m;
+  return date+" "+[Math.floor(end/60),end%60].map(x=>String(x).padStart(2,"0")).join(":");
+ };
+ $("markTitle").textContent=chosen+" · "+current().name+"期的盘中与日末回撤";
+ $("markStats").innerHTML=[
+   ["只看日末的最大回撤",a.close_dd_pct],["计入分钟估值的最大回撤",a.observed_dd_pct],
+   ["最差单日收盘收益",a.worst_close_pct],["日内最低值相对前收",a.worst_observation_pct]
+ ].map(([label,v])=>html("div",html("dt",label)+html("dd",pct(v)))).join("");
+ const episode="最大回撤从 "+when(a.peak_day,a.peak_min)+" 到 "+when(a.trough_day,a.trough_min)+"。";
+ $("markEvent").textContent=episode+" 相对前收跌幅最大的一次发生在 "+when(a.worst_date,a.worst_min)+"，当天收盘收益为 "+pct(a.worst_date_close_pct)+"。时间为纽约当地时间。";
+ tableBody("markCounts").innerHTML=[1,2].map(n=>html("tr",html("td","≥ "+n+"%")+
+   ["down_","close_down_","positive_close_after_"].map(k=>html("td",a[k+n+"pct"]+" 天")).join(""))).join("");
+ const coverage=a.coverage_pct>=99.995&&a.coverage_pct<100?a.coverage_pct.toFixed(4):display(a.coverage_pct);
+ $("markCoverage").textContent="共 "+a.active+" 个持仓日，其中 "+a.complete_days+" 天每个持仓分钟都可估值。全部持仓分钟的可估值比例为 "+coverage+"%。";
+}
 function missingEntries(){
  const a=db.misses?.[period]?.[chosen];
  $("misses").hidden=!a;
@@ -500,6 +682,8 @@ function selection(){
   note.append(detail);
  }else note.textContent="本次预览仅含开发和验证数据。";
  $("caseNotes").textContent=db.scenarios[c]+"　"+notes[c]+" 1 bp 等于 0.01%。";
+ bookSelection();
+ markedRisk();
  missingEntries();
  overhead();
  draw();
@@ -725,6 +909,8 @@ $("sort").onchange=table;
 $("compare").onchange=()=>{follow=false;compare=$("compare").value;draw()};
 $("singleRule").onchange=funds;
 $("month").oninput=cursor;
+$("book").ontoggle=bookSelection;
+$("ticketDay").onchange=dayView;
 $("monthlyCost").oninput=overhead;
 $("cashRates").onchange=overhead;
 $("chart").onpointermove=ev=>{

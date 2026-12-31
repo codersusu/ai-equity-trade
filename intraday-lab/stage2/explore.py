@@ -221,6 +221,25 @@ def retail_sizes():
     return output
 
 
+def intraday_marks():
+    if "  test/mark_risk.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    data = pd.read_csv(RESULTS/"test"/"mark_risk.csv", float_precision="round_trip")
+    assert len(data) == 126 and not data.duplicated(["window", "rule"]).any()
+    assert set(data.window) == set(STAGES)
+    assert (data.observed_dd_pct <= data.close_dd_pct+1e-6).all()
+    selected = ("active complete_days coverage_pct close_dd_pct observed_dd_pct worst_close_pct "
+                "worst_observation_pct worst_date worst_min worst_date_close_pct "
+                "peak_day peak_min trough_day trough_min "
+                "down_1pct close_down_1pct positive_close_after_1pct "
+                "down_2pct close_down_2pct positive_close_after_2pct").split()
+    result = {}
+    for window, table in data.groupby("window"):
+        assert set(table.rule) == set(RULES)
+        result[window] = values(table.set_index("rule"), selected)
+    return result
+
+
 def missing_entries():
     if "  test/missed_evidence.csv\n" not in (HOME/"results.sha256").read_text():
         return {}
@@ -334,6 +353,10 @@ def payload(upto=False):
                   pools={name: syms for name, syms in GROUPS.items() if name != "reference"},
                   version="第二阶段" if not upto else "开发和验证预览")
     if not upto:
+        result["marks"] = intraday_marks()
+        if result["marks"]:
+            from explore_book import ledger
+            result["books"] = ledger(STAGES, RULES)
         result["overhead"] = overhead()
         result["misses"] = missing_entries()
         result["comparisons"] = comparisons()

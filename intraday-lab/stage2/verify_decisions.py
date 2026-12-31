@@ -124,6 +124,7 @@ def stock_walk(all_orders):
             assert (p.decide, p.entry, p.exit) == (decision, decision+1, 385)
             plans[p.day, k].append(p)
     totals, selected, candidates = Counter(), Counter(), Counter()
+    annual, monthly = defaultdict(Counter), defaultdict(Counter)
     last = None
     for i, day in enumerate(DAYS):
         if day < FIRST or day > LAST:
@@ -143,7 +144,10 @@ def stock_walk(all_orders):
             joins, n = resolve(issuer, windows(files, day, DAYS[i-1], CAL.full[i-1]))
             assert joins == known.pop(i, {}), (day, list(joins.items())[:2])
             totals.update(n)
-            totals.update(k+"_mapped" for s, k in joins)
+            annual[day.year].update(n)
+            linked = Counter(k+"_mapped" for s, k in joins)
+            totals.update(linked)
+            monthly[stamp].update(linked)
             history = stocks.prior(day)
             adv = stocks.liquid(history)
             today = early[early.i == i]
@@ -155,11 +159,30 @@ def stock_walk(all_orders):
             v = stocks.compare(found[k], plans.pop((i, k), []), day, k)
             selected[k] += v["selected"]
             candidates[k] += v["candidates"]
+            if CAL.full[i] and k in stocks.OPEN:
+                monthly[stamp][k+"_selected"] += v["selected"]
+                monthly[stamp][k+"_choices"] += v["candidates"]
             totals["zero_instruction"] += int(not v["selected"])
             old_key = str(day.date()), k
             if old_key in old:
                 assert old.pop(old_key) == (v["candidates"], v["selected"]), old_key
     assert not known and not plans and not old
+    # Also compare the sizes of the competition for seats. Incorrectly
+    # admitting a lower-ranked stock need not change any winning ticket.
+    who = OUT/"test/audit"
+    expected_monthly, expected_annual = defaultdict(Counter), defaultdict(Counter)
+    for r in records(who/"mapping.csv"):
+        expected_annual[int(r["year"])][r["kind"]+"_seen"] = int(r["releases"])
+        expected_annual[int(r["year"])][r["kind"]+"_linked"] = int(r["usable"])
+    for r in records(who/"event_counts.csv"):
+        expected_monthly[r["month"]][r["kind"]+"_mapped"] = int(r["mapped"])
+    for r in records(who/"stock_counts.csv"):
+        expected_monthly[r["month"]][r["rule"]+"_selected"] = int(r["selected"])
+        expected_monthly[r["month"]][r["rule"]+"_choices"] = int(r["candidates"])
+    assert annual == expected_annual
+    assert monthly == expected_monthly
+    assert len(monthly) == 135 and len(annual) == 12
+    print("All monthly candidate, signal and annual filing totals confirmed")
     print("Chronological checks", dict(totals))
     print("Stock choices by rule", {k: (candidates[k], selected[k]) for k in sorted(selected)})
     print("Stock and control checks", selected.total(), "instructions in", len(selected)*totals["days"],

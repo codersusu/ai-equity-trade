@@ -6,8 +6,47 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from quick_check import fingerprint
 from reproduce_stage import (compare_rebuild, execute, import_primary, primary_paths,
                              require_local_run, sha)
+
+
+class EvidenceTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.home = Path(tmp.name)
+        self.manifest = self.home/"evidence.sha256"
+        self.names = ["mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"]
+        self.names.extend(f"item{i}.csv" for i in range(76))
+        for name in self.names:
+            (self.home/name).write_bytes(b"evidence")
+        self.digest = sha(self.home/self.names[0])
+
+    def check(self, files):
+        self.manifest.write_text("".join(f"{self.digest}  {name}\n" for name in files))
+        return fingerprint(self.home, self.manifest, inputs=True)
+
+    def test_detect_changed_but_allow_reader_notes(self):
+        (self.home/"notes.csv").write_bytes(b"analysis")
+        self.assertEqual(self.check(self.names), 80)
+        (self.home/"ticket_checks.csv").write_bytes(b"edited")
+        with self.assertRaisesRegex(ValueError, "Changed file ticket_checks"):
+            self.check(self.names)
+
+    def test_incomplete_or_repeated(self):
+        with self.assertRaisesRegex(ValueError, "Incomplete"):
+            self.check(self.names[:-1])
+        with self.assertRaisesRegex(ValueError, "Repeated"):
+            self.check(self.names[:-1]+[self.names[0]])
+
+    def test_same_size_but_missing_key(self):
+        with self.assertRaisesRegex(ValueError, "Incomplete"):
+            self.check(self.names[1:]+["other.csv"])
+
+    def test_reject_outside_names(self):
+        with self.assertRaisesRegex(ValueError, "Invalid evidence path"):
+            self.check(self.names[:-1]+["../outside.csv"])
 
 
 class ReplayInput(unittest.TestCase):
