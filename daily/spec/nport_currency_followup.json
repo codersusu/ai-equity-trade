@@ -1,0 +1,11 @@
+{
+  "follows": "R1-Canada-and-US-fund-marks",
+  "status": "After observing 78 of 1,307 CAD rows with exchange rates under 1 and two US marks outside 25 bp (AAPL for 2019-12-31). The main set and thresholds are unchanged. Before inspecting the distribution of low rates or original XML for the cases.",
+  "question": "Can the reported FX field be used in a single direction for CAD? Are the two US differences present in the originals?",
+  "diagnostics": [
+    "Do not touch USD per share. Compare each positive CAD rate and its reciprocal with the Bank of Canada 2019-11-29 daily average. Flag rates within 1% in one orientation, in neither, or ambiguous. One percent is a broad diagnostic, not execution tolerance. Report groups by filing and CIK.",
+    "For CAD rows with rate below 1 show paired local deviations from the same EWC issue under multiplication and division. Show the median absolute deviation and counts >100 bp. For comparison with the prespecified local conversion, repeat the nested medians with direction-normalized rates only where the orientation check is unambiguous. Do not select the orientation based on proximity to EWC.",
+    "Check the first and last accession among CAD rate-below-one records, all such CAD observations in those XMLs. Check every included US filing outside 25 bp, not just the largest. Confirm issuer, dates, units, balance, value, currency and exchange-rate field where present. Do not use any of these findings to backfill missing marks."
+  ],
+  "limits": "Filing offices, custodians and upstream sources may overlap. Public forms may contain inconsistent instructions, errors or valuation points. The calendar or FX direction cannot be inferred solely from agreement. No additional quarter, no invented FX rates and no synthetic trades."
+}
