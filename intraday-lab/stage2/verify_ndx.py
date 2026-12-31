@@ -112,8 +112,107 @@ def costs(r):
     agree([r.spread, r.slip, r.commission, r.regulatory, r.outage_cost, r.pnl],
           [(bid+sale)*half*1e-4, (bid+sale)*slide*1e-4+sale*p*.001,
            commission, reg, sale*.005*r.outage, sell-buy-reg-commission])
-    agree([r.gross_bp, r.net_bp, r.over_qqq_bp],
-          [r.gross*10000/bid, r.pnl*10000/bid, r.net_bp-r.qqq_bp])
+    agree([r.gross_bp, r.net_bp], [r.gross*10000/bid, r.pnl*10000/bid])
+    if hasattr(r, "over_qqq_bp"):
+        agree(r.over_qqq_bp, r.net_bp-r.qqq_bp)
+
+
+def attribution(folder, roster, cohort):
+    a = read(folder/"ndx_prior.csv")
+    paired = read(folder/"ndx_paired.csv").set_index("year", verify_integrity=True)
+    k = ["date", "symbol", "side", "eligible"]
+    db = roster[roster.clock.eq("drop")].set_index(k, verify_integrity=True).sort_index()
+    seen = a.set_index(k, verify_integrity=True).sort_index()
+    pd.testing.assert_index_equal(seen.index, db.index)
+    agree(seen.gross_bp, db.gross_bp)
+    base = cohort[cohort.clock.eq("drop")].set_index("year", verify_integrity=True)
+    assert len(paired) == 15
+    agree(paired.security_bp, base.difference_bp)
+    doubles = {2015: {"LILA", "LILAK"}, 2017: {"DISCA", "DISCK"},
+               2020: {"LBTYA", "LBTYK"}, 2021: {"FOXA", "FOX"}}
+
+    def diff(t, key="gross_bp"):
+        both = t.groupby("side")[key].mean().reindex(["drop", "add"])
+        return both.iloc[0]-both.iloc[1]
+
+    for day, obs in a.groupby("date"):
+        year = int(day[:4])
+        r = paired.loc[year]
+        assert day == r.date
+        assert set(obs.loc[obs.issuer.duplicated(keep=False), "symbol"]) == doubles.get(year, set())
+        common = obs.dropna(subset=["gross_bp", "prior7_bp", "prior14_bp"])
+        assert r.common_add == common.side.eq("add").sum() and r.common_drop == common.side.eq("drop").sum()
+        if not base.at[year, "full"]:
+            assert r.state == "short" and common.empty
+        elif common.side.nunique() == 2:
+            assert r.state == "comparable"
+        else:
+            assert r.state in ("prior_not_full", "not_two_sides")
+        d7, d14 = diff(common, "prior7_bp"), diff(common, "prior14_bp")
+        active = diff(common)
+        firms = obs.groupby(["issuer", "side"], as_index=False).gross_bp.mean().dropna()
+        contrasts = pd.Series([diff(firms.drop(i)) for i in firms.index], dtype=float).dropna()
+        median = obs.groupby("side").gross_bp.median().reindex(["drop", "add"]).to_numpy()
+        assert r.leave_one_n == len(contrasts)
+        agree([r.median_gap_bp, r.issuer_bp, r.leave_one_min_bp, r.eligible_bp, r.common_bp,
+               r.prior7_bp, r.prior14_bp, r.net7_bp, r.net14_bp],
+              [median[0]-median[1], diff(firms), contrasts.min(), diff(obs[obs.eligible.eq(1)]),
+               active, d7, d14, active-d7, active-d14])
+        if obs.gross_bp.isna().any() and np.isfinite(r.security_bp):
+            hypothetical = obs.copy()
+            sign = hypothetical.side.map({"add": 1, "drop": -1})
+            hypothetical["gross_bp"] = hypothetical.gross_bp.fillna(sign*r.missing_tilt_bp)
+            assert hypothetical.gross_bp.notna().all()
+            agree(diff(hypothetical), 0.)
+        else:
+            assert np.isnan(r.missing_tilt_bp)
+
+
+def baskets(folder, roster):
+    d = read(folder/"ndx_baskets.csv")
+    t = read(folder/"ndx_basket_orders.csv.gz")
+    stats = read(folder/"ndx_basket_summary.csv")
+    k = ["date", "basket", "scenario"]
+    assert not d.duplicated(k).any() and not t.duplicated(k+["symbol"]).any()
+    assert len(d) == 3*(14*4+3) and len(stats) == 3*7
+    assert set(d.basket) == {"top_drop", "all_add", "all_drop"}
+    assert set(d.scenario) == {"base", "stress", "stock15", "partial"}
+    db = roster[roster.clock.eq("drop")]
+    assert set(db.date) == set(d.date)
+    assert len(t) == d.plans.sum() and t.reason.eq("filled").equals(t.qty.gt(0))
+    for r in d.itertuples():
+        q = db[db.date.eq(r.date)]
+        if r.basket == "top_drop":
+            eligible = q[q.selected.eq(1)]
+            assert r.seats == 3
+        else:
+            side = r.basket.split("_")[1]
+            eligible = q[q.side.eq(side) & q.eligible.eq(1)]
+            assert r.seats == max(1, len(eligible))
+        ids = eligible.set_index("symbol")
+        book = t[t.date.eq(r.date) & t.basket.eq(r.basket) & t.scenario.eq(r.scenario)]
+        assert set(ids.index) == set(book.symbol) and r.plans == len(ids)
+        assert r.full == q.full.iat[0] and r.filled == book.qty.gt(0).sum() and r.outages == book.outage.sum()
+        for order in book[book.qty.gt(0)].itertuples():
+            assert order.entry_min == ids.at[order.symbol, "entry"] < 385 <= order.exit_min <= 390
+            costs(order)
+            if order.exit_min == 385:
+                agree(order.gross_bp, ids.at[order.symbol, "gross_bp"])
+        agree([r.gross_usd, r.costs_usd, r.net_usd, r.net_bp],
+              [book.gross.sum(), book.fees.sum(), book.pnl.sum(), book.pnl.sum()/3])
+        agree(book.fees, book.gross-book.pnl)
+    assert not stats.duplicated(["period", "basket", "scenario"]).any()
+    for r in stats.itertuples():
+        x = d[d.basket.eq(r.basket) & d.scenario.eq(r.scenario)]
+        x = x[x.date.str.startswith("2026-").eq(r.period == "2026")]
+        full = x[x.full.eq(1)]
+        assert r.batches == len(x) and len(full) == r.comparable and r.active == full.filled.gt(0).sum()
+        assert r.plans == full.plans.sum() and r.orders == full.filled.sum() and r.outages == full.outages.sum()
+        net = full.net_usd.sort_values()/3
+        assert r.positive == net.gt(0).sum()
+        agree([r.mean_gross_bp, r.mean_cost_bp, r.mean_bp, r.median_bp, r.ex_best_bp],
+              [full.gross_usd.mean()/3, full.costs_usd.mean()/3, net.mean(), net.median(), net.iloc[:-1].mean()])
+    print("Checked", len(d), "fixed cash baskets,", len(t), "plans and 15 paired Mondays")
 
 
 def run(root=HOME/"results"):
@@ -178,6 +277,8 @@ def run(root=HOME/"results"):
               [gap.mean(), gap.median(), gap.iloc[:-1].mean()])
     print("Verified", len(roster)//2, "announced changes,", len(dates), "dated observations and",
           len(summary), "annual adjustment paths")
+    attribution(folder, roster, cohort)
+    baskets(folder, roster)
 
 
 if __name__ == "__main__":

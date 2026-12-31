@@ -145,6 +145,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("later.py", "--out", root)
     execute("ndx_io.py", *extra)
     execute("ndx.py", "--out", root)
+    execute("ndx_control.py", "--out", root)
     execute("summer_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("summer.py", "--out", root)
     execute("gap_edges.py", "--out", root)
