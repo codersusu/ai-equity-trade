@@ -1,0 +1,26 @@
+{
+  "follows": "R1-open-filings",
+  "stage": "After schema inspection only. The first quarter file has 38,145 SUBMISSION, 42,020 REPORTINGOWNER and 57,423 NONDERIV_TRANS rows across all forms. Saw DD-MON-YYYY, Boolean encodings, title labels, comma-separated roles sometimes joining Other with no comma and note-ID formats. Did not examine candidate counts, dates by selection, notes, original submissions, issuer aggregation, market-file links or time distributions.",
+  "period": ["2019-10-01","2019-12-31"],
+  "original": "Union of 2019Q4 and 2020Q1 SUBMISSION records with DOCUMENT_TYPE=4 and FILING_DATE in period. Unique accession. Reconcile against EDGAR master 4 by accession and filing date, verify issuer present among the CIKs listed. Retain all original records meeting bulk conditions, count discrepancies. Never use a later amended transaction to change the selection.",
+  "filters": [
+    "All non-derivative transaction lines belonging to the original reports.",
+    "TRANS_FORM_TYPE=4, TRANS_CODE=P, TRANS_ACQUIRED_DISP_CD=A.",
+    "Shares and price positive decimal and EQUITY_SWAP_INVOLVED is 0 or false.",
+    "DIRECT_INDIRECT_OWNERSHIP=D.",
+    "After casefolding and whitespace collapse, exact common stock, common shares, class a common stock, class b common stock, class a common shares or class b common shares. Do not repair title aliases.",
+    "Exactly one reporting-owner row with Officer or Director in its role string. No attempt to infer actual economic interest or affiliation. Count those additionally marked TenPercentOwner. No additional score filters."
+  ],
+  "files": "Report filing, line, issuer and issuer-day counts. For repeated owner and joint-report cases avoid expanding a transaction into multiple owners. An amendment through 2020-03-31 with the same issuer, an overlapping reporting-owner CIK and DATE_OF_ORIG_SUB equal to the original FILING_DATE is a potential link only. Count ambiguous matches. Null original dates do not link.",
+  "timing": "Require earliest and latest qualifying dates within the calendar span and latest <= filing for the main lag sample. Off-session purchases can enter the lag sample and must be counted separately. Define trade-to-open as the number of XNYS dates strictly after the stated purchase day through and including the potential session. Do not count this as an SEC deadline test. Filing-to-review uses the first scheduled review on or after the assumed availability date. The delayed scenario starts at the next XNYS date strictly after the filing day, then applies the same review rule. Compare latest lag 1, <=5 and <=10, median, 90th nearest rank and maximum, plus earliest lag and issuer-review deduplication. No return horizon. Report unique issuers with two or more different reporting owners in the same decision bucket and the difference from counting repeated disclosures. Do not rank any issuer.",
+  "ticker": "Only exact raw symbol after uppercasing and stripping at both edges, on the given filing date. Retain missing, multiple and matching MIDAS Stock rows. No rewriting punctuation, CIK inferred from ticker, use of estimates as facts or extrapolation to the stock pool.",
+  "text": "Normalize whitespace and case. Search the whole report's footnotes plus remarks and separately the footnote IDs explicitly referenced by eligible lines. Match indicators by substring. A term can appear in the context of other transactions, a negation, a sale or a future outcome. These are review queues only. For the targeted audit use the union of private and financing groups in the full report. Never assume unmarked trades are open-market.",
+  "markers": {
+    "private": ["private placement","privately negotiated","private transaction","private purchase","private sale","private offering","non-public","nonpublic","off-market","off market","directly from the issuer"],
+    "financing": ["public offering","registered direct","initial offering","rights offering","subscription","securities purchase agreement","underwritten offering","preferred stock purchase","tender offer","stock purchase plan","employee purchase plan","dividend reinvestment"],
+    "market": ["open market","open-market","on the open","brokerage transaction"],
+    "plan": ["10b5-1","10b5(1)","10b5–1"],
+    "average": ["weighted average","weighted-average","range of prices","multiple transactions"]
+  },
+  "sample": "Use the hash and fixed counts specified in ownership.json. Independent accessions per month, no deduplication by issuer. For targeted reviews include all if fewer than 24 qualify. Preserve ordering, no replacement of missing reports. Check acceptance against filing date, actual NY market close on that day, 17:30, 22:00 and 23:30 local, transaction date, title, direction, price, quantity, ownership type and any disagreement in the covered fields. Check raw notes on the sample for explicit non-secondary and other execution terms. Distinguish hand evidence from string hits and measure what cannot be classified. Predeclare any new reviewer categories before reading original notes. Ordinary public research only. No person names, addresses, prices, positions, individual signals or rankings in outputs."
+}
