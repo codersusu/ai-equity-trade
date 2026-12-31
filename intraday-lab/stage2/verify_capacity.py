@@ -61,7 +61,9 @@ def verify(root):
         for name in names:
             previous = t[t.rule.eq(name)].set_index(ids).sort_index()
             failures = m[m.rule.eq(name)].set_index(ids)
-            plans = previous.index.union(failures.index)
+            assert previous.index.is_unique and failures.index.is_unique
+            assert not len(previous.index.intersection(failures.index))
+            plans = previous.index.union(failures.index).sort_values()
             x = ranked[ranked.window.eq(w) & ranked.rule.eq(name)]
             assert set(x.date).issubset(path.index)
             for mode in rosters:

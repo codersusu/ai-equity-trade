@@ -77,6 +77,15 @@ tbody tr:hover td{background:#eff6f6}
 #singles{padding:19px 20px}
 #singles summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
 #singles p{margin-top:7px}#singles select{width:auto;margin:9px 0 14px;display:inline}
+.audit{padding:18px 20px}
+.audit[hidden]{display:none}
+.audit summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px}
+.audit p{margin-top:8px;max-width:85ch}
+.audit .local{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 14px}
+.audit label{flex:1 1 190px;max-width:360px}
+.audit td:first-child,.audit th:first-child{padding-left:0}
+.audit .hscroll{margin-top:12px}
+@media(max-width:600px){.audit{padding:15px 13px}.audit td:first-child,.audit th:first-child{font-size:13px;white-space:normal;min-width:108px;max-width:121px}}
 #source{border-top:1px solid var(--hair);padding:12px 0 0}#source p{margin:5px 0}
 footer a{display:inline-block;margin:7px 22px 0 0}
 @media(max-width:860px){.filters{grid-template-columns:1fr 1.7fr}.detail{grid-template-columns:1fr;gap:20px}.side{border:none;border-top:1px solid var(--hair);padding:15px 0 0}.statline>div{padding-left:10px}}
@@ -132,6 +141,22 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <div class="hscroll" tabindex="0" aria-label="账户结果表，窄屏可横向滚动"><table id="accounts">
 <thead><tr><th>编号</th><th>规则与资产池</th><th>累计</th><th>年化</th><th>夏普</th><th>最大回撤</th><th>活跃日</th><th>往返</th><th>去五日</th></tr></thead><tbody></tbody></table></div>
 </section>
+<details class="panel audit" id="rosters" hidden><summary>扩大候选池或先筛流动性，结果如何改变？</summary>
+<p class="note">补充检验。每行先在当天可用的名单内重新排名或分配席位，再以独立账户记账。前三列均为基准累计净收益率，后面的列取自这里选择的期间。</p>
+<div class="local"><label>规则<select id="rosterRule"></select></label><label>压力与成交明细的期间<select id="rosterPeriod"></select></label></div>
+<p class="note" id="rosterNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="扩池比较，窄屏可横向滚动"><table id="poolResults">
+<thead><tr><th>名单</th><th>开发</th><th>验证</th><th>留出</th><th>加压</th><th>加压并延迟</th><th>基准去五日</th><th>往返</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
+<p class="note">“往返”和“未确认退出”使用基准费用。若往返为零，账户保留全部现金。事后新增的资产池不能进入主策略筛选。</p>
+</details>
+<details class="panel audit" id="thresholds" hidden><summary>高开与低开信号对参数有多敏感？</summary>
+<p class="note">每行只改一个条件，重新选择前三名。新增与移除均为相对原设定发生改变的订单计划数。最后一列将加压并延迟后的最好五日收益改为零。</p>
+<div class="local"><label>公告策略<select id="edgeRule"></select></label><label>观察期间<select id="edgePeriod"></select></label></div>
+<p class="note" id="edgeNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="相邻参数对照，窄屏可横向滚动"><table id="edgeResults">
+<thead><tr><th>变动项</th><th>基准累计</th><th>加压并延迟</th><th>计划数</th><th>新增</th><th>移除</th><th>再去五日</th></tr></thead><tbody></tbody></table></div>
+<p class="note">这里只检验同一规则在相近参数下的变化。各行共享大量持仓，不能按九次独立验证计算。</p>
+</details>
 <details class="panel" id="singles"><summary>四种规则分别应用到 39 只 ETF 的结果</summary>
 <p class="note">这里有 156 个单标的对照。均按各自 3 万美元基准账户核算，不随上方成本选项改变。训练期按净夏普选一只，名单跨期固定。单标的结果不能事后替换主账户。</p>
 <label>选择规则　<select id="singleRule"><option value="B">三只指数同涨后直接买这一只</option><option value="M">换月</option><option value="V">波动带</option><option value="F">议息前</option></select></label>
@@ -329,6 +354,47 @@ function funds(){
   return "<tr>"+html("td",id)+html("td",selected?"是":"—","primary")+["develop","validate","test"].map(stage=>{const x=db.views[stage]?.single[k].total_pct;return html("td",pct(x),color(x))}).join("")+html("td",pct(a.cagr_pct),color(a.cagr_pct))+html("td",display(a.sharpe))+html("td",a.active)+html("td",pct(a.ex_five_pct),color(a.ex_five_pct))+"</tr>"
  }).join("");
 }
+function auditTables(){
+ const selector=(id,labels,value)=>opts($(id),labels,value);
+ const currency=x=>html("td",pct(x),color(x));
+ const periods={develop:"开发 2015–19",validate:"验证 2020–22",test:"留出 2023–26 Q1"};
+ const tags={"N.up":"披露后高开延续","N.down":"披露后低开修复","N.break":"披露后放量突破","X.sec":"个股开盘突破",B:"首小时共振择强",M:"换月",F:"议息前"};
+ const rosters={"B.3":"核心三只","B.39":"固定 39 只","B.liquid":"核心加滚动前 36","B.all":"核心加全部滚动名单",original:"原申报股池",member:"原池内标普股",outside:"原池内非标普股",thin:"低成交额",union:"成交额两档合并",opening:"只要求开盘历史",capacity:"原池加容量要求",combined:"开盘历史加容量要求"};
+ for(const name of ["M","F"]){
+  Object.assign(rosters,{[name+".core"]:"核心三只",[name+".sector"]:"固定行业九只",[name+".alt3"]:"滚动排名前三",[name+".alt9"]:"滚动排名前九"});
+ }
+ if(db.comparisons&&Object.keys(db.comparisons).length){
+  $("rosters").hidden=false;
+  const keys=Object.keys(db.comparisons);
+  selector("rosterRule",Object.fromEntries(keys.map(k=>[k,tags[k]])),keys.includes("N.up")?"N.up":keys[0]);
+  selector("rosterPeriod",periods,"test");
+  function showPools(){
+   const k=$("rosterRule").value,w=$("rosterPeriod").value;
+   $("rosterNote").textContent=k.length===1?"滚动名单按月重建，按此前交易额排序。首小时择强始终保留三只核心基金。换月与议息前的滚动组只买核心以外的基金。":"原池要求有充分的全天记录且日成交额中位数至少为 2,000 万美元。低成交额组也要求全天记录。只要求开盘历史时，仍须通过原有身份、价格和开盘量价条件。容量要求检查此前五分钟成交量的 1% 能否覆盖 9,000 美元的整股订单。";
+   tableBody("poolResults").innerHTML=Object.entries(db.comparisons[k]).map(([id,z])=>{
+    const r=z[w];
+    return "<tr>"+html("td",rosters[id])+Object.keys(periods).map(p=>currency(z[p][0])).join("")+r.slice(1,4).map(currency).join("")+html("td",r[4])+html("td",r[5])+"</tr>";
+   }).join("");
+  }
+  $("rosterRule").onchange=showPools;$("rosterPeriod").onchange=showPools;showPools();
+ }
+ if(db.edges&&Object.keys(db.edges).length){
+  $("thresholds").hidden=false;
+  selector("edgeRule",{"N.up":tags["N.up"],"N.down":tags["N.down"]},"N.up");
+  selector("edgePeriod",{earlier:"较早 2012–14",...periods,summer:"2026 年 7–8 月",later:"2026 年 9 月至 12 月 22 日"},"test");
+  const labels={original:"原设定",lo1:"跳空下限 1%",lo3:"跳空下限 3%",hi15:"跳空上限 15%",hi25:"跳空上限 25%","vol1.5":"放量 1.5 倍","vol2.5":"放量 2.5 倍","drift-25":"盘初涨幅 > −0.25%",drift25:"盘初涨幅 > 0.25%"};
+  function showEdges(){
+   const k=$("edgeRule").value,w=$("edgePeriod").value;
+   const recent=["summer","later"].includes(w);
+   $("edgeNote").textContent="原设定为"+(k==="N.up"?"向上":"向下")+"跳空 2% 至 20%，放量至少两倍且开盘 15 分钟上涨。"+(recent?"这个短样本使用五分钟数据，09:50 买入，延迟至 09:55，均于 15:55 卖出。":"使用一分钟数据，09:46 买、15:55 卖。延迟后为 09:50 买、15:57 卖。");
+   tableBody("edgeResults").innerHTML=Object.entries(labels).map(([id,n])=>{
+    const r=db.edges[k][id][w];
+    return "<tr>"+html("td",n)+currency(r[3])+currency(r[4])+r.slice(0,3).map(x=>html("td",x)).join("")+currency(r[5])+"</tr>";
+   }).join("");
+  }
+  $("edgeRule").onchange=showEdges;$("edgePeriod").onchange=showEdges;showEdges();
+ }
+}
 function repaint(){
  for(const btn of $("tabs").children)btn.setAttribute("aria-pressed",btn.dataset.key===period);
  const v=current(), cost=scenario();
@@ -355,7 +421,7 @@ $("chart").onpointermove=ev=>{
  const x=(ev.clientX-rect.left)*w/rect.width;
  $("month").value=Math.min(n,Math.max(0,Math.round((x-ll)/(rr-ll)*n)));cursor()
 };
-repaint();
+auditTables();repaint();
 new ResizeObserver(()=>draw()).observe($("chart").parentElement);
 </script>
 </body></html>

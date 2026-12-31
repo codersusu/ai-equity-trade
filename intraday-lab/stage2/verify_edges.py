@@ -75,7 +75,10 @@ def verify(root):
             original = selects(scope, "original")
             t = filled[filled.rule.eq(name)].set_index(ids)
             m = skipped[skipped.rule.eq(name)].set_index(ids)
-            assert t.index.union(m.index).equals(original.index)
+            # With no missed orders pandas preserves signal order on union.
+            # The independent selection is in canonical date/symbol order.
+            assert t.index.is_unique and m.index.is_unique and not len(t.index.intersection(m.index))
+            assert t.index.union(m.index).sort_values().equals(original.index)
             assert (t.event == original.loc[t.index, "accession"]).all()
             for variant in settings:
                 orders = selects(scope, variant)

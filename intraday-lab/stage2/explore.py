@@ -62,6 +62,58 @@ def segment(name):
                 single=values(singles, SINGLE))
 
 
+def comparisons():
+    """Keep the post-selection experiments separate from primary admission."""
+    folder = RESULTS/"test"
+    outputs = {}
+    manifest = (HOME/"results.sha256").read_text()
+
+    def published(name):
+        return "  test/"+name+"_summary.csv\n" in manifest
+
+    def extract(series):
+        table = series.set_index(["window", "scenario"])
+        assert table.index.is_unique
+        rows = {}
+        for stage in STAGES:
+            sub = table.loc[stage]
+            row = sub.loc["base"]
+            values = [float(sub.at[c, "total_pct"]) for c in ("base", "stress", "stress_late")]
+            rows[stage] = [*values, float(row.ex_five_pct), int(row.trades), int(row.unresolved)]
+        return rows
+
+    if published("rolling"):
+        y = pd.read_csv(folder/"rolling_summary.csv")
+        y = y[y.tier.eq("normal")]
+        for name, keys in [("B", ["B.3", "B.39", "B.liquid", "B.all"]),
+                           ("M", ["M.core", "M.alt3", "M.sector", "M.alt9"]),
+                           ("F", ["F.core", "F.alt3", "F.sector", "F.alt9"])]:
+            outputs[name] = {k: extract(y[y.rule.eq(k)]) for k in keys}
+    if published("capacity") and published("rerank"):
+        y = pd.concat([pd.read_csv(folder/f"{stem}_summary.csv") for stem in ("capacity", "rerank")])
+        keys = "original member outside thin union opening capacity combined".split()
+        for name in ("N.up", "N.down", "N.break", "X.sec"):
+            outputs[name] = {k: extract(y[y.rule.eq(name) & y.pool.eq(k)]) for k in keys}
+    return outputs
+
+
+def sensitivity():
+    """Order is fixed in advance. No performance-based sorting or tuning."""
+    if "  test/edges_summary.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    base = pd.read_csv(RESULTS/"test"/"edges_summary.csv")
+    data = {}
+    for (name, variant), t in base.groupby(["rule", "change"], sort=False):
+        table = t.set_index(["window", "scenario"])
+        assert len(t) == 18 and table.index.is_unique
+        data.setdefault(name, {})[variant] = {
+            w: [int(row.signals), int(row.added), int(row.removed), float(row.total_pct),
+                float(table.at[(w, "stress_late"), "total_pct"]),
+                float(table.at[(w, "stress_late"), "ex_five_pct"])]
+            for w, row in table.xs("base", level="scenario").iterrows()}
+    return data
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -70,6 +122,8 @@ def payload(upto=False):
                   pools={name: syms for name, syms in GROUPS.items() if name != "reference"},
                   version="第二阶段" if not upto else "开发和验证预览")
     if not upto:
+        result["comparisons"] = comparisons()
+        result["edges"] = sensitivity()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")
         test = pd.read_csv(src/"inference.csv").query('family == "primary"').set_index("rule")
