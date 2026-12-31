@@ -152,6 +152,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("opening_capacity.py", "--out", root)
     if (HOME/"filing_days.csv.gz").exists():
         execute("availability.py", "--out", root)
+    if (HOME/"filing_exceptions.csv").exists():
+        execute("filing_exceptions.py", "--out", root)
     execute("dollar_cross.py", "--out", root)
     execute("joint_pressure.py", "--out", root)
     execute("resolution.py", "--out", root)
@@ -202,6 +204,8 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_capacity.py", "--out", root)
     if (HOME/"filing_days.csv.gz").exists():
         execute("verify_availability.py", "--out", root)
+    if (HOME/"filing_exceptions.csv").exists():
+        execute("filing_exceptions.py", "--out", root, "--verify")
     execute("verify_resolution.py", "--out", root)
     execute("verify_material.py", "--out", root)
     execute("verify_ndx.py", "--out", root)
@@ -302,6 +306,8 @@ def main():
         execute("verify_capacity.py")
         if (HOME/"filing_days.csv.gz").exists():
             execute("verify_availability.py")
+        if (HOME/"filing_exceptions.csv").exists():
+            execute("filing_exceptions.py", "--verify")
         execute("verify_resolution.py")
         execute("verify_material.py")
         execute("verify_ndx.py")
