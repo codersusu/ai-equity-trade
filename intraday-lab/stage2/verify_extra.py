@@ -461,6 +461,84 @@ def check_missing_exits(root):
     print("Verified", len(main), "unconfirmed exits and overnight risk observations")
 
 
+def check_venues(root):
+    """Match wide-facility subsets to original clocks and released holdings."""
+    f = root/"test"
+    raw = read(HOME/"venue_inputs.csv").set_index("file")
+    sizes = read(HOME/"venue_sources.csv").set_index("file")
+    assert len(raw) == len(sizes) == 77 and raw.index.is_unique
+    pd.testing.assert_frame_equal(raw[sizes.columns].sort_index(), sizes.sort_index())
+    assert raw.groupby("month").size().eq(7).all()
+    assert raw.groupby("month").center.nunique().eq(4).all()
+    assert (raw.minutes <= raw.matches).all() and (raw.matches <= raw.rows).all()
+    n = raw[raw.center.eq("N")]
+    earlier = read(HOME.parent/"print_inputs.csv").set_index("file")
+    pd.testing.assert_series_equal(n.sha256, earlier.loc[n.index, "sha256"])
+    summary = read(f/"venues_coverage.csv")
+    assert (summary.seen <= summary.possible).all()
+    assert (summary.in_12 <= summary.seen).all() and (summary.two_venues <= summary.seen).all()
+    assert (summary.seen >= summary.ny.fillna(0)).all()
+    funds = read(f/"venues_funds.csv.gz")
+    ids = ["period", "rule", "signal", "timing"]
+    fields = ["rule", "date", "symbol"]
+    assert not funds.duplicated([*ids, "date", "symbol"]).any()
+    assert set(funds.timing) == {"ny", "pooled", "later"}
+    assert funds.groupby([*fields, "signal"]).size().eq(3).all()
+    assert funds.gross_bp.notna().eq(funds.entry.eq(1) & funds.exit.eq(1)).all()
+    payable = funds.gross_bp.notna() & funds.reference.eq(1)
+    assert funds.net_bp.notna().equals(payable)
+    assert (funds.loc[payable, "net_bp"] < funds.loc[payable, "gross_bp"]).all()
+    assert (funds.loc[payable, "stress_bp"] < funds.loc[payable, "net_bp"]).all()
+    assert (funds.loc[payable, "size_observed"] >= funds.loc[payable, "size_12"]).all()
+    join_keys = [*fields, "signal"]
+    cur = funds[funds.timing.eq("ny")].set_index(join_keys).sort_index()
+    more = funds[funds.timing.eq("pooled")].set_index(join_keys).sort_index()
+    assert cur.index.equals(more.index)
+    assert (more.entry >= cur.entry).all() and (more.exit >= cur.exit).all()
+    assert (more.wait_in.fillna(60) <= cur.wait_in.fillna(60)).all()
+    assert (more.wait_out.fillna(60) <= cur.wait_out.fillna(60)).all()
+    # The original one-facility exercise used hourly B, NY H.fed and
+    # calendar M/F. All original 2026 intended legs must still be there.
+    former = read(f/"extension_events.csv.gz")
+    former = former[former.date.ge("2026-01-01")].set_index(fields).sort_index()
+    same = cur[cur.index.get_level_values("signal") != "pooled"].droplevel("signal").sort_index()
+    assert same.index.equals(former.index)
+    agree(same.gross_bp, former.trf_bp)
+    out = read(f/"venues_summary.csv").set_index(ids)
+    assert len(out) == funds.groupby(ids).ngroups
+    for key, t in funds.groupby(ids):
+        row = out.loc[key]
+        full = t.groupby("date").net_bp.apply(lambda s: s.mean() if s.notna().all() else np.nan).dropna()
+        agree([len(t), t.gross_bp.count(), t.net_bp.count(), len(full), full.mean(),
+               t.size_observed.sum(), t.size_12.sum(), (full > 0).sum()],
+              [row.legs, row.seen, row.matched_qty, row.all_priced, row.net_full_bp,
+               row.size_met, row.size_12, row.net_wins])
+        agree(row.net_ex_best_bp, full.sort_values().iloc[:-1].mean())
+    replacements = read(f/"venues_replacements.csv.gz")
+    old = read(HOME.parent/"results/orders.csv")
+    reference = read(f/"test/trades.csv.gz")
+    for scope, positions in [("primary", reference[reference.date.ge("2026-01-01")]),
+                             ("legacy", old[old.date.ge("2026-04-01") & old.rule.eq("C.X")])]:
+        z = replacements[replacements.scope.eq(scope)].set_index(fields).sort_index()
+        p = positions.set_index(fields).sort_index()
+        assert z.index.equals(p.index)
+        agree(z.original_gross_bp, p.gross_bp)
+        agree(z.original_net_bp, p.net_bp)
+        agree(z.outage, p.outage)
+    for suffix in ["orders", "by_month"]:
+        keys = ["scope", "rule", "outage"]+(["month"] if suffix == "by_month" else [])
+        results = read(f/f"venues_{suffix}.csv").set_index(keys)
+        assert len(results) == replacements.groupby(keys).ngroups
+        for key, t in replacements.groupby(keys):
+            row = results.loc[key]
+            gap = (t.gross_bp-t.original_gross_bp).dropna()
+            agree([row.orders, row.seen, row.median_abs_bp, row.p90_abs_bp,
+                   row.prior_matched_bp, row.reprice_matched_bp, row.size_met],
+                  [len(t), len(gap), gap.abs().median(), gap.abs().quantile(.90),
+                   t.loc[gap.index, "original_net_bp"].mean(), t.net_bp.mean(), t.size_observed.sum()])
+    print("Verified four-facility coverage, prices and eligible matched subsets")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -474,6 +552,7 @@ def verify(root):
     check_group_tests(root)
     check_index(root)
     check_missing_exits(root)
+    check_venues(root)
 
 
 if __name__ == "__main__":

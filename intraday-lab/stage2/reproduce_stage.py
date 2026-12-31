@@ -122,6 +122,9 @@ def supplements(root, download, workers, reuse_prints):
     execute("finra_check.py", "--out", root, "--workers", min(workers, 2),
             *(["--resume"] if reuse_prints else []), *extra)
     execute("exit_risk.py", "--out", root, *(["--resume"] if reuse_prints else []), *extra)
+    execute("venue_data.py", "--out", root, "--workers", min(workers, 2),
+            *(["--resume"] if reuse_prints else []), *extra)
+    execute("venue_check.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
