@@ -25,6 +25,7 @@
 | [为什么从小账户开始](RESULTS.md#把整股约束放回-21-个历史截面) | 若本金为 1,000 美元，分 30 份且每份不超配，在 2000–2020 年 SPY 的 21 个 9 月底持仓截面中，35.8% 到 87.7% 的记录连一股也放不下。选股规则与账户可实现性需要分开评估 |
 | [欧洲能用免费名册建股票池吗](RESULTS.md#欧洲监管名册能否重建当时可交易的股票) | 适合检查证券身份。英、法、德的 221 只证券会对应 10,019 行场所记录。212 个可配对的 2018 年日均成交额全都出现过修订。需保留每个历史版本，另找当地成交资料 |
 | [换仓在海外多花多少税](RESULTS.md#相同换仓次数的交易税) | 固定每次换掉本金的 16%，英国应税电子购股、1 万美元本金，按 2019 规则每年 4 次约扣本金 0.32%，52 次约扣 4.16%。合资格 ETF 份额有不同待遇 |
+| [花卖款买新股能赶在下次检查前吗](RESULTS.md#卖出以后还有几次开盘可以买入) | 假设卖出后等交收日结束才用钱。922 个历史周区间中有 125 个来不及，都在 T+3 时期。209 个月区间都有至少 3 次机会。不能照搬到今天的 T+1 |
 | [每天观察会不会经常换仓](RESULTS.md#现成的趋势基金能替个人账户估算换手吗) | 日均线基金 PTLC 曾连续两个财年报告保持股票配置。另一年虽转到全短债，报告换手率却只有 5%。须查实际买卖和计量口径 |
 | [一天检查一次能避开数据错漏吗](RESULTS.md#换一个历史文件会发生什么) | 即使只在月末复核，SPY 两版样例中也有 37 / 241 组收盘或次日开盘相差至少 5 bp。缺失的 QQQQ 日线在五个不同历史版本中都没找到 |
 | [整股也要核对零股规则吗](RESULTS.md#一万美元的开盘委托有多大) | 以 1 万美元全额买入 SPY 的静态预算为例，256 次有前收盘的月度检查中有 235 次只能买到 1–99 股。早期即可交易一股，能否按开盘价买到另需核查 |
@@ -112,6 +113,18 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 - [市场时钟](audit/calendars.py)、[复核频率](audit/cadence.py)、[跨市场开盘](audit/overseas.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[日线版本](audit/vintage_prices.py)、[旧代码与交割前收](audit/archive_closes.py)、[异常时段](audit/stress.py)、[趋势产品](audit/trend_fund.py)、[基金财年与分红应收](audit/distributions.py)、[净值核算](audit/nav_check.py)、[两只基准的年度回报](audit/benchmark_reports.py)与[独立应收账](audit/nav_boundary.py)、[自然年复核](audit/calendar_nav.py)、[交易和结算日期](audit/settlement.py)、[短债报价与到期](audit/bills.py)、[财报与退市](audit/filings.py)、[盈利字段](audit/profitability.py)及[原报复查](audit/profit_review.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[退出条款](audit/exit_terms.py)与[重整核对](audit/reorganization.py)、[基金持仓](audit/holdings.py)、[年报、份额及同日估值](audit/fund_accounts.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[两只同指数 ETF 的单位对照](audit/fund_units.py)、[动量基金历史与佣金](audit/fund_benchmarks.py)、[动量与 AI 基金持仓](audit/momentum_holdings.py)、[八市场申报比较](audit/international.py)、[欧洲市场代码与修订](audit/europe.py)、[汇率与委托](audit/currency.py)、[交易税算例](audit/purchase_tax.py)、[日本整手](audit/japan.py)与[零股](audit/odd_lots.py)、[动量研究组合分解](audit/factor_audit.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
 
 **独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 572 项。合计 637 项中 634 项逐字节相同。美联储 2019-11-25、2019-12-02 与 2019-12-23 三份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
+
+### 卖款能否赶上下次检查
+
+可选。使用[同一日历与交割文件](DATA.md#卖出到买入的日期检验)，另取约 313 MB。首次可仅用下面两条命令获得这项检查所需的资料。先核对来源的使用条件，保留出处和声明。全程串行，不与其他下载任务并行。后续只运行第三条命令。
+
+```bash
+.venv/bin/python -m audit.inventory --only settlement_clock --fetch-shared
+.venv/bin/python -m audit.settlement_clock --fetch
+.venv/bin/python -m audit.settlement_clock
+```
+
+[结果与限定](RESULTS.md#卖出以后还有几次开盘可以买入)仅用于说明日、周、月检查之间的时间差。账户实际到账、下单截止和个股能否成交都要另行验证。
 
 ### 基金份额和分派时间
 

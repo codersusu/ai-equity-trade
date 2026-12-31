@@ -1,0 +1,2556 @@
+{
+  "archives": {
+    "archives": 322,
+    "deduplicated_rows": 21602336,
+    "duplicate_rows": 2826,
+    "extra_separator_rows": 181,
+    "members": 364,
+    "rows": 21605162,
+    "without_trailer": 10
+  },
+  "attribution": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org. The Effective Federal Funds Rate is subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication of the Effective Federal Funds Rate by AI Equity Trade, does not sanction or endorse any particular republication, and has no liability for your use. Only the effective dates are used here. All comparisons are the project's own.",
+  "checks": {
+    "bank_vs_cns": {
+      "common": 4445,
+      "only_first": [
+        "2004-04-09",
+        "2004-08-09",
+        "2004-11-03",
+        "2004-11-04",
+        "2004-12-24",
+        "2005-03-25",
+        "2006-04-14",
+        "2006-12-26",
+        "2007-04-06",
+        "2008-03-21",
+        "2009-04-10",
+        "2009-07-03",
+        "2010-04-02",
+        "2010-12-24",
+        "2011-04-22",
+        "2012-04-06",
+        "2013-03-29",
+        "2014-04-18",
+        "2015-04-03",
+        "2015-07-03",
+        "2016-03-25",
+        "2017-04-14",
+        "2018-03-30",
+        "2019-04-19",
+        "2020-04-10",
+        "2020-07-03",
+        "2021-04-02",
+        "2021-12-24"
+      ],
+      "only_second": []
+    },
+    "bank_vs_stock": {
+      "common": 4444,
+      "only_first": [
+        "2004-04-09",
+        "2004-06-11",
+        "2004-12-24",
+        "2005-03-25",
+        "2006-04-14",
+        "2007-01-02",
+        "2007-04-06",
+        "2008-03-21",
+        "2009-04-10",
+        "2009-07-03",
+        "2010-04-02",
+        "2010-12-24",
+        "2011-04-22",
+        "2012-04-06",
+        "2012-10-29",
+        "2012-10-30",
+        "2013-03-29",
+        "2014-04-18",
+        "2015-04-03",
+        "2015-07-03",
+        "2016-03-25",
+        "2017-04-14",
+        "2018-03-30",
+        "2018-12-05",
+        "2019-04-19",
+        "2020-04-10",
+        "2020-07-03",
+        "2021-04-02",
+        "2021-12-24"
+      ],
+      "only_second": [
+        "2004-10-11",
+        "2004-11-11",
+        "2005-10-10",
+        "2005-11-11",
+        "2006-10-09",
+        "2007-10-08",
+        "2007-11-12",
+        "2008-10-13",
+        "2008-11-11",
+        "2009-10-12",
+        "2009-11-11",
+        "2010-10-11",
+        "2010-11-11",
+        "2011-10-10",
+        "2011-11-11",
+        "2012-10-08",
+        "2012-11-12",
+        "2013-10-14",
+        "2013-11-11",
+        "2014-10-13",
+        "2014-11-11",
+        "2015-10-12",
+        "2015-11-11",
+        "2016-10-10",
+        "2016-11-11",
+        "2017-10-09",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-10-11",
+        "2021-11-11"
+      ]
+    },
+    "before_first_label": {
+      "daily": 54,
+      "month_end": 3,
+      "week_end": 11
+    },
+    "collisions": {
+      "naive": {
+        "2017-09-07": [
+          "2017-09-01",
+          "2017-09-05"
+        ]
+      },
+      "observed": {
+        "2004-10-14": [
+          "2004-10-08",
+          "2004-10-11"
+        ],
+        "2004-11-16": [
+          "2004-11-10",
+          "2004-11-11"
+        ],
+        "2005-10-13": [
+          "2005-10-07",
+          "2005-10-10"
+        ],
+        "2005-11-16": [
+          "2005-11-10",
+          "2005-11-11"
+        ],
+        "2006-10-12": [
+          "2006-10-06",
+          "2006-10-09"
+        ],
+        "2007-10-11": [
+          "2007-10-05",
+          "2007-10-08"
+        ],
+        "2007-11-15": [
+          "2007-11-09",
+          "2007-11-12"
+        ],
+        "2008-10-16": [
+          "2008-10-10",
+          "2008-10-13"
+        ],
+        "2008-11-14": [
+          "2008-11-10",
+          "2008-11-11"
+        ],
+        "2009-10-15": [
+          "2009-10-09",
+          "2009-10-12"
+        ],
+        "2009-11-16": [
+          "2009-11-10",
+          "2009-11-11"
+        ],
+        "2010-10-14": [
+          "2010-10-08",
+          "2010-10-11"
+        ],
+        "2010-11-16": [
+          "2010-11-10",
+          "2010-11-11"
+        ],
+        "2011-10-13": [
+          "2011-10-07",
+          "2011-10-10"
+        ],
+        "2011-11-16": [
+          "2011-11-10",
+          "2011-11-11"
+        ],
+        "2012-10-11": [
+          "2012-10-05",
+          "2012-10-08"
+        ],
+        "2012-11-15": [
+          "2012-11-09",
+          "2012-11-12"
+        ],
+        "2013-10-17": [
+          "2013-10-11",
+          "2013-10-14"
+        ],
+        "2013-11-14": [
+          "2013-11-08",
+          "2013-11-11"
+        ],
+        "2014-10-16": [
+          "2014-10-10",
+          "2014-10-13"
+        ],
+        "2014-11-14": [
+          "2014-11-10",
+          "2014-11-11"
+        ],
+        "2015-10-15": [
+          "2015-10-09",
+          "2015-10-12"
+        ],
+        "2015-11-16": [
+          "2015-11-10",
+          "2015-11-11"
+        ],
+        "2016-10-13": [
+          "2016-10-07",
+          "2016-10-10"
+        ],
+        "2016-11-16": [
+          "2016-11-10",
+          "2016-11-11"
+        ],
+        "2017-09-07": [
+          "2017-09-01",
+          "2017-09-05"
+        ],
+        "2017-10-11": [
+          "2017-10-06",
+          "2017-10-09"
+        ],
+        "2018-10-10": [
+          "2018-10-05",
+          "2018-10-08"
+        ],
+        "2018-11-14": [
+          "2018-11-09",
+          "2018-11-12"
+        ],
+        "2019-10-16": [
+          "2019-10-11",
+          "2019-10-14"
+        ],
+        "2019-11-13": [
+          "2019-11-08",
+          "2019-11-11"
+        ],
+        "2020-10-14": [
+          "2020-10-09",
+          "2020-10-12"
+        ],
+        "2020-11-13": [
+          "2020-11-10",
+          "2020-11-11"
+        ],
+        "2021-10-13": [
+          "2021-10-08",
+          "2021-10-11"
+        ],
+        "2021-11-15": [
+          "2021-11-10",
+          "2021-11-11"
+        ]
+      }
+    },
+    "diagnostic_vs_cns": {
+      "common": 4445,
+      "only_first": [
+        "2004-08-09",
+        "2004-11-03",
+        "2004-11-04",
+        "2006-12-26"
+      ],
+      "only_second": []
+    },
+    "excluded_dates": [
+      "2004-08-09",
+      "2004-11-03",
+      "2004-11-04",
+      "2006-12-26"
+    ],
+    "labels": {
+      "bank": 4473,
+      "cns": 4445,
+      "stock": 4478
+    },
+    "long_gaps_over_four_calendar_days": [
+      [
+        "2006-12-22",
+        "2006-12-27"
+      ]
+    ],
+    "sale_funding": {
+      "daily": {
+        "T2": {
+          "after_end_of_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 1,
+            "buy_gap": 0,
+            "delay": {
+              "2": 2,
+              "3": 1067,
+              "4": 18
+            },
+            "first_opportunities": 1087,
+            "naive": {
+              "0": 1087
+            },
+            "no_buy_date": 1,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 1087
+            },
+            "paired": 1087,
+            "shift": {
+              "-1": 2,
+              "0": 1067,
+              "1": 18
+            },
+            "transitions": {
+              "0_to_0": 1087
+            }
+          },
+          "all": 1090,
+          "by_open_on_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "1": 1,
+              "2": 1069,
+              "3": 18
+            },
+            "first_opportunities": 1088,
+            "naive": {
+              "0": 1088
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 1088
+            },
+            "paired": 1088,
+            "shift": {
+              "-1": 1,
+              "0": 1069,
+              "1": 18
+            },
+            "transitions": {
+              "0_to_0": 1088
+            }
+          },
+          "date_censored": 2,
+          "date_comparable": 1088,
+          "date_earlier": 2,
+          "date_equal": 1068,
+          "date_later": 18,
+          "maturity_end": 2,
+          "maturity_gap": 0,
+          "sale_in_gap": 0
+        },
+        "T3": {
+          "after_end_of_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 3,
+            "delay": {
+              "2": 2,
+              "3": 7,
+              "4": 3288,
+              "5": 75
+            },
+            "first_opportunities": 3372,
+            "naive": {
+              "0": 3372
+            },
+            "no_buy_date": 3,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 3372
+            },
+            "paired": 3372,
+            "shift": {
+              "-1": 7,
+              "-2": 2,
+              "0": 3288,
+              "1": 75
+            },
+            "transitions": {
+              "0_to_0": 3372
+            }
+          },
+          "all": 3388,
+          "by_open_on_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "1": 1,
+              "2": 5,
+              "3": 3294,
+              "4": 75
+            },
+            "first_opportunities": 3375,
+            "naive": {
+              "0": 3375
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 3375
+            },
+            "paired": 3375,
+            "shift": {
+              "-1": 5,
+              "-2": 1,
+              "0": 3294,
+              "1": 75
+            },
+            "transitions": {
+              "0_to_0": 3375
+            }
+          },
+          "date_censored": 13,
+          "date_comparable": 3375,
+          "date_earlier": 9,
+          "date_equal": 3291,
+          "date_later": 75,
+          "maturity_end": 0,
+          "maturity_gap": 9,
+          "sale_in_gap": 4
+        },
+        "all": {
+          "after_end_of_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 1,
+            "buy_gap": 3,
+            "delay": {
+              "2": 4,
+              "3": 1074,
+              "4": 3306,
+              "5": 75
+            },
+            "first_opportunities": 4459,
+            "naive": {
+              "0": 4459
+            },
+            "no_buy_date": 4,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 4459
+            },
+            "paired": 4459,
+            "shift": {
+              "-1": 9,
+              "-2": 2,
+              "0": 4355,
+              "1": 93
+            },
+            "transitions": {
+              "0_to_0": 4459
+            }
+          },
+          "all": 4478,
+          "by_open_on_date": {
+            "anchor_end": 0,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "1": 2,
+              "2": 1074,
+              "3": 3312,
+              "4": 75
+            },
+            "first_opportunities": 4463,
+            "naive": {
+              "0": 4463
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 0,
+            "observed": {
+              "0": 4463
+            },
+            "paired": 4463,
+            "shift": {
+              "-1": 6,
+              "-2": 1,
+              "0": 4363,
+              "1": 93
+            },
+            "transitions": {
+              "0_to_0": 4463
+            }
+          },
+          "date_censored": 15,
+          "date_comparable": 4463,
+          "date_earlier": 11,
+          "date_equal": 4359,
+          "date_later": 93,
+          "maturity_end": 2,
+          "maturity_gap": 9,
+          "sale_in_gap": 4
+        }
+      },
+      "month_end": {
+        "T2": {
+          "after_end_of_date": {
+            "anchor_end": 1,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 1,
+              "3": 50
+            },
+            "first_opportunities": 51,
+            "naive": {
+              "3": 50
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 1,
+            "observed": {
+              "3": 50
+            },
+            "paired": 50,
+            "shift": {
+              "-1": 1,
+              "0": 50
+            },
+            "transitions": {
+              "3_to_3": 50
+            }
+          },
+          "all": 51,
+          "by_open_on_date": {
+            "anchor_end": 1,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 51
+            },
+            "first_opportunities": 51,
+            "naive": {
+              "3": 50
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 1,
+            "observed": {
+              "3": 50
+            },
+            "paired": 50,
+            "shift": {
+              "0": 51
+            },
+            "transitions": {
+              "3_to_3": 50
+            }
+          },
+          "date_censored": 0,
+          "date_comparable": 51,
+          "date_earlier": 1,
+          "date_equal": 50,
+          "date_later": 0,
+          "maturity_end": 0,
+          "maturity_gap": 0,
+          "sale_in_gap": 0
+        },
+        "T3": {
+          "after_end_of_date": {
+            "anchor_end": 0,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "4": 161
+            },
+            "first_opportunities": 161,
+            "naive": {
+              "3": 159
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 2,
+            "observed": {
+              "3": 159
+            },
+            "paired": 159,
+            "shift": {
+              "0": 161
+            },
+            "transitions": {
+              "3_to_3": 159
+            }
+          },
+          "all": 162,
+          "by_open_on_date": {
+            "anchor_end": 0,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "3": 161
+            },
+            "first_opportunities": 161,
+            "naive": {
+              "3": 159
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 2,
+            "observed": {
+              "3": 159
+            },
+            "paired": 159,
+            "shift": {
+              "0": 161
+            },
+            "transitions": {
+              "3_to_3": 159
+            }
+          },
+          "date_censored": 1,
+          "date_comparable": 161,
+          "date_earlier": 0,
+          "date_equal": 161,
+          "date_later": 0,
+          "maturity_end": 0,
+          "maturity_gap": 1,
+          "sale_in_gap": 0
+        },
+        "all": {
+          "after_end_of_date": {
+            "anchor_end": 1,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 1,
+              "3": 50,
+              "4": 161
+            },
+            "first_opportunities": 212,
+            "naive": {
+              "3": 209
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 3,
+            "observed": {
+              "3": 209
+            },
+            "paired": 209,
+            "shift": {
+              "-1": 1,
+              "0": 211
+            },
+            "transitions": {
+              "3_to_3": 209
+            }
+          },
+          "all": 213,
+          "by_open_on_date": {
+            "anchor_end": 1,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 51,
+              "3": 161
+            },
+            "first_opportunities": 212,
+            "naive": {
+              "3": 209
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 3,
+            "observed": {
+              "3": 209
+            },
+            "paired": 209,
+            "shift": {
+              "0": 212
+            },
+            "transitions": {
+              "3_to_3": 209
+            }
+          },
+          "date_censored": 1,
+          "date_comparable": 212,
+          "date_earlier": 1,
+          "date_equal": 211,
+          "date_later": 0,
+          "maturity_end": 0,
+          "maturity_gap": 1,
+          "sale_in_gap": 0
+        }
+      },
+      "week_end": {
+        "T2": {
+          "after_end_of_date": {
+            "anchor_end": 1,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 1,
+              "3": 224,
+              "4": 1
+            },
+            "first_opportunities": 226,
+            "naive": {
+              "1": 40,
+              "2": 185
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 1,
+            "observed": {
+              "1": 40,
+              "2": 185
+            },
+            "paired": 225,
+            "shift": {
+              "-1": 1,
+              "0": 224,
+              "1": 1
+            },
+            "transitions": {
+              "1_to_1": 39,
+              "1_to_2": 1,
+              "2_to_1": 1,
+              "2_to_2": 184
+            }
+          },
+          "all": 226,
+          "by_open_on_date": {
+            "anchor_end": 1,
+            "anchor_gap": 0,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 225,
+              "3": 1
+            },
+            "first_opportunities": 226,
+            "naive": {
+              "2": 40,
+              "3": 185
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 1,
+            "observed": {
+              "2": 41,
+              "3": 184
+            },
+            "paired": 225,
+            "shift": {
+              "0": 225,
+              "1": 1
+            },
+            "transitions": {
+              "2_to_2": 40,
+              "3_to_2": 1,
+              "3_to_3": 184
+            }
+          },
+          "date_censored": 0,
+          "date_comparable": 226,
+          "date_earlier": 1,
+          "date_equal": 224,
+          "date_later": 1,
+          "maturity_end": 0,
+          "maturity_gap": 0,
+          "sale_in_gap": 0
+        },
+        "T3": {
+          "after_end_of_date": {
+            "anchor_end": 0,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "4": 693,
+              "5": 6
+            },
+            "first_opportunities": 699,
+            "naive": {
+              "0": 119,
+              "1": 578
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 2,
+            "observed": {
+              "0": 125,
+              "1": 572
+            },
+            "paired": 697,
+            "shift": {
+              "0": 693,
+              "1": 6
+            },
+            "transitions": {
+              "0_to_0": 119,
+              "1_to_0": 6,
+              "1_to_1": 572
+            }
+          },
+          "all": 702,
+          "by_open_on_date": {
+            "anchor_end": 0,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "3": 693,
+              "4": 6
+            },
+            "first_opportunities": 699,
+            "naive": {
+              "0": 2,
+              "1": 117,
+              "2": 578
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 2,
+            "observed": {
+              "0": 2,
+              "1": 123,
+              "2": 572
+            },
+            "paired": 697,
+            "shift": {
+              "0": 693,
+              "1": 6
+            },
+            "transitions": {
+              "0_to_0": 2,
+              "1_to_1": 117,
+              "2_to_1": 6,
+              "2_to_2": 572
+            }
+          },
+          "date_censored": 3,
+          "date_comparable": 699,
+          "date_earlier": 0,
+          "date_equal": 693,
+          "date_later": 6,
+          "maturity_end": 0,
+          "maturity_gap": 1,
+          "sale_in_gap": 2
+        },
+        "all": {
+          "after_end_of_date": {
+            "anchor_end": 1,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 1,
+              "3": 224,
+              "4": 694,
+              "5": 6
+            },
+            "first_opportunities": 925,
+            "naive": {
+              "0": 119,
+              "1": 618,
+              "2": 185
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 3,
+            "observed": {
+              "0": 125,
+              "1": 612,
+              "2": 185
+            },
+            "paired": 922,
+            "shift": {
+              "-1": 1,
+              "0": 917,
+              "1": 7
+            },
+            "transitions": {
+              "0_to_0": 119,
+              "1_to_0": 6,
+              "1_to_1": 611,
+              "1_to_2": 1,
+              "2_to_1": 1,
+              "2_to_2": 184
+            }
+          },
+          "all": 928,
+          "by_open_on_date": {
+            "anchor_end": 1,
+            "anchor_gap": 2,
+            "buy_end": 0,
+            "buy_gap": 0,
+            "delay": {
+              "2": 225,
+              "3": 694,
+              "4": 6
+            },
+            "first_opportunities": 925,
+            "naive": {
+              "0": 2,
+              "1": 117,
+              "2": 618,
+              "3": 185
+            },
+            "no_buy_date": 0,
+            "no_next_anchor": 3,
+            "observed": {
+              "0": 2,
+              "1": 123,
+              "2": 613,
+              "3": 184
+            },
+            "paired": 922,
+            "shift": {
+              "0": 918,
+              "1": 7
+            },
+            "transitions": {
+              "0_to_0": 2,
+              "1_to_1": 117,
+              "2_to_1": 6,
+              "2_to_2": 612,
+              "3_to_2": 1,
+              "3_to_3": 184
+            }
+          },
+          "date_censored": 3,
+          "date_comparable": 925,
+          "date_earlier": 1,
+          "date_equal": 917,
+          "date_later": 7,
+          "maturity_end": 0,
+          "maturity_gap": 1,
+          "sale_in_gap": 2
+        }
+      }
+    },
+    "stock_intersect_bank_vs_cns": {
+      "common": 4440,
+      "only_first": [
+        "2004-08-09",
+        "2004-11-03",
+        "2004-11-04",
+        "2006-12-26"
+      ],
+      "only_second": [
+        "2004-06-11",
+        "2007-01-02",
+        "2012-10-29",
+        "2012-10-30",
+        "2018-12-05"
+      ]
+    },
+    "stock_vs_cns": {
+      "common": 4440,
+      "only_first": [
+        "2004-08-09",
+        "2004-10-11",
+        "2004-11-03",
+        "2004-11-04",
+        "2004-11-11",
+        "2005-10-10",
+        "2005-11-11",
+        "2006-10-09",
+        "2006-12-26",
+        "2007-10-08",
+        "2007-11-12",
+        "2008-10-13",
+        "2008-11-11",
+        "2009-10-12",
+        "2009-11-11",
+        "2010-10-11",
+        "2010-11-11",
+        "2011-10-10",
+        "2011-11-11",
+        "2012-10-08",
+        "2012-11-12",
+        "2013-10-14",
+        "2013-11-11",
+        "2014-10-13",
+        "2014-11-11",
+        "2015-10-12",
+        "2015-11-11",
+        "2016-10-10",
+        "2016-11-11",
+        "2017-10-09",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-10-11",
+        "2021-11-11"
+      ],
+      "only_second": [
+        "2004-06-11",
+        "2007-01-02",
+        "2012-10-29",
+        "2012-10-30",
+        "2018-12-05"
+      ]
+    }
+  },
+  "coverage_sha256": "80d39034ad33ca8b44e8c3bb54aba15060e21157ada0f8798219c5f3f388d7fe",
+  "gaps_sha256": "d594b4b2ce5edf49ec3cc7d00000aba1b8a3fcb200981c68f37514ba961b1fb1",
+  "plan_sha256": "62e8df292ee9b2b6f6970c55d171d23bc7aae184b2bc3ad678e58ed228370560",
+  "primary_sha256": {
+    "cal_XNYS": "5f91ec537dd8672130d41f2796a194f5b2c1733dfe79191af8593d80600fb3cc",
+    "cns_2004q4": "a5eadd73fd41d62dd2d43c68825c2d3e0f5cca912dc3673d58d59e4707e61169",
+    "cns_201103a": "8de092608c1f1bbb04810fb3aea3a6c9884caf1f5c83c40d31d77c23f8f1da9f",
+    "cns_201103b": "671505601f192c466db5499ce994bd3864094ef98f8b38b8aad6e7727ca52b62",
+    "cns_201201b": "c24d0f3d161f46dcf03cf371f4cafc5a71d0b65306f31612f825f3304fad323b",
+    "cns_201202a": "bea020223830d955c1f95c44b92dc05d579c2233cb886873d0eac243d6207034",
+    "cns_201204a": "9fed6988b52d0521cfb0959f56ae20c33b4042185e78bf499124cc73cae0b851",
+    "cns_201210b": "fd9f62af4c8f4c494876c7356a7ee3fffea41d9b4913359c3b47e1ce41ac18df",
+    "cns_201211a": "bdb1a7afdf95882e75e1c1bac2c3e422943e30bc22120fa23d02bc029c81024f",
+    "cns_201311a": "9f4c9733004c6c2561f6cdf3aa42ab81eb9dccd698993995d5d814992eca62a5",
+    "cns_201404b": "5694873211774be4eb021c3cbdfe56411a3e65eae2ecc711e98184c5da0071fa",
+    "cns_201411a": "3af88b1f7c28766bbd564f35bb1ea488cdbe84aa7e56a89aa2049c986640b9a6",
+    "cns_201504a": "d7b4b89ecb6cf7ba1b6c5a3cabe16444a8f6c4fa17fe30a4cb9108c6e9718c88",
+    "cns_201511a": "910529662056fb1750a8d0b69ce7fa8b430e48886c8a38909ddfa2856b619510",
+    "cns_201611a": "fa92a7812be96f2c86900abb6bdddc3b5e10f8cdfa2a783cf425bb0e034058ed",
+    "cns_201709a": "8e9ec2a0d4e83d01a8a8820d29b7fafcbcb57aa6d167a33974ae5e86c2631f9b",
+    "cns_201711a": "039240d9ae2249da8474d93bf5a39557d9740bd66d0d9ce62099a7233a0c7fc7",
+    "cns_201811a": "3830f5f8e4428f9a2c46b1325683253151bf6735c5c8793b624ec3c6f672b696",
+    "cns_201812a": "492e13db21068c309d5b9dfd95a440fa31b0b99a057925c23a981af4d094172f",
+    "cns_201910a": "00f2d3913a3d470773decb3f0be117283a624fc7053223ee3ef783007a461ab5",
+    "cns_201911a": "4aae6bf703725c824c23b1a16902095d0891d3fc9d63790f26cee6b0e14555b7",
+    "cns_202011a": "1a149e574dad29e39cf784c631d07c74546cac97fc7bef9ec9f378de39409434",
+    "cns_202102a": "44531d3f8f89182ea519eba8b9f19be56527175bdb4ab51349bcd1a1479e1c31",
+    "old_2005q1": "be1cfab10802554d98f46845c2bb5c3e76d02cce26c0ca88053651082935c206",
+    "old_2005q2": "628da8aec42a7d56d17d13de8c17e88eb5bfd7b824daef05303620ef50360dd9",
+    "old_2005q3": "d5f5ed6d14db41b67ed720841ae38324d214c214fa820da4fbd2a56f285b69af",
+    "old_2005q4": "2e62ba4cc86de6b8107c10825683ac855a0bfd4e09377981e9bb503fe6ee9e87",
+    "old_2006q1": "1c29ce603d0b210eab2dca18d0f1123bfde4a3dabf1961028d15a8460aae4600",
+    "old_2006q2": "7a27ac932fef4d99ca970273cf1cca2161fc568f4cb0b3f8afb852c7b26da2c6",
+    "old_2006q3": "ce515b2a8cad4a970e891d4bbfb7f4482d63420bf2f6730e447e6433e9285345",
+    "old_2006q4": "2a8e2173842c5f2c3f80907c288caddc47d47febe36021a8e1dfcd70f1117394",
+    "old_2007q1": "16350c80876cfb3bf650b734b3260b81ca17c001823b7581e0e403cefa6e211c",
+    "old_2007q2": "111dd826f3e8acfca5dbd8eed8ac283bd5b89b93d194f3786c9399183e3a7ec4",
+    "old_2007q3": "d7acf1e6da6e67a89da4a26a81f73c21b8f343833c0911f749a40a4d9e8d0b0c",
+    "old_2007q4": "4090276c26c51abf4c66a3cc866151531095e2a8d8c2513fd412952163f380fd",
+    "old_2008q1": "88f354100bad6daf062233695ca56cff51f83b0094547279d1be92daa01529ed",
+    "old_2008q2": "1168ca47414f184a509854b962b06a7bd45b4acfb70fb88abe9a2a6d0ccf13fc",
+    "old_2008q3": "fbe86dd071674b90d0ca148217e1dcf1ebf5023eca73aee2a1480c614fdf11ea",
+    "old_2008q4": "c3ba6e3ed028f508d41b2488162a6b6ae619f762b2209ff57dc80e0b946f9b33",
+    "old_200907a": "e36ddd8d84a0bb4225f45d30aeab7fadcb0cc1d19437e65fa34a95bcb17080c0",
+    "old_200907b": "a4365e01890f2f756e0604df06475e59f962745e582c23443c91be3333139de3",
+    "old_200908a": "14a31f2607096ff423c7791b87a688777359e23f81cbbae366b6bc48b4458bb9",
+    "old_200908b": "0035bbf1b173884c7e5cfc4ae426d8c06363835d4641e20221b0ae130dfaa1a4",
+    "old_200909a": "88466259bd1ebe641fa5c118fdfbf25e8bc726b0208e997c092fe193ea5ae9ec",
+    "old_200909b": "6bf1e201cfefad96c514181a270ef2a9041d702ff4b02dd398e994d784235aa7",
+    "old_200910a": "760d062e02b4d6de568f3dfd0204379067d38063eee4250b2e44d664707f580b",
+    "old_200910b": "0f9e2fa6112e294ad9c69881764ff972b1589b6bc5404765e9dfc5f350bf6f5f",
+    "old_200911a": "c7ee0f3fbaa376f795435c9c39336703fe757f313ecdc3124a23f568c44dcf39",
+    "old_200911b": "922fc054ef3d521b7e71fb527d7ee6fc940d5570486dfb8fb821572a145eb171",
+    "old_200912a": "650ac6f2b7ac5b4eb6d63cfe23343e942cec97e6799320df7fdaa18241be7fae",
+    "old_200912b": "b9620b707ee4d6681c866aea3b9e1e05ac8f6b20c4730a9721a9c6807bbd6533",
+    "old_2009q1": "b1b1df4a89eb19a772ffbeae2c7cff05989d7e36ca01d2960ad25d7459d28e26",
+    "old_2009q2": "8ee7559fff3dfc1e51ccaa0971bc00b0f1afc066001a45ca71077b7623df7ed7",
+    "old_201001a": "05996df45ec7fe6317c5149d4ba2ecd51baf0f1dfc17d59e62b9fc96adb72bfd",
+    "old_201001b": "32dc995204558c916cfbcdfd52ec177cac2b42e20c5f88d574b0e549952ef11c",
+    "old_201002a": "4fa47fc15575e4f952f7c9d7087a01d4478e5b32a7f5af9151cf59edc2711348",
+    "old_201002b": "2f5a3b146e6a5ee876e0dda7b2c0a2bd4729707f5e0b12d57f491d640e300c9b",
+    "old_201003a": "e7ceab5ade60c38b3acffd322793a28f3652ecc02c134dd0b695c7563f7eba61",
+    "old_201003b": "a22896bc520cbad3ca22c9c238872099ceea68c2ec20d5f0843fc8f4248ff83e",
+    "old_201004a": "0f26ecd03b620698032d2d578a30937f877c48dc78d3dfb31bd279c009d3ae36",
+    "old_201004b": "268b203ca4086d3a7052fe024ce1fd44ec4c08f170ee05de5515e6a5e3adf198",
+    "old_201005a": "014e76eee99871effb391487808f7abc0e66af857f5ea6c87eace98e91065052",
+    "old_201005b": "9c41e45eabefbfb3795a40b952e34af9821eb5740391d2e2e3068cb77c8cda19",
+    "old_201006a": "4133f72bc58cb12d399c9b194adb6665a4a955b08e6ca46a13b131f1eab7c96f",
+    "old_201006b": "3a68d4373675df0ccbd22216714229ed2dd568755bab0324621b346154097f27",
+    "old_201007a": "98a85d3cab9a1100d34fbf4288033b6727236d10ab4ac8475da1e3c2b7bf05a6",
+    "old_201007b": "dbf0c291af3adb0e9b9b845d835816310a9a816e01f75f623660c36f085c42ec",
+    "old_201008a": "78112f15d511f787fee93a9edabc4ccefa78143b92043dcde3b051d984232c7c",
+    "old_201008b": "a5a06cd40819e12d4dfd394b1babef33af6c08d3f7efd76b08a9d0c98c4f270d",
+    "old_201009a": "9d887323d709715a13639f386d6d703ccd83f12ec94e955d5ace9255a014bf09",
+    "old_201009b": "3aaef6fa7d7c2ad67118f1bbb8a7915964651bc94dd23e77b7fffa284560ed20",
+    "old_201010a": "02d7413821b836c178222f51d98f94ad5f8625badd3e44d3bfd70e365d9853f4",
+    "old_201010b": "67a34111bdf1cb00dd1a98b4afebf0c0a888f3379e8087cbcde32b15f064dac9",
+    "old_201011a": "280b2dd9eaa3cf2cb728bb511167cb654002f4282bfcfb7cf1709aa5da568230",
+    "old_201011b": "d9d5a1a57f39af0ccbaa3f7d44e7e862d08a34b26ab61e3a8572eef170e090bb",
+    "old_201012a": "c4e2d28002e507432b58935f2837a52296be3d78fa64b302e976fc4088ae0e3a",
+    "old_201012b": "4409a84b9b35f4eb5ff3003ab3ae9fb4dc4641f2d858798df921b3636a74169d",
+    "old_201101a": "272fb0474834a0a3190175a25bd112e023d17c25669bd3df7a0d2e36352dbea3",
+    "old_201101b": "925fc3d43a24efd18e01c8310cedfc7a0e437974a3c9133d1dcde67c4ebffc1e",
+    "old_201102a": "5e00c3cd0713ef7d3feb7ea2205a03327eac7420642e1f4e1d19f95dc1e22a49",
+    "old_201102b": "09fcfb71c8f17b5bc3bcbffe68812d181e077de2db9f6952b0784b1b2a0a1780",
+    "spot_201706b": "b173cc791cff50b43266170a226065329196a9a6d57cccba61f2f8ac56f29738",
+    "spot_202002a": "fba709477d426a3fa858b4b44c5c041730e3e80a20e6615397f268b792fdc2d2"
+  },
+  "scope": "Distinct retrospective CNS date labels, exchange sessions and EFFR effective dates. Never proof of settlement, funds release, prices, an order, tradeability or performance.",
+  "sources": {
+    "2004q1": {
+      "bytes": 526644,
+      "retrieved_utc": "2026-12-31T02:57:18+00:00",
+      "sha256": "5ab7351c041a588a8645349cd04b96ffdfbb864668d997dcd57b1cdc0d4b673b",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsp_sec_fails_2004q1.zip"
+    },
+    "2004q2": {
+      "bytes": 3576752,
+      "retrieved_utc": "2026-12-31T02:57:22+00:00",
+      "sha256": "2e9a44984ecc41321205672e6ad512b7c113295c11476cb9f6d0deedbd2440d5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q2.zip"
+    },
+    "2004q3": {
+      "bytes": 3500072,
+      "retrieved_utc": "2026-12-31T02:57:26+00:00",
+      "sha256": "7536f3f1b72a1f80c2b47a03a1b5a52ab74d427b593a0d9a89e4d2752c53ffb5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q3.zip"
+    },
+    "201104a": {
+      "bytes": 1454775,
+      "retrieved_utc": "2026-12-31T02:57:29+00:00",
+      "sha256": "66082a40e6061d6e2d9003417c316bce9d6cc6e19d296353037a2f94502ae032",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201104a.zip"
+    },
+    "201104b": {
+      "bytes": 1463203,
+      "retrieved_utc": "2026-12-31T02:57:32+00:00",
+      "sha256": "d9f038834c13d64bbeefeba9464c0db1d34f6147af9f4eecae71b2610276103a",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201104b.zip"
+    },
+    "201105a": {
+      "bytes": 1498990,
+      "retrieved_utc": "2026-12-31T02:57:36+00:00",
+      "sha256": "35ccb4a08715fb42b66bc42f87329beb649c51981d13e7d908be7adaa47f3bd6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201105a.zip"
+    },
+    "201105b": {
+      "bytes": 1646677,
+      "retrieved_utc": "2026-12-31T02:57:39+00:00",
+      "sha256": "c429fb32a1b420d492edd8aefc588b018c46a0a37ab594c55ca148f947def524",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201105b.zip"
+    },
+    "201106a": {
+      "bytes": 1451156,
+      "retrieved_utc": "2026-12-31T02:57:43+00:00",
+      "sha256": "78a0e3018aa7040e7cad509acfb3da41238db33f0c8928f4a7fe5a25d86229c9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201106a.zip"
+    },
+    "201106b": {
+      "bytes": 1745922,
+      "retrieved_utc": "2026-12-31T02:57:46+00:00",
+      "sha256": "aceabf0a08674c41bc7e29dfd8bb232c0eadfb516b2a633048e63858179174f0",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201106b.zip"
+    },
+    "201107a": {
+      "bytes": 1354410,
+      "retrieved_utc": "2026-12-31T02:57:49+00:00",
+      "sha256": "49d07648db23475f6f5ce614f2e62156aa67bf2414acbcad9d098b0241c572fa",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201107a.zip"
+    },
+    "201107b": {
+      "bytes": 1558133,
+      "retrieved_utc": "2026-12-31T02:57:52+00:00",
+      "sha256": "6a20d2f52a2b2f51525a593515d343218bea5b47bbc50c425fd7722c29962970",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201107b.zip"
+    },
+    "201108a": {
+      "bytes": 1477111,
+      "retrieved_utc": "2026-12-31T02:57:55+00:00",
+      "sha256": "aace9be8fa8374cfa07352ba8cf02d3603edde9dcf3f050f6f4c998239f8c973",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201108a.zip"
+    },
+    "201108b": {
+      "bytes": 1960377,
+      "retrieved_utc": "2026-12-31T02:57:58+00:00",
+      "sha256": "57f648e36f756f459d359c6e1be668b9cbeb2db971a771c2df7b6bf38844316c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201108b.zip"
+    },
+    "201109a": {
+      "bytes": 1309573,
+      "retrieved_utc": "2026-12-31T02:58:01+00:00",
+      "sha256": "4f909c377a9ed2fdae7a49f9ba12493bc4cdc7ff0373a46bf4b1301a8e49f52c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201109a.zip"
+    },
+    "201109b": {
+      "bytes": 1675496,
+      "retrieved_utc": "2026-12-31T02:58:04+00:00",
+      "sha256": "bbc94cbd644b036e57e2344192d8d6e1b9d1d4f5665d80d2e48ddf331a866212",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201109b.zip"
+    },
+    "201110a": {
+      "bytes": 1243555,
+      "retrieved_utc": "2026-12-31T02:58:08+00:00",
+      "sha256": "d2a58838acca89b1a78e5a2dd2b91d1fe9677a266effd80707b8b2a624249ae9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201110a.zip"
+    },
+    "201110b": {
+      "bytes": 1484680,
+      "retrieved_utc": "2026-12-31T02:58:11+00:00",
+      "sha256": "47c9cef76eeadef45315886fae0362343fd8d9e6602d03a12623acfc7a5c115f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201110b.zip"
+    },
+    "201111a": {
+      "bytes": 1161393,
+      "retrieved_utc": "2026-12-31T02:58:14+00:00",
+      "sha256": "ccd21a66fab403b33cc1b44a8c5e66a92aa7e3505521e12851e85218f7ed8a35",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201111a.zip"
+    },
+    "201111b": {
+      "bytes": 1375817,
+      "retrieved_utc": "2026-12-31T02:58:17+00:00",
+      "sha256": "1e8203b6a74597a710efd4d96011437762327ebdc10d1927a01574fd0a49f237",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201111b.zip"
+    },
+    "201112a": {
+      "bytes": 1328143,
+      "retrieved_utc": "2026-12-31T02:58:20+00:00",
+      "sha256": "2a98ceb341327bea452d2abec1d381364fff2b7514375d0210717dd9ef914c5a",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201112a.zip"
+    },
+    "201112b": {
+      "bytes": 1444640,
+      "retrieved_utc": "2026-12-31T02:58:23+00:00",
+      "sha256": "4284bbb047d4e013685880287793ae050cba2c05657a0a66b04ef01cd1a6c8db",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201112b.zip"
+    },
+    "201201a": {
+      "bytes": 1253623,
+      "retrieved_utc": "2026-12-31T02:58:26+00:00",
+      "sha256": "543aacd7cc5fd771c68de3006ddf74106b7a8d855cda4c7fd2fcbd7829dc6d60",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201201a.zip"
+    },
+    "201202b": {
+      "bytes": 1412631,
+      "retrieved_utc": "2026-12-31T02:58:29+00:00",
+      "sha256": "d98ecea774d8374db2eb12115773819531fbb502f39a18dec9742395a65e9f64",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201202b.zip"
+    },
+    "201203a": {
+      "bytes": 1395301,
+      "retrieved_utc": "2026-12-31T02:58:32+00:00",
+      "sha256": "f25e800dd7c2aec3814ce6f486454bcb85da0aeb4053d61f634c0aca0c7f251d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201203a.zip"
+    },
+    "201203b": {
+      "bytes": 1632705,
+      "retrieved_utc": "2026-12-31T02:58:35+00:00",
+      "sha256": "c9b6c12e38b6a4b7a3e7474a76be05556ea8b6378ee48047a08cd180bc369206",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201203b.zip"
+    },
+    "201204b": {
+      "bytes": 1503488,
+      "retrieved_utc": "2026-12-31T02:58:38+00:00",
+      "sha256": "cd956a6a168bc580f76c389fbb55383905a1a5cfc624238fbf5f04bd308c73f2",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201204b.zip"
+    },
+    "201205a": {
+      "bytes": 1387367,
+      "retrieved_utc": "2026-12-31T02:58:41+00:00",
+      "sha256": "58c19e72c6c8b97ea2ffd30aa0b5a6d7f05487e4cb7d71985965ee2e265e3ba6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201205a.zip"
+    },
+    "201205b": {
+      "bytes": 1681568,
+      "retrieved_utc": "2026-12-31T02:58:45+00:00",
+      "sha256": "ab7a027cdbe5f7d805211c26379490cd6ac7647476a8fbb9aae56251968fdbd8",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201205b.zip"
+    },
+    "201206a": {
+      "bytes": 1375807,
+      "retrieved_utc": "2026-12-31T02:58:48+00:00",
+      "sha256": "cc892e9dd6fa72f59e9aa0ec1d202fb3bf46fad7a839f46e7d913467ef3e20e3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201206a.zip"
+    },
+    "201206b": {
+      "bytes": 1504603,
+      "retrieved_utc": "2026-12-31T02:58:51+00:00",
+      "sha256": "4bf7b20cb8f8a0ec345dcb83fbbe877cf1d2156f6c1a3506a8a77bc9e610536d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201206b.zip"
+    },
+    "201207a": {
+      "bytes": 1236311,
+      "retrieved_utc": "2026-12-31T02:58:54+00:00",
+      "sha256": "571309e1274ccf9c1beb153abe7983a417dfffbb678e95fc0498331b72b11729",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201207a.zip"
+    },
+    "201207b": {
+      "bytes": 1573339,
+      "retrieved_utc": "2026-12-31T02:58:57+00:00",
+      "sha256": "19cfb6fd818ff40edd47869181c3845c65e8ec4f22f0aa7927496a459bec5928",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201207b.zip"
+    },
+    "201208a": {
+      "bytes": 1437834,
+      "retrieved_utc": "2026-12-31T02:59:00+00:00",
+      "sha256": "203ad8efaad39fb7fbcbf7b710663bb5b738bafd548c3fcbea214a635bc723f4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201208a.zip"
+    },
+    "201208b": {
+      "bytes": 1696579,
+      "retrieved_utc": "2026-12-31T02:59:03+00:00",
+      "sha256": "3f3bcbc15bbc0946290938d026b75f9030566b5a8c98b31565928882fb892f70",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201208b.zip"
+    },
+    "201209a": {
+      "bytes": 1194530,
+      "retrieved_utc": "2026-12-31T02:59:06+00:00",
+      "sha256": "78d3c2d4d5b29f5d72f0ab6f99515c2484156ab32dc4e930da35869383ed2255",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201209a.zip"
+    },
+    "201209b": {
+      "bytes": 1298426,
+      "retrieved_utc": "2026-12-31T02:59:09+00:00",
+      "sha256": "6ed99d4c25dd4acf757e6839d79b0148430bac65ec2d18ca736a0bf125b43f6f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201209b.zip"
+    },
+    "201210a": {
+      "bytes": 1167978,
+      "retrieved_utc": "2026-12-31T02:59:12+00:00",
+      "sha256": "1b0a922fb47d1507d5f6b841436569207e1e22a930cef1ba9c0f9ad3555ed8c3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201210a.zip"
+    },
+    "201211b": {
+      "bytes": 1392572,
+      "retrieved_utc": "2026-12-31T02:59:15+00:00",
+      "sha256": "1fb92e2e1b3e831083a00f74c70db0f79a181633f2292b4bc42fa694683f9cfb",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201211b.zip"
+    },
+    "201212a": {
+      "bytes": 1259404,
+      "retrieved_utc": "2026-12-31T02:59:18+00:00",
+      "sha256": "377789ad357f337e3c3ed5b3aee93e11c8a57ccb6c2625ab43bb2ecf03fd5203",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201212a.zip"
+    },
+    "201212b": {
+      "bytes": 1317566,
+      "retrieved_utc": "2026-12-31T02:59:21+00:00",
+      "sha256": "84dc68ba55e55e89b86b60b0769dfa4623bfaf7acc03e4e3f75d7710860ff478",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201212b.zip"
+    },
+    "201301a": {
+      "bytes": 1202560,
+      "retrieved_utc": "2026-12-31T02:59:24+00:00",
+      "sha256": "4c6664d99c6eebba51e2f60a8428cc87c0ac6ba6e09d9e77e3cd9a89a8d2dfa8",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201301a.zip"
+    },
+    "201301b": {
+      "bytes": 1541874,
+      "retrieved_utc": "2026-12-31T02:59:27+00:00",
+      "sha256": "a00d28fc73483ff7fd6fe8d0c4c39c65b8baeee87cccf7d1f998a10b77142045",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201301b.zip"
+    },
+    "201302a": {
+      "bytes": 1282096,
+      "retrieved_utc": "2026-12-31T02:59:30+00:00",
+      "sha256": "d0f36f7e3401069df6eff8176879d051c363f536d13dc862f9e74723d3cad80b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201302a.zip"
+    },
+    "201302b": {
+      "bytes": 1150323,
+      "retrieved_utc": "2026-12-31T02:59:34+00:00",
+      "sha256": "e938a74f6357bdd0f37e86dc79d582e79c623718c038ddb9085d0fc99fbc55d9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201302b.zip"
+    },
+    "201303a": {
+      "bytes": 1313504,
+      "retrieved_utc": "2026-12-31T02:59:37+00:00",
+      "sha256": "2e40c219da81942280fa76709f68e14641bf4f0feb0477eef6b427ed0fce45f5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201303a.zip"
+    },
+    "201303b": {
+      "bytes": 1342224,
+      "retrieved_utc": "2026-12-31T02:59:40+00:00",
+      "sha256": "3512760c05d9518bb88d806ba64398d2a5fa2d933554e1afc3d3d5e24d2a8ca9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201303b.zip"
+    },
+    "201304a": {
+      "bytes": 1298238,
+      "retrieved_utc": "2026-12-31T02:59:42+00:00",
+      "sha256": "82c222f6d12ed0aab77bc7d82e013aef98d6f35e338208887c0129985979847c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201304a.zip"
+    },
+    "201304b": {
+      "bytes": 1571918,
+      "retrieved_utc": "2026-12-31T02:59:46+00:00",
+      "sha256": "0a119c3b1119629ed04ac65f3582f2641cfb9aff557cb46fac9fa03014c1d558",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201304b.zip"
+    },
+    "201305a": {
+      "bytes": 1362885,
+      "retrieved_utc": "2026-12-31T02:59:49+00:00",
+      "sha256": "f18ace5323eb3575ad63e843a7ecfc568198e5c307046e186983e9927a348d81",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201305a.zip"
+    },
+    "201305b": {
+      "bytes": 1575235,
+      "retrieved_utc": "2026-12-31T02:59:52+00:00",
+      "sha256": "40e286c5089c7eb375efdf10cb66b7962fc921b943477e30bf3c0237752cc8c6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201305b.zip"
+    },
+    "201306a": {
+      "bytes": 1313666,
+      "retrieved_utc": "2026-12-31T02:59:55+00:00",
+      "sha256": "bced5f9c79d0a473d87e6c8962b16f5220b09012b2d466fdfcd7fcf38f0897c8",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201306a.zip"
+    },
+    "201306b": {
+      "bytes": 1343061,
+      "retrieved_utc": "2026-12-31T02:59:58+00:00",
+      "sha256": "e766a1e57d811593d62582492baede4713fe93458b3271aaccc7e26146122847",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201306b.zip"
+    },
+    "201307a": {
+      "bytes": 1207153,
+      "retrieved_utc": "2026-12-31T03:00:01+00:00",
+      "sha256": "65fe2d0723330addf5c63eddec27d0f82cb7c05deda58210537faf45f23d09cf",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201307a.zip"
+    },
+    "201307b": {
+      "bytes": 1687424,
+      "retrieved_utc": "2026-12-31T03:00:04+00:00",
+      "sha256": "bee383998da49a9dfe839448eba08e2704eda2adca9c7f2832c76e541b846a3d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201307b.zip"
+    },
+    "201308a": {
+      "bytes": 1296307,
+      "retrieved_utc": "2026-12-31T03:00:07+00:00",
+      "sha256": "1c7d4c45ffbfff34483e9473949062e28e227b5931d61739b77432444deb5dd6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201308a.zip"
+    },
+    "201308b": {
+      "bytes": 1550778,
+      "retrieved_utc": "2026-12-31T03:00:10+00:00",
+      "sha256": "3fbe910519b96fdf10f5ee8d8d9f5b9cd52804d69ca23e45cd15d61772678fe4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201308b.zip"
+    },
+    "201309a": {
+      "bytes": 1153363,
+      "retrieved_utc": "2026-12-31T03:00:13+00:00",
+      "sha256": "556791512b9f394c518a8bba8f6249c0eb002af3fbfdc9def4f4791278cbb4fa",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201309a.zip"
+    },
+    "201309b": {
+      "bytes": 1393848,
+      "retrieved_utc": "2026-12-31T03:00:16+00:00",
+      "sha256": "0ea6354c6db38b8c171da35b1738018882024428c4d38e0688de1f3c22a62a48",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201309b.zip"
+    },
+    "201310a": {
+      "bytes": 1098171,
+      "retrieved_utc": "2026-12-31T03:00:19+00:00",
+      "sha256": "05ac5f56ad6a37b4480b48fbea586d8fa38a38cc108fb8dedee281b05f335d45",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201310a.zip"
+    },
+    "201310b": {
+      "bytes": 1745541,
+      "retrieved_utc": "2026-12-31T03:00:23+00:00",
+      "sha256": "3fd3beee484f3076b24cc8d02345911a079706f26d58fc1ba40c50e1954353a3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201310b.zip"
+    },
+    "201311b": {
+      "bytes": 1304026,
+      "retrieved_utc": "2026-12-31T03:00:26+00:00",
+      "sha256": "c96b373addfce653048c744b2584f136dce3c9837364021c0db43db1d60705e0",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201311b.zip"
+    },
+    "201312a": {
+      "bytes": 1299305,
+      "retrieved_utc": "2026-12-31T03:00:29+00:00",
+      "sha256": "de99b43cbba5f921109b773c02fca05e62bf673cb97c9079c956b1df72c2cad5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201312a.zip"
+    },
+    "201312b": {
+      "bytes": 1612279,
+      "retrieved_utc": "2026-12-31T03:00:32+00:00",
+      "sha256": "7475dfb928b02101a4df910f9641b191fbfd1e09330959292ea1fd94b45e9a0d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201312b.zip"
+    },
+    "201401a": {
+      "bytes": 1312120,
+      "retrieved_utc": "2026-12-31T03:00:35+00:00",
+      "sha256": "9e5285cdfa29ab7c99d75ce4b52895228a09f2ce26af335e04355903f1132200",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201401a.zip"
+    },
+    "201401b": {
+      "bytes": 1816530,
+      "retrieved_utc": "2026-12-31T03:00:38+00:00",
+      "sha256": "a958d380f842c2ee584a8f9e98b40ee7d73b865916f946cbd88a9cdafafc70dd",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201401b.zip"
+    },
+    "201402a": {
+      "bytes": 1503337,
+      "retrieved_utc": "2026-12-31T03:00:41+00:00",
+      "sha256": "3bd8e9f8cd58118a5f987dea68fce09831765365b55289710ce0ae12e5f4cb03",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201402a.zip"
+    },
+    "201402b": {
+      "bytes": 1321141,
+      "retrieved_utc": "2026-12-31T03:00:44+00:00",
+      "sha256": "dd718af92ace58b676f082601137c6ea52d5e44b0a820fb9f9e634595ca816aa",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201402b.zip"
+    },
+    "201403a": {
+      "bytes": 1395325,
+      "retrieved_utc": "2026-12-31T03:00:47+00:00",
+      "sha256": "55d19f277ceb45a67e4560b3d1c6bac3d3304dc3ecaf9adaa6dccfab4dfb52e0",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201403a.zip"
+    },
+    "201403b": {
+      "bytes": 1531137,
+      "retrieved_utc": "2026-12-31T03:00:50+00:00",
+      "sha256": "d7d2733dc753db8fac8e4393daa899703cf7e43826d14a863ec76164c2db54df",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201403b.zip"
+    },
+    "201404a": {
+      "bytes": 1374522,
+      "retrieved_utc": "2026-12-31T03:00:53+00:00",
+      "sha256": "85f4643500cb10812605138791059aaff649fca25dd29ed03c0c23cc69d74c01",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201404a.zip"
+    },
+    "201405a": {
+      "bytes": 1399256,
+      "retrieved_utc": "2026-12-31T03:00:56+00:00",
+      "sha256": "2d1172055138690a1fd368dc4602a13b64dca1148552d729feb7c0872e6d1de2",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201405a.zip"
+    },
+    "201405b": {
+      "bytes": 1577028,
+      "retrieved_utc": "2026-12-31T03:00:59+00:00",
+      "sha256": "56eb2491bdbb9a2b663e427118ed652de4f6f15fdf501e3eb955001950348373",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201405b.zip"
+    },
+    "201406a": {
+      "bytes": 1447372,
+      "retrieved_utc": "2026-12-31T03:01:02+00:00",
+      "sha256": "282e618db5e74fe91bd63dd4001624c66b18b6ebeba5a911f7908e1917b0ddce",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201406a.zip"
+    },
+    "201406b": {
+      "bytes": 1604429,
+      "retrieved_utc": "2026-12-31T03:01:06+00:00",
+      "sha256": "3c22febcdb537314e5e5298ee72d6439d19fd151e832d16bacb7b3868e322de4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201406b.zip"
+    },
+    "201407a": {
+      "bytes": 1314642,
+      "retrieved_utc": "2026-12-31T03:01:09+00:00",
+      "sha256": "298552a6615ea030c252e0fca385a1721404d82f242d8cfc1f566ed0446cb3cb",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201407a.zip"
+    },
+    "201407b": {
+      "bytes": 1780962,
+      "retrieved_utc": "2026-12-31T03:01:12+00:00",
+      "sha256": "255330cd9d97c70f6ec7acdda37eb94a1b52559c228844fb05fd64017de69896",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201407b.zip"
+    },
+    "201408a": {
+      "bytes": 1412202,
+      "retrieved_utc": "2026-12-31T03:01:15+00:00",
+      "sha256": "c39de8c08167d4746fc26ab0cf59b0a6095e890534c487f4f8ac53c8dd9536e1",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201408a.zip"
+    },
+    "201408b": {
+      "bytes": 1530412,
+      "retrieved_utc": "2026-12-31T03:01:19+00:00",
+      "sha256": "beecab7fa5b78fb6e71fecbabe9ba943b7502d5a94040ce23e79e5c9ccb55eb5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201408b.zip"
+    },
+    "201409a": {
+      "bytes": 1237200,
+      "retrieved_utc": "2026-12-31T03:01:22+00:00",
+      "sha256": "2dcbbcb2ba72e7f9257bf5f78741bd9804efd8feab9a5843fc0dbdd5aa892cb4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201409a.zip"
+    },
+    "201409b": {
+      "bytes": 1624158,
+      "retrieved_utc": "2026-12-31T03:01:25+00:00",
+      "sha256": "cf012063fd6315a60a76103f1e5c9e877ed5b6f84487809e706e90dcbd1a7e85",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201409b.zip"
+    },
+    "201410a": {
+      "bytes": 1277662,
+      "retrieved_utc": "2026-12-31T03:01:28+00:00",
+      "sha256": "9e9aaf3c854799be0328cac16523845606f910d49bd981d550e7c52ab9eca5fa",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201410a.zip"
+    },
+    "201410b": {
+      "bytes": 1884451,
+      "retrieved_utc": "2026-12-31T03:01:31+00:00",
+      "sha256": "108d913b85ad815d38fa06213c39c0b4657d81f85707584e595f3c66fb9342f9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201410b.zip"
+    },
+    "201411b": {
+      "bytes": 1295101,
+      "retrieved_utc": "2026-12-31T03:01:34+00:00",
+      "sha256": "4394bb34d8eda1357197f1579d5289484cdd6a4afa1a5420dd940b32d719b29d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201411b.zip"
+    },
+    "201412a": {
+      "bytes": 1466210,
+      "retrieved_utc": "2026-12-31T03:01:37+00:00",
+      "sha256": "c3855b27b61c6481322c8c6f20ddc77f627967cf115974a6e271aff95bef99de",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201412a.zip"
+    },
+    "201412b": {
+      "bytes": 1783574,
+      "retrieved_utc": "2026-12-31T03:01:40+00:00",
+      "sha256": "8324e83c5ba1dd32012f3ee3a207fb5ca9036d8e3e85c72069c1eda1640df1c3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201412b.zip"
+    },
+    "201501a": {
+      "bytes": 1290734,
+      "retrieved_utc": "2026-12-31T03:01:43+00:00",
+      "sha256": "f43a066b98d636ffc6337ad06681acabd558132bf933680dd2c4d605159ce97b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201501a.zip"
+    },
+    "201501b": {
+      "bytes": 1660829,
+      "retrieved_utc": "2026-12-31T03:01:46+00:00",
+      "sha256": "97760fab24c7f0c00c875c8c5a087d657d61c751f5597da575832b1e4ca8c99e",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201501b.zip"
+    },
+    "201502a": {
+      "bytes": 1509433,
+      "retrieved_utc": "2026-12-31T03:01:49+00:00",
+      "sha256": "400e828ceda3cc2a3d5d3c99b5600ebf76e120d00498aee863a583e418886c88",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201502a.zip"
+    },
+    "201502b": {
+      "bytes": 1365182,
+      "retrieved_utc": "2026-12-31T03:01:52+00:00",
+      "sha256": "044093ca8d8b71b569b73a68039137f18d13932c97f009f0fa867e92088ad02b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201502b.zip"
+    },
+    "201503a": {
+      "bytes": 1512639,
+      "retrieved_utc": "2026-12-31T03:01:55+00:00",
+      "sha256": "e94bd97c52d4c1dfc1613274ac5d013cfcb244668becd8703b688544f1c240ea",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201503a.zip"
+    },
+    "201503b": {
+      "bytes": 1779990,
+      "retrieved_utc": "2026-12-31T03:01:59+00:00",
+      "sha256": "d027702767edb55846c9cc0d597c6a63c8716db2da155279589af9fbf6b4f7bb",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201503b.zip"
+    },
+    "201504b": {
+      "bytes": 1761535,
+      "retrieved_utc": "2026-12-31T03:02:02+00:00",
+      "sha256": "432a1afa2f074ee5788e974f1ee931ebb59e32c1a257df5b507e54fa592e5b81",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201504b.zip"
+    },
+    "201505a": {
+      "bytes": 1522830,
+      "retrieved_utc": "2026-12-31T03:02:05+00:00",
+      "sha256": "d75e486a3415d510bdc87d16ecaa229389bd1dd79e9c2e08b25e0bc1708f9188",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201505a.zip"
+    },
+    "201505b": {
+      "bytes": 1484495,
+      "retrieved_utc": "2026-12-31T03:02:08+00:00",
+      "sha256": "e3e06e6448c62f37526305584cf40f2aba347d7a337ece8ece4f19a28cf8adb4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201505b.zip"
+    },
+    "201506a": {
+      "bytes": 1495636,
+      "retrieved_utc": "2026-12-31T03:02:11+00:00",
+      "sha256": "b8a5a83992ee72572a354723d6cffc8ff8a1c1ea136a8393dc4151b1b883763f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201506a.zip"
+    },
+    "201506b": {
+      "bytes": 1692005,
+      "retrieved_utc": "2026-12-31T03:02:14+00:00",
+      "sha256": "f7cb02c7ef746ca99717b76e0b82c9f738aca1a788a837e8cc0610e329dd32e5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201506b.zip"
+    },
+    "201507a": {
+      "bytes": 1314603,
+      "retrieved_utc": "2026-12-31T03:02:17+00:00",
+      "sha256": "9ca751fdb279626a1d6a6f7457eb9c72b704b454a73664b32600365e81a8b062",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201507a.zip"
+    },
+    "201507b": {
+      "bytes": 1822747,
+      "retrieved_utc": "2026-12-31T03:02:20+00:00",
+      "sha256": "3dea2c7825076146e093c2fba7f9599441852da20f3b0f2b4950361c32195cfc",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201507b.zip"
+    },
+    "201508a": {
+      "bytes": 1411340,
+      "retrieved_utc": "2026-12-31T03:02:24+00:00",
+      "sha256": "64cc3e7a1259fe164d991c39eb46b17ae2c9b1b67dfd9a4913a7467c64cb95d1",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201508a.zip"
+    },
+    "201508b": {
+      "bytes": 1581880,
+      "retrieved_utc": "2026-12-31T03:02:26+00:00",
+      "sha256": "b75863da2e25aa8a00a11f03f062e762be737b36385dff1179b6c0a615f01f87",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201508b.zip"
+    },
+    "201509a": {
+      "bytes": 1316204,
+      "retrieved_utc": "2026-12-31T03:02:29+00:00",
+      "sha256": "b30be1d5c6792861b0164bcdd3d5d18b326d60d9fcddb2a65a806382e779f158",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201509a.zip"
+    },
+    "201509b": {
+      "bytes": 1656075,
+      "retrieved_utc": "2026-12-31T03:02:33+00:00",
+      "sha256": "c44f485e3ffc407533e22d2497baa9066300a614ca7db53bd22f5e4e35c69d60",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201509b.zip"
+    },
+    "201510a": {
+      "bytes": 1232655,
+      "retrieved_utc": "2026-12-31T03:02:36+00:00",
+      "sha256": "8d2e20262fc866b5352b8811073052fab4ff98835d5e6c34ab7597b708c744fc",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201510a.zip"
+    },
+    "201510b": {
+      "bytes": 1683219,
+      "retrieved_utc": "2026-12-31T03:02:39+00:00",
+      "sha256": "76240ef3038b255087c9c24dc3be8937934545862414884eed338a79149b38b2",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201510b.zip"
+    },
+    "201511b": {
+      "bytes": 1361817,
+      "retrieved_utc": "2026-12-31T03:02:42+00:00",
+      "sha256": "15bb8a902ac21f4c7c8da77d351f861eb294ed67922917aed94d9fbe07f019cc",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201511b.zip"
+    },
+    "201512a": {
+      "bytes": 1337989,
+      "retrieved_utc": "2026-12-31T03:02:45+00:00",
+      "sha256": "4c58421283d15121b5994e6477e5aa62568332ae26aa7b635b85025894be9ab9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201512a.zip"
+    },
+    "201512b": {
+      "bytes": 1667669,
+      "retrieved_utc": "2026-12-31T03:02:48+00:00",
+      "sha256": "4317e16c9c7bb230b45842126631d7e06e1736b0733cebd974418ce09c089f31",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201512b.zip"
+    },
+    "201601a": {
+      "bytes": 1199576,
+      "retrieved_utc": "2026-12-31T03:02:51+00:00",
+      "sha256": "5c39a0adc9b01aaa15c27122861d8ea862e01bfaf33b59e033864d1c465bf6af",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201601a.zip"
+    },
+    "201601b": {
+      "bytes": 1332951,
+      "retrieved_utc": "2026-12-31T03:02:54+00:00",
+      "sha256": "7534397a873b18352c7bfa6a27547172e649b3481f36f8ddc864d3a045404890",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201601b.zip"
+    },
+    "201602a": {
+      "bytes": 1307835,
+      "retrieved_utc": "2026-12-31T03:02:57+00:00",
+      "sha256": "4ca84c913579b8fc48982716025437fdb3eb66b99cb45cf3950dedfafcca59ec",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201602a.zip"
+    },
+    "201602b": {
+      "bytes": 1313234,
+      "retrieved_utc": "2026-12-31T03:03:00+00:00",
+      "sha256": "eac7d7001f13948d4e22af99d1286bb59f33d628c2513fd710019645a7ab99ac",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201602b.zip"
+    },
+    "201603a": {
+      "bytes": 1353997,
+      "retrieved_utc": "2026-12-31T03:03:03+00:00",
+      "sha256": "c2dd409e996fecaad41bf98cdcea5a429e06f3d37b9ea6bfc5fb4e13bef34a70",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201603a.zip"
+    },
+    "201603b": {
+      "bytes": 1588144,
+      "retrieved_utc": "2026-12-31T03:03:07+00:00",
+      "sha256": "16db6cd28008a13e2571a873b9198acaf31859537675cc25b9bc07f1eb4360be",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201603b.zip"
+    },
+    "201604a": {
+      "bytes": 1297044,
+      "retrieved_utc": "2026-12-31T03:03:10+00:00",
+      "sha256": "cc8654819781e1059c2f8240cde29ed293cc29b98552dedc0405bf04079f77e8",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201604a.zip"
+    },
+    "201604b": {
+      "bytes": 1389462,
+      "retrieved_utc": "2026-12-31T03:03:13+00:00",
+      "sha256": "1175bc04c7eab4b3e993417554d4e7bfc16881d01514134d607a5a8872b9d2c5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201604b.zip"
+    },
+    "201605a": {
+      "bytes": 1249732,
+      "retrieved_utc": "2026-12-31T03:03:16+00:00",
+      "sha256": "4c992defe6df3603c9f585df85a699c2f6bed51077cf044cb686879f58d9bfc3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201605a.zip"
+    },
+    "201605b": {
+      "bytes": 1319163,
+      "retrieved_utc": "2026-12-31T03:03:19+00:00",
+      "sha256": "66f19826db55a1970312df63a4713713b4763c4e4ae9abfc98d377a059b4efbe",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201605b.zip"
+    },
+    "201606a": {
+      "bytes": 1051070,
+      "retrieved_utc": "2026-12-31T03:03:22+00:00",
+      "sha256": "675b13ba4a08d297d43c45aee8c2e40ed95f599c6ff9ee705a58c1dc4bfe6e2a",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201606a.zip"
+    },
+    "201606b": {
+      "bytes": 1249735,
+      "retrieved_utc": "2026-12-31T03:03:25+00:00",
+      "sha256": "84c61a87eafe69d23eda824c4593c8232d823e86896898e9176572d9ef85b7d2",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201606b.zip"
+    },
+    "201607a": {
+      "bytes": 954625,
+      "retrieved_utc": "2026-12-31T03:03:27+00:00",
+      "sha256": "8094ab68bd4d9360ee08dcd084d21a871213702288ba68fc8670131b6efdd536",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201607a.zip"
+    },
+    "201607b": {
+      "bytes": 1091163,
+      "retrieved_utc": "2026-12-31T03:03:31+00:00",
+      "sha256": "4ad73812e8e7ae8d9098c90a8fc8332bd19cb0dabff4f6482f847c2ecbe9c3db",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201607b.zip"
+    },
+    "201608a": {
+      "bytes": 1004532,
+      "retrieved_utc": "2026-12-31T03:03:33+00:00",
+      "sha256": "4228e3737505d9a36d25f4f68fa7fc407e414b0de7633c0b7e5eaa17da55afe6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201608a.zip"
+    },
+    "201608b": {
+      "bytes": 1277376,
+      "retrieved_utc": "2026-12-31T03:03:36+00:00",
+      "sha256": "80ec93f03073c5cfc68cebd0fac7d26734586b342894f4b3f9169976d7f45737",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201608b.zip"
+    },
+    "201609a": {
+      "bytes": 928582,
+      "retrieved_utc": "2026-12-31T03:03:39+00:00",
+      "sha256": "53d6b7fd06dc1ecf250d2983a134333980301f15ad8d79c8f63c25725b97b3b3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201609a.zip"
+    },
+    "201609b": {
+      "bytes": 1168835,
+      "retrieved_utc": "2026-12-31T03:03:42+00:00",
+      "sha256": "0cd415fa9cf95a160517afd1e59a3f087148686219e82b95376e54b25b6fb2db",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201609b.zip"
+    },
+    "201610a": {
+      "bytes": 894785,
+      "retrieved_utc": "2026-12-31T03:03:45+00:00",
+      "sha256": "ea0d2a8bc1e682679b8ee56a3fa8e1f2d4071833b6d19132e7402f9e5a481ee5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201610a.zip"
+    },
+    "201610b": {
+      "bytes": 1058897,
+      "retrieved_utc": "2026-12-31T03:03:48+00:00",
+      "sha256": "21993650ad83dd566d1f04f455b88cbad9619136f98051252591f4a505c18402",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201610b.zip"
+    },
+    "201611b": {
+      "bytes": 1105054,
+      "retrieved_utc": "2026-12-31T03:03:51+00:00",
+      "sha256": "98a659a5def9262a59bd073c67e207f0cc84358de8298e9b4afb4d7c36fa6dd6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201611b.zip"
+    },
+    "201612a": {
+      "bytes": 1041264,
+      "retrieved_utc": "2026-12-31T03:03:54+00:00",
+      "sha256": "dab4a91859df8cec2228994b5a6b1b3a51f1f5264cc3aeeee432132b9fe685bd",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201612a.zip"
+    },
+    "201612b": {
+      "bytes": 1135528,
+      "retrieved_utc": "2026-12-31T03:03:57+00:00",
+      "sha256": "a8fd4c9b871f88258fe61004405abda0bf01e65e59a9b8faa1dcc7fae614266f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201612b.zip"
+    },
+    "201701a": {
+      "bytes": 891301,
+      "retrieved_utc": "2026-12-31T03:03:59+00:00",
+      "sha256": "08ec6419ddbf904b90b7faf5e204719d996d38ee8a2f5c3d0147c517502fc491",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201701a.zip"
+    },
+    "201701b": {
+      "bytes": 1116586,
+      "retrieved_utc": "2026-12-31T03:04:03+00:00",
+      "sha256": "d440037906227ea9d77434c8862f3fdf2d8ac88a120df0d59a875b24760ac936",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201701b.zip"
+    },
+    "201702a": {
+      "bytes": 1055163,
+      "retrieved_utc": "2026-12-31T03:04:06+00:00",
+      "sha256": "0eadaa57be7cc9a961e34356ae6c3ba6fc8c2a879cd35aa38d93db9e85a85b1e",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201702a.zip"
+    },
+    "201702b": {
+      "bytes": 950062,
+      "retrieved_utc": "2026-12-31T03:04:08+00:00",
+      "sha256": "82d8d3eeee051441383d5fe2b49d86304ae8f6a185c50c898ecb62de85673059",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201702b.zip"
+    },
+    "201703a": {
+      "bytes": 1029223,
+      "retrieved_utc": "2026-12-31T03:04:11+00:00",
+      "sha256": "365b4b122716f947df040556345ac5122f079fc080ce0fe89a92699789a34353",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201703a.zip"
+    },
+    "201703b": {
+      "bytes": 1333083,
+      "retrieved_utc": "2026-12-31T03:04:14+00:00",
+      "sha256": "9f453216efce584fcae4e78d4f4495e79b10d01ca58bb1c7b010428a8caafb73",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201703b.zip"
+    },
+    "201704a": {
+      "bytes": 903642,
+      "retrieved_utc": "2026-12-31T03:04:17+00:00",
+      "sha256": "9ccfc6504a18ddf10326575ffe4cf46c39d55c50e36753b4997ca6cf35301926",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201704a.zip"
+    },
+    "201704b": {
+      "bytes": 1039356,
+      "retrieved_utc": "2026-12-31T03:04:20+00:00",
+      "sha256": "21f3aad3436d0c6ac819336eb590652824ae3f8be259e51e8150aa388c326222",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201704b.zip"
+    },
+    "201705a": {
+      "bytes": 994971,
+      "retrieved_utc": "2026-12-31T03:04:23+00:00",
+      "sha256": "2fc7fdb4d6c9bd4fce591203804b975519eec4588c997e02af1cfc9774784da1",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201705a.zip"
+    },
+    "201705b": {
+      "bytes": 1197490,
+      "retrieved_utc": "2026-12-31T03:04:26+00:00",
+      "sha256": "970f39bbc5f53a5e1631e8f06b5ead8b1d854bfbd709f2e2b32dc11bcae79e32",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201705b.zip"
+    },
+    "201706a": {
+      "bytes": 1004412,
+      "retrieved_utc": "2026-12-31T03:04:29+00:00",
+      "sha256": "f0ec0cc7473914536cf13cd0eb92dcc48a06bea386dab0e98fadc6f6ef390bb5",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201706a.zip"
+    },
+    "201707a": {
+      "bytes": 889601,
+      "retrieved_utc": "2026-12-31T03:04:32+00:00",
+      "sha256": "b04e928358f3dc1a3e3f151cb3f9bbb9a06d3cbe00564316c772225ebc03cbd6",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201707a.zip"
+    },
+    "201707b": {
+      "bytes": 1074057,
+      "retrieved_utc": "2026-12-31T03:04:35+00:00",
+      "sha256": "562bd16e6063f1d160740f45fb3a3df2c056af74dc9bba7d2dac4a6fb3ddf249",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201707b.zip"
+    },
+    "201708a": {
+      "bytes": 1047018,
+      "retrieved_utc": "2026-12-31T03:04:38+00:00",
+      "sha256": "5099f83cbdd949caf3270efa7e71885598bed78f8ab32bad61887b911a937257",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201708a.zip"
+    },
+    "201708b": {
+      "bytes": 1302079,
+      "retrieved_utc": "2026-12-31T03:04:41+00:00",
+      "sha256": "2b14edd32816f54f24eaf311d2d65814a0b075ff192884276df735ea9627e6b8",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201708b.zip"
+    },
+    "201709b": {
+      "bytes": 1108672,
+      "retrieved_utc": "2026-12-31T03:04:44+00:00",
+      "sha256": "57bbe17aa43ee71d13a40c4a0ad4b74ac01a7a2675765de05091da81dda75234",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201709b.zip"
+    },
+    "201710a": {
+      "bytes": 953759,
+      "retrieved_utc": "2026-12-31T03:04:47+00:00",
+      "sha256": "2fabd4554c41525ccbc60645eec447c44bb05658e2c2a5641b5b35b7b2a8a8f9",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201710a.zip"
+    },
+    "201710b": {
+      "bytes": 1199294,
+      "retrieved_utc": "2026-12-31T03:04:50+00:00",
+      "sha256": "41104dfdfd1871f520ee123ed12622936a5f2a9fc8a511dbd727a17539a9dd3f",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201710b.zip"
+    },
+    "201711b": {
+      "bytes": 1156135,
+      "retrieved_utc": "2026-12-31T03:04:53+00:00",
+      "sha256": "b7808038ef7d8ba0efcf32fb8806cceee29a6067b85ccffd84243c73dd8e5dec",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201711b.zip"
+    },
+    "201712a": {
+      "bytes": 1046613,
+      "retrieved_utc": "2026-12-31T03:04:55+00:00",
+      "sha256": "e7eb2400b8e66ba9d56480c92b47ab6d9c2f2dff1d2f664007bc7e842db88f17",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201712a.zip"
+    },
+    "201712b": {
+      "bytes": 1085391,
+      "retrieved_utc": "2026-12-31T03:04:58+00:00",
+      "sha256": "1d9ee833c5d4a89ee78f5869b73591b7ac3c0d99153ebed64156e0f81b68f7df",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201712b.zip"
+    },
+    "201801a": {
+      "bytes": 982383,
+      "retrieved_utc": "2026-12-31T03:05:01+00:00",
+      "sha256": "c442d5eeef6207e92738b0e24ddcfaa6bb2f60d5478d996b0857b8c4cbcf4f0f",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201801a.zip"
+    },
+    "201801b": {
+      "bytes": 1359344,
+      "retrieved_utc": "2026-12-31T03:05:04+00:00",
+      "sha256": "7b78dd09466604c4c0aaaf789a9d500fff74a73722f890333a871b4e71284c55",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201801b.zip"
+    },
+    "201802a": {
+      "bytes": 1131736,
+      "retrieved_utc": "2026-12-31T03:05:07+00:00",
+      "sha256": "fca79f4af6a25421eb1004f1a219f30d5708b6abfd62feab7c037f398124528e",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201802a.zip"
+    },
+    "201802b": {
+      "bytes": 1014797,
+      "retrieved_utc": "2026-12-31T03:05:10+00:00",
+      "sha256": "9ef6d418e57a6c70024ae58e54a7c864e5e2e1d51418f1a764337a2f27a92635",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201802b.zip"
+    },
+    "201803a": {
+      "bytes": 1100605,
+      "retrieved_utc": "2026-12-31T03:05:13+00:00",
+      "sha256": "692fbf95962eb3f63dab3a55675d549341cbbee61b3bb4a947172ca11b6fcefa",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201803a.zip"
+    },
+    "201803b": {
+      "bytes": 1212726,
+      "retrieved_utc": "2026-12-31T03:05:16+00:00",
+      "sha256": "5053f1700dd45f01f456a25dfc339f6b771b37fd98a92ccc04bf0dbd585037d2",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201803b.zip"
+    },
+    "201804a": {
+      "bytes": 1065888,
+      "retrieved_utc": "2026-12-31T03:05:19+00:00",
+      "sha256": "1403c16bc251458660778692d2363ed5290878df624b5022d3946bdcd7b48c39",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201804a.zip"
+    },
+    "201804b": {
+      "bytes": 1136230,
+      "retrieved_utc": "2026-12-31T03:05:22+00:00",
+      "sha256": "1e5c39c9f68f64aee21f2b1d1c9a8a42f918a5d46b98b52bf3d04188c9dd7aaf",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201804b.zip"
+    },
+    "201805a": {
+      "bytes": 1068172,
+      "retrieved_utc": "2026-12-31T03:05:25+00:00",
+      "sha256": "c3c6c3ad09450254276159647930a74e41fe846c14bcacfbcfcbd4a2a55fcb62",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201805a.zip"
+    },
+    "201805b": {
+      "bytes": 1274294,
+      "retrieved_utc": "2026-12-31T03:05:28+00:00",
+      "sha256": "2c89f04081b5ddc48aae04e3e3a4c3820ccb7b94ac64276bc87117fcbb8d60ba",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201805b.zip"
+    },
+    "201806a": {
+      "bytes": 1133675,
+      "retrieved_utc": "2026-12-31T03:05:31+00:00",
+      "sha256": "e5c82baeebb1721114d19bafc6ce4b737b7484331436640d412d459215c79acc",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201806a.zip"
+    },
+    "201806b": {
+      "bytes": 1262944,
+      "retrieved_utc": "2026-12-31T03:05:34+00:00",
+      "sha256": "0c795d255e076b2c99f2b5207105ace9ca9f6b19c42403a6b19c0722c0c89ee9",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201806b.zip"
+    },
+    "201807a": {
+      "bytes": 1007397,
+      "retrieved_utc": "2026-12-31T03:05:37+00:00",
+      "sha256": "a2d2a9016ba20868ad69482a1b9ae043479c3627f048e331d7633ff4d9ab8ccd",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201807a.zip"
+    },
+    "201807b": {
+      "bytes": 1270215,
+      "retrieved_utc": "2026-12-31T03:05:40+00:00",
+      "sha256": "657cda62f8163bace2f5239292ceb25b2d3bced367a54d8dbe665105e3930d2b",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201807b.zip"
+    },
+    "201808a": {
+      "bytes": 1073483,
+      "retrieved_utc": "2026-12-31T03:05:43+00:00",
+      "sha256": "c913cd6f994181faacd62d73dfee3f7d434d668f0e6e00dff070f7c814091970",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201808a.zip"
+    },
+    "201808b": {
+      "bytes": 1352535,
+      "retrieved_utc": "2026-12-31T03:05:46+00:00",
+      "sha256": "450ea295cbd1604f82c0ffa49a17c32adb9778f910d795509cd8c3c14fcdda75",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201808b.zip"
+    },
+    "201809a": {
+      "bytes": 971365,
+      "retrieved_utc": "2026-12-31T03:05:49+00:00",
+      "sha256": "3ee1a7014e466319c04373eb3805e009db63880a40c549f14e543f560aaff8c6",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201809a.zip"
+    },
+    "201809b": {
+      "bytes": 1104387,
+      "retrieved_utc": "2026-12-31T03:05:52+00:00",
+      "sha256": "3e11a04e1486fd6213d2fb8c61530f6259fd739c1beed7522832f60b1ef85759",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201809b.zip"
+    },
+    "201810a": {
+      "bytes": 971204,
+      "retrieved_utc": "2026-12-31T03:05:54+00:00",
+      "sha256": "4a3ec6b6ad66ec9f444c1978e82f6a981f16b4c82158a8bd6afa657820bef400",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201810a.zip"
+    },
+    "201810b": {
+      "bytes": 1359230,
+      "retrieved_utc": "2026-12-31T03:05:57+00:00",
+      "sha256": "1f58b7eff016c3b3025c28586cf7de18341147dca63dcffab22cc7c147b50604",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201810b.zip"
+    },
+    "201811b": {
+      "bytes": 1138374,
+      "retrieved_utc": "2026-12-31T03:06:00+00:00",
+      "sha256": "b6e2cebeb5fa149457bbd9ad1bb507006eafebe5b48c18968d955634c3a66c67",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201811b.zip"
+    },
+    "201812b": {
+      "bytes": 1048581,
+      "retrieved_utc": "2026-12-31T03:06:03+00:00",
+      "sha256": "c887e139ffa90653bf6a0ac7400b1e600bbab5aeffe05280571433d7d0f76f46",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201812b.zip"
+    },
+    "201901a": {
+      "bytes": 903178,
+      "retrieved_utc": "2026-12-31T03:06:06+00:00",
+      "sha256": "f6794b7c8daabfa28e3297aea96b887726671b05448ed311448909572ac01d36",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201901a.zip"
+    },
+    "201901b": {
+      "bytes": 1208937,
+      "retrieved_utc": "2026-12-31T03:06:09+00:00",
+      "sha256": "f5a68d103295c4b04519a1b6fdb8d5cac3b12a1f7962237c5179e8eef8317251",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201901b.zip"
+    },
+    "201902a": {
+      "bytes": 1003585,
+      "retrieved_utc": "2026-12-31T03:06:12+00:00",
+      "sha256": "5f07e6b40d243c0c0cf5eb5cbc50325abbeebe4d20545fdc2bc1fd8065bbdb13",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201902a.zip"
+    },
+    "201902b": {
+      "bytes": 933433,
+      "retrieved_utc": "2026-12-31T03:06:15+00:00",
+      "sha256": "c88a71c8610138bb7693354aa90295f73b13f74d3a1a6416b824ee0c53b6e683",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201902b.zip"
+    },
+    "201903a": {
+      "bytes": 1002939,
+      "retrieved_utc": "2026-12-31T03:06:17+00:00",
+      "sha256": "984249258dc9b64848e3fcadc9b78730dad06395a9325d685cdbf8b889c3ab95",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201903a.zip"
+    },
+    "201903b": {
+      "bytes": 1072044,
+      "retrieved_utc": "2026-12-31T03:06:21+00:00",
+      "sha256": "1c48fadb5e56e3e713a717115c0cdd6679cf3bd96a5edc8dc8cb7bc08085931f",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201903b.zip"
+    },
+    "201904a": {
+      "bytes": 964576,
+      "retrieved_utc": "2026-12-31T03:06:23+00:00",
+      "sha256": "77805faa9433384596574db69f1bf6115014e9b5c8a84b9bf6d7ed971982ddfd",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201904a.zip"
+    },
+    "201904b": {
+      "bytes": 1052311,
+      "retrieved_utc": "2026-12-31T03:06:26+00:00",
+      "sha256": "02962bbf05fba9a4093260249f45fa3ca73b2b668fdf558258ca9c381e888854",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201904b.zip"
+    },
+    "201905a": {
+      "bytes": 956492,
+      "retrieved_utc": "2026-12-31T03:06:29+00:00",
+      "sha256": "3273a180ce5b4d8a7839cf136a8d1e6480bb3895f41188c79dfca72b239d7747",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201905a.zip"
+    },
+    "201905b": {
+      "bytes": 1155221,
+      "retrieved_utc": "2026-12-31T03:06:32+00:00",
+      "sha256": "420851b93e28014036e7a7c4d0b62638ef854da3b7169011b7aa2c54cf30e325",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201905b.zip"
+    },
+    "201906a": {
+      "bytes": 979333,
+      "retrieved_utc": "2026-12-31T03:06:35+00:00",
+      "sha256": "b9654ef47a8674d9dc3e1f62c748ea11d3cb6fd26fcd83cf9dd96ef10c863173",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201906a.zip"
+    },
+    "201906b": {
+      "bytes": 989248,
+      "retrieved_utc": "2026-12-31T03:06:37+00:00",
+      "sha256": "945d299b771ca00c2f32d4c4b282a0689eb0fde018f6c53de3742a0a26cec681",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201906b.zip"
+    },
+    "201907a": {
+      "bytes": 924279,
+      "retrieved_utc": "2026-12-31T03:06:40+00:00",
+      "sha256": "b7833fdf245777c28eaa62fb12b0320f77c3348941e0dd72e1bfb0fcee6d6514",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201907a.zip"
+    },
+    "201907b": {
+      "bytes": 1210757,
+      "retrieved_utc": "2026-12-31T03:06:43+00:00",
+      "sha256": "958bcde5a8d84de0ce08068ab125fdef6b5408dd2da8456e720f862a6d562cb6",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201907b.zip"
+    },
+    "201908a": {
+      "bytes": 1005386,
+      "retrieved_utc": "2026-12-31T03:06:46+00:00",
+      "sha256": "c81cb87bca5cb4609bb56df7228aeca17677937fa3e3165badb009a389a8e677",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201908a.zip"
+    },
+    "201908b": {
+      "bytes": 1195174,
+      "retrieved_utc": "2026-12-31T03:06:49+00:00",
+      "sha256": "25fc08b2d53a9a1b2b7f0fdb8ce6df07f3eedf8a017df03650a43cfb5284b2ac",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201908b.zip"
+    },
+    "201909a": {
+      "bytes": 835630,
+      "retrieved_utc": "2026-12-31T03:06:52+00:00",
+      "sha256": "5f96f8b0b89cfe67244073672ba0263ef5e714c6ab198173e6587f5df4f25493",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201909a.zip"
+    },
+    "201909b": {
+      "bytes": 1075506,
+      "retrieved_utc": "2026-12-31T03:06:55+00:00",
+      "sha256": "ce9caf95fb0adcc305fee87a9797a64c07851fa4bfc52015db62fc58b8c293d2",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201909b.zip"
+    },
+    "201910b": {
+      "bytes": 1032873,
+      "retrieved_utc": "2026-12-31T03:06:57+00:00",
+      "sha256": "9e5310ed537dfd3f71166c9b2eab8bee92ed5599b3fd8eba78356e10c50649a3",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201910b.zip"
+    },
+    "201911b": {
+      "bytes": 863418,
+      "retrieved_utc": "2026-12-31T03:07:00+00:00",
+      "sha256": "c876734ab1a9d19fdd0953fbc083205f59b739d6a74193603e60ff016e840831",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201911b.zip"
+    },
+    "201912a": {
+      "bytes": 845886,
+      "retrieved_utc": "2026-12-31T03:07:03+00:00",
+      "sha256": "0acc46df46d66647129fc9f9a555e54328801f3b1331b507474ff6b1d9c629d2",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201912a.zip"
+    },
+    "201912b": {
+      "bytes": 1017222,
+      "retrieved_utc": "2026-12-31T03:07:06+00:00",
+      "sha256": "b6058bf2b2736daa84aaa2740fa47548a479485987394bff0139a3f0f382055e",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201912b.zip"
+    },
+    "202001a": {
+      "bytes": 796920,
+      "retrieved_utc": "2026-12-31T03:07:08+00:00",
+      "sha256": "e20c6809cac7a7adcfb434d60b097b1a51a323b6492df960f8edb0ee8762a6e4",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202001a.zip"
+    },
+    "202001b": {
+      "bytes": 1086331,
+      "retrieved_utc": "2026-12-31T03:07:11+00:00",
+      "sha256": "7ff3fbe6969ea0ab081e194f3651ffe8074ab8e25117bc215996d371f52c713c",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202001b.zip"
+    },
+    "202002b": {
+      "bytes": 824183,
+      "retrieved_utc": "2026-12-31T03:07:14+00:00",
+      "sha256": "0087ff1b1164b1754c99895327c6ac37210edd35f994a3a41f20898103ec45fc",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202002b.zip"
+    },
+    "202003a": {
+      "bytes": 1102080,
+      "retrieved_utc": "2026-12-31T03:07:17+00:00",
+      "sha256": "d90bd33a5132c6d69500eca29a76f3bc1cd588437d37f3ab5e7f401283f26ff7",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202003a.zip"
+    },
+    "202003b": {
+      "bytes": 1461632,
+      "retrieved_utc": "2026-12-31T03:07:20+00:00",
+      "sha256": "e958c6a10660cbe5cdbfae87a03f460a8325af6119e1938bc5f52299c3555fca",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202003b.zip"
+    },
+    "202004a": {
+      "bytes": 1021007,
+      "retrieved_utc": "2026-12-31T03:07:23+00:00",
+      "sha256": "141a62e3890390c92a6814e07fc8cf41b81ec346edeffb3624a27677a1969331",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202004a.zip"
+    },
+    "202004b": {
+      "bytes": 1322723,
+      "retrieved_utc": "2026-12-31T03:07:26+00:00",
+      "sha256": "0c76d404fbd48726c22ea031092ec208fbf42fb41ca4128adaccfa493d6259e7",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202004b.zip"
+    },
+    "202005a": {
+      "bytes": 1093990,
+      "retrieved_utc": "2026-12-31T03:07:29+00:00",
+      "sha256": "bcfb6cacb42f70a28e20da11d2581d11ee88b12be9ab90b9e351e54fd7123bf7",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202005a.zip"
+    },
+    "202005b": {
+      "bytes": 1091128,
+      "retrieved_utc": "2026-12-31T03:07:32+00:00",
+      "sha256": "73d69a462f3ee211747a04f4af8260a59160bf7d1a33dde7064af03f66f18046",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202005b.zip"
+    },
+    "202006a": {
+      "bytes": 1139041,
+      "retrieved_utc": "2026-12-31T03:07:35+00:00",
+      "sha256": "d6f733ebc6c7b7435451114880fb7d59ca485e3ea1d9cf258a6b0944cb5bedc3",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202006a.zip"
+    },
+    "202006b": {
+      "bytes": 1360795,
+      "retrieved_utc": "2026-12-31T03:07:38+00:00",
+      "sha256": "e37a5c9c87903ff0cf32eec8342ce6eb6da499aceb30ee8120c1e18ca578bbd5",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202006b.zip"
+    },
+    "202007a": {
+      "bytes": 981370,
+      "retrieved_utc": "2026-12-31T03:07:41+00:00",
+      "sha256": "0f37e14f6ee36dbe1efae19a3c913db3d0a07bf9752e2ae6f481cf4d782ee4c6",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202007a.zip"
+    },
+    "202007b": {
+      "bytes": 1355952,
+      "retrieved_utc": "2026-12-31T03:07:44+00:00",
+      "sha256": "6dcd2dba62bfd6f9edefbe89f0ca41c1a0269237dc7b7d190b2bb3029dddd4e2",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202007b.zip"
+    },
+    "202008a": {
+      "bytes": 1074518,
+      "retrieved_utc": "2026-12-31T03:07:47+00:00",
+      "sha256": "fa9aa05d95c5837293ddff5909c0121533294016e1bb18e46d19973787327577",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202008a.zip"
+    },
+    "202008b": {
+      "bytes": 1183058,
+      "retrieved_utc": "2026-12-31T03:07:50+00:00",
+      "sha256": "d59b02e98aaef48e8b294f42367406503757f0881f1414cea53730b705cc6885",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202008b.zip"
+    },
+    "202009a": {
+      "bytes": 969312,
+      "retrieved_utc": "2026-12-31T03:07:53+00:00",
+      "sha256": "f6fdf98bed89c7be2e48441add3f2c6d84dbf45b03e5a07e15493e7a2015056b",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202009a.zip"
+    },
+    "202009b": {
+      "bytes": 1293760,
+      "retrieved_utc": "2026-12-31T03:07:56+00:00",
+      "sha256": "ccbd98fae8cc080a8760f47beb5e1b884120b5f053cb4dc69e0310dcbbfd3632",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202009b.zip"
+    },
+    "202010a": {
+      "bytes": 979135,
+      "retrieved_utc": "2026-12-31T03:07:58+00:00",
+      "sha256": "3ac41fcdf65b60b978acb59fc1f25b07af0041dc70f8e41deac576d051dc2468",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202010a.zip"
+    },
+    "202010b": {
+      "bytes": 1304212,
+      "retrieved_utc": "2026-12-31T03:08:01+00:00",
+      "sha256": "2c0c524e92e99f0afdceef86c060e986523b16dd666e6abf6f11224358bacd31",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202010b.zip"
+    },
+    "202011b": {
+      "bytes": 1155672,
+      "retrieved_utc": "2026-12-31T03:08:04+00:00",
+      "sha256": "9511a35a0fa116a9184d93ce3ed67dc9bd58c06c0885ad2df310d7e9a71777fd",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202011b.zip"
+    },
+    "202012a": {
+      "bytes": 1213162,
+      "retrieved_utc": "2026-12-31T03:08:08+00:00",
+      "sha256": "ff85adab56db097689d90828e05a98ab7037e352cf7d3c77322b84368d752fc0",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202012a.zip"
+    },
+    "202012b": {
+      "bytes": 1474423,
+      "retrieved_utc": "2026-12-31T03:08:11+00:00",
+      "sha256": "bcfaa25613a57bc42eb0f7c2b605c80bae20bb1e20d12deecae51bc5ddd74517",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202012b.zip"
+    },
+    "202101a": {
+      "bytes": 1080948,
+      "retrieved_utc": "2026-12-31T03:08:14+00:00",
+      "sha256": "e3f3d6a465e786b8419283a5556181bffd1820f60993a698b160587fa69f506a",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202101a.zip"
+    },
+    "202101b": {
+      "bytes": 1253425,
+      "retrieved_utc": "2026-12-31T03:08:17+00:00",
+      "sha256": "40205f258e7151ec708c54a67a5313fe244f621e745c3998a1e338993d4a0f2c",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202101b.zip"
+    },
+    "202102b": {
+      "bytes": 1223717,
+      "retrieved_utc": "2026-12-31T03:08:20+00:00",
+      "sha256": "46bb2634cd7cbb37bf03c6024ddc2bb13de9c1e54dfb2b55906cb5784c6ee026",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202102b.zip"
+    },
+    "202103a": {
+      "bytes": 1306890,
+      "retrieved_utc": "2026-12-31T03:08:23+00:00",
+      "sha256": "fe8ec1c8dff448a8fabec0f95845d3d7a8288a5e805c45a620c1203b164e4605",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202103a.zip"
+    },
+    "202103b": {
+      "bytes": 1674012,
+      "retrieved_utc": "2026-12-31T03:08:26+00:00",
+      "sha256": "448490f9cdb66f5fc1af9a71fe8e6f346dde10133fc2d93c63349d5c70953f39",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202103b.zip"
+    },
+    "202104a": {
+      "bytes": 1177974,
+      "retrieved_utc": "2026-12-31T03:08:29+00:00",
+      "sha256": "9e83d0bdb61969c5cced8e3b08734ddc2f2494fd527e358f5d542b9d3afae379",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202104a.zip"
+    },
+    "202104b": {
+      "bytes": 1532547,
+      "retrieved_utc": "2026-12-31T03:08:32+00:00",
+      "sha256": "80a1ca5266805c309dc6f5a0521c7db1d687bdfbda8bded463cf634c76032bca",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202104b.zip"
+    },
+    "202105a": {
+      "bytes": 1334188,
+      "retrieved_utc": "2026-12-31T03:08:35+00:00",
+      "sha256": "b4880fe86350f52c793e8c28b805420799372776a71e047aa87a5d6b9bf087e3",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202105a.zip"
+    },
+    "202105b": {
+      "bytes": 1324239,
+      "retrieved_utc": "2026-12-31T03:08:38+00:00",
+      "sha256": "18f4aa14b34bacf00bbb63921c2b7aae618695ee4d9f2234c1fef9505ee4d60b",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202105b.zip"
+    },
+    "202106a": {
+      "bytes": 1348255,
+      "retrieved_utc": "2026-12-31T03:08:41+00:00",
+      "sha256": "72a1c750108c378faa8f8923fd68259cafc573785522fcdcdddb201d7f7b179f",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202106a.zip"
+    },
+    "202106b": {
+      "bytes": 1615662,
+      "retrieved_utc": "2026-12-31T03:08:44+00:00",
+      "sha256": "253ffe3ee5fc0dc27675c50b5863f1a52d2c6d444be7989eaf0b3126168a7fcd",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202106b.zip"
+    },
+    "202107a": {
+      "bytes": 1152213,
+      "retrieved_utc": "2026-12-31T03:08:47+00:00",
+      "sha256": "07fad2517e39df117ceb7f0765257a6e96502b5fb5c50d41cac9febc3cbad416",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202107a.zip"
+    },
+    "202107b": {
+      "bytes": 1536022,
+      "retrieved_utc": "2026-12-31T03:08:50+00:00",
+      "sha256": "b4d8fc6f49f6eb82c8dd5b3d78db3c016995909785be18822f5736c053551d39",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202107b.zip"
+    },
+    "202108a": {
+      "bytes": 1279776,
+      "retrieved_utc": "2026-12-31T03:08:53+00:00",
+      "sha256": "8eaffe16b8186e8d5c2177da28519484b960e7193950f41eed04697a6cbe1914",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202108a.zip"
+    },
+    "202108b": {
+      "bytes": 1506102,
+      "retrieved_utc": "2026-12-31T03:08:56+00:00",
+      "sha256": "8190b5f90b62b9e8544ab2a22c2d5e59415aa4b385cffb84941b8b9b5c7fdaef",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202108b.zip"
+    },
+    "202109a": {
+      "bytes": 1134889,
+      "retrieved_utc": "2026-12-31T03:08:59+00:00",
+      "sha256": "b5ba055ccb7c993c95eb46ef63e1f16fb75ee779a3b5566030948c1c476a37be",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202109a.zip"
+    },
+    "202109b": {
+      "bytes": 1534885,
+      "retrieved_utc": "2026-12-31T03:09:02+00:00",
+      "sha256": "1334d0fe5fec879409a6a409e9c1cadd5aa71184776fab5e8178a582799dfdca",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202109b.zip"
+    },
+    "202110a": {
+      "bytes": 1143501,
+      "retrieved_utc": "2026-12-31T03:09:05+00:00",
+      "sha256": "eef2809a632bc3c271ee6d522b4defd12f1c22d45a22bbadd6c9e3554d447daa",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202110a.zip"
+    },
+    "202110b": {
+      "bytes": 1389502,
+      "retrieved_utc": "2026-12-31T03:09:08+00:00",
+      "sha256": "8b064cc1ab778d59f807d69017dd70c66f77ed844304807f7674918d1e2afcc9",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202110b.zip"
+    },
+    "202111a": {
+      "bytes": 1189147,
+      "retrieved_utc": "2026-12-31T03:09:11+00:00",
+      "sha256": "f9e311dbce1532cbf2bf23bf11c0d565925d9f8454b6d8d5526f79ca587abe64",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202111a.zip"
+    },
+    "202111b": {
+      "bytes": 1496910,
+      "retrieved_utc": "2026-12-31T03:09:14+00:00",
+      "sha256": "47ec3ac112e0acedf3c2c7a5741b252c8992698bc13f523d32949e13a65b774c",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202111b.zip"
+    },
+    "202112a": {
+      "bytes": 1396248,
+      "retrieved_utc": "2026-12-31T03:09:18+00:00",
+      "sha256": "601a1fd88e5a7d76d92c839cdb7d9de3b059f1c9c37aa18fbbd08da090fc91dc",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202112a.zip"
+    },
+    "202112b": {
+      "bytes": 1617151,
+      "retrieved_utc": "2026-12-31T03:09:21+00:00",
+      "sha256": "0e830dfea68035117efe5c054653d902d8764e718c79d5a7eb2919283708ce04",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202112b.zip"
+    },
+    "effr": {
+      "bytes": 987732,
+      "retrieved_utc": "2026-12-31T02:57:24.107992+00:00",
+      "sha256": "f3a00fdeef1bb994e1a90d779ba75bf5c69b7933011625d5a55304fe2c771031",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2004-01-01&endDate=2021-12-31&type=rate"
+    }
+  }
+}

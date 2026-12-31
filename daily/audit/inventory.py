@@ -23,6 +23,7 @@ EXTRA = {
     "fund_horizons": ("fund_horizons",),
     "removal": ("removal_frame", "removal_links"),
     "market_horizons": ("market_horizons",),
+    "settlement_clock": ("settlement_clock",),
 }
 # These store only digests for files that are in the main manifest.
 LINKS = {
@@ -32,6 +33,7 @@ LINKS = {
     "basket_budget": ("basket_budget", "input_sha256"),
     "reinvestment_target": ("reinvestment_checks", "hashes"),
     "continuity_register": ("continuity_register", "directory_sha256"),
+    "settlement_clock": ("settlement_clock", "primary_sha256"),
 }
 GROUPS = tuple(dict.fromkeys((*EXTRA, *LINKS, "fund_continuity")))
 
