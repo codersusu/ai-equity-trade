@@ -45,6 +45,7 @@ LINKS = {
     "removal": ("removal_frame", "anchor_hashes"),
     "market_horizons": ("market_horizons", "market_sha256"),
     "etf_scale": ("etf_scale", "primary_sha256"),
+    "panel_coverage": ("panel_coverage", "primary_sha256"),
     "asset_growth": ("asset_growth", "primary_sha256"),
     "asset_dates": ("asset_dates", "primary_sha256"),
     "risk_refresh": ("risk_refresh", "primary_sha256"),
@@ -107,7 +108,13 @@ def shared(name):
 
 def group(name):
     extra = [meta for doc in EXTRA.get(name, ()) for meta in rows(read(doc))]
-    if name == "etf_scale":
+    if name == "panel_coverage":
+        midas = read("etf_scale")["sources"]
+        for quarter, sha in read(name)["midas_hashes"].items():
+            if midas[quarter]["sha256"] != sha:
+                raise ValueError("different MIDAS file")
+            extra.append(midas[quarter])
+    if name in ("etf_scale", "panel_coverage"):
         previous = read("settlement_clock")["sources"]
         archived = read(name)["settlement_hashes"]
         for part, sha in archived.items():
