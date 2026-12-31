@@ -7,6 +7,7 @@ from pathlib import Path
 
 from . import (
     affordability,
+    auction_access,
     benchmark_reports,
     bills,
     cadence,
@@ -83,6 +84,7 @@ def evaluate(index):
             "market_clocks": timing,
             "overseas_review_clock": overseas.audit(files),
             "review_clock": cadence.audit(files),
+            "spy_opening_order_sizes": auction_access.audit(files),
             "history": history.audit(files),
             "archived_prices": vintage_prices.audit(files),
             "stress_sessions": stress.audit(files),

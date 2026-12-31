@@ -32,8 +32,11 @@ def cash_needed(qty, cap):
 
 def quantity(reference, budget):
     """The following open must not be a sizing input. Fees come out of the same budget."""
-    require(budget >= 0, "negative budget")
-    cap = limit(reference)
+    return quantity_at_cap(limit(reference), budget)
+
+
+def quantity_at_cap(cap, budget):
+    require(budget >= 0 and cap >= CENT, "invalid budget or cap")
     lo, hi = 0, int(budget // cap) + 1
     while lo + 1 < hi:
         mid = (lo + hi) // 2
