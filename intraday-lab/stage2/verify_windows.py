@@ -143,8 +143,9 @@ def documents(root, sample):
     info = read(folder/f"release_{sample}.csv.gz")
     summaries = read(folder/f"release_{sample}_summary.csv")
     assert not ref.duplicated(ids).any()
-    assert ref.url.eq("https://www.sec.gov/Archives/edgar/data/"+ref.cik.astype(str)+"/"+
-                      ref.accession.str.replace("-", "", regex=False)+"/"+ref.accession+"-index.html").all()
+    endpoint = ("https://www.sec.gov/Archives/edgar/data/"+ref.cik.astype(str)+"/"+
+                ref.accession.str.replace("-", "", regex=False)+"/"+ref.accession+"-index.htm")
+    assert (ref.url.eq(endpoint) | ref.url.eq(endpoint+"l")).all()
     assert len(ref) == len(info[ids].drop_duplicates())
     cols = list(ref.drop(columns="url").columns)
     a = info[cols].drop_duplicates().sort_values(ids).reset_index(drop=True)
@@ -254,11 +255,97 @@ def tape(root):
     print("All holdout matched and missing trade totals verified")
 
 
+def check_intervals(values, lo, hi):
+    """Rebuild the post-hoc paired-date bands from rolling block sums."""
+    data = np.column_stack(values)
+    n, cols = data.shape
+    step = 20
+    k = (n-1)//step
+    observed = np.isfinite(data)
+    series = np.column_stack([np.nan_to_num(data), observed])
+    doubled = np.concatenate([series, series])
+    def sums(periods):
+        windows = np.lib.stride_tricks.sliding_window_view(doubled, periods, axis=0)
+        return windows[:n].sum(axis=-1)
+    main = sums(step)
+    short = sums(n-k*step)
+    rng = np.random.default_rng([20261230, n, step])
+    offsets = rng.integers(0, n, (20_000, k+1))
+    stats = short[offsets[:, -1]]
+    for j in range(k):
+        stats += main[offsets[:, j]]
+    for j in range(cols):
+        if observed[:, j].sum() < 10:
+            assert pd.isna(lo[j]) and pd.isna(hi[j])
+            continue
+        ok = stats[:, j+cols] > 0
+        ratio = stats[ok, j]/stats[ok, j+cols]
+        agree(np.quantile(ratio, [.025, .975]), [lo[j], hi[j]])
+
+
+def analogues(root):
+    keys = ["date", "rule", "symbol"]
+    families = ["N.up", "N.down", "N.break"]
+    table = read(root/"test/opening_pairs.csv.gz")
+    report = read(root/"test/opening_support.csv")
+    assert len(report) == 27 and not report.duplicated(["window", "rule", "match"]).any()
+    assert not table.duplicated(keys+["match"]).any()
+    assert table.candidates.gt(0).eq(table.peer.notna()).all()
+    assert table.peer.ne(table.symbol).all()
+    radius = table[["gap_pp", "early_pp", "rv_log2", "liquidity_log2"]].abs()
+    radius["gap_pp"] /= 2
+    agree(radius.max(axis=1), table.radius)
+    assert table.loc[table.match.ne("closest"), "radius"].dropna().le(1+1e-10).all()
+    assert table.loc[table.match.eq("near_sector"), "same_sector"].dropna().eq(1).all()
+    count = table.pivot(index=keys, columns="match", values="candidates")
+    assert count.closest.ge(count.near).all() and count.near.ge(count.near_sector).all()
+    for w in ["develop", "validate", "test"]:
+        loc = root/("test" if w == "test" else "validate")/w
+        master = read(loc/"trades.csv.gz")
+        missed = read(loc/"missed.csv.gz")
+        ref = pd.concat([master[keys+["pnl", "gross_bp"]], missed[keys]], ignore_index=True)
+        ref = ref[ref.rule.isin(families)]
+        dates = read(loc/"daily.csv.gz").date
+        data, lower, upper = [], [], []
+        for label in ["closest", "near", "near_sector"]:
+            group = table[table.window.eq(w) & table.match.eq(label)]
+            link = group.merge(ref, on=keys, validate="1:1", suffixes=("", "_ref"))
+            assert len(link) == len(group) == len(ref)
+            assert link.filled.eq(link.pnl_ref.notna()).all()
+            agree(link.pnl, link.pnl_ref)
+            same = link.event_gross_bp.notna() & link.filled.eq(1)
+            agree(link.loc[same, "event_gross_bp"], link.loc[same, "gross_bp"])
+            for name in families:
+                plans = group[group.rule.eq(name)]
+                k = report[report.window.eq(w) & report.rule.eq(name) & report.match.eq(label)].iloc[0]
+                tr = plans[plans.filled.eq(1)]
+                ok = tr.net_delta_bp.notna()
+                good = tr[ok]
+                agree([len(plans), plans.peer.count(), len(tr), tr.peer.count(), len(good),
+                       good.pnl.sum(), tr[~ok].pnl.sum(), good.same_sector.sum(), good.peer.nunique(),
+                       len(good)-len(good.drop_duplicates(["date", "peer"]))],
+                      [k.plans, k.with_peer, k.trades, k.pre_match, k.net_pairs, k.paired_usd,
+                       k.unpaired_usd, k.same_sector, k.symbols, k.reused])
+                for tag in ["gross", "net"]:
+                    field = tag+"_delta_bp"
+                    agree((plans["event_"+tag+"_bp"]-plans["peer_"+tag+"_bp"]).where(plans.filled.eq(1)),
+                          plans[field])
+                    day = tr.groupby("date")[field].mean().reindex(dates)
+                    agree([day.count(), day.mean()], [k[tag+"_days"], k[field]])
+                    data.append(day.to_numpy())
+                    lower.append(k[tag+"_lo_bp"])
+                    upper.append(k[tag+"_hi_bp"])
+                agree(k.event_net_bp-k.peer_net_bp, k.net_delta_bp)
+        check_intervals(data, lower, upper)
+    print("Three matched control layers and 54 time-block intervals verified")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
     historical(root)
     recent(root)
+    analogues(root)
     for sample in ["primary", "later"]:
         documents(root, sample)
     tape(root)

@@ -170,7 +170,7 @@ def summarize(events):
         rows.append(dict(period=period, rule=rule, events=len(all_day), legs=len(group),
             both_prints=int(tape.count()), complete_events=int(all_day.sum()),
             matched_pct=100*tape.notna().mean(), complete_pct=100*all_day.mean(),
-            matched_fast=int(fast.sum()), trf_mean_bp=tape.mean(), trf_median_bp=tape.median(),
+            matched_fast=int(fast.sum()), trf_mean_bp=tape.mean(), trf_median_bp=tape.dropna().median(),
             trf_full_event_bp=avg.mean(), trf_positive=int((avg > 0).sum()),
             hourly_bp=group.hourly_bp.mean(), hourly_marks=group.hourly_bp.count(),
             hourly_complete=len(hourly), hourly_complete_bp=hourly.mean(),

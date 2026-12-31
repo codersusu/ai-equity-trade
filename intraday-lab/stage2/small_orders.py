@@ -87,13 +87,13 @@ def link(legs, summaries):
                     cost = np.nan
                 results.append(dict(rule=rule, type=token, sample=label, legs=len(obs),
                         excluded_identity=int((~obs.identity_ok).sum()), matches=len(small),
-                        effective_matches=int(bid.count()), median_reference_orders=small.orders.median(),
-                        median_model_half_bp=small.model_half_bp.median(),
-                        median_quote_half_bp=quoted.median(), median_effective_half_bp=bid.median(),
+                        effective_matches=int(bid.count()), median_reference_orders=small.orders.dropna().median(),
+                        median_model_half_bp=small.model_half_bp.dropna().median(),
+                        median_quote_half_bp=quoted.dropna().median(), median_effective_half_bp=bid.dropna().median(),
                         p90_effective_half_bp=bid.quantile(.9), positive_floor_extra_usd=cost,
-                        median_executed_shares_pct=small.executed_shares_pct.median(),
-                        median_any_fill_pct=small.any_fill_orders_pct.median(),
-                        median_lt10ms_pct=small.executed_lt10ms_pct.median()))
+                        median_executed_shares_pct=small.executed_shares_pct.dropna().median(),
+                        median_any_fill_pct=small.any_fill_orders_pct.dropna().median(),
+                        median_lt10ms_pct=small.executed_lt10ms_pct.dropna().median()))
     return pd.DataFrame(results)
 
 

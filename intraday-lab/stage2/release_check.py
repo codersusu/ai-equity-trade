@@ -68,9 +68,12 @@ def details(raw, cik, accession):
                 ex_99=int(bool(re.search(r"\bEX-99\b", text, re.I))))
 
 
-def fetch(cik, accession):
-    url = address(cik, accession)
-    file = FOLDER/f"{cik}-{accession}.html.gz"
+def fetch(cik, accession, pinned=None):
+    base = address(cik, accession)
+    alternatives = {base: FOLDER/f"{cik}-{accession}.html.gz",
+                    base[:-1]: FOLDER/f"{cik}-{accession}.htm.gz"}
+    url = pinned or next((u for u, f in alternatives.items() if f.exists()), base)
+    file = alternatives[url]
     if not file.exists():
         for i in range(5):
             try:
@@ -85,6 +88,13 @@ def fetch(cik, accession):
                 if getattr(err, "code", 0) in (403, 404):
                     print(accession, err, flush=True)
                     break
+                # EDGAR exposes both .html and .htm index documents. Some
+                # older .html names return gateway errors. Use the other
+                # public index after a retry, and pin the URL actually used.
+                if i == 1 and pinned is None and getattr(err, "code", 0) in (500, 502, 504):
+                    print(accession, err, "checking alternate SEC index", flush=True)
+                    url = base[:-1]
+                    file = alternatives[url]
                 if i == 4:
                     raise
                 time.sleep(5*2**i)
@@ -98,8 +108,9 @@ def census(keys, sample, download):
     if download:
         FOLDER.mkdir(exist_ok=True, parents=True)
         rows = []
+        pinned = (pd.read_csv(HOME/name).set_index(KEYS).url.to_dict() if (HOME/name).exists() else {})
         for f in keys.itertuples():
-            rows.append(fetch(int(f.cik), f.accession))
+            rows.append(fetch(int(f.cik), f.accession, pinned.get((int(f.cik), f.accession))))
             if len(rows) % 50 == 0:
                 print(sample, len(rows), "of", len(keys), flush=True)
         publish(pd.DataFrame(rows), CACHE/name)
