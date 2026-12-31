@@ -17,7 +17,7 @@ from ledger import CAL, WINDOWS, replay
 from notices import calendar_checks
 from panels import read_panel
 from scoring import OUT, publish
-from stock_rules import records
+from stock_rules import records, day_records
 from cycle import turn
 from stats import compounds
 
@@ -72,9 +72,10 @@ def prior_flow_data(index, horizon):
             continue
         keys = pd.DataFrame(sorted(wanted[month]), columns=["symbol", "i"])
         flow = records(month, "flow")[["symbol", "i", "o5", "o331", "tail10", "at1600"]]
-        prices = records(month, "opening")[["symbol", "i", "x385", "t385"]]
+        prices = records(month, "opening")[["symbol", "i", "o0", "x385", "t385"]]
+        end = day_records(month)[["symbol", "i", "close"]]
         selected = keys.merge(flow, how="left", validate="1:1").merge(
-            prices, how="left", validate="1:1")
+            prices, how="left", validate="1:1").merge(end, how="left", validate="1:1")
         selected["date"] = DAYS[selected.pop("i").to_numpy()]
         groups.append(selected)
     flat = pd.concat(groups, ignore_index=True)
@@ -93,6 +94,8 @@ def get_value(tape, sym, date, tag):
         return v if np.isfinite(v) and v > 0 else np.nan
     if record.t385 != 385:
         return np.nan
+    if tag == "last5":
+        return (record.close/record.x385-1)*1e4
     return (record.x385/getattr(record, tag)-1)*1e4
 
 
@@ -114,6 +117,18 @@ def flows(index, trades, horizon):
             raw = get_value(tape, r.symbol, date, tag)
             record[tag+"_prior_n"] = len(ref)
             record[tag+"_ratio"] = raw/np.median(ref) if len(ref) >= 2 else np.nan
+        # Continuous-session fragments only. Last-minute marks and overnight
+        # gaps are diagnostic, never used as available sale prices or signals.
+        for tag in ("o331", "last5"):
+            y = get_value(tape, r.symbol, date, tag)
+            ref = control_flow(tape, events, r.symbol, date, tag)
+            record[tag+"_bp"] = y
+            record[tag+"_prior_bp"] = without(ref) if len(ref) >= 2 else np.nan
+        before = tape.get((r.symbol, date))
+        after = tape.get((r.symbol, pd.Timestamp(r.effective_open)))
+        if before and after:
+            record["overnight_bp"] = (after.o0/before.close-1)*1e4
+            record["first5_bp"] = (after.o5/after.o0-1)*1e4
         snapshots.append(record)
     sample = trades[trades.rule.isin(["P.add", "P.drop"])]
     for r in sample.itertuples():

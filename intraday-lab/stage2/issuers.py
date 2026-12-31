@@ -176,11 +176,11 @@ def eps_events(reports):
     return data.loc[keep, ["date", "accession", "cik", "score"]].copy()
 
 
-def buy_events(end):
+def buy_events(end, minimum=100_000):
     data = quarters("purchases", end, insiders.DEST, insiders.QTRS, parse_dates=["date"])
     data = data.rename(columns={"ACCESSION_NUMBER": "accession", "usd": "score",
                                 "ticker": "filed_symbol"})
-    return data[data.score >= 100_000].copy()
+    return data[data.score >= minimum].copy()
 
 
 def next_trade(frame):
