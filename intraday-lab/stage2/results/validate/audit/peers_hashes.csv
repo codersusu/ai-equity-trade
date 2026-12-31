@@ -1,0 +1,4 @@
+rule,decisions,sha256
+peer.break,5264,9045b9bca96186d17adcc1311802494cef0e1383f42413fd15cb0ebe6aaf469a
+peer.down,1984,c1fb973dbabaed45def8394ba706b46b63aae89424e76a8d5a7fc74f92ed5e91
+peer.up,2687,dabf9aaf9497a764fd259cba1ecce5d148d6c07bae55f43b0ec9dad9ce1247c1
