@@ -1,0 +1,7 @@
+{
+  "id":"R1-sale-funding-coverage",
+  "stage":"Addendum after inspecting archive labels in 2004Q1–Q3 and the first 2011 half-month file, and bounds and count of EFFR rows. Before building full label comparisons or funding clocks.",
+  "uncovered":"The SEC landing page heading refers to February 2004. The 2004Q1 ZIP contains only the March file. Earliest actual date 2004-03-22. Treat everything earlier as missing, not as observed closures. Show the number of earlier potential anchors in 2004. Begin on the first reported date, no step across the gap. If any later archive is unavailable or has an unexplained internal gap, preserve and flag it.",
+  "overlap":"The March file includes April 1. Its 2826 lines carrying that date match the ordered April lines byte by byte after splitting off newline endings. Validate both sets and their separate trailers. Count those rows only once for deduplicated coverage. No issuer or price reading needed. Reject unexplained overlaps.",
+  "boundaries":"All trading days beginning on the first covered date, through end 2021. Obtain the previous stock date to identify ISO/week and month boundaries but never simulate a sale before coverage. Halt before the last date for any comparisons requiring anchors, potential settlement or first buy beyond the data. Use the same covered stock dates in all funding diagnostics and count each censoring reason. Report a counter showing how many date-only results would change from the naive rule before excluding final anchor cases."
+}
