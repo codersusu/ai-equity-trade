@@ -32,6 +32,7 @@ from . import (
     nav_boundary,
     nav_check,
     overseas,
+    profit_review,
     settlement,
     valuation,
 )
@@ -88,6 +89,7 @@ def evaluate(index):
             "quarter_end_valuations": valuation.audit(files),
             "country_funds": international.audit(files),
             "european_registers": europe.audit(files),
+            "gross_profit_data": profit_review.audit(files),
             "currency_valuation": currency.audit(files),
             "spy_unit_checks_2019_2020": affordability.audit(files),
         },

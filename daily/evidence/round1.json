@@ -1658,6 +1658,680 @@
         }
       }
     },
+    "gross_profit_data": {
+      "by_sic": {
+        "0001-1999": {
+          "both": 37,
+          "candidate": 74,
+          "candidate_only": 37,
+          "direct": 48,
+          "exact": 37,
+          "gap_over_1bp_of_assets": 0,
+          "n": 254,
+          "negative_direct": 2,
+          "no_pair_despite_assets": 166,
+          "positive_assets": 251
+        },
+        "2000-3999": {
+          "both": 575,
+          "candidate": 761,
+          "candidate_only": 186,
+          "direct": 635,
+          "exact": 567,
+          "gap_over_1bp_of_assets": 7,
+          "n": 1248,
+          "negative_direct": 21,
+          "no_pair_despite_assets": 418,
+          "positive_assets": 1239
+        },
+        "4000-4999": {
+          "both": 17,
+          "candidate": 83,
+          "candidate_only": 66,
+          "direct": 21,
+          "exact": 16,
+          "gap_over_1bp_of_assets": 1,
+          "n": 271,
+          "negative_direct": 0,
+          "no_pair_despite_assets": 180,
+          "positive_assets": 267
+        },
+        "5000-5999": {
+          "both": 79,
+          "candidate": 105,
+          "candidate_only": 26,
+          "direct": 89,
+          "exact": 78,
+          "gap_over_1bp_of_assets": 1,
+          "n": 165,
+          "negative_direct": 1,
+          "no_pair_despite_assets": 47,
+          "positive_assets": 162
+        },
+        "7000-8999": {
+          "both": 165,
+          "candidate": 288,
+          "candidate_only": 123,
+          "direct": 198,
+          "exact": 162,
+          "gap_over_1bp_of_assets": 3,
+          "n": 513,
+          "negative_direct": 2,
+          "no_pair_despite_assets": 187,
+          "positive_assets": 508
+        },
+        "9000-9999": {
+          "both": 0,
+          "candidate": 0,
+          "candidate_only": 0,
+          "direct": 0,
+          "exact": 0,
+          "gap_over_1bp_of_assets": 0,
+          "n": 0,
+          "negative_direct": 0,
+          "no_pair_despite_assets": 0,
+          "positive_assets": 0
+        }
+      },
+      "comparison": {
+        "abs_change_over_100bp": 54,
+        "abs_change_over_1bp": 88,
+        "assets_changed": 71,
+        "different_sign_or_zero": 0,
+        "direct_in_both": 869,
+        "either_changed": 107,
+        "first_only_direct_within_join": 14,
+        "gross_changed": 85,
+        "later_only_direct_within_join": 13,
+        "matched_cik": 2184,
+        "opposite_sign": 0,
+        "original": 2451,
+        "unmatched_cik": 267
+      },
+      "files": {
+        "edgar_fsd": {
+          "aggregates": {
+            "both": 873,
+            "candidate": 1311,
+            "candidate_only": 438,
+            "direct": 991,
+            "exact": 860,
+            "gap_over_1bp_of_assets": 12,
+            "n": 2451,
+            "negative_direct": 26,
+            "no_pair_despite_assets": 998,
+            "positive_assets": 2427
+          },
+          "cohort": {
+            "excluded": {
+              "other_period_or_focus": 236,
+              "other_registrant_count": 112,
+              "repeated_cik_rows": 0,
+              "sic_6": 1083,
+              "unclassified": 1
+            },
+            "original_10k": 3883,
+            "retained": 2451
+          },
+          "fields": {
+            "assets": {
+              "absent": 20,
+              "ambiguous": 0,
+              "single": 2431,
+              "single_nonpositive": 4
+            },
+            "cost": {
+              "absent": 1013,
+              "ambiguous": 35,
+              "single": 1403
+            },
+            "gross": {
+              "absent": 1458,
+              "ambiguous": 0,
+              "single": 993
+            },
+            "revenue": {
+              "absent": 246,
+              "ambiguous": 151,
+              "single": 2054
+            }
+          },
+          "tag_hits": {
+            "Assets": 2431,
+            "CostOfGoodsAndServicesSold": 980,
+            "CostOfGoodsSold": 39,
+            "CostOfRevenue": 454,
+            "GrossProfit": 993,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": 1053,
+            "RevenueFromContractWithCustomerIncludingAssessedTax": 328,
+            "Revenues": 940,
+            "SalesRevenueNet": 37
+          }
+        },
+        "edgar_fsd_next": {
+          "aggregates": {
+            "both": 938,
+            "candidate": 1362,
+            "candidate_only": 424,
+            "direct": 1029,
+            "exact": 926,
+            "gap_over_1bp_of_assets": 10,
+            "n": 2562,
+            "negative_direct": 22,
+            "no_pair_despite_assets": 1081,
+            "positive_assets": 2534
+          },
+          "cohort": {
+            "excluded": {
+              "other_period_or_focus": 241,
+              "other_registrant_count": 114,
+              "repeated_cik_rows": 0,
+              "sic_6": 1109,
+              "unclassified": 1
+            },
+            "original_10k": 4027,
+            "retained": 2562
+          },
+          "fields": {
+            "assets": {
+              "absent": 24,
+              "ambiguous": 0,
+              "single": 2538,
+              "single_nonpositive": 4
+            },
+            "cost": {
+              "absent": 1095,
+              "ambiguous": 23,
+              "single": 1444
+            },
+            "gross": {
+              "absent": 1529,
+              "ambiguous": 0,
+              "single": 1033
+            },
+            "revenue": {
+              "absent": 308,
+              "ambiguous": 151,
+              "single": 2103
+            }
+          },
+          "tag_hits": {
+            "Assets": 2538,
+            "CostOfGoodsAndServicesSold": 1009,
+            "CostOfGoodsSold": 1,
+            "CostOfRevenue": 480,
+            "GrossProfit": 1033,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": 1258,
+            "RevenueFromContractWithCustomerIncludingAssessedTax": 317,
+            "Revenues": 831,
+            "SalesRevenueNet": 1
+          }
+        }
+      },
+      "raw_review": {
+        "gp_1023364_19": {
+          "accepted_et": "2019-03-07T16:24:09-05:00",
+          "extra_line_effect_on_gross_usd": "-9014000",
+          "filed": "2019-03-07",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfRevenue",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "57416000",
+            "cost": "101315000",
+            "gross": "15260000",
+            "revenue": "125589000"
+          }
+        },
+        "gp_1346302_19": {
+          "accepted_et": "2019-03-06T17:20:10-05:00",
+          "extra_line_effect_on_gross_usd": "2365000",
+          "filed": "2019-03-06",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfRevenue",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "120028000",
+            "cost": "42000",
+            "gross": "2423000",
+            "revenue": "100000"
+          }
+        },
+        "gp_1587523_19": {
+          "accepted_et": "2019-02-19T09:12:05-05:00",
+          "extra_line_effect_on_gross_usd": "-400000.0",
+          "filed": "2019-02-19",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "1547900000.0",
+            "cost": "503900000.0",
+            "gross": "322600000.0",
+            "revenue": "826900000.0"
+          }
+        },
+        "gp_1618756_19": {
+          "accepted_et": "2019-02-22T15:03:41-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-22",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 3,
+          "usd": {
+            "assets": "20141000000",
+            "cost": "1818000000",
+            "revenue": "5357000000"
+          }
+        },
+        "gp_1668105_19": {
+          "accepted_et": "2019-02-28T16:26:58-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-28",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfRevenue",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "219124000",
+            "cost": "49494000",
+            "gross": "154829000",
+            "revenue": "204323000"
+          }
+        },
+        "gp_1668105_20": {
+          "accepted_et": "2020-03-17T08:35:36-04:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2020-03-17",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerIncludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2019-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "217198000",
+            "cost": "49494000",
+            "gross": "156305000",
+            "revenue": "205799000"
+          }
+        },
+        "gp_1682149_19": {
+          "accepted_et": "2019-03-28T21:40:40-04:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-03-29",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfRevenue",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "5405706",
+            "cost": "1611579",
+            "gross": "-237590",
+            "revenue": "1373989"
+          }
+        },
+        "gp_1683695_19": {
+          "accepted_et": "2019-03-22T16:04:43-04:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-03-22",
+          "label": {
+            "assets": "Assets",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 2,
+          "usd": {
+            "assets": "225839000",
+            "revenue": "273901000"
+          }
+        },
+        "gp_354963_19": {
+          "accepted_et": "2019-02-28T16:03:10-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-28",
+          "label": {
+            "assets": "Assets",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 2,
+          "usd": {
+            "assets": "1484766000",
+            "revenue": "630854000"
+          }
+        },
+        "gp_54480_19": {
+          "accepted_et": "2019-01-25T16:59:10-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-01-25",
+          "label": {
+            "assets": "Assets",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 2,
+          "usd": {
+            "assets": "9469800000.0",
+            "revenue": "2714000000.0"
+          }
+        },
+        "gp_729580_19": {
+          "accepted_et": "2019-03-08T16:27:50-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-03-08",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "443524000",
+            "cost": "438414000",
+            "gross": "109770000",
+            "revenue": "548184000"
+          }
+        },
+        "gp_729580_20": {
+          "accepted_et": "2020-03-25T08:57:13-04:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2020-03-25",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2019-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "443524000",
+            "cost": "408927000",
+            "gross": "139257000",
+            "revenue": "548184000"
+          }
+        },
+        "gp_730272_19": {
+          "accepted_et": "2019-03-01T15:23:08-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-03-01",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "revenue": "RevenueFromContractWithCustomerIncludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 3,
+          "usd": {
+            "assets": "774621000",
+            "cost": "86531000",
+            "revenue": "194032000"
+          }
+        },
+        "gp_861878_19": {
+          "accepted_et": "2019-02-28T16:41:21-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-28",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "6455500000.0",
+            "cost": "2109900000.0",
+            "gross": "1376000000.0",
+            "revenue": "3485900000.0"
+          }
+        },
+        "gp_892537_19": {
+          "accepted_et": "2019-02-22T09:02:02-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-22",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 3,
+          "usd": {
+            "assets": "1803871000",
+            "cost": "1678100000",
+            "revenue": "1958557000"
+          }
+        },
+        "gp_917491_19": {
+          "accepted_et": "2019-02-20T18:00:28-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-02-21",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "506244000",
+            "cost": "175282000",
+            "gross": "228345000",
+            "revenue": "403627000"
+          }
+        },
+        "gp_917491_20": {
+          "accepted_et": "2020-02-19T17:25:21-05:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2020-02-19",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          "printed_units_usd": 1000,
+          "report_end": "2019-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "506244000",
+            "cost": "182074000",
+            "gross": "221553000",
+            "revenue": "403627000"
+          }
+        },
+        "gp_949852_19": {
+          "accepted_et": "2019-03-27T07:12:24-04:00",
+          "extra_line_effect_on_gross_usd": null,
+          "filed": "2019-03-27",
+          "label": {
+            "assets": "Assets",
+            "cost": "CostOfGoodsAndServicesSold",
+            "gross": "GrossProfit",
+            "revenue": "Revenues"
+          },
+          "printed_units_usd": 1,
+          "report_end": "2018-12-31",
+          "source_facts_matched": 4,
+          "usd": {
+            "assets": "1013391",
+            "cost": "1859691",
+            "gross": "1366578",
+            "revenue": "3226269"
+          }
+        }
+      },
+      "sample": {
+        "1023364": {
+          "accessions": [
+            "0001654954-19-002411"
+          ],
+          "digest": "2ebbb098bab543c04ba6e50de9430156ef38d7d81f0cc66e7d19f86110ae8e97",
+          "group": "identity_gap_over_1bp"
+        },
+        "1346302": {
+          "accessions": [
+            "0001346302-19-000009"
+          ],
+          "digest": "5debf5bfcac11ab2a113b648a151ab37c2005883d5d5395c99f49ba0f604fa11",
+          "group": "identity_gap_over_1bp"
+        },
+        "1587523": {
+          "accessions": [
+            "0001587523-19-000004"
+          ],
+          "digest": "76558d1fcabc9a1cfb02f9ef5528f1601846748faa1161eb76f1f622f88d4a3f",
+          "group": "identity_gap_over_1bp"
+        },
+        "1618756": {
+          "accessions": [
+            "0001618756-19-000005"
+          ],
+          "digest": "00970dacb18dc1d08d2020b05a9d36f43501274f767e3b73fa046268f4d9806c",
+          "group": "missing_gross_only_candidate"
+        },
+        "1668105": {
+          "accessions": [
+            "0001668105-19-000005",
+            "0001668105-20-000035"
+          ],
+          "digest": "0d3ba6664f8e1c1b2d8552d2ab6312048fdd2ad8eb930ffa0466cae5625b475d",
+          "group": "changed_over_100bp"
+        },
+        "1682149": {
+          "accessions": [
+            "0001144204-19-016754"
+          ],
+          "digest": "009a89b48aedf7ef6c988545d3e08f5152703c92eac5b9be764d52042a06308f",
+          "group": "exact_overlap"
+        },
+        "1683695": {
+          "accessions": [
+            "0001140361-19-005471"
+          ],
+          "digest": "0033f1d4447805508081c058371326fb9faaf9b73a3b83923b52882322e10e1f",
+          "group": "no_pair_despite_assets"
+        },
+        "354963": {
+          "accessions": [
+            "0001628280-19-002261"
+          ],
+          "digest": "001e3704036bec69696ae8bf7a191074f97e96e3d5488fb23261da5212936509",
+          "group": "no_pair_despite_assets"
+        },
+        "54480": {
+          "accessions": [
+            "0000054480-19-000012"
+          ],
+          "digest": "0020bc50f0acd92bac1be90fff48e7c6933e2efab95a9aacd4951e6284b23563",
+          "group": "no_pair_despite_assets"
+        },
+        "729580": {
+          "accessions": [
+            "0000729580-19-000007",
+            "0001437749-20-006060"
+          ],
+          "digest": "08587b880222a7549a4a61d6cc873a075d155918d7bd136a30dc02acc4bafeb3",
+          "group": "changed_over_100bp"
+        },
+        "730272": {
+          "accessions": [
+            "0001193125-19-060645"
+          ],
+          "digest": "020341ce3b678c1368d0f028f49ac9454d7443dcee80eb9d61846578fcf15f69",
+          "group": "missing_gross_only_candidate"
+        },
+        "861878": {
+          "accessions": [
+            "0001564590-19-005500"
+          ],
+          "digest": "00990bd7901e85e89dc3e195599fa6b21abcae50ed746004d2102ba2ff38f734",
+          "group": "exact_overlap"
+        },
+        "892537": {
+          "accessions": [
+            "0000892537-19-000007"
+          ],
+          "digest": "01be26e3c471a72ac33b43c6bc0267fff678931fa717e4164b363bb3749d05f4",
+          "group": "missing_gross_only_candidate"
+        },
+        "917491": {
+          "accessions": [
+            "0000917491-19-000012",
+            "0000917491-20-000012"
+          ],
+          "digest": "118629cf4dbecbde3efbabea1ebc89902597b0052d5601f416668b01995b87aa",
+          "group": "changed_over_100bp"
+        },
+        "949852": {
+          "accessions": [
+            "0001437749-19-005736"
+          ],
+          "digest": "00762bb8f7c6e9e24cc8a190431adc416d2bee848bc0271da4a22317e52f9de0",
+          "group": "exact_overlap"
+        }
+      },
+      "scope_sha256": "684a4d58c7ea460dabb5e2a9d1e14de33aab4810e9d0c6f9975cb994f1b7feae",
+      "stratum_sizes": {
+        "changed_over_100bp": 54,
+        "exact_overlap": 812,
+        "identity_gap_over_1bp": 11,
+        "missing_gross_only_candidate": 438,
+        "no_pair_despite_assets": 998
+      },
+      "target_label": "20181231"
+    },
     "hand_checked_events": {
       "celgene": {
         "form_25_signature": "2019-11-20",
@@ -8867,6 +9541,12 @@
       "sha256": "49f6f0a00b6f1792d22893a3e261f7a329377048eb826079f1a16c7895b76d9d",
       "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip"
     },
+    "edgar_fsd_next": {
+      "bytes": 96584608,
+      "retrieved_utc": "2026-12-31T00:04:17+00:00",
+      "sha256": "48ed9834c66d565c21130d087eae941b25770e2d7cc8351d17652612289fcd67",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q1.zip"
+    },
     "edgar_master": {
       "bytes": 3632496,
       "retrieved_utc": "2026-12-30T20:13:55+00:00",
@@ -9142,6 +9822,330 @@
       "retrieved_utc": "2026-12-30T23:16:51+00:00",
       "sha256": "83c23814dab4e7c31eab4e5b2356d89e4da2abdb11bd497aed8be4d80159a0d1",
       "url": "https://www.sec.gov/Archives/edgar/data/1635718/000119312519213237/d757688dex21.htm"
+    },
+    "gp_1023364_19_10k": {
+      "bytes": 1861106,
+      "retrieved_utc": "2026-12-31T00:06:16+00:00",
+      "sha256": "4d53c09d6034fccc2a248698784c6951b577f7a22e05caee68d5aa3fde328b06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023364/000165495419002411/autoweb_10k.htm"
+    },
+    "gp_1023364_19_index": {
+      "bytes": 16041,
+      "retrieved_utc": "2026-12-31T00:05:16+00:00",
+      "sha256": "de03db283216683882e016465038251a7caaac41a860303ae90d5c5b8f1ab896",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023364/000165495419002411/0001654954-19-002411-index.html"
+    },
+    "gp_1023364_19_xml": {
+      "bytes": 895465,
+      "retrieved_utc": "2026-12-31T00:06:14+00:00",
+      "sha256": "bd6414000130964af6e4d0e4367db82fb43a81740b934408e1d5ff9ae8bee968",
+      "url": "https://www.sec.gov/Archives/edgar/data/1023364/000165495419002411/auto-20181231.xml"
+    },
+    "gp_1346302_19_10k": {
+      "bytes": 2195918,
+      "retrieved_utc": "2026-12-31T00:06:20+00:00",
+      "sha256": "be3a65cdbd110a3c4a17b704a2fb92109110f1789eb51ad0bb24b80468efc5e6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1346302/000134630219000009/a2018form10-k.htm"
+    },
+    "gp_1346302_19_index": {
+      "bytes": 15604,
+      "retrieved_utc": "2026-12-31T00:05:18+00:00",
+      "sha256": "6728bf60f74ef330da4d87ab53ad37c2110cc4754ef50049820095bc126a56b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1346302/000134630219000009/0001346302-19-000009-index.html"
+    },
+    "gp_1346302_19_xml": {
+      "bytes": 988942,
+      "retrieved_utc": "2026-12-31T00:06:17+00:00",
+      "sha256": "6726ff40e1697da660ee80b29e491e0f6b45d8fb36e98c294bb02d3bb7a39781",
+      "url": "https://www.sec.gov/Archives/edgar/data/1346302/000134630219000009/xers-20181231.xml"
+    },
+    "gp_1587523_19_10k": {
+      "bytes": 3727694,
+      "retrieved_utc": "2026-12-31T00:06:25+00:00",
+      "sha256": "5cb0ccfea0b9ca4336e16e1b7a06b9a87bbbefba9f22560a78e31e528684e0d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752319000004/knowles20181231-10xk.htm"
+    },
+    "gp_1587523_19_index": {
+      "bytes": 12583,
+      "retrieved_utc": "2026-12-31T00:05:19+00:00",
+      "sha256": "8ad8b59211eb70fe42e2ae22a56e60d72c2403e14e7c45abc970dffe0bb5048c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752319000004/0001587523-19-000004-index.html"
+    },
+    "gp_1587523_19_xml": {
+      "bytes": 3907656,
+      "retrieved_utc": "2026-12-31T00:06:22+00:00",
+      "sha256": "12f4d52391a2bac89f9f8a3e25b59ffb172f9d54b49b0a58a19271e4c7005763",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752319000004/knowles20181231-10xk_htm.xml"
+    },
+    "gp_1618756_19_10k": {
+      "bytes": 3373714,
+      "retrieved_utc": "2026-12-31T00:06:31+00:00",
+      "sha256": "f469f0c0d7d65b9cad14ddb6e11dda23ac54467f35435ca7e5939ed4c629a663",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875619000005/qsr_20181231x10krounding.htm"
+    },
+    "gp_1618756_19_index": {
+      "bytes": 12968,
+      "retrieved_utc": "2026-12-31T00:05:21+00:00",
+      "sha256": "81e46fc8bbe481f24290885f2986237ec122a7b40e6b2e3e77b332ae01897cad",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875619000005/0001618756-19-000005-index.html"
+    },
+    "gp_1618756_19_xml": {
+      "bytes": 4217809,
+      "retrieved_utc": "2026-12-31T00:06:28+00:00",
+      "sha256": "19b618657e9c486fa2238e79ad045a7f00b8f3c645ee6a20953986e53c840055",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875619000005/qsr-20181231.xml"
+    },
+    "gp_1668105_19_10k": {
+      "bytes": 5012765,
+      "retrieved_utc": "2026-12-31T00:05:56+00:00",
+      "sha256": "9e9c83ad797b22ed9fb283cd3c2fe93b435febb39cac24c5c6fc0aef3d1067fa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810519000005/tlnd-20181231x10k.htm"
+    },
+    "gp_1668105_19_index": {
+      "bytes": 14853,
+      "retrieved_utc": "2026-12-31T00:05:10+00:00",
+      "sha256": "03748ced56c7bf4e83b9b2f6d8d815350a0b8c0be50c31e5ae96ec29ba22f3a2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810519000005/0001668105-19-000005-index.html"
+    },
+    "gp_1668105_19_xml": {
+      "bytes": 3862423,
+      "retrieved_utc": "2026-12-31T00:05:53+00:00",
+      "sha256": "c9f9c8b4c8dca59409f8f880e68680f655af5826a8d453a389a09ed9e3f484db",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810519000005/tlnd-20181231.xml"
+    },
+    "gp_1668105_20_10k": {
+      "bytes": 4147793,
+      "retrieved_utc": "2026-12-31T00:06:02+00:00",
+      "sha256": "421554cf0eba2be6c78dece7de20fa9aa6c9b81ed18c393feb01a8ffabd1c6be",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810520000035/tlnd-20191231x10k.htm"
+    },
+    "gp_1668105_20_index": {
+      "bytes": 15940,
+      "retrieved_utc": "2026-12-31T00:05:12+00:00",
+      "sha256": "741a7d6f2d552bd1f332f14b7c677408f727b43bbea3421c0d0b370db24705fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810520000035/0001668105-20-000035-index.html"
+    },
+    "gp_1668105_20_xml": {
+      "bytes": 2993552,
+      "retrieved_utc": "2026-12-31T00:05:59+00:00",
+      "sha256": "692e54606ecf16a35472b6e1bed205ed3c3cfcecd6eb6a2742be6626cb36fdb3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1668105/000166810520000035/tlnd-20191231x10k_htm.xml"
+    },
+    "gp_1682149_19_10k": {
+      "bytes": 1072836,
+      "retrieved_utc": "2026-12-31T00:06:54+00:00",
+      "sha256": "2facc688a161401ac7358919656cd41095c8bbdea7553277d02f6ef828253846",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682149/000114420419016754/tv517167_10k.htm"
+    },
+    "gp_1682149_19_index": {
+      "bytes": 15423,
+      "retrieved_utc": "2026-12-31T00:05:29+00:00",
+      "sha256": "9f87cedfdd3470426f297502a8b9a46f5d92d6197feec266bb246b7dac11cc3c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682149/000114420419016754/0001144204-19-016754-index.html"
+    },
+    "gp_1682149_19_xml": {
+      "bytes": 2551334,
+      "retrieved_utc": "2026-12-31T00:06:53+00:00",
+      "sha256": "ee4f4516252a7eb9c2d1b09b693a32db77dec4f82088b10f67b9eae8e710913f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682149/000114420419016754/wisa-20181231.xml"
+    },
+    "gp_1683695_19_10k": {
+      "bytes": 2644882,
+      "retrieved_utc": "2026-12-31T00:07:10+00:00",
+      "sha256": "0f096515a4af78f0e1fdcc5b3adaf5fbc43a0c239b7bfa7679265647f6d643e0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036119005471/form10k.htm"
+    },
+    "gp_1683695_19_index": {
+      "bytes": 12282,
+      "retrieved_utc": "2026-12-31T00:05:33+00:00",
+      "sha256": "b25688c7babbf268e33530767b3fa6e298c2ccb5260f2075203424e02b878e80",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036119005471/0001140361-19-005471-index.html"
+    },
+    "gp_1683695_19_xml": {
+      "bytes": 1588513,
+      "retrieved_utc": "2026-12-31T00:07:08+00:00",
+      "sha256": "ae032807df1807188c74cf68f4bb9c2b3eba77722639211521f66b3b138a5753",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036119005471/imxi-20181231.xml"
+    },
+    "gp_354963_19_10k": {
+      "bytes": 3067260,
+      "retrieved_utc": "2026-12-31T00:07:00+00:00",
+      "sha256": "de74856861ede15629f127fd6ce31de666fc269c4f77c5c9e49f80cbe7391a27",
+      "url": "https://www.sec.gov/Archives/edgar/data/354963/000162828019002261/shen201810-k022819.htm"
+    },
+    "gp_354963_19_index": {
+      "bytes": 19946,
+      "retrieved_utc": "2026-12-31T00:05:30+00:00",
+      "sha256": "5084ce02ea32c599ec0ba9e60879173c3cb8a992183a2bc663c47981e87d527e",
+      "url": "https://www.sec.gov/Archives/edgar/data/354963/000162828019002261/0001628280-19-002261-index.html"
+    },
+    "gp_354963_19_xml": {
+      "bytes": 3199588,
+      "retrieved_utc": "2026-12-31T00:06:57+00:00",
+      "sha256": "74758b53528b94a390c986e3ccd9728a1d33fee419620f4d0ae5a5fbed44ba61",
+      "url": "https://www.sec.gov/Archives/edgar/data/354963/000162828019002261/shen-20181231.xml"
+    },
+    "gp_54480_19_10k": {
+      "bytes": 3365662,
+      "retrieved_utc": "2026-12-31T00:07:06+00:00",
+      "sha256": "0c05140417eabd6ac754e8eb24439daf7ac9c6fb35eeebb9a9aab642670c44e7",
+      "url": "https://www.sec.gov/Archives/edgar/data/54480/000005448019000012/kcs1231201810k.htm"
+    },
+    "gp_54480_19_index": {
+      "bytes": 18033,
+      "retrieved_utc": "2026-12-31T00:05:32+00:00",
+      "sha256": "03ffe20c1217146237042d1ff7f35aa581b35ba2e23f5dedff564ea3f80395cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/54480/000005448019000012/0000054480-19-000012-index.html"
+    },
+    "gp_54480_19_xml": {
+      "bytes": 5072993,
+      "retrieved_utc": "2026-12-31T00:07:03+00:00",
+      "sha256": "c1dd371f7cd040a6353d30b6b467f847f7574c04fd824bb999506552d12966da",
+      "url": "https://www.sec.gov/Archives/edgar/data/54480/000005448019000012/ksu-20181231.xml"
+    },
+    "gp_729580_19_10k": {
+      "bytes": 1692251,
+      "retrieved_utc": "2026-12-31T00:05:46+00:00",
+      "sha256": "47c19dd53b7ee1199629a5782d10699514e2b962b7c0758260019d55ea44aec7",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/bel10-k.htm"
+    },
+    "gp_729580_19_index": {
+      "bytes": 12360,
+      "retrieved_utc": "2026-12-31T00:05:07+00:00",
+      "sha256": "f7855d6d85b022f26dd65179a92b36ae065cf53a4792b58cd3f1e0b20f6af460",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/0000729580-19-000007-index.html"
+    },
+    "gp_729580_19_xml": {
+      "bytes": 2092682,
+      "retrieved_utc": "2026-12-31T00:05:44+00:00",
+      "sha256": "ecd15b5c34f3183ed099f34fe530e268ab1c03f6fa17def069355b9162fcb2a7",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/belfb-20181231.xml"
+    },
+    "gp_729580_20_10k": {
+      "bytes": 1860145,
+      "retrieved_utc": "2026-12-31T00:05:50+00:00",
+      "sha256": "1dbb2ea55935c76d8cb48fcf5d0d061dca39cadb019b8f28cf82d82880f79181",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000143774920006060/belfb20191231_10k.htm"
+    },
+    "gp_729580_20_index": {
+      "bytes": 12680,
+      "retrieved_utc": "2026-12-31T00:05:09+00:00",
+      "sha256": "67feed43491465bbd3d4b95860c2903807c5773aaf0ffd7eee0a30bb70c138a1",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000143774920006060/0001437749-20-006060-index.html"
+    },
+    "gp_729580_20_xml": {
+      "bytes": 2749619,
+      "retrieved_utc": "2026-12-31T00:05:48+00:00",
+      "sha256": "9455b9402e3ab2edf5742fea5e0d3d636da54dd62544aef6f2791ee73e4a699d",
+      "url": "https://www.sec.gov/Archives/edgar/data/729580/000143774920006060/belfa-20191231.xml"
+    },
+    "gp_730272_19_10k": {
+      "bytes": 1124500,
+      "retrieved_utc": "2026-12-31T00:06:40+00:00",
+      "sha256": "d4c7530704bb098e1d346ea3848eba88ed12b17b999c88b9fea9d450d5d8567e",
+      "url": "https://www.sec.gov/Archives/edgar/data/730272/000119312519060645/d682580d10k.htm"
+    },
+    "gp_730272_19_index": {
+      "bytes": 15364,
+      "retrieved_utc": "2026-12-31T00:05:24+00:00",
+      "sha256": "978202723d87962f4c3823fcf3acd96739de68031a8ae2a224556c90cebaea91",
+      "url": "https://www.sec.gov/Archives/edgar/data/730272/000119312519060645/0001193125-19-060645-index.html"
+    },
+    "gp_730272_19_xml": {
+      "bytes": 5648414,
+      "retrieved_utc": "2026-12-31T00:06:39+00:00",
+      "sha256": "2a28348040e51eb1daa91b8acc837154b90768a388020ae9213ce3bc9ef0b9cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/730272/000119312519060645/rgen-20181231.xml"
+    },
+    "gp_861878_19_10k": {
+      "bytes": 6036051,
+      "retrieved_utc": "2026-12-31T00:06:50+00:00",
+      "sha256": "30bc74b1176bd026e3d1a1b08ee41bd24dfd8ffd40916fae8fb0c50710395d66",
+      "url": "https://www.sec.gov/Archives/edgar/data/861878/000156459019005500/srcl-10k_20181231.htm"
+    },
+    "gp_861878_19_index": {
+      "bytes": 19404,
+      "retrieved_utc": "2026-12-31T00:05:27+00:00",
+      "sha256": "9d27132f1a2dd2c4d85af663275ccbe3f64e73cc4497022c545907d68e1e96fc",
+      "url": "https://www.sec.gov/Archives/edgar/data/861878/000156459019005500/0001564590-19-005500-index.html"
+    },
+    "gp_861878_19_xml": {
+      "bytes": 5153676,
+      "retrieved_utc": "2026-12-31T00:06:47+00:00",
+      "sha256": "f5c0e399f6b8241732fcbdba2f5c248705c6b36f769e49bea26b14257a5ce0ca",
+      "url": "https://www.sec.gov/Archives/edgar/data/861878/000156459019005500/srcl-20181231.xml"
+    },
+    "gp_892537_19_10k": {
+      "bytes": 1678062,
+      "retrieved_utc": "2026-12-31T00:06:35+00:00",
+      "sha256": "1b47d0fbf59576124993daebd9b4ae1643443b7300ea6c0c9143b2a06df4e840",
+      "url": "https://www.sec.gov/Archives/edgar/data/892537/000089253719000007/mant12-31x201810k.htm"
+    },
+    "gp_892537_19_index": {
+      "bytes": 12495,
+      "retrieved_utc": "2026-12-31T00:05:22+00:00",
+      "sha256": "551cb85b39f7dcb447e4b5dec23c2828497fc92551bc0e81b6048c08147507c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/892537/000089253719000007/0000892537-19-000007-index.html"
+    },
+    "gp_892537_19_xml": {
+      "bytes": 1858577,
+      "retrieved_utc": "2026-12-31T00:06:33+00:00",
+      "sha256": "3675c8f96edb1c148285473ef148ffd48e0b091452c7a04eb69da45cf27af773",
+      "url": "https://www.sec.gov/Archives/edgar/data/892537/000089253719000007/mant-20181231.xml"
+    },
+    "gp_917491_19_10k": {
+      "bytes": 2687701,
+      "retrieved_utc": "2026-12-31T00:06:06+00:00",
+      "sha256": "d02bf704f5fd2e9b2fe6b815cd581dc85dc3d05c342aa65951be15d8ea126794",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749119000012/faro-123118x10k.htm"
+    },
+    "gp_917491_19_index": {
+      "bytes": 15903,
+      "retrieved_utc": "2026-12-31T00:05:13+00:00",
+      "sha256": "fa0d51b1a248248bc6dc42120d203dcafd06b6c0b8a36ff63cbb888b65fc04f4",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749119000012/0000917491-19-000012-index.html"
+    },
+    "gp_917491_19_xml": {
+      "bytes": 2424674,
+      "retrieved_utc": "2026-12-31T00:06:04+00:00",
+      "sha256": "6892f0703c2056b99b3302674e78c452548084771ef5246f4e43d1d2a839097f",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749119000012/faro-123118x10k_htm.xml"
+    },
+    "gp_917491_20_10k": {
+      "bytes": 3363182,
+      "retrieved_utc": "2026-12-31T00:06:12+00:00",
+      "sha256": "02ac37174fa21febd90a4644884cf6d269c26dce55a2fdb8737ab814408d61ae",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749120000012/faro-20191231.htm"
+    },
+    "gp_917491_20_index": {
+      "bytes": 13886,
+      "retrieved_utc": "2026-12-31T00:05:15+00:00",
+      "sha256": "37a3ef7185e1ce1b336c340a1f04ae000a0b840293ccc2101dc3fa33b70644d0",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749120000012/0000917491-20-000012-index.html"
+    },
+    "gp_917491_20_xml": {
+      "bytes": 3570886,
+      "retrieved_utc": "2026-12-31T00:06:09+00:00",
+      "sha256": "44b426319c4b37df73237a13b005c39ffa912529703ba1b66767332b5ca8d30f",
+      "url": "https://www.sec.gov/Archives/edgar/data/917491/000091749120000012/faro-20191231_htm.xml"
+    },
+    "gp_949852_19_10k": {
+      "bytes": 613048,
+      "retrieved_utc": "2026-12-31T00:06:43+00:00",
+      "sha256": "65a4e65f61653f2fb775ba43f582f94c376af06531f7205f429cf85ef724e087",
+      "url": "https://www.sec.gov/Archives/edgar/data/949852/000143774919005736/tcci20181231_10k.htm"
+    },
+    "gp_949852_19_index": {
+      "bytes": 14288,
+      "retrieved_utc": "2026-12-31T00:05:25+00:00",
+      "sha256": "16717df766e70d8eea4bcccf3833e9b93936d4d072d626c43265fd01929da84e",
+      "url": "https://www.sec.gov/Archives/edgar/data/949852/000143774919005736/0001437749-19-005736-index.html"
+    },
+    "gp_949852_19_xml": {
+      "bytes": 487191,
+      "retrieved_utc": "2026-12-31T00:06:42+00:00",
+      "sha256": "2a660397d31f90dc2cc521fcba172d1fbf4ecec6b61668e025c3090045ceea40",
+      "url": "https://www.sec.gov/Archives/edgar/data/949852/000143774919005736/tcci-20181231.xml"
     },
     "h10_20191125": {
       "bytes": 82017,

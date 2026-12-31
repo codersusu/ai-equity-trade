@@ -1,6 +1,6 @@
 # 数据来源、可用时点与交易条件
 
-**截至 2026-12-30**　[结论和实测](RESULTS.md) · [候选方案](RESEARCH.md) · [复现步骤](README.md)
+**截至 2026-12-31**　[结论和实测](RESULTS.md) · [候选方案](RESEARCH.md) · [复现步骤](README.md)
 
 当前能低成本核对成交日历、披露时差、持有数量、部分价格和公司行为。尚未取得足以覆盖整个研究期的可成交开盘价、历史美股证券主表和完整退市对价。**首轮支出为零。** 实测、阅读供应商说明、待验收是三个不同状态。没有把供应商宣称的完整性当作实测结果。
 
@@ -8,7 +8,7 @@
 
 ## 1. 本轮用到什么
 
-[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。410 个输入，381,462,339 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
+[主清单](evidence/round1.json)逐文件记录来源、UTC 获取时间、字节数、SHA-256，以及汇总检查。465 个输入，581,105,564 字节。另有 [11 个执行报告的索引](evidence/execution_sources.json)，仅供本地核对。来源网站若更新，即使路径不变，结果也需要重新比较。获取时间是本次研究的下载时间，不能据此推断历史公开时间。
 
 | 来源与状态 | 能回答的问题 | 使用界限 |
 |---|---|---|
@@ -41,6 +41,13 @@
 | 亚太除日本 | [规模 × 过去收益](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_6_Portfolios_ME_Prior_12_2_CSV.zip) | [WML](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_MOM_Factor_CSV.zip) | [三因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip) |
 
 原文件会更新，保留指纹，禁止用来还原当时可见信号。用欧、日、亚太除日本的美元合计组合时，汇兑与当地收益可能交织。国际规模组按当地市值总额划分，大盘覆盖约 90% 市值。美国使用 NYSE 市值中位数分组。动量断点分别基于地区大股票和 NYSE 股票过去 2–12 个月收益的第 30 和 70 百分位。两者都与拟议 B0 可交易池不同。
+
+### 毛利和资产的提取范围
+
+- 在两个季度的 [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets)中，取 `form=10-K`、`fp=FY`、`period` 分别为 20181231 和 20191231 的单主体原报。`nciks=1`，正的 SIC 且非 6000–6999。剩余 CIK 若重复，整组停止使用。近似行业与申报地区不能证明证券资格。两个文件来自 SEC 在 2024 年 12 月重做后的版本，限其渲染为主要财务报表的数字。不能把当前季包当成 2019 年逐日可下载的历史版本。
+- [字段说明](https://www.sec.gov/files/financial-statement-data-sets.pdf)与季包内 `readme.htm` 对读。以 `adsh + tag + version` 联接 `PRE` 与 `NUM`。限定非括注展示、US GAAP 标准项、美元、无分部或共同登记人维度。两包都取 `ddate=20181231`。资产负债表 `BS` 的 `Assets` 取 `qtrs=0` 且金额为正。损益表 `IS` 取 `qtrs=4`，区分直接披露 `GrossProfit` 和候选的四种收入、三种成本标签。精确清单见[预定范围](spec/profitability.json)。多个标签即使同数也不自动选一条。原标签有多个金额则报错。缺失不填零。
+- 同一期间的次年比较栏仅作修订检测，保留原始分母和不能配对的记录。绝对差用未舍入的原值，超过阈值才计。期间与季度数均为取整标签。跨报表重列还可能改变财务概念、合并范围或实际日期。没有将两包视为同源证券历史。
+- 按原先登记的五个互斥组分层，用 `SHA256("R1-gp-v1|" + 原报 accession)` 排序。每组前三家，共 15 家，第一组另取次年原报。对 18 份年报各取索引、实例 XML、正文。见[受理索引](https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/0000729580-19-000007-index.html)、[原始数值](https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/belfb-20181231.xml)、[对应年报](https://www.sec.gov/Archives/edgar/data/729580/000072958019000007/bel10-k.htm)。人工标定列标题、美元单位、报表行与例外条目后，[代码](audit/profit_review.py)复核 2018 年底时点与 1 月 1 日到 12 月 31 日区间、币种、主体和显示数值。其他个案不能套用这些行号。抽查没有代替全期的原始披露校验。
 
 ### 公告阅读实验单独留存的 178 个输入
 

@@ -221,7 +221,64 @@ HERTZ_FORMS = {
     55: "162525777946113",
 }
 
+# CIK, accession, XML, and original 10-K for the hashed review in spec/profitability.json.
+PROFIT_EXAMPLES = {
+    "gp_729580_19": (729580, "0000729580-19-000007", "belfb-20181231.xml", "bel10-k.htm"),
+    "gp_729580_20": (729580, "0001437749-20-006060", "belfa-20191231.xml", "belfb20191231_10k.htm"),
+    "gp_1668105_19": (
+        1668105,
+        "0001668105-19-000005",
+        "tlnd-20181231.xml",
+        "tlnd-20181231x10k.htm",
+    ),
+    "gp_1668105_20": (
+        1668105,
+        "0001668105-20-000035",
+        "tlnd-20191231x10k_htm.xml",
+        "tlnd-20191231x10k.htm",
+    ),
+    "gp_917491_19": (
+        917491,
+        "0000917491-19-000012",
+        "faro-123118x10k_htm.xml",
+        "faro-123118x10k.htm",
+    ),
+    "gp_917491_20": (917491, "0000917491-20-000012", "faro-20191231_htm.xml", "faro-20191231.htm"),
+    "gp_1023364_19": (1023364, "0001654954-19-002411", "auto-20181231.xml", "autoweb_10k.htm"),
+    "gp_1346302_19": (1346302, "0001346302-19-000009", "xers-20181231.xml", "a2018form10-k.htm"),
+    "gp_1587523_19": (
+        1587523,
+        "0001587523-19-000004",
+        "knowles20181231-10xk_htm.xml",
+        "knowles20181231-10xk.htm",
+    ),
+    "gp_1618756_19": (
+        1618756,
+        "0001618756-19-000005",
+        "qsr-20181231.xml",
+        "qsr_20181231x10krounding.htm",
+    ),
+    "gp_892537_19": (892537, "0000892537-19-000007", "mant-20181231.xml", "mant12-31x201810k.htm"),
+    "gp_730272_19": (730272, "0001193125-19-060645", "rgen-20181231.xml", "d682580d10k.htm"),
+    "gp_949852_19": (949852, "0001437749-19-005736", "tcci-20181231.xml", "tcci20181231_10k.htm"),
+    "gp_861878_19": (861878, "0001564590-19-005500", "srcl-20181231.xml", "srcl-10k_20181231.htm"),
+    "gp_1682149_19": (1682149, "0001144204-19-016754", "wisa-20181231.xml", "tv517167_10k.htm"),
+    "gp_354963_19": (354963, "0001628280-19-002261", "shen-20181231.xml", "shen201810-k022819.htm"),
+    "gp_54480_19": (54480, "0000054480-19-000012", "ksu-20181231.xml", "kcs1231201810k.htm"),
+    "gp_1683695_19": (1683695, "0001140361-19-005471", "imxi-20181231.xml", "form10k.htm"),
+}
+
+
+def profit_inputs():
+    for key, (cik, acc, instance, doc) in PROFIT_EXAMPLES.items():
+        index = filing_index(cik, acc)
+        yield key + "_index", index
+        yield key + "_xml", urljoin(index, instance)
+        yield key + "_10k", urljoin(index, doc)
+
+
 URLS = {
+    **dict(profit_inputs()),
     **{
         f"qqq_annual_{y}": f"{SEC}/data/1067839/{a.replace('-', '')}/{f}"
         for y, (a, f) in QQQ_ANNUALS.items()
@@ -420,6 +477,7 @@ URLS = {
     "spvm_2019_other_class": "https://www.sec.gov/Archives/edgar/data/1209466/000175272419205373/0001752724-19-205373-index.html",
     "edgar_master": f"{SEC}/full-index/2019/QTR1/master.zip",
     "edgar_fsd": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
+    "edgar_fsd_next": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q1.zip",
     "ms_facts": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
     **{f"ms_fy{2016 + i}": filing_index(789019, a) for i, a in enumerate(MS_10K)},
     **{k + "_q": filing_index(*v) for k, v in QUARTER_CHECKS.items()},
@@ -518,7 +576,7 @@ def fetch(key: str, cache: Path) -> dict:
         path = Path(d) / "download"
         with path.open("wb") as f:
             limit_mb = 12
-            if key == "edgar_fsd":
+            if key in {"edgar_fsd", "edgar_fsd_next"}:
                 limit_mb = 128
             elif key == "midas_2019q4" or key.endswith("_table"):
                 limit_mb = 24
