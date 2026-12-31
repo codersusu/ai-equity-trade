@@ -1,0 +1,21 @@
+{
+  "id": "R1-Canada-and-US-fund-marks",
+  "status": "One targeted public-data validation. Register before examining the quarter. Existing XML, 13F and LEAN examples, the fund filing lags and one missing January 2020 month-end in an old daily sample are known. Not a blind test, stock screen or performance comparison.",
+  "question": "Can another fund's publicly reported per-share mark verify a historical USD value, identify translation or share-class errors and show the limits of matching Canadian and US exposures?",
+  "archive": "https://www.sec.gov/files/dera/data/form-n-port-data-sets/2020q1_nport.zip",
+  "guide": "https://www.sec.gov/files/nport_readme.pdf",
+  "boundaries": "Only this filing vintage. Do not query returns, fund flows or future holdings. Original NPORT-P only for distribution comparisons. Count amendments separately. Use REPORT_DATE, not fiscal ending date, and count filings by report month. No inference about unreported or missed positions. Exclude ambiguous duplicate original reports per fund/date. Keep separate series, registrants and dates. Track identifiers absent or malformed.",
+  "canada": {
+    "anchor": "EWC 2019-11-30, previously studied 86 CAD valued shares. Validate row and currency semantics against XML before inferring prices. Match the same report date. Keep the 86 in coverage denominator including unusable keys.",
+    "identity": "Primary path is an exact, unique ISIN, with nonempty conflicting usable CUSIPs excluded. Record CUSIP-only coverage separately rather than accepting weaker matches. As an additional identity screen, require agreement of both populated keys. No venue, fungibility, settlement eligibility or quoting currency inferred from name or listing code.",
+    "screen": "Use the same positive long EC CORP units NS, unrestricted, fair-value level 1 criterion. Divide total USD value by reported shares. CAD and USD denominations separately. Verify denomination data and CAD conversion direction against raw filings. Exclude the anchor registrant. Collapse within the same filing/security/currency by total value over shares. Group filings by registrant CIK; take a median per registrant and then median across registrants. Retain all data issues. A common investment manager can use multiple CIKs.",
+    "report": "For each denomination count shares with at least one, or at least three, other registrants in this filing vintage. Report median signed and absolute deviations and counts over 5, 25 and 100 bp relative to EWC; residual local price differences after undoing reported CAD FX when available. For shared USD and CAD compare only like-for-like matched stocks. Also show $1,000 or $10,000 or $100,000 / 30 single share feasibility classification changes. No time-aligned or executable arbitrage inference.",
+    "source_reviews": "Read, where available, contemporaneous issuer information about exchange listings for up to three largest matching USD/CAD issues by EWC position value, tie break by identifier. Check the original XML of the largest absolute deviation in each denomination and the largest paired USD/CAD difference, or record failure. Do not replace cases based on results."
+  },
+  "us": {
+    "anchors": ["SPY","QQQ","AAPL"],
+    "report_dates": ["2019-11-30","2019-12-31","2020-01-31"],
+    "method": "Use the previously verified 13F anchor identifiers. Use USD, share units, unrestricted, long, level 1 and positive value and balance only. Exclude derivatives. Distinguish ETF and stock classifications. Compare mark per share against pinned daily close on last XNYS session not later than report date. Check agreement to one cent inclusive, 5 and 25 bp per filing and per registrant median. Check original XML for the largest absolute outlier per symbol across dates. No missing bar replacement."
+  },
+  "resolution": "If identical maximum errors use the earliest report date, then security key, accession and currency. For an across-registrant median use the representative nearest mark in the relevant denomination, tie break by accession. Flag second-source failures rather than revising the stated primary metrics. If the archive lacks a required key or currency, report the failure without a silent fallback. Keep every accepted and rejected comparison in aggregate counts only. Stop after the chosen quarter, anchors and targeted source checks."
+}
