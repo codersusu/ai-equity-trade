@@ -1,0 +1,1022 @@
+{
+  "baseline_sha256": "68233d921123d507e46c860f932f9457149915dee6fa09b89676326c82554621",
+  "by_capital": {
+    "1000": {
+      "aggregates": {
+        "1": {
+          "above_target": {
+            "max": "0.000000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "4.000000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "9.759750",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "105.000000",
+            "median": "105.000000",
+            "min": "105.000000",
+            "n": 3
+          },
+          "effective_names": {
+            "max": "3.907818",
+            "median": "1.000000",
+            "min": "1.000000",
+            "n": 3
+          },
+          "largest_slot_pct": {
+            "max": "2.934000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "9818866.000000",
+            "median": "4535806.000000",
+            "min": "920859.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "9.295000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "9.577519",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "100.000000",
+            "median": "100.000000",
+            "min": "93.831034",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "4.000000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "100.000000",
+            "median": "100.000000",
+            "min": "90.705000",
+            "n": 11
+          }
+        },
+        "2": {
+          "above_target": {
+            "max": "8.000000",
+            "median": "3.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "9.000000",
+            "median": "3.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "40.037550",
+            "median": "14.092050",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "105.000000",
+            "median": "105.000000",
+            "min": "105.000000",
+            "n": 9
+          },
+          "effective_names": {
+            "max": "8.688243",
+            "median": "2.951503",
+            "min": "1.000000",
+            "n": 9
+          },
+          "largest_slot_pct": {
+            "max": "6.345000",
+            "median": "5.866000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "4909433.000000",
+            "median": "2267903.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "38.131000",
+            "median": "13.421000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "39.295314",
+            "median": "13.831724",
+            "min": "0.000000",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "100.000000",
+            "median": "96.953919",
+            "min": "85.990030",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "9.000000",
+            "median": "3.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "100.000000",
+            "median": "90.000000",
+            "min": "70.399333",
+            "n": 11
+          }
+        },
+        "3/2": {
+          "above_target": {
+            "max": "6.000000",
+            "median": "1.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "7.000000",
+            "median": "1.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "28.821450",
+            "median": "4.649400",
+            "min": "0.000000",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "105.000000",
+            "median": "105.000000",
+            "min": "105.000000",
+            "n": 8
+          },
+          "effective_names": {
+            "max": "6.838710",
+            "median": "1.000000",
+            "min": "1.000000",
+            "n": 8
+          },
+          "largest_slot_pct": {
+            "max": "4.831000",
+            "median": "3.990000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "6545911.000000",
+            "median": "3023871.000000",
+            "min": "613906.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "27.449000",
+            "median": "4.428000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "28.286926",
+            "median": "4.563418",
+            "min": "0.000000",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "100.000000",
+            "median": "98.501855",
+            "min": "88.404854",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "7.000000",
+            "median": "1.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "100.000000",
+            "median": "96.666667",
+            "min": "77.066000",
+            "n": 11
+          }
+        }
+      },
+      "all_names_allocated": {
+        "1": 0,
+        "2": 0,
+        "3/2": 0
+      },
+      "all_names_possible": {
+        "1": 0,
+        "2": 0,
+        "3/2": 0
+      },
+      "all_names_possible_aggregate_only": 0,
+      "below_breadth_bound": {
+        "1": 0,
+        "2": 0,
+        "3/2": 0
+      },
+      "paired_vs_strict": {
+        "2": {
+          "cost_bp_capital": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "effective_names": {
+            "higher": 3,
+            "lower": 0,
+            "n": 3,
+            "unchanged": 0
+          },
+          "largest_slot_pct": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "notional_pct": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "slots_with_units": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 9,
+            "n": 11,
+            "unchanged": 2
+          }
+        },
+        "3/2": {
+          "cost_bp_capital": {
+            "higher": 8,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 3
+          },
+          "effective_names": {
+            "higher": 2,
+            "lower": 0,
+            "n": 3,
+            "unchanged": 1
+          },
+          "largest_slot_pct": {
+            "higher": 8,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 3
+          },
+          "notional_pct": {
+            "higher": 8,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 3
+          },
+          "slots_with_units": {
+            "higher": 7,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 4
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 8,
+            "n": 11,
+            "unchanged": 3
+          }
+        }
+      }
+    },
+    "10000": {
+      "aggregates": {
+        "1": {
+          "above_target": {
+            "max": "0.000000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "22.000000",
+            "min": "16.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "33.730110",
+            "median": "24.971470",
+            "min": "18.157895",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "45.886024",
+            "median": "42.390222",
+            "min": "40.856574",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.173969",
+            "median": "21.523919",
+            "min": "15.681116",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "3.255300",
+            "median": "3.234800",
+            "min": "3.150000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "9818866.000000",
+            "median": "4535806.000000",
+            "min": "920859.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "75.300000",
+            "median": "59.429400",
+            "min": "41.579000",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "77.106599",
+            "median": "60.866508",
+            "min": "42.600405",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "70.226937",
+            "median": "55.107270",
+            "min": "28.330713",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "22.000000",
+            "min": "16.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "58.421000",
+            "median": "40.570600",
+            "min": "24.700000",
+            "n": 11
+          }
+        },
+        "2": {
+          "above_target": {
+            "max": "18.000000",
+            "median": "14.000000",
+            "min": "8.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "27.000000",
+            "min": "25.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "34.867025",
+            "median": "31.612520",
+            "min": "29.380090",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "36.349436",
+            "median": "33.843812",
+            "min": "31.660104",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.193271",
+            "median": "25.927761",
+            "min": "23.165360",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "6.320700",
+            "median": "5.258800",
+            "min": "4.054600",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "4909433.000000",
+            "median": "2267903.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "97.524000",
+            "median": "93.641700",
+            "min": "87.601800",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "99.780936",
+            "median": "95.809956",
+            "min": "89.646376",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "49.449463",
+            "median": "37.639598",
+            "min": "16.480025",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "27.000000",
+            "min": "25.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "24.334133",
+            "median": "15.259567",
+            "min": "8.761700",
+            "n": 11
+          }
+        },
+        "3/2": {
+          "above_target": {
+            "max": "18.000000",
+            "median": "13.000000",
+            "min": "8.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "25.000000",
+            "min": "21.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "34.784775",
+            "median": "29.095635",
+            "min": "24.327670",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "36.553610",
+            "median": "34.556286",
+            "min": "32.861362",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.193271",
+            "median": "24.250940",
+            "min": "20.092264",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "4.888800",
+            "median": "4.422600",
+            "min": "4.054600",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "6545911.000000",
+            "median": "3023871.000000",
+            "min": "613906.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "96.094600",
+            "median": "81.912700",
+            "min": "66.553400",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "98.341606",
+            "median": "83.840574",
+            "min": "68.126441",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "57.470366",
+            "median": "43.792534",
+            "min": "16.480025",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "25.000000",
+            "min": "21.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "37.667467",
+            "median": "23.157433",
+            "min": "8.761700",
+            "n": 11
+          }
+        }
+      },
+      "all_names_allocated": {
+        "1": 1,
+        "2": 2,
+        "3/2": 1
+      },
+      "all_names_possible": {
+        "1": 1,
+        "2": 2,
+        "3/2": 1
+      },
+      "all_names_possible_aggregate_only": 6,
+      "below_breadth_bound": {
+        "1": 0,
+        "2": 0,
+        "3/2": 0
+      },
+      "paired_vs_strict": {
+        "2": {
+          "cost_bp_capital": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "effective_names": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "largest_slot_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "notional_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "slots_with_units": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 11,
+            "n": 11,
+            "unchanged": 0
+          }
+        },
+        "3/2": {
+          "cost_bp_capital": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "effective_names": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "largest_slot_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "notional_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "slots_with_units": {
+            "higher": 9,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 2
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 11,
+            "n": 11,
+            "unchanged": 0
+          }
+        }
+      }
+    },
+    "100000": {
+      "aggregates": {
+        "1": {
+          "above_target": {
+            "max": "0.000000",
+            "median": "0.000000",
+            "min": "0.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "7.843039",
+            "median": "7.723466",
+            "min": "7.555849",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "8.338267",
+            "median": "8.194386",
+            "min": "8.139150",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.985925",
+            "median": "29.954355",
+            "min": "29.452775",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "3.266520",
+            "median": "3.262500",
+            "min": "3.252480",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "9818866.000000",
+            "median": "4535806.000000",
+            "min": "920859.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "95.567270",
+            "median": "94.455410",
+            "min": "91.116980",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "97.553537",
+            "median": "96.419601",
+            "min": "93.013719",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "15.269671",
+            "median": "6.900854",
+            "min": "4.892457",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "8.883020",
+            "median": "5.544590",
+            "min": "4.432730",
+            "n": 11
+          }
+        },
+        "2": {
+          "above_target": {
+            "max": "11.000000",
+            "median": "4.000000",
+            "min": "2.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "8.042726",
+            "median": "7.897357",
+            "min": "7.895288",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "8.210673",
+            "median": "8.062988",
+            "min": "8.062360",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.994222",
+            "median": "29.957828",
+            "min": "29.914010",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "3.764100",
+            "median": "3.514280",
+            "min": "3.352000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "4909433.000000",
+            "median": "2267903.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "97.964010",
+            "median": "97.947140",
+            "min": "97.905770",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "99.998679",
+            "median": "99.984012",
+            "min": "99.940030",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "5.636113",
+            "median": "4.227939",
+            "min": "2.448822",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "2.956937",
+            "median": "2.601287",
+            "min": "2.070313",
+            "n": 11
+          }
+        },
+        "3/2": {
+          "above_target": {
+            "max": "11.000000",
+            "median": "4.000000",
+            "min": "2.000000",
+            "n": 11
+          },
+          "breadth_bound": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "cost_bp_capital": {
+            "max": "8.042726",
+            "median": "7.897357",
+            "min": "7.895288",
+            "n": 11
+          },
+          "cost_bp_marked_units": {
+            "max": "8.210673",
+            "median": "8.062988",
+            "min": "8.062360",
+            "n": 11
+          },
+          "effective_names": {
+            "max": "29.994222",
+            "median": "29.957828",
+            "min": "29.914010",
+            "n": 11
+          },
+          "largest_slot_pct": {
+            "max": "3.764100",
+            "median": "3.514280",
+            "min": "3.352000",
+            "n": 11
+          },
+          "minimum_all_cents": {
+            "max": "6545911.000000",
+            "median": "3023871.000000",
+            "min": "613906.000000",
+            "n": 11
+          },
+          "minimum_without_per_name_limit_cents": {
+            "max": "1662004.000000",
+            "median": "980610.000000",
+            "min": "485502.000000",
+            "n": 11
+          },
+          "notional_pct": {
+            "max": "97.964010",
+            "median": "97.947140",
+            "min": "97.905770",
+            "n": 11
+          },
+          "reserved_pct": {
+            "max": "99.998679",
+            "median": "99.984012",
+            "min": "99.940030",
+            "n": 11
+          },
+          "slot_relative_rms_pct": {
+            "max": "5.636113",
+            "median": "4.227939",
+            "min": "2.448822",
+            "n": 11
+          },
+          "slots_with_units": {
+            "max": "30.000000",
+            "median": "30.000000",
+            "min": "30.000000",
+            "n": 11
+          },
+          "total_variation_pct": {
+            "max": "2.956937",
+            "median": "2.601287",
+            "min": "2.070313",
+            "n": 11
+          }
+        }
+      },
+      "all_names_allocated": {
+        "1": 11,
+        "2": 11,
+        "3/2": 11
+      },
+      "all_names_possible": {
+        "1": 11,
+        "2": 11,
+        "3/2": 11
+      },
+      "all_names_possible_aggregate_only": 11,
+      "below_breadth_bound": {
+        "1": 0,
+        "2": 0,
+        "3/2": 0
+      },
+      "paired_vs_strict": {
+        "2": {
+          "cost_bp_capital": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "effective_names": {
+            "higher": 7,
+            "lower": 4,
+            "n": 11,
+            "unchanged": 0
+          },
+          "largest_slot_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "notional_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "slots_with_units": {
+            "higher": 0,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 11
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 11,
+            "n": 11,
+            "unchanged": 0
+          }
+        },
+        "3/2": {
+          "cost_bp_capital": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "effective_names": {
+            "higher": 7,
+            "lower": 4,
+            "n": 11,
+            "unchanged": 0
+          },
+          "largest_slot_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "notional_pct": {
+            "higher": 11,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 0
+          },
+          "slots_with_units": {
+            "higher": 0,
+            "lower": 0,
+            "n": 11,
+            "unchanged": 11
+          },
+          "total_variation_pct": {
+            "higher": 0,
+            "lower": 11,
+            "n": 11,
+            "unchanged": 0
+          }
+        }
+      }
+    }
+  },
+  "cases": 99,
+  "scope": "11 disclosed cross sections with nominal price marks. No market history, orders, turnover or performance.",
+  "spec_sha256": "89e9f7b0aefbf9c089a489783a195062e4ca192abe25d37cce02f97afe76c412"
+}
