@@ -14,8 +14,8 @@ for (const line of read("evidence.sha256").toString().trimEnd().split("\n")) {
   assert.equal(createHash("sha256").update(read(name)).digest("hex"), hex, name);
   evidence.add(name);
 }
-assert.equal(evidence.size, 80);
-for (const name of ["mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"]) {
+assert.equal(evidence.size, 81);
+for (const name of ["mark_checks.csv.gz", "ticket_checks.csv", "start_checks.csv.gz", "results.sha256", "local_run.sha256"]) {
   assert(evidence.has(name));
 }
 console.log("Evidence files and manifests checked:", evidence.size);
@@ -152,12 +152,67 @@ function checkObservations(r, orders, calendar) {
   }
 }
 
+const fromMonth = new Map(rows("test/cash_months.csv").map(t => [t.month, t]));
+assert.equal(fromMonth.size, 135);
+const restart = new Map();
+for (const r of parse("start_checks.csv.gz", read("start_checks.csv.gz"))) {
+  const key = [r.start, r.rule, r.scenario, r.months].join("/");
+  assert(!restart.has(key));
+  restart.set(key, r);
+}
+assert.equal(restart.size, 14112);
+
+function checkStarts(window, daily, targets, trades, missed) {
+  const months = [...new Set(daily.map(d => d.date.slice(0, 7)))];
+  const orders = new Map();
+  for (const t of [...trades, ...missed]) {
+    const key = t.rule + "/" + t.date.slice(0, 7);
+    orders.set(key, 1 + (orders.get(key) ?? 0));
+  }
+  const tests = targets.filter(t => t.scenario === "base" || t.scenario === "stress_late");
+  assert.equal(tests.length, 84);
+  for (const width of [12, 24]) {
+    for (let i = 0; i <= months.length - width; i++) {
+      const span = months.slice(i, i + width);
+      const first = fromMonth.get(span[0]).first, last = fromMonth.get(span.at(-1)).last;
+      const part = daily.filter(d => first <= d.date && d.date <= last);
+      let factor = 1;
+      for (const m of span) {
+        const row = fromMonth.get(m);
+        assert.equal(row.window, window);
+        if (m !== span[0]) factor *= +row.first_100;
+        factor *= +row.rest_100;
+      }
+      for (const t of tests) {
+        const id = [first, t.rule, t.scenario, width].join("/");
+        const r = restart.get(id);
+        assert(r && restart.delete(id), id);
+        assert.equal(r.window, window);
+        assert.equal(r.end, last);
+        assert.equal(+r.sessions, part.length);
+        const count = sum(span, m => orders.get(t.rule + "/" + m) ?? 0);
+        assert.equal(count, +r.plans);
+        assert.equal(count, +r.trades + +r.missed);
+        assert(+r.trades >= +r.unresolved && +r.unresolved >= 0);
+        const col = t.rule + "/" + t.scenario;
+        const carried = part.reduce((v, d) => v * (1 + +d[col]), 1);
+        close(id, (carried - 1) * 100, r.carried_pct);
+        close(id, (factor - 1) * 100, r.cash_pct);
+        close(id, r.gross_usd - r.costs_usd, r.net_usd);
+        close(id, r.net_usd / 300, r.fresh_pct);
+        if (!i) close(id, +r.fresh_pct, r.carried_pct);
+      }
+    }
+  }
+}
+
 function checkWindow(window, summary) {
   const prefix = (window === "test" ? "test" : "validate") + "/" + window + "/";
   const daily = rows(prefix + "daily.csv.gz");
   const trades = rows(prefix + "trades.csv.gz");
   const missed = rows(prefix + "missed.csv.gz");
   const targets = summary.filter(r => r.window === window);
+  checkStarts(window, daily, targets, trades, missed);
   const keys = targets.map(r => r.rule + "/" + r.scenario);
   assert.equal(new Set(keys).size, 504);
   assert.deepEqual(new Set(Object.keys(daily[0])), new Set(["date", ...keys]));
@@ -231,6 +286,8 @@ const later = checkSummary("test/summary", 504);
 checkWindow("develop", prior);
 checkWindow("validate", prior);
 checkWindow("test", later);
+assert.equal(restart.size, 0);
+console.log("Reconciled 14,112 start calendars, returns on continuing balances and cash references.");
 if (pins.has("test/mark_risk.csv")) {
   assert.equal(risk.size + marks.size, 0);
   console.log("Verified drawdown and holding-time summaries for all 126 account windows.");

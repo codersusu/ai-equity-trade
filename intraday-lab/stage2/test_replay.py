@@ -17,7 +17,8 @@ class EvidenceTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.home = Path(tmp.name)
         self.manifest = self.home/"evidence.sha256"
-        self.names = ["mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"]
+        self.names = ["mark_checks.csv.gz", "ticket_checks.csv", "start_checks.csv.gz",
+                      "results.sha256", "local_run.sha256"]
         self.names.extend(f"item{i}.csv" for i in range(76))
         for name in self.names:
             (self.home/name).write_bytes(b"evidence")
@@ -29,7 +30,7 @@ class EvidenceTests(unittest.TestCase):
 
     def test_detect_changed_but_allow_reader_notes(self):
         (self.home/"notes.csv").write_bytes(b"analysis")
-        self.assertEqual(self.check(self.names), 80)
+        self.assertEqual(self.check(self.names), 81)
         (self.home/"ticket_checks.csv").write_bytes(b"edited")
         with self.assertRaisesRegex(ValueError, "Changed file ticket_checks"):
             self.check(self.names)

@@ -44,8 +44,9 @@ def fingerprint(base, file, *, inputs=False):
     if inputs:
         # A reader may have their own files in this directory. Check only
         # the release inventory, including the two subsidiary manifests.
-        required = {"mark_checks.csv.gz", "ticket_checks.csv", "results.sha256", "local_run.sha256"}
-        check(len(registered) == 80 and required <= registered.keys(), "Incomplete evidence inventory")
+        required = {"mark_checks.csv.gz", "ticket_checks.csv", "start_checks.csv.gz",
+                    "results.sha256", "local_run.sha256"}
+        check(len(registered) == 81 and required <= registered.keys(), "Incomplete evidence inventory")
         for name in registered:
             check(Path(name).name == name and name.endswith((".csv", ".csv.gz", ".json", ".sha256")),
                   f"Invalid evidence path {name}")
