@@ -1,0 +1,85 @@
+{
+  "id": "R1-qqqq-coverage",
+  "question": "Can legacy samples help validate the 1,588 missing daily bars when the same trust used QQQQ? How sensitive are opens and closes to sample revisions?",
+  "status": "Known data issue. The current daily zip, map and factors, selected CNS windows and the file history metadata have already been inspected. This plan precedes fetching the old LEAN snapshots and the additional SEC windows. No strategy, signals, account simulation, return series, or performance tests.",
+  "research_window": [
+    "1998-01-02",
+    "2021-03-31"
+  ],
+  "qqq_first": "1999-03-10",
+  "gap": [
+    "2004-12-01",
+    "2011-03-22"
+  ],
+  "path_histories": {
+    "daily/qqq.zip": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Fdaily%2Fqqq.zip&per_page=100",
+      "metadata_sha256": "62a60238d86395bf4588ccfc1c85820e64e812919885f648ea44edf7e55f3bc2",
+      "revisions_descending": [
+        "5361f87dd168bc3bd1b796f560a7f9ed13974f97",
+        "499248fe125a7f8b5e158723498b01a3a7ac818f",
+        "8cd8d206cafeb252f79985b3b2199eb50d8ee8a2",
+        "d4bec86df03f4237216759f045275706c5615858",
+        "336caf9856ac642cff2b333b8819d3c71a559d2a",
+        "7eb452672459e2899ecf3eba346d9f1a6c998798",
+        "c3bce51b5ee9040e0a61360f5c26e360450ae0c6"
+      ]
+    },
+    "daily/qqqq.zip": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Fdaily%2Fqqqq.zip&per_page=100",
+      "metadata_sha256": "2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+      "revisions_descending": []
+    },
+    "daily/aapl.zip": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Fdaily%2Faapl.zip&per_page=100",
+      "metadata_sha256": "62a60238d86395bf4588ccfc1c85820e64e812919885f648ea44edf7e55f3bc2",
+      "revisions_descending": [
+        "5361f87dd168bc3bd1b796f560a7f9ed13974f97",
+        "499248fe125a7f8b5e158723498b01a3a7ac818f",
+        "8cd8d206cafeb252f79985b3b2199eb50d8ee8a2",
+        "d4bec86df03f4237216759f045275706c5615858",
+        "336caf9856ac642cff2b333b8819d3c71a559d2a",
+        "7eb452672459e2899ecf3eba346d9f1a6c998798",
+        "c3bce51b5ee9040e0a61360f5c26e360450ae0c6"
+      ]
+    },
+    "daily/spy.zip": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Fdaily%2Fspy.zip&per_page=100",
+      "metadata_sha256": "3ef1bac5d1573fbbb07f9ca424e6652a6e827f1727fdbc286e5f361dd9a8a1b5",
+      "revisions_descending": [
+        "2b0fd2e6078575fcfd70d4d5b2ff91342f37953c",
+        "499248fe125a7f8b5e158723498b01a3a7ac818f",
+        "8cd8d206cafeb252f79985b3b2199eb50d8ee8a2",
+        "d4bec86df03f4237216759f045275706c5615858",
+        "336caf9856ac642cff2b333b8819d3c71a559d2a",
+        "7eb452672459e2899ecf3eba346d9f1a6c998798",
+        "c0e9d99df7b3b3b2fc01dcc145763c7032ae7fe2",
+        "c087dd499328a89739cd44b2a562adac6bc50685",
+        "5a810690b41c0a117b67ee571f45a3fef0d40dfc"
+      ]
+    },
+    "factor_files/qqq.csv": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Ffactor_files%2Fqqq.csv&per_page=100",
+      "metadata_sha256": "7483fc5a82104113dc4317c608793e21d6d58570774ac7f28a77e943b6dcf4b2",
+      "revisions_descending": [
+        "5361f87dd168bc3bd1b796f560a7f9ed13974f97",
+        "57affafdc2d1b359ecf91cab902c87f7e74e8dee",
+        "8402b6f01e72fa945af50fae0a3ee369297e8933",
+        "c3bce51b5ee9040e0a61360f5c26e360450ae0c6"
+      ]
+    },
+    "map_files/qqq.csv": {
+      "search": "https://api.github.com/repos/QuantConnect/Lean/commits?path=Data%2Fequity%2Fusa%2Fmap_files%2Fqqq.csv&per_page=100",
+      "metadata_sha256": "088c10b14d93f5c183e54cdf2fa7f6f77f646b870d4422f72e168aa452365b0f",
+      "revisions_descending": [
+        "765f2cab3b892ad40d62eb8003dedb2fd607fd7d",
+        "c3bce51b5ee9040e0a61360f5c26e360450ae0c6"
+      ]
+    }
+  },
+  "files": "Use the published GitHub default-branch file histories at review (lists above). Compare every retrieved daily revision on overlapping dates with the existing pinned version. Count distinct hashes separately from commits. Do not select one by agreement. Include prior versions of QQQ map and factor files for identity and reference closes. If available, inspect QQQ hourly date coverage at the existing pin. Do not resample to daily OHLC.",
+  "comparisons": "For SPY, QQQ and AAPL report start, end, unique sessions, missing dates inside coverage, extras, duplicates and invalid bars. Compare only unambiguous records with compatible units. Count field differences O,H,L,C,V, opening and closing differences strictly greater than 1 cent and at least 5 bp relative to pinned field. Distinguish split or scale changes; large differences do not identify which version is right. For QQQ also count old-symbol observations within the exact gap, cross-version agreement and coverage of the 24 missing factor reference dates. No interpolation or splice.",
+  "public_crosscheck": "Check previous-day closing-price availability in SEC fails-to-deliver reports for every quarter or half-month from 2004Q4 through 2011-03b (reuse existing endpoints). Use each label within the known gap or the next settlement label only if its preceding XNYS date falls in the gap. Track symbol and security identifier changes; avoid ambiguous matches and collisions. Prev-XNYS is a hypothesis; separately flag non-trading labels, multiple candidate records or settlement gaps. Use exact and within-one-cent checks against reference price fields and admissible daily revisions for QQQQ and SPY, with SPY as continuous control. Do not publish protected identifiers, per-day records, prices or inferred bars.",
+  "caveats": "CNS coverage is contingent on failures and published thresholds, with delayed release and possible errors. Price is not guaranteed to match other sources. Neither source proves actual primary opens or executable fills. Even if an older file spans all dates, leave the acceptance gate closed until lineage, permissions, independent coverage, corporate actions and primary-auction eligibility are established.",
+  "ftd_guide": "https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data"
+}
