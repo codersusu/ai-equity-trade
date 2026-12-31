@@ -1,0 +1,16 @@
+date,symbol,entry_min,reason,window,rule
+2017-07-11,SOXX,61,missing_entry,develop,B.all
+2017-08-23,KRE,61,missing_entry,develop,B.all
+2019-02-14,SOXX,61,missing_entry,develop,B.all
+2019-09-16,XBI,61,missing_entry,develop,B.all
+2015-06-22,EWG,61,missing_entry,develop,B.liquid
+2017-08-23,KRE,61,missing_entry,develop,B.liquid
+2019-09-16,XBI,61,missing_entry,develop,B.liquid
+2021-12-07,OIH,61,missing_entry,validate,B.all
+2022-02-07,OIH,61,missing_entry,validate,B.all
+2022-09-30,XBI,61,missing_entry,validate,B.all
+2022-12-29,OIH,61,missing_entry,validate,B.all
+2020-07-29,IGV,61,missing_entry,validate,B.liquid
+2021-07-29,SOXX,61,missing_entry,validate,B.liquid
+2022-09-30,XBI,61,missing_entry,validate,B.liquid
+2023-02-28,TAN,61,missing_entry,test,B.all
