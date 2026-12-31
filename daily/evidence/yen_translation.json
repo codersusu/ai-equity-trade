@@ -1,0 +1,511 @@
+{
+  "clocks": {
+    "ecb": {
+      "coverage": {
+        "labels": 3390,
+        "max_calendar_days_from_month_end": 3,
+        "months": 156,
+        "no_quote": 59,
+        "not_calendar_month_end": 46
+      },
+      "versus_fed": {
+        "max_abs_bp": 186.151722,
+        "median_abs_bp": 33.211803,
+        "months": 144,
+        "n": 144,
+        "negative_to_positive": 2,
+        "positive_to_negative": 0,
+        "sign_changed": 2,
+        "zero_in_one_only": 0
+      },
+      "windows": {
+        "later": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 2.343773,
+            "corr_us": -0.041456,
+            "max_month_end_loss_pct": 23.783247,
+            "negative": 67,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -0.315717,
+              "negative": 6,
+              "positive": 6,
+              "up_down_flat": "-----+++++-+"
+            },
+            "vol_pct": 9.645097,
+            "zero": 0
+          },
+          "interaction_pp": -0.116056,
+          "november_2008_pct": {
+            "currency": 2.647879,
+            "usd": 0.08,
+            "yen": -2.501639
+          },
+          "published_usd": {
+            "cagr_pct": -2.723956,
+            "corr_us": 0.553384,
+            "max_month_end_loss_pct": 58.096215,
+            "negative": 71,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -6.47,
+              "negative": 11,
+              "positive": 1,
+              "up_down_flat": "--------+---"
+            },
+            "vol_pct": 17.683997,
+            "zero": 0
+          },
+          "stress_yyyymm": "200011 200102 200109 200207 200209 200806 200809 200810 200811 200901 200902 201005",
+          "translated_jpy": {
+            "cagr_pct": -4.951674,
+            "corr_us": 0.577322,
+            "max_month_end_loss_pct": 55.103842,
+            "negative": 70,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -5.558944,
+              "negative": 12,
+              "positive": 0,
+              "up_down_flat": "------------"
+            },
+            "vol_pct": 17.350084,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 144,
+            "negative_to_positive": 11,
+            "positive_to_negative": 10,
+            "sign_changed": 21,
+            "zero_in_one_only": 0
+          }
+        }
+      }
+    },
+    "fed": {
+      "coverage": {
+        "labels": 5500,
+        "max_calendar_days_from_month_end": 3,
+        "months": 253,
+        "no_quote": 197,
+        "not_calendar_month_end": 77
+      },
+      "windows": {
+        "common": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 2.738098,
+            "corr_us": -0.010388,
+            "max_month_end_loss_pct": 41.901141,
+            "negative": 121,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": 0.066795,
+              "negative": 6,
+              "positive": 7,
+              "up_down_flat": "+---+--++++-+"
+            },
+            "vol_pct": 10.977406,
+            "zero": 0
+          },
+          "interaction_pp": -0.070362,
+          "november_2008_pct": {
+            "currency": 2.954117,
+            "usd": 0.08,
+            "yen": -2.791648
+          },
+          "published_usd": {
+            "cagr_pct": 0.097993,
+            "corr_us": 0.419681,
+            "max_month_end_loss_pct": 58.096215,
+            "negative": 124,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": -6.5,
+              "negative": 12,
+              "positive": 1,
+              "up_down_flat": "---------+---"
+            },
+            "vol_pct": 20.448419,
+            "zero": 0
+          },
+          "stress_yyyymm": "199808 200011 200102 200109 200207 200209 200806 200809 200810 200811 200901 200902 201005",
+          "translated_jpy": {
+            "cagr_pct": -2.569743,
+            "corr_us": 0.463557,
+            "max_month_end_loss_pct": 54.977647,
+            "negative": 128,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": -5.952819,
+              "negative": 13,
+              "positive": 0,
+              "up_down_flat": "-------------"
+            },
+            "vol_pct": 18.551755,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 252,
+            "negative_to_positive": 17,
+            "positive_to_negative": 21,
+            "sign_changed": 38,
+            "zero_in_one_only": 0
+          }
+        },
+        "early": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 3.209022,
+            "corr_us": 0.028537,
+            "max_month_end_loss_pct": 41.901141,
+            "negative": 55,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": 2.661462,
+              "negative": 0,
+              "positive": 1,
+              "up_down_flat": "+"
+            },
+            "vol_pct": 12.493763,
+            "zero": 0
+          },
+          "interaction_pp": 0.024231,
+          "published_usd": {
+            "cagr_pct": 3.988344,
+            "corr_us": 0.276317,
+            "max_month_end_loss_pct": 53.763735,
+            "negative": 53,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": -8.83,
+              "negative": 1,
+              "positive": 0,
+              "up_down_flat": "-"
+            },
+            "vol_pct": 23.663894,
+            "zero": 0
+          },
+          "stress_yyyymm": "199808",
+          "translated_jpy": {
+            "cagr_pct": 0.755091,
+            "corr_us": 0.310652,
+            "max_month_end_loss_pct": 45.249284,
+            "negative": 56,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": -11.19355,
+              "negative": 1,
+              "positive": 0,
+              "up_down_flat": "-"
+            },
+            "vol_pct": 20.061304,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 108,
+            "negative_to_positive": 6,
+            "positive_to_negative": 9,
+            "sign_changed": 15,
+            "zero_in_one_only": 0
+          }
+        },
+        "later": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 2.386316,
+            "corr_us": -0.044356,
+            "max_month_end_loss_pct": 23.795316,
+            "negative": 66,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -0.167894,
+              "negative": 6,
+              "positive": 6,
+              "up_down_flat": "---+--++++-+"
+            },
+            "vol_pct": 9.730013,
+            "zero": 0
+          },
+          "interaction_pp": -0.119105,
+          "november_2008_pct": {
+            "currency": 2.954117,
+            "usd": 0.08,
+            "yen": -2.791648
+          },
+          "published_usd": {
+            "cagr_pct": -2.723956,
+            "corr_us": 0.553384,
+            "max_month_end_loss_pct": 58.096215,
+            "negative": 71,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -6.47,
+              "negative": 11,
+              "positive": 1,
+              "up_down_flat": "--------+---"
+            },
+            "vol_pct": 17.683997,
+            "zero": 0
+          },
+          "stress_yyyymm": "200011 200102 200109 200207 200209 200806 200809 200810 200811 200901 200902 201005",
+          "translated_jpy": {
+            "cagr_pct": -4.991167,
+            "corr_us": 0.578766,
+            "max_month_end_loss_pct": 54.977647,
+            "negative": 72,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -5.881467,
+              "negative": 12,
+              "positive": 0,
+              "up_down_flat": "------------"
+            },
+            "vol_pct": 17.364595,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 144,
+            "negative_to_positive": 11,
+            "positive_to_negative": 12,
+            "sign_changed": 23,
+            "zero_in_one_only": 0
+          }
+        }
+      }
+    },
+    "fed_previous": {
+      "coverage": {
+        "labels": 5500,
+        "max_calendar_days_from_month_end": 4,
+        "months": 253,
+        "no_quote": 197,
+        "not_calendar_month_end": 253
+      },
+      "versus_fed": {
+        "max_abs_bp": 413.184921,
+        "median_abs_bp": 54.959217,
+        "months": 252,
+        "n": 252,
+        "negative_to_positive": 7,
+        "positive_to_negative": 8,
+        "sign_changed": 15,
+        "zero_in_one_only": 0
+      },
+      "windows": {
+        "common": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 2.669189,
+            "corr_us": -0.002362,
+            "max_month_end_loss_pct": 41.774816,
+            "negative": 123,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": -0.242293,
+              "negative": 8,
+              "positive": 5,
+              "up_down_flat": "-------++++-+"
+            },
+            "vol_pct": 10.493011,
+            "zero": 0
+          },
+          "interaction_pp": -0.066846,
+          "november_2008_pct": {
+            "currency": 2.105594,
+            "usd": 0.08,
+            "yen": -1.983823
+          },
+          "published_usd": {
+            "cagr_pct": 0.097993,
+            "corr_us": 0.419681,
+            "max_month_end_loss_pct": 58.096215,
+            "negative": 124,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": -6.5,
+              "negative": 12,
+              "positive": 1,
+              "up_down_flat": "---------+---"
+            },
+            "vol_pct": 20.448419,
+            "zero": 0
+          },
+          "stress_yyyymm": "199808 200011 200102 200109 200207 200209 200806 200809 200810 200811 200901 200902 201005",
+          "translated_jpy": {
+            "cagr_pct": -2.50435,
+            "corr_us": 0.452682,
+            "max_month_end_loss_pct": 54.464299,
+            "negative": 129,
+            "on_us_stress": {
+              "count": 13,
+              "median_pct": -5.766141,
+              "negative": 13,
+              "positive": 0,
+              "up_down_flat": "-------------"
+            },
+            "vol_pct": 18.794854,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 252,
+            "negative_to_positive": 13,
+            "positive_to_negative": 18,
+            "sign_changed": 31,
+            "zero_in_one_only": 0
+          }
+        },
+        "early": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 3.136636,
+            "corr_us": 0.041711,
+            "max_month_end_loss_pct": 41.774816,
+            "negative": 54,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": -0.02806,
+              "negative": 1,
+              "positive": 0,
+              "up_down_flat": "-"
+            },
+            "vol_pct": 11.790807,
+            "zero": 0
+          },
+          "interaction_pp": 0.025903,
+          "published_usd": {
+            "cagr_pct": 3.988344,
+            "corr_us": 0.276317,
+            "max_month_end_loss_pct": 53.763735,
+            "negative": 53,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": -8.83,
+              "negative": 1,
+              "positive": 0,
+              "up_down_flat": "-"
+            },
+            "vol_pct": 23.663894,
+            "zero": 0
+          },
+          "stress_yyyymm": "199808",
+          "translated_jpy": {
+            "cagr_pct": 0.825805,
+            "corr_us": 0.300769,
+            "max_month_end_loss_pct": 46.251377,
+            "negative": 54,
+            "on_us_stress": {
+              "count": 1,
+              "median_pct": -8.80441,
+              "negative": 1,
+              "positive": 0,
+              "up_down_flat": "-"
+            },
+            "vol_pct": 20.35785,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 108,
+            "negative_to_positive": 6,
+            "positive_to_negative": 7,
+            "sign_changed": 13,
+            "zero_in_one_only": 0
+          }
+        },
+        "later": {
+          "currency_usd_per_yen": {
+            "cagr_pct": 2.319994,
+            "corr_us": -0.038524,
+            "max_month_end_loss_pct": 23.991681,
+            "negative": 69,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -0.314778,
+              "negative": 7,
+              "positive": 5,
+              "up_down_flat": "------++++-+"
+            },
+            "vol_pct": 9.444343,
+            "zero": 0
+          },
+          "interaction_pp": -0.114366,
+          "november_2008_pct": {
+            "currency": 2.105594,
+            "usd": 0.08,
+            "yen": -1.983823
+          },
+          "published_usd": {
+            "cagr_pct": -2.723956,
+            "corr_us": 0.553384,
+            "max_month_end_loss_pct": 58.096215,
+            "negative": 71,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -6.47,
+              "negative": 11,
+              "positive": 1,
+              "up_down_flat": "--------+---"
+            },
+            "vol_pct": 17.683997,
+            "zero": 0
+          },
+          "stress_yyyymm": "200011 200102 200109 200207 200209 200806 200809 200810 200811 200901 200902 201005",
+          "translated_jpy": {
+            "cagr_pct": -4.929584,
+            "corr_us": 0.567304,
+            "max_month_end_loss_pct": 54.464299,
+            "negative": 75,
+            "on_us_stress": {
+              "count": 12,
+              "median_pct": -5.623107,
+              "negative": 12,
+              "positive": 0,
+              "up_down_flat": "------------"
+            },
+            "vol_pct": 17.563691,
+            "zero": 0
+          },
+          "usd_to_yen": {
+            "months": 144,
+            "negative_to_positive": 7,
+            "positive_to_negative": 11,
+            "sign_changed": 18,
+            "zero_in_one_only": 0
+          }
+        }
+      }
+    }
+  },
+  "late_endpoints_ecb_vs_fed": {
+    "all": {
+      "max_abs_bp": 124.894498,
+      "median_abs_bp": 23.306953,
+      "n": 145
+    },
+    "different_dates": {
+      "max_abs_bp": 86.129835,
+      "median_abs_bp": 32.996547,
+      "n": 6
+    },
+    "same_date": {
+      "max_abs_bp": 124.894498,
+      "median_abs_bp": 23.306953,
+      "n": 139
+    }
+  },
+  "market_score_sha256": "54999a6645ca3e44c5fbd4d1645f5c0672530a335fe0820d577b06f52c9bee39",
+  "plan_sha256": "c35d792ddab55f40ab5fdb5ef6e00a88eea34a60a706bd533c6118c818c865dd",
+  "primary_sha256": {
+    "pub_mom_Japan_market": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7",
+    "pub_mom_US_market": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba"
+  },
+  "sources": {
+    "ecb": {
+      "bytes": 1422483,
+      "retrieved_utc": "2026-12-31T06:46:34.251548+00:00",
+      "sha256": "cc4d2fcb3afd2fb95fc36e6a10ae0f49199b905c089793509601e22318fbe53a",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.JPY+USD.EUR.SP00.A?startPeriod=1999-01-01&endPeriod=2011-12-31&format=csvdata"
+    },
+    "fed": {
+      "bytes": 96772,
+      "retrieved_utc": "2026-12-31T06:46:33.137792+00:00",
+      "sha256": "4bd4f39f91e66e1ea03d41870ef0a1d724a85eb46ec0f2cc8542d83b44f533fb",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=1990-12-01&coed=2011-12-31"
+    }
+  }
+}
