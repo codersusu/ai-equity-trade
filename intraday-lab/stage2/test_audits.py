@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 
 from cost_check import bucket
+from small_orders import update_spread
 from document_check import form4, financial
 from finra_check import scan, first, HEADER, START, CLOSE
 from ledger import CAL, CASES, Plan, PrintPair, Observation
@@ -126,6 +127,26 @@ class EvidenceChecks(unittest.TestCase):
         v, rounded, same, dated = form4(raw, r, rounding=True)
         self.assertTrue(same and dated and v < 100000 <= rounded)
         self.assertEqual(form4(raw, r)["value_ok"], 0)
+        for suffix in [b"-05:00", b"+04:00", b"Z"]:
+            tag = b"2024-02-05"
+            self.assertEqual(form4(raw.replace(tag, tag+suffix), r), form4(raw, r))
+        with self.assertRaises(ValueError):
+            form4(raw.replace(b"2024-02-05", b"2024-02-05T05:30"), r)
+
+    def test_unmatched_and_negative_605(self):
+        dates = pd.date_range("2023-04-04", periods=2)
+        daily = pd.DataFrame({"A/base": [.1, -.02]}, index=dates)
+        legs = pd.DataFrame(dict(rule="A", date=dates.repeat(2), Symbol=["A", "A", "B", "B"],
+                OrderSize=[1000, 1000, 5000, 5000], model_half_bp=2., usd=[2000, 2200, 9000, 8050]))
+        ref = pd.DataFrame([dict(Symbol="A", type="market", OrderSize=1000, effective_bp=-.5)])
+        ref = ref.set_index(["Symbol", "OrderSize", "type"])
+        fills = pd.DataFrame(dict(date=dates, rule="A", commission=[1., 2.]))
+        out = update_spread(legs, ref, fills, daily).iloc[0]
+        self.assertEqual(out.effective_matches, 2)
+        self.assertAlmostEqual(out.difference_usd, -.84)
+        self.assertAlmostEqual(out.replaced_pct, 100*((1.1+.84/30000)*.98-1))
+        self.assertAlmostEqual(out.also_waive_commission_pct,
+                               100*((1.1+1.84/30000)*(.98+2/33000)-1))
 
     def test_605_buckets(self):
         sizes = np.array([1, 99, 100, 499, 500, 1999, 2000, 4999, 5000, 9999, 10000])

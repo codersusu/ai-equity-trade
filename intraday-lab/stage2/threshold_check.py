@@ -4,6 +4,8 @@ Diagnoses only the pre-specified +/- $100 band. It cannot certify values
 outside this band, account for subsequent amendments, or cover missing forms.
 """
 import argparse
+from datetime import date, datetime
+import re
 from decimal import Decimal
 import json
 import time
@@ -15,6 +17,7 @@ from document_check import PERIODS, form4
 from inputs import CACHE, HOME, UA
 import insiders
 from scoring import publish
+from notices import as_text
 
 STORE = CACHE/"cutoff"
 OUTPUT = "form4_cutoff.csv"
@@ -28,11 +31,30 @@ def records():
     return near.rename(columns={"ACCESSION_NUMBER": "accession"}).sort_values(["date", "accession"])
 
 
+def details_xml(r, url):
+    # For files whose consolidated .txt returned HTTP 504, read the
+    # official UTC-independent page times and separately linked raw XML.
+    index = url.replace(".txt", "-index.html")
+    with urlopen(Request(index, headers={"User-Agent": UA}), timeout=90) as f:
+        page = f.read()
+    fields = re.search(r"Filing Date (\d{4}-\d\d-\d\d) Accepted (\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)", as_text(page))
+    directory = url.rsplit("/", 1)[0].removeprefix("https://www.sec.gov")+"/"
+    direct = [u for u in re.findall(r'href="([^"]+\.xml)"', page.decode("utf8", errors="replace"))
+              if u.startswith(directory) and "/" not in u[len(directory):]]
+    assert len(direct) == 1 and fields
+    times = (date.fromisoformat(fields[1]), datetime.fromisoformat(fields[2]))
+    time.sleep(.85)
+    with urlopen(Request("https://www.sec.gov"+direct[0], headers={"User-Agent": UA}), timeout=90) as f:
+        return form4(f.read(), r, rounding=True, detail=times)
+
+
 def extract(r, download):
     path = STORE/(r.accession+".json")
     url = f"https://www.sec.gov/Archives/edgar/data/{r.cik}/{r.accession.replace('-', '')}/{r.accession}.txt"
     if path.exists():
-        return json.loads(path.read_text())
+        record = json.loads(path.read_text())
+        if record["status"] == "ok" or not download:
+            return record
     if not download:
         raise FileNotFoundError(path)
     bulk = Decimal(r.usd)
@@ -40,9 +62,12 @@ def extract(r, download):
                bulk_include=int(bulk >= 100000))
     for j in range(3):
         try:
-            with urlopen(Request(url, headers={"User-Agent": UA}), timeout=90) as f:
-                text = f.read()
-            value, rounded, issuer, dated = form4(text, r, rounding=True)
+            if r.accession == "0001437749-20-008573" or j == 2:
+                value, rounded, issuer, dated = details_xml(r, url)
+            else:
+                with urlopen(Request(url, headers={"User-Agent": UA}), timeout=90) as f:
+                    text = f.read()
+                value, rounded, issuer, dated = form4(text, r, rounding=True)
             row.update(status="ok", xml_usd=str(value), xml_include=int(value >= 100000),
                        issuer_flag_ok=int(issuer), date_ok=int(dated), cent_price_usd=str(rounded),
                        cents_explain=int(abs(rounded-bulk) < Decimal(".011")))

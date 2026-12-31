@@ -38,13 +38,16 @@ def nominate(kind, quarter):
     return data.sort_values("hash").iloc[0]
 
 
-def form4(body, r, rounding=False):
+def form4(body, r, rounding=False, detail=None):
     # The bulk files are parsed by a separate pipeline from this XML check.
     posted = re.search(rb"FILED AS OF DATE:\s*(\d{8})", body)
     stamp = re.search(rb"<ACCEPTANCE-DATETIME>(\d{14})", body)
     xml = re.search(rb"<ownershipDocument\b.*?</ownershipDocument>", body, re.S)
-    filed = datetime.strptime(posted[1].decode(), "%Y%m%d").date()
-    accepted = datetime.strptime(stamp[1].decode(), "%Y%m%d%H%M%S")
+    if detail is None:
+        filed = datetime.strptime(posted[1].decode(), "%Y%m%d").date()
+        accepted = datetime.strptime(stamp[1].decode(), "%Y%m%d%H%M%S")
+    else:
+        filed, accepted = detail
     doc = ET.fromstring(xml[0])
     role = doc.findall("reportingOwner/reportingOwnerRelationship")
     holds = len(role) == 1 and any((role[0].findtext(k) or "").lower() in ("1", "true")
@@ -62,7 +65,12 @@ def form4(body, r, rounding=False):
                 x.findtext("ownershipNature/directOrIndirectOwnership/value") == "D" and
                 (x.findtext("transactionCoding/equitySwapInvolved") or "").lower() not in ("1", "true")):
             continue
-        t = date.fromisoformat(x.findtext("transactionDate/value"))
+        # XML Schema date permits a zone suffix. Keep the transaction's
+        # local calendar date rather than reinterpreting midnight in UTC.
+        field = x.findtext("transactionDate/value")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}(?:Z|[-+]\d{2}:\d{2})?", field):
+            raise ValueError(f"Unexpected transaction date {field!r}")
+        t = date.fromisoformat(field[:10])
         if 0 <= (filed-t).days <= 7:
             q = Decimal(x.findtext("transactionAmounts/transactionShares/value") or "0")
             p = Decimal(x.findtext("transactionAmounts/transactionPricePerShare/value") or "0")
