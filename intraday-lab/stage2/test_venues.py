@@ -10,6 +10,8 @@ import pandas as pd
 from finra_check import HEADER
 import venue_data as source
 import venue_check as study
+import holdout_tape as matched
+import holdout_tape_io as periods
 
 
 def packet(lines, count=None):
@@ -88,6 +90,39 @@ class FacilityTests(unittest.TestCase):
         self.assertEqual(set(target.loc[target.symbol.eq("SPY"), "minute"]), set(source.TIMES))
         self.assertEqual(set(target.loc[target.symbol.eq("AAPL"), "minute"]), {16, 385})
         self.assertTrue(target.key.is_unique)
+
+    def test_combine_only_when_both_sides_are_visible(self):
+        date = pd.Timestamp("2024-11-08")
+        book = pd.DataFrame(dict(rule="N.up", symbol=["ABC", "DEF", "GHI"], date=date,
+                    entry_min=16, exit_min=[385, 385, 390], exit_plan=385, mark=385, qty=80,
+                    gross_bp=40., pnl=[-20., 25., -5.], contribution=[-.002, .0025, -.0005],
+                    outage=[0, 0, 1]))
+        buy = SimpleNamespace(wait=1, first=40., last=42., volume=100, volume12=80, venues=1)
+        sell = SimpleNamespace(wait=22, first=41., last=43., volume=80, volume12=0, venues=1)
+        one = {(date, "ABC", 16): buy, (date, "DEF", 385): sell, (date, "GHI", 16): buy}
+        both = {**one, (date, "ABC", 385): sell}
+        t = matched.compare(book, one, both)
+        row = t.iloc[0]
+        self.assertEqual((row.single_pair, row.enough12, row.enough60), (0, 0, 1))
+        self.assertTrue(np.isnan(row.single_usd))
+        self.assertLess(row.late_entry_usd, 0.)
+        self.assertLess(row.stress_usd, row.first_usd)
+        self.assertLess(row.first_usd, row.late_exit_usd)
+        self.assertLess(row.last_usd, row.late_exit_usd)
+        self.assertTrue(t.iloc[1:].first_usd.isna().all())
+        summary = matched.summarize(t).set_index("subset")
+        self.assertEqual(summary.at["complete_exits", "trades"], 2)
+        self.assertEqual(summary.at["complete_exits", "unmatched_usd"], 25.)
+        self.assertEqual(summary.at["unconfirmed", "unmatched_usd"], -5.)
+        self.assertEqual(summary.at["added", "matched_usd"], -20.)
+        self.assertTrue(np.isnan(summary.at["unconfirmed", "first_usd"]))
+
+    def test_target_keys_keep_outage_clock_and_deduplicate_across_rules(self):
+        self.assertEqual(len(periods.sources()), 36*7)
+        orders = pd.DataFrame(dict(symbol="ACME", entry_min=16, mark=385,
+                                  date=pd.to_datetime(["2025-01-02"]*2)))
+        self.assertEqual(periods.targets(orders).key.tolist(),
+                         ["ACME|20250102|09:46", "ACME|20250102|15:55"])
 
 
 if __name__ == "__main__":

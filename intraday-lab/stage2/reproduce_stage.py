@@ -129,27 +129,100 @@ def supplements(root, download, workers, reuse_prints):
     execute("venue_check.py", "--out", root)
     execute("nbbo_io.py", *(["--resume"] if reuse_prints else []), *extra)
     execute("nbbo_check.py", "--out", root)
+    execute("earlier_io.py", "--workers", min(workers, 2), *extra)
+    execute("earlier.py", "--out", root)
+    execute("later_io.py", *(["--resume"] if reuse_prints else []), *extra)
+    execute("later.py", "--out", root)
+    # Recompute comparisons from the recorded SEC details. Re-fetching all
+    # EDGAR pages is a separate, optional source audit.
+    for window in ("primary", "later"):
+        execute("release_check.py", "--out", root, "--sample", window)
+    execute("holdout_tape_io.py", "--out", root, "--workers", min(workers, 2),
+            *(["--resume"] if reuse_prints else []), *extra)
+    execute("holdout_tape.py", "--out", root)
     compare_files(root, OUT)
     # Archived evidence in the top-level results directory is excluded.
     # Require both directions of equality for staged generated outputs.
     compare_files(OUT/"test", root/"test")
     compare_files(OUT/"validate", root/"validate")
     execute("verify_extra.py", "--out", root)
+    execute("verify_windows.py", "--out", root)
+
+
+def budget():
+    """Approximate network transfers for an empty cache. Does not fetch anything."""
+    import csv
+    import gzip
+    import json
+    def rows(name):
+        p = HOME/name
+        with (gzip.open if p.suffix == ".gz" else open)(p, "rt", encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+
+    def amount(name, field="bytes"):
+        return sum(int(z[field]) for z in rows(name))
+
+    # Actual JSON response sizes at collection. Metadata can change even
+    # when the semantic series hashes remain equal.
+    primary = {
+        "minute data & event files": amount("hf_inputs.csv"),
+        "historical constituents": sum(int(z["reference_bytes"]) for z in rows("../archive_inputs.csv")
+                                       if z["used_for"] == "membership"),
+        "fund daily JSON (estimate)": 14193709,
+        "insider & financial ZIPs": amount("insider_inputs.csv")+amount("financial_inputs.csv"),
+    }
+    test = rows("print_inputs.csv")
+    exits = {r["date"][:7].replace("-", "") for r in rows("results/test/test/trades.csv.gz")
+             if int(r["outage"])}
+    extension = {r["month"].replace("-", "") for r in rows("extension_inputs.csv")}
+    earlier = rows("../print_inputs.csv")
+    full = {
+        "stock daily archive": json.loads((HOME/"stock_daily_input.json").read_text())["bytes"],
+        "MIDAS & old Rule 605": amount("midas_inputs.csv")+amount("quality_inputs.csv"),
+        "fund reports": amount("fund_inputs.csv")+amount("manager_inputs.csv"),
+        "phase 1 price & execution checks": sum(int(r["reference_bytes"]) for r in rows("../inputs.csv")
+                                               if r["used_for"] != "world"),
+        "hourly JSON (estimate) & rates": 13603899+13776,
+        "validation & development prints": amount("validation_print_inputs.csv"),
+        "final period prints": sum(int(r["bytes"]) for r in test),
+        "re-read missing-exit months": sum(int(r["bytes"]) for r in test if r["file"][6:12] in exits),
+        "alternative hourly clocks": sum(int(r["reference_bytes"]) for r in earlier
+                                        if r["file"][6:12] in extension),
+        "four facilities in 2026": amount("venue_sources.csv"),
+        "two Daily TAQ samples": 435781+9576765664+436154+12744648538,
+        "earlier minute and SEC archives": amount("earlier_minutes.csv")+amount("earlier_sec.csv"),
+        "later five-minute and SEC archives": amount("later_inputs.csv"),
+        "four facilities in 2023-25": amount("holdout_sources.csv"),
+    }
+    print("Estimated cold transfers (decimal GB). Repeated reads included. No downloads.")
+    print("Verification: 0 GB once installed.")
+    for label, totals in [("primary", primary), ("supplements", full)]:
+        for component, size in totals.items():
+            print(f"{label:13} {component:37} {size/1e9:8.3f} GB")
+    print(f"Primary only: {sum(primary.values())/1e9:.2f} GB")
+    print(f"Full including primary: {(sum(primary.values())+sum(full.values()))/1e9:.2f} GB")
+    print("Before retries, dependencies and optional source audits. Disk needs differ.")
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("scope", nargs="?", choices=("verify", "primary", "full"), default="verify")
+    cli.add_argument("scope", nargs="?", choices=("verify", "primary", "full", "budget"), default="verify")
     cli.add_argument("--out", type=Path, help="empty output directory; default is private temporary folder")
     cli.add_argument("--download", action="store_true", help="opt into free public data downloads")
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--reuse-prints", action="store_true", help="allow verified reduced monthly print cache")
     args = cli.parse_args()
+    if args.scope == "budget":
+        if args.download or args.out:
+            cli.error("Budget does not fetch files")
+        budget()
+        return
     if args.scope == "verify":
         if args.download or args.out:
             cli.error("Verify reads only the checked-in outputs")
         execute("verify_stage.py")
         execute("verify_extra.py")
+        execute("verify_windows.py")
         return
     if not __debug__:
         raise RuntimeError("Run without -O")
