@@ -1,0 +1,17 @@
+{
+  "id": "R1-representation-fractional",
+  "stage": "Diagnostic after the two whole-share budget audits, before computing fractional units on those books. Do not select or change any round 2 specification on these marks. No market history beyond these same cross sections, trading decisions, return path or live order.",
+  "question": "Can fractional sizing alone restore 30 equal budgets to a small cash account? How much difference would decimal precision, unknown eligibility, missed orders and an illustrative fee make separately?",
+  "reuse": "Same 11 original filings, 11 filing indices, ordered 30 highest dollar positions and price definitions as spec/basket_budget.json. Compare with evidence/basket_budget.json protect_zero_commission results, not the fixed commission variant. All marks are retrospective size examples. Do not infer the assets were eligible, tradable or even known on the date.",
+  "starting_usd": [1000, 10000, 100000],
+  "slots": 30,
+  "conditions": {
+    "whole": [0, 0],
+    "thousandth": [3, 0],
+    "billionth": [9, 0],
+    "cost_stress": [3, 100]
+  },
+  "method": "Each pair gives decimal places for the submitted quantity and additional proportional cost in bp. Starting with settled cash in each snapshot, keep the same one-thirtieth reservation and perfect coverage assumptions for the first comparison. At mark p use the same cent-floor limit L at 102 percent of p plus 5 bp and any additional bp, charging on every ticket including any whole components. Find the largest quantity in the specified grid whose reservation is within the slot. Apply a hypothetical $1 minimum order tested at both the limit and the reference mark for fractional grids. Record quantity, stock value, reservation, illustrative cost, invested fraction, occupied slots and effective name count. Compute at exact precision. Each book starts flat. Do not redistribute. Cost stress is a generic proportional fee, not a reconstruction of any specific broker's schedule.",
+  "eligibility": "For the thousandth zero-commission case, consider any subset of the 30 eligible for fractional sizing. Leave the other names in place at whole quantities from the zero-commission control. Compute exact bounds on stock exposure for each count of eligible names by sorting individual changes in marked notionals. Separately drop orders entirely for unknown non-fill, with zero quantity in excluded positions. Report both ranges at 27 of 30 names and for each book the least number that could or must guarantee at least 90% and 95% nominal exposure under each assumption, null if unattainable. These are size diagnostics, not trading requirements. Show ranges and medians over all eleven paired books, including missing counts.",
+  "scope": "33 controls plus 99 fractional budgets. Eligibility curves are exact extrema for fixed decisions, not additional trading policies. No sale, auction assumption, historical execution, holding return, platform recommendation, transferability or tax claim. No further grids or parameter searches."
+}
