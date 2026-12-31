@@ -17,6 +17,7 @@ from size_attribution import stock_weights, breadth_weights
 from document_check import form4, financial
 from extension import breadth as hourly_breadth, FULL, UNIVERSE, pairs
 from finra_check import scan, first, HEADER, START, CLOSE
+from industry_match import closest, estimate
 from ledger import CAL, CASES, Plan, PrintPair, Observation
 from issuers import statement_availability, ownership_availability, next_trade, eps_history
 from panels import read_panel, write_panel, decisions
@@ -188,6 +189,22 @@ class EvidenceChecks(unittest.TestCase):
     def test_605_buckets(self):
         sizes = np.array([1, 99, 100, 499, 500, 1999, 2000, 4999, 5000, 9999, 10000])
         np.testing.assert_array_equal(bucket(sizes), [0, 0, 21, 21, 22, 22, 23, 23, 24, 24, 0])
+
+    def test_match_has_no_price_input(self):
+        def row(symbol, cik, trade):
+            return SimpleNamespace(symbol=symbol, known=cik, liquidity=trade, sic=3202)
+        stock = row("Y", 7, 100)
+        cohort = [row("X", 12, 100), row("C", 7, 101), row("F", 3, 110), row("A", 9, 110)]
+        self.assertEqual(closest(stock, cohort, {"X", "Y"}).symbol, "A")
+        self.assertIsNone(closest(stock, [row("D", 1, 200.01), row("B", 2, 49.9)], set()))
+        dates = pd.date_range("2023-01-03", periods=40)
+        day = pd.DataFrame(dict(date=dates[:24], move=2.))
+        day.loc[len(day)] = [dates[0], 4.]
+        n, center, low, high = estimate(day, "move", dates)
+        self.assertEqual(n, 24)
+        self.assertAlmostEqual(center, 2+1/24)
+        self.assertLessEqual(low, center)
+        self.assertGreaterEqual(high, center)
 
     def test_daily_ratios_and_missing_predecessor(self):
         dates = pd.Series(["2025-01-02", "2025-01-03", "2025-01-07"])

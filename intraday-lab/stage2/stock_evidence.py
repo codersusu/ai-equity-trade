@@ -13,6 +13,7 @@ import pandas as pd
 
 from bars import MONTHS
 from daily_cross import CrossCheck
+import industry_match
 from inputs import CACHE
 from issuers import (DAYS, ORD, buy_events, events_for, load_issuers, next_trade,
                      overnight)
@@ -192,6 +193,7 @@ def run(root=OUT):
     updated = defaultdict(list)
     monthly, mapped, counts, extra = [], [], [], []
     prices = CrossCheck()
+    slots, matched = industry_match.setup(main), []
     for m in MONTHS[1:]:
         pan = prepare_month(m, src)
         days = pan.stats.i.to_numpy()
@@ -201,6 +203,7 @@ def run(root=OUT):
         monthly.append(membership(m, pan))
         mapped.append(sample_evidence(pan, trades[trades.m == m]))
         prices.step(pan, m, mapped[-1])
+        matched.append(industry_match.observe(pan, slots, mapped[-1]))
         y = pan.info[pan.info.sec]
         counts.append(y[["i", "symbol", "known", "sp"]].assign(year=int(m[:4])))
         r = recovered[recovered.i.isin(days)]
@@ -219,6 +222,7 @@ def run(root=OUT):
     publish(pd.DataFrame(monthly), dest/"eligible_stocks.csv")
     publish(pd.concat(extra, ignore_index=True), dest/"recovered_eligibility.csv")
     prices.finish(root, main, read_net, correction_impact)
+    industry_match.report(matched, dest)
     impact = correction_impact(main, updated)
     publish(impact, dest/"filing_sensitivity.csv")
     last_seen = set().union(*(set(day_records(k).symbol) for k in MONTHS[-3:]))
