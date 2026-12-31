@@ -218,10 +218,11 @@ def audit_sample(part, cal, output, month, checked):
         checked.append((s, day))
 
 
-def month_job(row, source):
+def month_job(row, source, *, directory=MONTHLY, frozen=None):
     month = row["file"][5:12]
     tic = time.monotonic()
-    frozen = coverage_set()
+    if frozen is None:
+        frozen = coverage_set()
     cal = calendar(month)
     pf = pq.ParquetFile(source)
     if str(pf.schema_arrow.field("timestamp").type) != "timestamp[ns, tz=UTC]":
@@ -253,12 +254,12 @@ def month_job(row, source):
     result["checks"] = len(checked)
     size = 0
     for k, table in output.items():
-        dest = MONTHLY/f"{month}-{k}.parquet"
+        dest = directory/f"{month}-{k}.parquet"
         table.reset_index().to_parquet(dest, compression="zstd", compression_level=5, index=False)
         size += dest.stat().st_size
         result[k] = len(table)
         result[k+"_sha256"] = sha(dest)
-    (MONTHLY/f"{month}.json").write_text(json.dumps(result, indent=2))
+    (directory/f"{month}.json").write_text(json.dumps(result, indent=2))
     print(month, "rows", counts["raw"], "checks", len(checked), "MB", round(size/1e6, 2),
           "seconds", round(time.monotonic()-tic, 2), flush=True)
     return result
