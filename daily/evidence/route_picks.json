@@ -1,0 +1,773 @@
+{
+  "sample_sha256": "8265eb7a27eddb8a0d716801061da4c0eb18594efad5799a293ad61e94978f4b",
+  "selections": {
+    "A03": {
+      "category": "quarter_net_income",
+      "citations": {
+        "assistant": [
+          "019",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "019",
+          1
+        ],
+        "fallback": [
+          "015",
+          1
+        ],
+        "grammar": [
+          "015",
+          1
+        ],
+        "proximity": [
+          "011",
+          1
+        ]
+      },
+      "masked_sha256": "3e736e53df96a4cb21e1d0bf5f9c5147f2de9fb8e36064f508432fb57ef009df"
+    },
+    "A04": {
+      "category": "quarter_net_income",
+      "citations": {
+        "assistant": [
+          "008",
+          1
+        ],
+        "confirmed": [
+          "008",
+          1
+        ],
+        "contextual": [
+          "014",
+          1
+        ],
+        "fallback": [
+          "008",
+          1
+        ],
+        "grammar": [
+          "008",
+          1
+        ],
+        "proximity": [
+          "008",
+          1
+        ]
+      },
+      "masked_sha256": "bcfdf74e0e9609a5469d400d82d5fc7d41fec495273bf240851dbb549d5ab3f9"
+    },
+    "A05": {
+      "category": "common_available",
+      "citations": {
+        "assistant": [
+          "009",
+          1
+        ],
+        "confirmed": [
+          "009",
+          1
+        ],
+        "contextual": [
+          "009",
+          1
+        ],
+        "fallback": [
+          "009",
+          1
+        ],
+        "grammar": [
+          "009",
+          1
+        ],
+        "proximity": [
+          "009",
+          1
+        ]
+      },
+      "masked_sha256": "623eb244ff42f407060b794a95beaad2599c8ce6f685dc2a498364dc2d812e37"
+    },
+    "A07": {
+      "category": "common_available",
+      "citations": {
+        "assistant": [
+          "007",
+          1
+        ],
+        "confirmed": [
+          "007",
+          1
+        ],
+        "contextual": [
+          "007",
+          1
+        ],
+        "fallback": [
+          "007",
+          1
+        ],
+        "grammar": [
+          "007",
+          1
+        ],
+        "proximity": [
+          "007",
+          1
+        ]
+      },
+      "masked_sha256": "1a1cfe4f279182aa46d384500e2a77ed66c75c296f1d84e141643a662201c80a"
+    },
+    "A08": {
+      "category": "current_diluted_column",
+      "citations": {
+        "assistant": [
+          "225",
+          1
+        ],
+        "confirmed": [
+          "225",
+          1
+        ],
+        "contextual": null,
+        "fallback": [
+          "225",
+          1
+        ],
+        "grammar": [
+          "225",
+          1
+        ],
+        "proximity": [
+          "041",
+          1
+        ]
+      },
+      "masked_sha256": "aa1169c0a0323d77721d414d39148f11e0e105fec672a8cbf1ced0ba40e98b0d"
+    },
+    "A11": {
+      "category": "no_dilution_label",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": null
+      },
+      "masked_sha256": "5b962d90557d73609f7b654619bd1f005b3f59d22608c3ec5cd7c3e64d3febd1"
+    },
+    "A12": {
+      "category": "gaap_reported_quarter",
+      "citations": {
+        "assistant": [
+          "015",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "015",
+          1
+        ],
+        "fallback": [
+          "167",
+          1
+        ],
+        "grammar": [
+          "167",
+          1
+        ],
+        "proximity": [
+          "012",
+          1
+        ]
+      },
+      "masked_sha256": "fd670daf684de8f9a7029091d2a62c81848b7a8a6635fd0b1459262e13b1ceb2"
+    },
+    "A15": {
+      "category": "total_vs_continuing_unclear",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": [
+          "142",
+          1
+        ],
+        "fallback": [
+          "139",
+          1
+        ],
+        "grammar": [
+          "139",
+          1
+        ],
+        "proximity": [
+          "011",
+          1
+        ]
+      },
+      "masked_sha256": "b107b32fa96cf5788f2c7d65621a35df7d769aba617eb0dc34bf1f74af15dade"
+    },
+    "B03": {
+      "category": "reported_diluted",
+      "citations": {
+        "assistant": [
+          "008",
+          1
+        ],
+        "confirmed": [
+          "008",
+          1
+        ],
+        "contextual": [
+          "024",
+          1
+        ],
+        "fallback": [
+          "008",
+          1
+        ],
+        "grammar": [
+          "008",
+          1
+        ],
+        "proximity": [
+          "008",
+          1
+        ]
+      },
+      "masked_sha256": "ee788cd589c1ec53ac69c63f500dfa918e84d398ebd896c78328be8a75a78742"
+    },
+    "B07": {
+      "category": "missing_period_columns",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": [
+          "076",
+          -1
+        ],
+        "fallback": [
+          "076",
+          -1
+        ],
+        "grammar": [
+          "076",
+          -1
+        ],
+        "proximity": [
+          "076",
+          -1
+        ]
+      },
+      "masked_sha256": "9803513cdf005a6e40b1832680d8af1b53aed11532b3a52d6e0d6662373aa1bd"
+    },
+    "B10": {
+      "category": "quarterly_loss",
+      "citations": {
+        "assistant": [
+          "006",
+          -1
+        ],
+        "confirmed": [
+          "006",
+          -1
+        ],
+        "contextual": [
+          "006",
+          1
+        ],
+        "fallback": [
+          "006",
+          -1
+        ],
+        "grammar": [
+          "006",
+          -1
+        ],
+        "proximity": [
+          "006",
+          1
+        ]
+      },
+      "masked_sha256": "7c759a36f78da9b497a62313d2066d756ff051124cd36129b5abc22b7ab3b1ac"
+    },
+    "B11": {
+      "category": "quarterly_gaap",
+      "citations": {
+        "assistant": [
+          "031",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "031",
+          1
+        ],
+        "fallback": [
+          "014",
+          1
+        ],
+        "grammar": [
+          "014",
+          1
+        ],
+        "proximity": [
+          "014",
+          1
+        ]
+      },
+      "masked_sha256": "fa44c71c44fa3b8eb7a563580c755a46fe7707781f3e1021056c9d8ac5877bbb"
+    },
+    "B12": {
+      "category": "quarterly_net_loss",
+      "citations": {
+        "assistant": [
+          "032",
+          -1
+        ],
+        "confirmed": [
+          "032",
+          -1
+        ],
+        "contextual": [
+          "032",
+          1
+        ],
+        "fallback": [
+          "032",
+          -1
+        ],
+        "grammar": [
+          "032",
+          -1
+        ],
+        "proximity": [
+          "013",
+          -1
+        ]
+      },
+      "masked_sha256": "4b4d088df1f49caebd4d17047e089a87ab1aa9a538c9f980ee732b3e776f8f15"
+    },
+    "B14": {
+      "category": "shareholder_loss",
+      "citations": {
+        "assistant": [
+          "005",
+          -1
+        ],
+        "confirmed": [
+          "005",
+          -1
+        ],
+        "contextual": [
+          "007",
+          1
+        ],
+        "fallback": [
+          "005",
+          -1
+        ],
+        "grammar": [
+          "005",
+          -1
+        ],
+        "proximity": [
+          "005",
+          -1
+        ]
+      },
+      "masked_sha256": "1e3925fceb0b2d34a2d2d8859223d755a07910bcb9e6b751ed9588e59bc2130b"
+    },
+    "B15": {
+      "category": "common_diluted_column",
+      "citations": {
+        "assistant": [
+          "087",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "087",
+          1
+        ],
+        "fallback": [
+          "087",
+          1
+        ],
+        "grammar": null,
+        "proximity": [
+          "087",
+          1
+        ]
+      },
+      "masked_sha256": "ded80f51e33f5070a4b1c476c47e1203d21ea029ccb6d5909135cf5c635d9085"
+    },
+    "C01": {
+      "category": "continuing_only",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": [
+          "012",
+          1
+        ]
+      },
+      "masked_sha256": "405bba74575e4ce8d712f5f313796f80130015d87a58405e19596e47cbb71fd0"
+    },
+    "C02": {
+      "category": "combined_operations_column",
+      "citations": {
+        "assistant": [
+          "761",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "036",
+          1
+        ],
+        "fallback": [
+          "761",
+          1
+        ],
+        "grammar": null,
+        "proximity": [
+          "007",
+          1
+        ]
+      },
+      "masked_sha256": "13022d270cf0a8439f291dafc4912350f73ebbbae2bd649096056bcecc3742a5"
+    },
+    "C03": {
+      "category": "diluted_common",
+      "citations": {
+        "assistant": [
+          "010",
+          1
+        ],
+        "confirmed": [
+          "010",
+          1
+        ],
+        "contextual": [
+          "010",
+          1
+        ],
+        "fallback": [
+          "010",
+          1
+        ],
+        "grammar": [
+          "010",
+          1
+        ],
+        "proximity": [
+          "010",
+          1
+        ]
+      },
+      "masked_sha256": "1bab80da9b54f4b29e20a44c99d3236eec98100f884375b0ea0d27abc579deec"
+    },
+    "C06": {
+      "category": "fiscal_third_quarter",
+      "citations": {
+        "assistant": [
+          "031",
+          1
+        ],
+        "confirmed": [
+          "031",
+          1
+        ],
+        "contextual": [
+          "125",
+          1
+        ],
+        "fallback": [
+          "031",
+          1
+        ],
+        "grammar": [
+          "031",
+          1
+        ],
+        "proximity": [
+          "031",
+          1
+        ]
+      },
+      "masked_sha256": "9f00df52b3c6baa874517d81dfadb70900429d0ebc21b6c6586618a90611aa2b"
+    },
+    "C07": {
+      "category": "diluted_loss_column",
+      "citations": {
+        "assistant": [
+          "215",
+          -1
+        ],
+        "confirmed": [
+          "215",
+          -1
+        ],
+        "contextual": [
+          "214",
+          -1
+        ],
+        "fallback": [
+          "215",
+          -1
+        ],
+        "grammar": [
+          "215",
+          -1
+        ],
+        "proximity": [
+          "214",
+          -1
+        ]
+      },
+      "masked_sha256": "db533ef44d46b86a27ad047b51a83f2fb1118e84df704b8fba04f44ab5e19c36"
+    },
+    "C08": {
+      "category": "quarterly_net_income",
+      "citations": {
+        "assistant": [
+          "014",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "010",
+          1
+        ],
+        "fallback": [
+          "010",
+          1
+        ],
+        "grammar": [
+          "010",
+          1
+        ],
+        "proximity": [
+          "010",
+          1
+        ]
+      },
+      "masked_sha256": "6be641f9dd43bb441ef752dedbcb9d460ffe41703e68351d3006816a533300df"
+    },
+    "C16": {
+      "category": "continuing_only",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": [
+          "083",
+          1
+        ],
+        "fallback": [
+          "083",
+          1
+        ],
+        "grammar": [
+          "083",
+          1
+        ],
+        "proximity": [
+          "012",
+          1
+        ]
+      },
+      "masked_sha256": "9dd9e2edc13f5c97d1dec03ec24ea07ae1c6f438081239c6fb290123559e73de"
+    },
+    "D03": {
+      "category": "fully_diluted_headline",
+      "citations": {
+        "assistant": [
+          "008",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "008",
+          1
+        ],
+        "fallback": [
+          "157",
+          1
+        ],
+        "grammar": [
+          "157",
+          1
+        ],
+        "proximity": [
+          "008",
+          1
+        ]
+      },
+      "masked_sha256": "ea50239a7a2719c4c2d40013721a9bbbe75acb1e47576fe205be0145d21271a5"
+    },
+    "D04": {
+      "category": "gaap_net_earnings",
+      "citations": {
+        "assistant": [
+          "012",
+          1
+        ],
+        "confirmed": [
+          "012",
+          1
+        ],
+        "contextual": [
+          "012",
+          1
+        ],
+        "fallback": [
+          "012",
+          1
+        ],
+        "grammar": [
+          "012",
+          1
+        ],
+        "proximity": [
+          "011",
+          1
+        ]
+      },
+      "masked_sha256": "1b4566117d1ceeaff7a54b90a0e0415d16efa7848fdb7fed7ba2468234546a68"
+    },
+    "D05": {
+      "category": "dilution_not_specified",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": [
+          "009",
+          1
+        ]
+      },
+      "masked_sha256": "e3bda4f583c2e8b4f3ce7998f54ea2efb7604a0434be60a5f1f4f9e565bd8694"
+    },
+    "D06": {
+      "category": "no_relevant_text",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": null
+      },
+      "masked_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D08": {
+      "category": "combined_loss_column",
+      "citations": {
+        "assistant": [
+          "143",
+          -1
+        ],
+        "confirmed": [
+          "143",
+          -1
+        ],
+        "contextual": [
+          "147",
+          1
+        ],
+        "fallback": [
+          "143",
+          -1
+        ],
+        "grammar": [
+          "143",
+          -1
+        ],
+        "proximity": [
+          "142",
+          -1
+        ]
+      },
+      "masked_sha256": "fe1ff95e018a9b7e70dc2f2e027c621eed686ffc694d38150fe9d09fbcfb614f"
+    },
+    "D09": {
+      "category": "dilution_not_specified",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": null
+      },
+      "masked_sha256": "12fad29af8bcf22cd8b2fdd4192f7d0121e9633756de2c3e85251eb458c1fd75"
+    },
+    "D12": {
+      "category": "missing_period_columns",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": [
+          "055",
+          1
+        ],
+        "fallback": [
+          "056",
+          1
+        ],
+        "grammar": [
+          "056",
+          1
+        ],
+        "proximity": [
+          "055",
+          1
+        ]
+      },
+      "masked_sha256": "b581217595e42195869655ddbbcbc65273d266a2fc7fe98c03081f3d1e326938"
+    },
+    "D15": {
+      "category": "investment_income_only",
+      "citations": {
+        "assistant": null,
+        "confirmed": null,
+        "contextual": null,
+        "fallback": null,
+        "grammar": null,
+        "proximity": null
+      },
+      "masked_sha256": "e8d79ab20a8c9f0026104ab2e3e52295168b6e361900a029a7fd4577bfe21438"
+    },
+    "D16": {
+      "category": "current_diluted_column",
+      "citations": {
+        "assistant": [
+          "259",
+          1
+        ],
+        "confirmed": null,
+        "contextual": [
+          "258",
+          -1
+        ],
+        "fallback": [
+          "259",
+          1
+        ],
+        "grammar": null,
+        "proximity": [
+          "258",
+          -1
+        ]
+      },
+      "masked_sha256": "45615f0b29e4a330067cf04e4acf85d798845e0060eabb5e54ff0e75b21a6649"
+    }
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "cases": {
+    "A01": {
+      "accession": "0001092662-16-000178",
+      "cik": 1092662,
+      "filed": "2016-07-27",
+      "order_sha256": "010a064e14ca030495f6bcbf654421a3c7dfb4c80d40fbf5147f857fce6a4cbd",
+      "status": "no_item_202"
+    },
+    "A02": {
+      "accession": "0001437749-16-035754",
+      "cik": 1002037,
+      "filed": "2016-07-27",
+      "order_sha256": "0155c3929ac21fb7ca73dc23bd25c15331aa93a7ba82b0f7ae127c124b69017d",
+      "status": "no_item_202"
+    },
+    "A03": {
+      "accession": "0000704051-16-000166",
+      "cik": 704051,
+      "filed": "2016-07-27",
+      "masked_sha256": "3e736e53df96a4cb21e1d0bf5f9c5147f2de9fb8e36064f508432fb57ef009df",
+      "order_sha256": "015dc9ef75a736e5c419da740421e01ecb19629845dfa7a1cde6727b27fa5ee9",
+      "status": "eligible"
+    },
+    "A04": {
+      "accession": "0001193125-16-659160",
+      "cik": 823768,
+      "filed": "2016-07-27",
+      "masked_sha256": "bcfdf74e0e9609a5469d400d82d5fc7d41fec495273bf240851dbb549d5ab3f9",
+      "order_sha256": "01b3e60988d21a496494603bd7da4e075d8d4a0420aaf437e6f7c44abb55c8ae",
+      "status": "eligible"
+    },
+    "A05": {
+      "accession": "0001462120-16-000036",
+      "cik": 1462120,
+      "filed": "2016-07-27",
+      "masked_sha256": "623eb244ff42f407060b794a95beaad2599c8ce6f685dc2a498364dc2d812e37",
+      "order_sha256": "0342e07dc1dd15b71c27de3c1eb9fcb1f5914928530e2e55afdd81fcd1052c84",
+      "status": "eligible"
+    },
+    "A06": {
+      "accession": "0000922621-16-000094",
+      "cik": 922621,
+      "filed": "2016-07-27",
+      "order_sha256": "03b7cc21e7e1d6da4c0e7b6ec342b590b064831f90a1ee84e3f4f588af09c548",
+      "status": "no_item_202"
+    },
+    "A07": {
+      "accession": "0001144204-16-114752",
+      "cik": 1435508,
+      "filed": "2016-07-27",
+      "masked_sha256": "1a1cfe4f279182aa46d384500e2a77ed66c75c296f1d84e141643a662201c80a",
+      "order_sha256": "03ca6388701cd136488015ef90baba7101e5ce0919bb77e3a0bb8d9cbe8b7f80",
+      "status": "eligible"
+    },
+    "A08": {
+      "accession": "0001193125-16-659196",
+      "cik": 42582,
+      "filed": "2016-07-27",
+      "masked_sha256": "aa1169c0a0323d77721d414d39148f11e0e105fec672a8cbf1ced0ba40e98b0d",
+      "order_sha256": "04a955df00e6e503dfeea95eab58b502e23e10572ace5fd828addf7d14e8c4aa",
+      "status": "eligible"
+    },
+    "A09": {
+      "accession": "0000715787-16-000027",
+      "cik": 715787,
+      "filed": "2016-07-27",
+      "order_sha256": "05d4cce68285e985fdf4020534603a09e68ea397973d099c5d5e1d54f214f2d9",
+      "status": "no_eligible_exhibit"
+    },
+    "A10": {
+      "accession": "0001019056-16-001409",
+      "cik": 873860,
+      "filed": "2016-07-27",
+      "order_sha256": "0612d69070693c43d4d4ec101010a05366582eed36cdcdd73a8a70dfff47969e",
+      "status": "no_eligible_exhibit"
+    },
+    "A11": {
+      "accession": "0000866368-16-000043",
+      "cik": 866368,
+      "filed": "2016-07-27",
+      "masked_sha256": "5b962d90557d73609f7b654619bd1f005b3f59d22608c3ec5cd7c3e64d3febd1",
+      "order_sha256": "0661989e34a7e1cc05a6b714091a9beb6d82ffd2c586e1e28ba4fcb947f193a1",
+      "status": "eligible"
+    },
+    "A12": {
+      "accession": "0001144204-16-114730",
+      "cik": 203527,
+      "filed": "2016-07-27",
+      "masked_sha256": "fd670daf684de8f9a7029091d2a62c81848b7a8a6635fd0b1459262e13b1ceb2",
+      "order_sha256": "06eda4d7aeb10de82ea29b5ec99f59f2cac4590653b323e74a2665dd46845048",
+      "status": "eligible"
+    },
+    "A13": {
+      "accession": "0001437749-16-035711",
+      "cik": 713095,
+      "filed": "2016-07-27",
+      "order_sha256": "0710ac70f8b8188334b51caaad56d772f0543bcbe0980e316b35c792f4e6765a",
+      "status": "no_item_202"
+    },
+    "A14": {
+      "accession": "0001104659-16-134636",
+      "cik": 1353283,
+      "filed": "2016-07-27",
+      "order_sha256": "080eb6369089b145a7e0ce1fd2729a225723f809fb2b448727675a246e46d34f",
+      "status": "no_item_202"
+    },
+    "A15": {
+      "accession": "0000085961-16-000145",
+      "cik": 85961,
+      "filed": "2016-07-27",
+      "masked_sha256": "b107b32fa96cf5788f2c7d65621a35df7d769aba617eb0dc34bf1f74af15dade",
+      "order_sha256": "08594b6f1b0b875cecb4b10a2334453c82c89cabaef0a0d00f40c90437319b54",
+      "status": "eligible"
+    },
+    "A16": {
+      "accession": "0001144204-16-114584",
+      "cik": 1488039,
+      "filed": "2016-07-27",
+      "order_sha256": "093d377d863f49067fa854c69e2af1f81fbc2d43b9484d02644ba4b9fdf42974",
+      "status": "no_item_202"
+    },
+    "B01": {
+      "accession": "0000894627-16-000102",
+      "cik": 894627,
+      "filed": "2016-08-03",
+      "order_sha256": "00847a473164d06cb6ee619478ad8ca9b6219ece28ad62eb415b207d62497e31",
+      "status": "no_item_202"
+    },
+    "B02": {
+      "accession": "0001570585-16-000756",
+      "cik": 1570585,
+      "filed": "2016-08-03",
+      "order_sha256": "00e1b088313cb75879b58e400e9a5cedd2585c6a84ee611b6fd68f312a8fbe11",
+      "status": "no_item_202"
+    },
+    "B03": {
+      "accession": "0001193125-16-670150",
+      "cik": 1373835,
+      "filed": "2016-08-03",
+      "masked_sha256": "ee788cd589c1ec53ac69c63f500dfa918e84d398ebd896c78328be8a75a78742",
+      "order_sha256": "01015c21e35e6f6fbe38dbd75282831ae57ccd5ed24a2478a2ac780e4f640ddc",
+      "status": "eligible"
+    },
+    "B04": {
+      "accession": "0001104659-16-136600",
+      "cik": 769520,
+      "filed": "2016-08-03",
+      "order_sha256": "01556e0068b1521d7423a5a36c2437949dcaac278cab355569b3e4e85f18dbcd",
+      "status": "no_item_202"
+    },
+    "B05": {
+      "accession": "0001185185-16-005085",
+      "cik": 1388319,
+      "filed": "2016-08-03",
+      "order_sha256": "01c87b16959e67f817eee54465d90b46743c6b488d112232270e3df7df3f891d",
+      "status": "no_item_202"
+    },
+    "B06": {
+      "accession": "0001193125-16-669299",
+      "cik": 315852,
+      "filed": "2016-08-03",
+      "order_sha256": "0236b8d63e6d7c62f4b512382a02dd6416838333bb157c40d1c480a3dc35b3d9",
+      "status": "no_item_202"
+    },
+    "B07": {
+      "accession": "0001171843-16-011462",
+      "cik": 1383701,
+      "filed": "2016-08-03",
+      "masked_sha256": "9803513cdf005a6e40b1832680d8af1b53aed11532b3a52d6e0d6662373aa1bd",
+      "order_sha256": "0249175cae9e456b75738a1d41b512bef8f13df1f8e7b7a81d38d9d97f866f93",
+      "status": "eligible"
+    },
+    "B08": {
+      "accession": "0000950142-16-004217",
+      "cik": 16875,
+      "filed": "2016-08-03",
+      "order_sha256": "0305ceeac25e9403b73f222680495f60537900024296cd06bb074f56ac7c1a2b",
+      "status": "no_item_202"
+    },
+    "B09": {
+      "accession": "0001193125-16-668605",
+      "cik": 1596946,
+      "filed": "2016-08-03",
+      "order_sha256": "049a76e268e29c5fdedde57e352871b9d9df0c43abd46a5734632a3f785bb308",
+      "status": "no_item_202"
+    },
+    "B10": {
+      "accession": "0000101778-16-000077",
+      "cik": 101778,
+      "filed": "2016-08-03",
+      "masked_sha256": "7c759a36f78da9b497a62313d2066d756ff051124cd36129b5abc22b7ab3b1ac",
+      "order_sha256": "0692700c0e0167eedc5775d6338f397bd9e69cf5b3255bb7aff88172be0358ce",
+      "status": "eligible"
+    },
+    "B11": {
+      "accession": "0000937556-16-000335",
+      "cik": 937556,
+      "filed": "2016-08-03",
+      "masked_sha256": "fa44c71c44fa3b8eb7a563580c755a46fe7707781f3e1021056c9d8ac5877bbb",
+      "order_sha256": "0795cd1a43554341c7ef883891a166299c01ccbf1072d92b0d603e2ebab3630c",
+      "status": "eligible"
+    },
+    "B12": {
+      "accession": "0001437749-16-036221",
+      "cik": 1001385,
+      "filed": "2016-08-03",
+      "masked_sha256": "4b4d088df1f49caebd4d17047e089a87ab1aa9a538c9f980ee732b3e776f8f15",
+      "order_sha256": "0892b00206df2cfd480b20c3101ce07a568fc93d2fd38fd8d5ea31fb700f80bf",
+      "status": "eligible"
+    },
+    "B13": {
+      "accession": "0000950142-16-004212",
+      "cik": 8670,
+      "filed": "2016-08-03",
+      "order_sha256": "08f5c4eb0dce123fa7dc35ab1086ef666399cb812a2121fcb8b7c4c3f21d17a1",
+      "status": "no_item_202"
+    },
+    "B14": {
+      "accession": "0000048039-16-000125",
+      "cik": 48039,
+      "filed": "2016-08-03",
+      "masked_sha256": "1e3925fceb0b2d34a2d2d8859223d755a07910bcb9e6b751ed9588e59bc2130b",
+      "order_sha256": "0960269bf28df2172f3f05cce91819847f8075cbcc0d5e6fdcc2ed8c037a31c3",
+      "status": "eligible"
+    },
+    "B15": {
+      "accession": "0001437749-16-036308",
+      "cik": 1632127,
+      "filed": "2016-08-03",
+      "masked_sha256": "ded80f51e33f5070a4b1c476c47e1203d21ea029ccb6d5909135cf5c635d9085",
+      "order_sha256": "09faf8e554f1a1740cec4feb1e748bec8cdbde652a769697b65a4ccd74e49ab5",
+      "status": "eligible"
+    },
+    "B16": {
+      "accession": "0001006837-16-000063",
+      "cik": 1006837,
+      "filed": "2016-08-03",
+      "order_sha256": "0a6f9967e579c4b9894e71b8a43fa727eb4882c1d227044f66ab3d6ca0fb0f51",
+      "status": "no_item_202"
+    },
+    "C01": {
+      "accession": "0001047122-18-000200",
+      "cik": 1047122,
+      "filed": "2018-07-26",
+      "masked_sha256": "405bba74575e4ce8d712f5f313796f80130015d87a58405e19596e47cbb71fd0",
+      "order_sha256": "00031b6f9b87f5117c20b2006f581e8f549129beca23c4a03bde68bfcce9aa4a",
+      "status": "eligible"
+    },
+    "C02": {
+      "accession": "0001157523-18-001534",
+      "cik": 1164727,
+      "filed": "2018-07-26",
+      "masked_sha256": "13022d270cf0a8439f291dafc4912350f73ebbbae2bd649096056bcecc3742a5",
+      "order_sha256": "021b2ba2276a25a1bea885c5b50d4b25be96f78f2c5fdbe1f5862c6b6421d7e8",
+      "status": "eligible"
+    },
+    "C03": {
+      "accession": "0001166928-18-000071",
+      "cik": 1166928,
+      "filed": "2018-07-26",
+      "masked_sha256": "1bab80da9b54f4b29e20a44c99d3236eec98100f884375b0ea0d27abc579deec",
+      "order_sha256": "02c0cd928d03d650c8eaeeacac30575fc89f7548a0a30bdb82625db2da4867d7",
+      "status": "eligible"
+    },
+    "C04": {
+      "accession": "0001193125-18-227366",
+      "cik": 1496048,
+      "filed": "2018-07-26",
+      "order_sha256": "02fb481508367d7621cd5d8776dcc1aa866b546e946339f8cbca450300ca0a6c",
+      "status": "no_item_202"
+    },
+    "C05": {
+      "accession": "0001144204-18-040128",
+      "cik": 1512931,
+      "filed": "2018-07-26",
+      "order_sha256": "0340b17c81c294446b549558ef63c1cef0f49fbcd4f466fcc51f2dbcc7ce8264",
+      "status": "no_item_202"
+    },
+    "C06": {
+      "accession": "0001171843-18-005438",
+      "cik": 796505,
+      "filed": "2018-07-26",
+      "masked_sha256": "9f00df52b3c6baa874517d81dfadb70900429d0ebc21b6c6586618a90611aa2b",
+      "order_sha256": "04a90b1dc6a8dcebe7ed5315d013f9c2e4dfda25d58a258f6a5508fdfd9fb9c1",
+      "status": "eligible"
+    },
+    "C07": {
+      "accession": "0001144204-18-039966",
+      "cik": 86115,
+      "filed": "2018-07-26",
+      "masked_sha256": "db533ef44d46b86a27ad047b51a83f2fb1118e84df704b8fba04f44ab5e19c36",
+      "order_sha256": "04ed3bb68f99a775b6f45fc8267661c6646a35b277770c0d8fc3db78b7340b6a",
+      "status": "eligible"
+    },
+    "C08": {
+      "accession": "0000946673-18-000020",
+      "cik": 946673,
+      "filed": "2018-07-26",
+      "masked_sha256": "6be641f9dd43bb441ef752dedbcb9d460ffe41703e68351d3006816a533300df",
+      "order_sha256": "0583de2f1d9174954d08f69cc5249f96b2b3b4ae82a8b3a6c44a69cb980a58bb",
+      "status": "eligible"
+    },
+    "C09": {
+      "accession": "0001144204-18-040123",
+      "cik": 1342423,
+      "filed": "2018-07-26",
+      "order_sha256": "05e47c9e1d5c3314111a789956176c135590a494340ce0640a57151338a9ec6a",
+      "status": "no_item_202"
+    },
+    "C10": {
+      "accession": "0001193125-18-226805",
+      "cik": 1445283,
+      "filed": "2018-07-26",
+      "order_sha256": "060dd1c6298a9653c9248aa0366528a267dd8dce89f2187f6525d87cd828e4b4",
+      "status": "no_item_202"
+    },
+    "C11": {
+      "accession": "0000310522-18-000224",
+      "cik": 310522,
+      "filed": "2018-07-26",
+      "order_sha256": "069699ab5c8e146368c047d702be5042c10cd93be1d8ef84f05f6dc294db3aa3",
+      "status": "no_item_202"
+    },
+    "C12": {
+      "accession": "0000939057-18-000377",
+      "cik": 1041368,
+      "filed": "2018-07-26",
+      "order_sha256": "069f8ad29f3cc728baa30521169c2855a53f9b823cb6c89836194cee306c17e4",
+      "status": "no_item_202"
+    },
+    "C13": {
+      "accession": "0001193125-18-227129",
+      "cik": 1634452,
+      "filed": "2018-07-26",
+      "order_sha256": "06cd9bc31f9f4b37a87e42b1dce4eab63efd636e7b98d568a80731b5b0cb118d",
+      "status": "no_item_202"
+    },
+    "C14": {
+      "accession": "0001193125-18-227822",
+      "cik": 318154,
+      "filed": "2018-07-26",
+      "order_sha256": "06e6150ab39bb48c3446871cf951689a6012e673e4dbaaac683e5e816de69243",
+      "status": "no_item_202"
+    },
+    "C15": {
+      "accession": "0001104659-18-047417",
+      "cik": 1660719,
+      "filed": "2018-07-26",
+      "order_sha256": "06f5b7fb945b127fb01fc86ebc05f1d3e1ac0553ce5ab413b47ab3580088342b",
+      "status": "no_item_202"
+    },
+    "C16": {
+      "accession": "0001434621-18-000028",
+      "cik": 1434621,
+      "filed": "2018-07-26",
+      "masked_sha256": "9dd9e2edc13f5c97d1dec03ec24ea07ae1c6f438081239c6fb290123559e73de",
+      "order_sha256": "070a378cac5279b76c809241413dbb0fea5c6794ef2e55ea982e6248605ecc4c",
+      "status": "eligible"
+    },
+    "D01": {
+      "accession": "0001628280-18-010362",
+      "cik": 1235468,
+      "filed": "2018-08-02",
+      "order_sha256": "000d1b1d22150aa258f9323fb3200ff5ac6c6246631c8ace6e31fa44b0db81f7",
+      "status": "no_item_202"
+    },
+    "D02": {
+      "accession": "0001654954-18-008364",
+      "cik": 1506439,
+      "filed": "2018-08-02",
+      "order_sha256": "0097ec53e1ca1a5b36a93262d2c3719e0466b80eab157fbd18db99e6e7e5456b",
+      "status": "no_item_202"
+    },
+    "D03": {
+      "accession": "0001694028-18-000015",
+      "cik": 1694028,
+      "filed": "2018-08-02",
+      "masked_sha256": "ea50239a7a2719c4c2d40013721a9bbbe75acb1e47576fe205be0145d21271a5",
+      "order_sha256": "01193aeb991cdf446dc9b478597eb8ba9227b94ec17bc9930c6192b965261fc2",
+      "status": "eligible"
+    },
+    "D04": {
+      "accession": "0000804753-18-000032",
+      "cik": 804753,
+      "filed": "2018-08-02",
+      "masked_sha256": "1b4566117d1ceeaff7a54b90a0e0415d16efa7848fdb7fed7ba2468234546a68",
+      "order_sha256": "0249015714b84694eb801f80279eaa287dab17c8e4d84bc87b5917bfb95d22ea",
+      "status": "eligible"
+    },
+    "D05": {
+      "accession": "0001564590-18-018667",
+      "cik": 313927,
+      "filed": "2018-08-02",
+      "masked_sha256": "e3bda4f583c2e8b4f3ce7998f54ea2efb7604a0434be60a5f1f4f9e565bd8694",
+      "order_sha256": "034b384a59dd42840f03c8c12127e86a1bab0ecf098a6388c90eb6e34d0d65f6",
+      "status": "eligible"
+    },
+    "D06": {
+      "accession": "0001411494-18-000027",
+      "cik": 1411494,
+      "filed": "2018-08-02",
+      "masked_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "order_sha256": "035c2b25512914a05db14cb4c734239a299cfc847fa0cff3ee9d3d8a0fe28c39",
+      "status": "eligible"
+    },
+    "D07": {
+      "accession": "0001193125-18-236733",
+      "cik": 884940,
+      "filed": "2018-08-02",
+      "order_sha256": "047383c352a909e0952218b0447c301153872e17713eb857b1e0b0f66c6d796a",
+      "status": "no_item_202"
+    },
+    "D08": {
+      "accession": "0000031347-18-000021",
+      "cik": 31347,
+      "filed": "2018-08-02",
+      "masked_sha256": "fe1ff95e018a9b7e70dc2f2e027c621eed686ffc694d38150fe9d09fbcfb614f",
+      "order_sha256": "06978eb405bd62fd94f3dafbc3c4e311ba4de95bd092ae3b4c152de3f4cdc282",
+      "status": "eligible"
+    },
+    "D09": {
+      "accession": "0001366340-18-000043",
+      "cik": 1366340,
+      "filed": "2018-08-02",
+      "masked_sha256": "12fad29af8bcf22cd8b2fdd4192f7d0121e9633756de2c3e85251eb458c1fd75",
+      "order_sha256": "07774bfc518666b215bdf0de193200981dd5faf0c01232536bf0a87b78b65797",
+      "status": "eligible"
+    },
+    "D10": {
+      "accession": "0001121745-18-000020",
+      "cik": 1121745,
+      "filed": "2018-08-02",
+      "order_sha256": "08d29458f9db770ec9f938198bbc71c1b627b3a494a28defd258af5ed31d16bf",
+      "status": "no_item_202"
+    },
+    "D11": {
+      "accession": "0001157523-18-001687",
+      "cik": 1286225,
+      "filed": "2018-08-02",
+      "order_sha256": "0903116c8e3faf74b00a142d232250f0b740d67cd3dab08aba28533e558fb3f5",
+      "status": "no_item_202"
+    },
+    "D12": {
+      "accession": "0001069533-18-000031",
+      "cik": 1069533,
+      "filed": "2018-08-02",
+      "masked_sha256": "b581217595e42195869655ddbbcbc65273d266a2fc7fe98c03081f3d1e326938",
+      "order_sha256": "09dc2867d16c5713bea98c72a261d87f71c29c0d69cbde1d609c1f552295459b",
+      "status": "eligible"
+    },
+    "D13": {
+      "accession": "0001193125-18-235264",
+      "cik": 1166003,
+      "filed": "2018-08-02",
+      "order_sha256": "09e02bc6d46e1990135653bfe780dc1066c5d555c1c763acad72cf4b42c8aa89",
+      "status": "no_item_202"
+    },
+    "D14": {
+      "accession": "0001401257-18-000092",
+      "cik": 1401257,
+      "filed": "2018-08-02",
+      "order_sha256": "0a48ab54cf8d2c27ade70c19f89e38ec90ad2133d41d470b68fbb8e09666660b",
+      "status": "no_item_202"
+    },
+    "D15": {
+      "accession": "0001144204-18-041679",
+      "cik": 1396440,
+      "filed": "2018-08-02",
+      "masked_sha256": "e8d79ab20a8c9f0026104ab2e3e52295168b6e361900a029a7fd4577bfe21438",
+      "order_sha256": "0b9b3ef6d7528eebd94f61b4a3b43998a3ffb2d74cd38e421e73d51f628a3f9b",
+      "status": "eligible"
+    },
+    "D16": {
+      "accession": "0001193125-18-235576",
+      "cik": 1579684,
+      "filed": "2018-08-02",
+      "masked_sha256": "45615f0b29e4a330067cf04e4acf85d798845e0060eabb5e54ff0e75b21a6649",
+      "order_sha256": "0bb38318c09ab5dbc0d16a0bc7b1cde0519af5f7d61c349ac6dac88db918962a",
+      "status": "eligible"
+    }
+  },
+  "flow": {
+    "eligible": 31,
+    "no_eligible_exhibit": 2,
+    "no_item_202": 31
+  },
+  "frame": {
+    "2016-07-27": {
+      "chosen": 16,
+      "earlier_studies": 1,
+      "single_cik": 428
+    },
+    "2016-08-03": {
+      "chosen": 16,
+      "single_cik": 479
+    },
+    "2018-07-26": {
+      "chosen": 16,
+      "single_cik": 494
+    },
+    "2018-08-02": {
+      "chosen": 16,
+      "repeat": 1,
+      "single_cik": 560
+    }
+  },
+  "frame_sha256": "4ea58419bbc08a2d5e48fc9adb3e601bfe1140723dd7c7ee031011a20fa0ae08",
+  "grammar_sha256": "06b67bbefe0fbfc08679f790ad07e99662a69fc6086d544ca0dc18f6de494e60",
+  "mask_sha256": "ec91e8bcb754f800496cb599f3531f0c159f045dfcff10abfa80d91c77a312ef",
+  "pilot_sha256": "8dd717f6b9145e1116f81f8b6c22f4b7bdd679def0aaa1e1760998f5e37737e6",
+  "replication_sha256": "e9afaee354d8f67be6d64607b55bb42c34e3a9b14a84bbb50da6e430c801763c",
+  "sources": {
+    "2016": {
+      "bytes": 2675911,
+      "retrieved_utc": "2026-12-31T07:00:52+00:00",
+      "sha256": "bceef0de71af75cd93defe7a4074e94d88ad61bb652fe66c26ee8ab7c01dd5f9",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2016/QTR3/master.zip"
+    },
+    "2018": {
+      "bytes": 2593979,
+      "retrieved_utc": "2026-12-31T07:00:57+00:00",
+      "sha256": "1fe8c397db12abf295c6ed02d344043b9fa647dd29ca80b516bcb384e2b3ca86",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2018/QTR3/master.zip"
+    },
+    "A01_index": {
+      "bytes": 8377,
+      "retrieved_utc": "2026-12-31T07:01:00+00:00",
+      "sha256": "6e328ca279fd0aeb1b812523b73e47a9ef7437826cd0febdd75a521b68433e4d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092662/000109266216000178/0001092662-16-000178-index.html"
+    },
+    "A02_index": {
+      "bytes": 7507,
+      "retrieved_utc": "2026-12-31T07:01:03+00:00",
+      "sha256": "a6669d3de46beb77816251a2bffa99898b56e600046faa219af34520247bb5f2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002037/000143774916035754/0001437749-16-035754-index.html"
+    },
+    "A03_exhibit": {
+      "bytes": 566427,
+      "retrieved_utc": "2026-12-31T07:01:09+00:00",
+      "sha256": "a632d6d3711e69eb4810de9b272c90f92bc96a6360fbb1ae6fc2ecc7a991c3a3",
+      "url": "https://www.sec.gov/Archives/edgar/data/704051/000070405116000166/exhibit9916302016.htm"
+    },
+    "A03_index": {
+      "bytes": 8491,
+      "retrieved_utc": "2026-12-31T07:01:06+00:00",
+      "sha256": "235fff7aaf1c3b547612439c605f3a9dff606903fc4d590e093318ceffb01978",
+      "url": "https://www.sec.gov/Archives/edgar/data/704051/000070405116000166/0000704051-16-000166-index.html"
+    },
+    "A04_exhibit": {
+      "bytes": 293949,
+      "retrieved_utc": "2026-12-31T07:01:14+00:00",
+      "sha256": "3f08a8de6a705f98f77dab5a1dd2fbc8a8c72204679edd6e63dc25948d73371a",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516659160/d206402dex991.htm"
+    },
+    "A04_index": {
+      "bytes": 7847,
+      "retrieved_utc": "2026-12-31T07:01:11+00:00",
+      "sha256": "8a2a214810b3527d89bf2a3b437491ed42d2c29cd83fc2be0511b8039d7a9d11",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516659160/0001193125-16-659160-index.html"
+    },
+    "A05_exhibit": {
+      "bytes": 632914,
+      "retrieved_utc": "2026-12-31T07:01:20+00:00",
+      "sha256": "8b1115e4810bd4db9535ff62fcafdab179fb8c75bb3a85cf6bd9035eb31091e0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1462120/000146212016000036/ex991-63016earningsrelease.htm"
+    },
+    "A05_index": {
+      "bytes": 8166,
+      "retrieved_utc": "2026-12-31T07:01:17+00:00",
+      "sha256": "6eed721c05d87b503d934e21d7a3e5c4afee478b30c7875990868c423e1b2160",
+      "url": "https://www.sec.gov/Archives/edgar/data/1462120/000146212016000036/0001462120-16-000036-index.html"
+    },
+    "A06_index": {
+      "bytes": 7915,
+      "retrieved_utc": "2026-12-31T07:01:22+00:00",
+      "sha256": "6b31f0748fe3b206e8e241b23119b9ab45ac1c759f03efb8edf3f3266c4a15a9",
+      "url": "https://www.sec.gov/Archives/edgar/data/922621/000092262116000094/0000922621-16-000094-index.html"
+    },
+    "A07_exhibit": {
+      "bytes": 100763,
+      "retrieved_utc": "2026-12-31T07:01:28+00:00",
+      "sha256": "2af5b3ceed829caf713cb9330f61be7ad1bb91927830240aaadb286893c323a5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435508/000114420416114752/v445240_ex99-1.htm"
+    },
+    "A07_index": {
+      "bytes": 7834,
+      "retrieved_utc": "2026-12-31T07:01:25+00:00",
+      "sha256": "cf9a3928c277827f976841c0c82bdacbb941ceacb08078cff64dff5d7cc06eca",
+      "url": "https://www.sec.gov/Archives/edgar/data/1435508/000114420416114752/0001144204-16-114752-index.html"
+    },
+    "A08_exhibit": {
+      "bytes": 189114,
+      "retrieved_utc": "2026-12-31T07:01:34+00:00",
+      "sha256": "01c5b2b59f5d2a2537f9f34869a14e2f564e378e6cef47e459f2849b230098ed",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000119312516659196/d233518dex991.htm"
+    },
+    "A08_index": {
+      "bytes": 8090,
+      "retrieved_utc": "2026-12-31T07:01:31+00:00",
+      "sha256": "0c649dda020e7c5d31b10058d65c52eaf515a5aed72624cd1c08817e437d7eaa",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000119312516659196/0001193125-16-659196-index.html"
+    },
+    "A09_index": {
+      "bytes": 8116,
+      "retrieved_utc": "2026-12-31T07:01:36+00:00",
+      "sha256": "239264936a9f606ccb77df7107d8d5aa105df97bea00b2045df8dde0bc74a6c2",
+      "url": "https://www.sec.gov/Archives/edgar/data/715787/000071578716000027/0000715787-16-000027-index.html"
+    },
+    "A10_index": {
+      "bytes": 8209,
+      "retrieved_utc": "2026-12-31T07:01:39+00:00",
+      "sha256": "03a7ab48e89371ab05257dbc4ac315b238321d2bcfb6407aba1dc32f9d0349bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/873860/000101905616001409/0001019056-16-001409-index.html"
+    },
+    "A11_exhibit": {
+      "bytes": 779442,
+      "retrieved_utc": "2026-12-31T07:01:45+00:00",
+      "sha256": "e717141b5dac82ba5f774cb5d30025e29458e83b5ae8395a557df06b0a3fff7e",
+      "url": "https://www.sec.gov/Archives/edgar/data/866368/000086636816000043/psb-20160726xex99_1.htm"
+    },
+    "A11_index": {
+      "bytes": 7893,
+      "retrieved_utc": "2026-12-31T07:01:42+00:00",
+      "sha256": "ce51786fe740a1b2f62830f63b2ff0943f51b93b87b488bcfdcefa7ed6cb343a",
+      "url": "https://www.sec.gov/Archives/edgar/data/866368/000086636816000043/0000866368-16-000043-index.html"
+    },
+    "A12_exhibit": {
+      "bytes": 174008,
+      "retrieved_utc": "2026-12-31T07:01:51+00:00",
+      "sha256": "970b337f189b5d34a9cad45fb3b6c6d3ffdba9f738dd35cfd20ac197b00ed354",
+      "url": "https://www.sec.gov/Archives/edgar/data/203527/000114420416114730/v444968_ex99-1.htm"
+    },
+    "A12_index": {
+      "bytes": 7808,
+      "retrieved_utc": "2026-12-31T07:01:48+00:00",
+      "sha256": "98e5f6ed5b8577ab61acf4111a5e51e906e0891849da45da78f4b5e31a13cbaf",
+      "url": "https://www.sec.gov/Archives/edgar/data/203527/000114420416114730/0001144204-16-114730-index.html"
+    },
+    "A13_index": {
+      "bytes": 7970,
+      "retrieved_utc": "2026-12-31T07:01:53+00:00",
+      "sha256": "4c1e1e7526b96d658735b30eeca1808460e7b24ae97954214c12fc2421f74bc1",
+      "url": "https://www.sec.gov/Archives/edgar/data/713095/000143774916035711/0001437749-16-035711-index.html"
+    },
+    "A14_index": {
+      "bytes": 7449,
+      "retrieved_utc": "2026-12-31T07:01:56+00:00",
+      "sha256": "7fa0fe291d191a8c842ffbc769637600933a2c5a821c54427e77a188d0c60189",
+      "url": "https://www.sec.gov/Archives/edgar/data/1353283/000110465916134636/0001104659-16-134636-index.html"
+    },
+    "A15_exhibit": {
+      "bytes": 991050,
+      "retrieved_utc": "2026-12-31T07:02:01+00:00",
+      "sha256": "a63b21e4a6f78acb0f39b55c41af640f3b8596e173f975b8b3520a3d2db901c2",
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596116000145/exhibit991form8-kq22016.htm"
+    },
+    "A15_index": {
+      "bytes": 7865,
+      "retrieved_utc": "2026-12-31T07:01:59+00:00",
+      "sha256": "7ad59b41ba4b023d25d32bc3dd139d2d08c0466c359745acf72b6d08c777c66e",
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596116000145/0000085961-16-000145-index.html"
+    },
+    "A16_index": {
+      "bytes": 14549,
+      "retrieved_utc": "2026-12-31T07:02:04+00:00",
+      "sha256": "9526b967ad9dba2fab68fbc9c94849ec3550cf202d82c75e0aac2f5cb47ec488",
+      "url": "https://www.sec.gov/Archives/edgar/data/1488039/000114420416114584/0001144204-16-114584-index.html"
+    },
+    "B01_index": {
+      "bytes": 8365,
+      "retrieved_utc": "2026-12-31T07:02:07+00:00",
+      "sha256": "21677a22d354ea0023dbcdf87497ec21b0a60a1cd316fa41464b9013d3aec76c",
+      "url": "https://www.sec.gov/Archives/edgar/data/894627/000089462716000102/0000894627-16-000102-index.html"
+    },
+    "B02_index": {
+      "bytes": 8428,
+      "retrieved_utc": "2026-12-31T07:02:10+00:00",
+      "sha256": "33bebd0031a5b3007deac84a9ab61a348d4d69e669f78cd2f2f8414f567c8547",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058516000756/0001570585-16-000756-index.html"
+    },
+    "B03_exhibit": {
+      "bytes": 306849,
+      "retrieved_utc": "2026-12-31T07:02:16+00:00",
+      "sha256": "966bab867619264bf00a36f5ed9125008312c2cabe93439c0443fd64ac296e94",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373835/000119312516670150/d235574dex991.htm"
+    },
+    "B03_index": {
+      "bytes": 8117,
+      "retrieved_utc": "2026-12-31T07:02:13+00:00",
+      "sha256": "4746bd43ced68553b6dd311b62a16ed81ce88f741d234f5f1f7c03f9504e5f16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373835/000119312516670150/0001193125-16-670150-index.html"
+    },
+    "B04_index": {
+      "bytes": 7918,
+      "retrieved_utc": "2026-12-31T07:02:19+00:00",
+      "sha256": "92a9bd3db81e33ff39c579337c2250757498d818776a91308b329630912af086",
+      "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465916136600/0001104659-16-136600-index.html"
+    },
+    "B05_index": {
+      "bytes": 7715,
+      "retrieved_utc": "2026-12-31T07:02:21+00:00",
+      "sha256": "eb67b3271b7a35a120e2e6d302d4893c93920835be899b786cbf2f573d8df86d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1388319/000118518516005085/0001185185-16-005085-index.html"
+    },
+    "B06_index": {
+      "bytes": 7751,
+      "retrieved_utc": "2026-12-31T07:02:24+00:00",
+      "sha256": "5c476ff72c1c3306a59581159d3c5557bc9dfbb119b566c3ea68be83f7598977",
+      "url": "https://www.sec.gov/Archives/edgar/data/315852/000119312516669299/0001193125-16-669299-index.html"
+    },
+    "B07_exhibit": {
+      "bytes": 55970,
+      "retrieved_utc": "2026-12-31T07:02:30+00:00",
+      "sha256": "7465bc3f20eaf380a4735783234314f994b5fe3d8a03749e128c326bf8816c0f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1383701/000117184316011462/exh_991.htm"
+    },
+    "B07_index": {
+      "bytes": 7890,
+      "retrieved_utc": "2026-12-31T07:02:27+00:00",
+      "sha256": "bfe68fc650bd4201a9e6acedca7bc51730d415488bd6ed7ed6238ca95982eaa4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1383701/000117184316011462/0001171843-16-011462-index.html"
+    },
+    "B08_index": {
+      "bytes": 7357,
+      "retrieved_utc": "2026-12-31T07:02:32+00:00",
+      "sha256": "ef96ca63dc5a6a19edd4fd34616652c9892a1e98cf98ae81d16d011fdb43c00d",
+      "url": "https://www.sec.gov/Archives/edgar/data/16875/000095014216004217/0000950142-16-004217-index.html"
+    },
+    "B09_index": {
+      "bytes": 8847,
+      "retrieved_utc": "2026-12-31T07:02:35+00:00",
+      "sha256": "cafb8424765ed25afb0f5b88598da9361f32456f021b8e3e5cdc5e556957b867",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596946/000119312516668605/0001193125-16-668605-index.html"
+    },
+    "B10_exhibit": {
+      "bytes": 318224,
+      "retrieved_utc": "2026-12-31T07:02:41+00:00",
+      "sha256": "b9c4dda364a769c55ea3c750f367a5d9288d077ef1419940e68d760b18814318",
+      "url": "https://www.sec.gov/Archives/edgar/data/101778/000010177816000077/mro-20160630xer.htm"
+    },
+    "B10_index": {
+      "bytes": 7795,
+      "retrieved_utc": "2026-12-31T07:02:38+00:00",
+      "sha256": "b08dd8eefe2dd56d8ce44c4f42fe6501cb6eedcd5a800c4d67f43422fa090e51",
+      "url": "https://www.sec.gov/Archives/edgar/data/101778/000010177816000077/0000101778-16-000077-index.html"
+    },
+    "B11_exhibit": {
+      "bytes": 242042,
+      "retrieved_utc": "2026-12-31T07:02:46+00:00",
+      "sha256": "0c64d3b84068f8afdf7b70d1667d6c9f94ad53a0ec26c341fb9843df9763d90f",
+      "url": "https://www.sec.gov/Archives/edgar/data/937556/000093755616000335/masi-20160803x8kxex991.htm"
+    },
+    "B11_index": {
+      "bytes": 8455,
+      "retrieved_utc": "2026-12-31T07:02:44+00:00",
+      "sha256": "a2607b41f69fcfd3d73cbfc55f4a9790f7e76eaf9535536e23f9ff47e19f7b67",
+      "url": "https://www.sec.gov/Archives/edgar/data/937556/000093755616000335/0000937556-16-000335-index.html"
+    },
+    "B12_exhibit": {
+      "bytes": 178851,
+      "retrieved_utc": "2026-12-31T07:02:52+00:00",
+      "sha256": "61a611336b76e4036e2af5dbca72ffd1a81644ec1afe13067944a39c6d4faba4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774916036221/ex99-1.htm"
+    },
+    "B12_index": {
+      "bytes": 8176,
+      "retrieved_utc": "2026-12-31T07:02:49+00:00",
+      "sha256": "bae61f921ab28ee51b1b3ffe5d27a7033476f3337916a3706fc6fd056b5102f9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774916036221/0001437749-16-036221-index.html"
+    },
+    "B13_index": {
+      "bytes": 7827,
+      "retrieved_utc": "2026-12-31T07:02:55+00:00",
+      "sha256": "66e3c6cf136adbcbc12b1d03cb766a0e12aa7c09ffa945ee18cded042f3a7a71",
+      "url": "https://www.sec.gov/Archives/edgar/data/8670/000095014216004212/0000950142-16-004212-index.html"
+    },
+    "B14_exhibit": {
+      "bytes": 1091173,
+      "retrieved_utc": "2026-12-31T07:03:00+00:00",
+      "sha256": "96a5a2bb752fe77ecc02cbfe585fb820229449cd1932a1a002d510749481e077",
+      "url": "https://www.sec.gov/Archives/edgar/data/48039/000004803916000125/hfcq22016earningsrelease.htm"
+    },
+    "B14_index": {
+      "bytes": 8196,
+      "retrieved_utc": "2026-12-31T07:02:57+00:00",
+      "sha256": "1cfceb66130223f4021273b0d9dfac6e8b215b8b3afc5d8968510db12c3706fb",
+      "url": "https://www.sec.gov/Archives/edgar/data/48039/000004803916000125/0000048039-16-000125-index.html"
+    },
+    "B15_exhibit": {
+      "bytes": 331012,
+      "retrieved_utc": "2026-12-31T07:03:06+00:00",
+      "sha256": "0607296a370879c93bc7fb5b6fc1cf0be5d1ca60df2874c1657de38846baacc8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1632127/000143774916036308/ex99-1.htm"
+    },
+    "B15_index": {
+      "bytes": 8070,
+      "retrieved_utc": "2026-12-31T07:03:03+00:00",
+      "sha256": "e1f2cd61377a1bf0709a657febabd4aa75d63fc7e46ac284d175409bc4f9b8ba",
+      "url": "https://www.sec.gov/Archives/edgar/data/1632127/000143774916036308/0001437749-16-036308-index.html"
+    },
+    "B16_index": {
+      "bytes": 7581,
+      "retrieved_utc": "2026-12-31T07:03:09+00:00",
+      "sha256": "992a037a98c58d3159b913aa934bfd22676f0d4187b6dce1f56f7f7df1f499d8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683716000063/0001006837-16-000063-index.html"
+    },
+    "C01_exhibit": {
+      "bytes": 742754,
+      "retrieved_utc": "2026-12-31T07:03:14+00:00",
+      "sha256": "a7417885dd87ac17f634353e64a7c90caa5573dfd8660cd5a81d2caedabd4ab8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047122/000104712218000200/rtn-07262018xexhibit991x8k.htm"
+    },
+    "C01_index": {
+      "bytes": 8501,
+      "retrieved_utc": "2026-12-31T07:03:11+00:00",
+      "sha256": "7360b3238eb9823195502fbce8e377eaf5dc8051171e2200ab02c97dff815b09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047122/000104712218000200/0001047122-18-000200-index.html"
+    },
+    "C02_exhibit": {
+      "bytes": 1240911,
+      "retrieved_utc": "2026-12-31T07:03:20+00:00",
+      "sha256": "7ea2b95a71629c1419071cfae5d1933018fb0e0307ed5b2ef74a9e47bb447ec4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000115752318001534/a51843111ex99_1.htm"
+    },
+    "C02_index": {
+      "bytes": 7845,
+      "retrieved_utc": "2026-12-31T07:03:17+00:00",
+      "sha256": "5e7a2675f304dee7d79e4b06ea7f4ac9831409aaf1a529a76ac6e1c17938111b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000115752318001534/0001157523-18-001534-index.html"
+    },
+    "C03_exhibit": {
+      "bytes": 320663,
+      "retrieved_utc": "2026-12-31T07:03:26+00:00",
+      "sha256": "50cefa341ee2bd18a62ff56f325b0bccf97b5ea08713631422e51b49ab8c7af0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166928/000116692818000071/wtba-2018726exhibit991.htm"
+    },
+    "C03_index": {
+      "bytes": 8141,
+      "retrieved_utc": "2026-12-31T07:03:23+00:00",
+      "sha256": "4231bf276e271f3b05e82c0c220f932fa29f7ab8690578f2b4ad21162c41927d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166928/000116692818000071/0001166928-18-000071-index.html"
+    },
+    "C04_index": {
+      "bytes": 7903,
+      "retrieved_utc": "2026-12-31T07:03:29+00:00",
+      "sha256": "d6bcddc5399e3e08a1d21d12e644cc52771587f9a5ac4ec32f5e287b6a5bfe34",
+      "url": "https://www.sec.gov/Archives/edgar/data/1496048/000119312518227366/0001193125-18-227366-index.html"
+    },
+    "C05_index": {
+      "bytes": 7975,
+      "retrieved_utc": "2026-12-31T07:03:31+00:00",
+      "sha256": "3142cebf4460c2e70053c00428014febd449dbc6b2875b66d7f61d92cf2863aa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512931/000114420418040128/0001144204-18-040128-index.html"
+    },
+    "C06_exhibit": {
+      "bytes": 140418,
+      "retrieved_utc": "2026-12-31T07:03:36+00:00",
+      "sha256": "1f85e5bcb5acad5d4b6818f8ac1d87d2be9b9b90b160644a0db5291cfa5572ea",
+      "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184318005438/exh_991.htm"
+    },
+    "C06_index": {
+      "bytes": 13766,
+      "retrieved_utc": "2026-12-31T07:03:34+00:00",
+      "sha256": "12087689cf62a79c36b77eca4b2d128d813d8d9622f6d6f36560256d5e4f5f99",
+      "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184318005438/0001171843-18-005438-index.html"
+    },
+    "C07_exhibit": {
+      "bytes": 217995,
+      "retrieved_utc": "2026-12-31T07:03:42+00:00",
+      "sha256": "d2a82527d063e4fea176e74afa91f38283908c79f5790a28f5778bde2547d07a",
+      "url": "https://www.sec.gov/Archives/edgar/data/86115/000114420418039966/tv499192_ex99-1.htm"
+    },
+    "C07_index": {
+      "bytes": 8221,
+      "retrieved_utc": "2026-12-31T07:03:39+00:00",
+      "sha256": "134778a773c07b5dbb11e6c0a9f162417f63a95404e506cd1d218ccd05468986",
+      "url": "https://www.sec.gov/Archives/edgar/data/86115/000114420418039966/0001144204-18-039966-index.html"
+    },
+    "C08_exhibit": {
+      "bytes": 1484610,
+      "retrieved_utc": "2026-12-31T07:03:48+00:00",
+      "sha256": "30a62ae12a0c7c30add5712b7d7221645385e6cfc43ca17b1e01ae98ef0330cb",
+      "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667318000020/releaseincludingtablesq2-2.htm"
+    },
+    "C08_index": {
+      "bytes": 8459,
+      "retrieved_utc": "2026-12-31T07:03:45+00:00",
+      "sha256": "c55e81e9297adeed9e68ecb3cd7fc307fc71ee48ae8fc80c4d3050ddd12ac982",
+      "url": "https://www.sec.gov/Archives/edgar/data/946673/000094667318000020/0000946673-18-000020-index.html"
+    },
+    "C09_index": {
+      "bytes": 8492,
+      "retrieved_utc": "2026-12-31T07:03:51+00:00",
+      "sha256": "cc41050046577387febc19e42b3380ea91c2ad5d2d9f1eb3b0b105e05467fdcb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1342423/000114420418040123/0001144204-18-040123-index.html"
+    },
+    "C10_index": {
+      "bytes": 19215,
+      "retrieved_utc": "2026-12-31T07:03:54+00:00",
+      "sha256": "332a9ff615673a8da4ac75817cfeb6b28217edbf6f4da7d7fae0012e91a38fff",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445283/000119312518226805/0001193125-18-226805-index.html"
+    },
+    "C11_index": {
+      "bytes": 7507,
+      "retrieved_utc": "2026-12-31T07:03:57+00:00",
+      "sha256": "e68578e3cf02e453f92f69ef62220718ad7d33fd889715d36bc2252c03995a20",
+      "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052218000224/0000310522-18-000224-index.html"
+    },
+    "C12_index": {
+      "bytes": 7516,
+      "retrieved_utc": "2026-12-31T07:03:59+00:00",
+      "sha256": "e0afc3ae8fdacd8d03363661a4d670e782c8b6c1ff15b0f778f08d1a528e62a8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1041368/000093905718000377/0000939057-18-000377-index.html"
+    },
+    "C13_index": {
+      "bytes": 7214,
+      "retrieved_utc": "2026-12-31T07:04:02+00:00",
+      "sha256": "403cc438d449a5e2636d89be5d86c36c8e08dfca31df94ed2bcd36fa06aa31a2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1634452/000119312518227129/0001193125-18-227129-index.html"
+    },
+    "C14_index": {
+      "bytes": 8201,
+      "retrieved_utc": "2026-12-31T07:04:05+00:00",
+      "sha256": "aa3ee00ed6f3bbdcf797cf72195de28e09f5b87e7418b35e71ecd6ceb165b44a",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312518227822/0001193125-18-227822-index.html"
+    },
+    "C15_index": {
+      "bytes": 7535,
+      "retrieved_utc": "2026-12-31T07:04:08+00:00",
+      "sha256": "acd98c43bf8f4961e87f794036c1b3ff0a945a3344a820d347018cc475c1fbfc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1660719/000110465918047417/0001104659-18-047417-index.html"
+    },
+    "C16_exhibit": {
+      "bytes": 523204,
+      "retrieved_utc": "2026-12-31T07:04:13+00:00",
+      "sha256": "8ad9d14a598683010561f069c187481aae425d84a98008a2a4bef5f3cf40ffdf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434621/000143462118000028/tree-063018xer.htm"
+    },
+    "C16_index": {
+      "bytes": 8088,
+      "retrieved_utc": "2026-12-31T07:04:10+00:00",
+      "sha256": "90a643fc691f779f449baa753edee5019b8c5279a8b006dd943491f16dc1dc0f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434621/000143462118000028/0001434621-18-000028-index.html"
+    },
+    "D01_index": {
+      "bytes": 7901,
+      "retrieved_utc": "2026-12-31T07:04:16+00:00",
+      "sha256": "a80ddd59ff22c9a07b2a2749917759c74bf809d0c865e8477649cb9f9704c77a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1235468/000162828018010362/0001628280-18-010362-index.html"
+    },
+    "D02_index": {
+      "bytes": 8026,
+      "retrieved_utc": "2026-12-31T07:04:19+00:00",
+      "sha256": "68b6f8aae8489f6c38b87a5fccf119114508b7922b4985d07fbd14964b3a223d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506439/000165495418008364/0001654954-18-008364-index.html"
+    },
+    "D03_exhibit": {
+      "bytes": 255550,
+      "retrieved_utc": "2026-12-31T07:04:24+00:00",
+      "sha256": "c5342cfa5240ca2a14f541fcc862daa8afb00cbcdf8323b5ed791e0d965d8336",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402818000015/pressrelease6302018.htm"
+    },
+    "D03_index": {
+      "bytes": 8230,
+      "retrieved_utc": "2026-12-31T07:04:21+00:00",
+      "sha256": "cbc8445f3fd210ac4259c24f499a75575445df6aa9b9af9a4c19752b91b96ea3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402818000015/0001694028-18-000015-index.html"
+    },
+    "D04_exhibit": {
+      "bytes": 407482,
+      "retrieved_utc": "2026-12-31T07:04:29+00:00",
+      "sha256": "fc4769b37ce549100984787c9f897fa1782d705e6780900c8046cf5962061c7d",
+      "url": "https://www.sec.gov/Archives/edgar/data/804753/000080475318000032/a991pressreleasedatedaugus.htm"
+    },
+    "D04_index": {
+      "bytes": 7974,
+      "retrieved_utc": "2026-12-31T07:04:27+00:00",
+      "sha256": "f694052f7a29dedde59378482902ec9aab238c9b41b563b4fb8807237d7a3fd0",
+      "url": "https://www.sec.gov/Archives/edgar/data/804753/000080475318000032/0000804753-18-000032-index.html"
+    },
+    "D05_exhibit": {
+      "bytes": 835934,
+      "retrieved_utc": "2026-12-31T07:04:35+00:00",
+      "sha256": "25e2b81909594b0e03231f2eaa665834b6c2454c7fc57f31a13d4d894a9a439d",
+      "url": "https://www.sec.gov/Archives/edgar/data/313927/000156459018018667/chd-ex991_6.htm"
+    },
+    "D05_index": {
+      "bytes": 8487,
+      "retrieved_utc": "2026-12-31T07:04:32+00:00",
+      "sha256": "75fccfd14c72c6e27b14e0d395b6449459370e22f72349c9c9872e44a2d07dcf",
+      "url": "https://www.sec.gov/Archives/edgar/data/313927/000156459018018667/0001564590-18-018667-index.html"
+    },
+    "D06_exhibit": {
+      "bytes": 17744,
+      "retrieved_utc": "2026-12-31T07:04:40+00:00",
+      "sha256": "4d37056ce46e4d0bfbf37c16ffec470443752f7dd5a275f300b7217a06275c8e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000141149418000027/erex9912q18.htm"
+    },
+    "D06_index": {
+      "bytes": 21481,
+      "retrieved_utc": "2026-12-31T07:04:38+00:00",
+      "sha256": "0e6d65606dcb228e2087720c9d7cd8ea28787011d7a340b18a88fc90ff293239",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000141149418000027/0001411494-18-000027-index.html"
+    },
+    "D07_index": {
+      "bytes": 7897,
+      "retrieved_utc": "2026-12-31T07:04:43+00:00",
+      "sha256": "d37cf635f3a0dce9b9c78430eda30fb9bdc3a8f9604b366573a616c6f933f3c8",
+      "url": "https://www.sec.gov/Archives/edgar/data/884940/000119312518236733/0001193125-18-236733-index.html"
+    },
+    "D08_exhibit": {
+      "bytes": 227089,
+      "retrieved_utc": "2026-12-31T07:04:49+00:00",
+      "sha256": "1a7c1abcd23b0b479540d19ba8fbf1c3fc52b2bfd3d7362c63ff249ef17e2532",
+      "url": "https://www.sec.gov/Archives/edgar/data/31347/000003134718000021/ex991-pressreleasexq218.htm"
+    },
+    "D08_index": {
+      "bytes": 8116,
+      "retrieved_utc": "2026-12-31T07:04:46+00:00",
+      "sha256": "558ccda9a990df81b1d2147fc09399d5674c04fc11e0696011960a6d49f25d93",
+      "url": "https://www.sec.gov/Archives/edgar/data/31347/000003134718000021/0000031347-18-000021-index.html"
+    },
+    "D09_exhibit": {
+      "bytes": 29544,
+      "retrieved_utc": "2026-12-31T07:04:54+00:00",
+      "sha256": "357366660f151c3633ca0d166d2fc0edaf0a83e66759a25b59ae7a7a71503f21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1366340/000136634018000043/exhibit991080218.htm"
+    },
+    "D09_index": {
+      "bytes": 12584,
+      "retrieved_utc": "2026-12-31T07:04:52+00:00",
+      "sha256": "de1f964088f5642d00107e53974c9f3e8c4422d0cd59c0534b79daa19358357e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1366340/000136634018000043/0001366340-18-000043-index.html"
+    },
+    "D10_index": {
+      "bytes": 8048,
+      "retrieved_utc": "2026-12-31T07:04:57+00:00",
+      "sha256": "3ecf40b5873cf2c695377914bfbb4c592d1e214dd936a182b713615e7fd7d5d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1121745/000112174518000020/0001121745-18-000020-index.html"
+    },
+    "D11_index": {
+      "bytes": 7762,
+      "retrieved_utc": "2026-12-31T07:05:00+00:00",
+      "sha256": "6b809217fe2a56563ba510d7d9dfb19f223647b3d9747a234f8e4fa0d4e1c75d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286225/000115752318001687/0001157523-18-001687-index.html"
+    },
+    "D12_exhibit": {
+      "bytes": 86909,
+      "retrieved_utc": "2026-12-31T07:05:06+00:00",
+      "sha256": "ee93d75b6fd0e36ba54449593fa133d1c03f2fc3ec604d0c641a4ceae9b629fd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069533/000106953318000031/exhibit991q32018.htm"
+    },
+    "D12_index": {
+      "bytes": 7823,
+      "retrieved_utc": "2026-12-31T07:05:03+00:00",
+      "sha256": "504b804788b04892a52c688cb669e0a76bdaf87432035c6ceec031162482fef1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069533/000106953318000031/0001069533-18-000031-index.html"
+    },
+    "D13_index": {
+      "bytes": 7816,
+      "retrieved_utc": "2026-12-31T07:05:08+00:00",
+      "sha256": "9d97e1d055b0513f65ce422732b4dee33f8b199c2e273d40cf3a377320eb0853",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000119312518235264/0001193125-18-235264-index.html"
+    },
+    "D14_index": {
+      "bytes": 8051,
+      "retrieved_utc": "2026-12-31T07:05:11+00:00",
+      "sha256": "245c80a0cdb36494cfcb12d6f62ab7211b1b297ed07983422cc82e03261c3c5e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125718000092/0001401257-18-000092-index.html"
+    },
+    "D15_exhibit": {
+      "bytes": 337448,
+      "retrieved_utc": "2026-12-31T07:05:17+00:00",
+      "sha256": "37f968fec442bf2167a0038085f87798162314af8785960f2ec34c6ad247555d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396440/000114420418041679/tv499794_ex99-1.htm"
+    },
+    "D15_index": {
+      "bytes": 7710,
+      "retrieved_utc": "2026-12-31T07:05:14+00:00",
+      "sha256": "da32ff38282509cc546999bf3edf919567a6526de0b13da7f93071abd12a7db4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396440/000114420418041679/0001144204-18-041679-index.html"
+    },
+    "D16_exhibit": {
+      "bytes": 170780,
+      "retrieved_utc": "2026-12-31T07:05:22+00:00",
+      "sha256": "7333114f115a1a80d8c678d7c2cd2c574bc930768e278cb2721b46ac45362866",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579684/000119312518235576/d541378dex991.htm"
+    },
+    "D16_index": {
+      "bytes": 8075,
+      "retrieved_utc": "2026-12-31T07:05:19+00:00",
+      "sha256": "1b21d688ed09010564929f986985299bc92db23e8b6ebb73f685e1fee27bb21a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579684/000119312518235576/0001193125-18-235576-index.html"
+    }
+  },
+  "spec_sha256": "16d4d5bbb9905c7ec07c3994cb01177730d87b97a925ac1f47235c5d81790154"
+}
