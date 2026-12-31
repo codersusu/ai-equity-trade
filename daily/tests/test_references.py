@@ -1,4 +1,5 @@
 from unittest import TestCase
+from unittest.mock import patch
 
 from audit import references
 
@@ -52,3 +53,34 @@ class ReferenceTests(TestCase):
         row["metadata_url"] += "-another"
         with self.assertRaises(ValueError):
             references.record_check(row, {})
+
+    def test_one_wrong_hex_digit_is_a_real_missing_revision(self):
+        target = "0123456789abcdef" * 2 + "01234567"
+        wrong = target[:4] + "a" + target[5:]
+        entries = [
+            {
+                "kind": "git_revision",
+                "commit": target,
+                "url": f"https://github.com/codersusu/ai-equity-trade/commit/{target}",
+            },
+            {
+                "kind": "git_revision",
+                "commit": wrong,
+                "url": f"https://github.com/example/other/commit/{wrong}",
+            },
+        ]
+        for row in entries:
+            references.record_check(row, {})
+        with self.assertRaisesRegex(ValueError, "outside"):
+            references.check_ancestors(entries, {wrong})
+        self.assertEqual(references.check_ancestors(entries, {target}), 1)
+
+    def test_optional_full_history_rejects_a_shallow_checkout(self):
+        with patch.object(references.subprocess, "check_output", return_value="true\n") as git:
+            with self.assertRaisesRegex(ValueError, "full Git"):
+                references.ancestors()
+            git.assert_called_once()
+
+    def test_default_check_does_not_invoke_git(self):
+        with patch.object(references.subprocess, "check_output", side_effect=AssertionError):
+            self.assertNotIn("distinct_project_commits_in_history", references.review())

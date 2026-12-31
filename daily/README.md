@@ -102,7 +102,7 @@ python3 -m venv .venv
 
 `audit.design` 只检查提案，列出两个主比较、总规格数、资金与费用组合数及独立正态示例下的检验精度。它不运行任何交易规则。`audit.attribution` 用四期手算和一个两点分布说明[为何相同平均仓位未必同风险](RESULTS.md#平均仓位相同承担的风险也相同吗)，并用除息拆股演示[隔夜收益归谁](RESULTS.md#收盘后才决定调仓谁取得了隔夜收益)。
 
-`audit.references` 离线检查四份核心文档的链接和[出处索引](evidence/references.jsonl)，区分引用、带版本的输入和实际运行。它不访问外部网址，无法保证网站今后仍可访问。
+`audit.references` 离线检查四份核心文档的链接和[出处索引](evidence/references.jsonl)，区分引用、带版本的输入和实际运行。它不访问外部网址，无法保证网站今后仍可访问。具有完整 Git 历史时可另用 `.venv/bin/python -m audit.references --history` 核对四份文档引用的本项目提交是否属于当前历史，`.venv/bin/python -m audit.protocols --history` 核对方案历次提交。离线文件包和浅克隆仍可运行默认检查。
 
 如需核对频率研究，按[出处与使用条件](RESEARCH.md#每天和月末检查同一个信号有多大差别)自行取得指定录用稿，保存在 `.cache/clare.pdf`，运行 `.venv/bin/python -m audit.paper_frequency .cache/clare.pdf`。仅解析本地原版表格并比较公开差值。
 

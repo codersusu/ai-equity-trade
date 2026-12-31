@@ -1,7 +1,9 @@
 """Offline cross-check of inline citations against the round-one source index."""
 
+import argparse
 import json
 import re
+import subprocess
 from collections import Counter
 from datetime import datetime, timedelta
 from urllib.parse import parse_qsl, urlsplit
@@ -75,7 +77,35 @@ def heading_ids(raw):
     return Counter(re.sub(r"[^\w -]", "", t.lower()).replace(" ", "-") for t in titles)
 
 
-def review():
+def check_ancestors(entries, commits):
+    """A well-formed 40-character string is not sufficient proof of a release."""
+    cited = set()
+    for row in entries:
+        ref = urlsplit(row["url"])
+        if ref.hostname != "github.com" or not ref.path.lower().startswith(
+            "/codersusu/ai-equity-trade/"
+        ):
+            continue
+        require(row["kind"] == "git_revision", "unversioned project link")
+        sha = row["commit"]
+        require(sha in commits, f"project citation outside the current Git history: {sha}")
+        cited.add(sha)
+    return len(cited)
+
+
+def ancestors():
+    """No network or checkout. Run this only inside a complete repository."""
+
+    def git(*args):
+        return subprocess.check_output(["git", "--no-replace-objects", *args], cwd=ROOT, text=True)
+
+    require(
+        git("rev-parse", "--is-shallow-repository").strip() == "false", "full Git history required"
+    )
+    return set(git("rev-list", "HEAD").splitlines())
+
+
+def review(*, history=False):
     entries = [json.loads(line) for line in REGISTRY.read_text(encoding="utf-8").splitlines()]
     source_index = json.loads(REFERENCE.read_bytes())["sources"]
     urls = set()
@@ -107,13 +137,20 @@ def review():
                     )
                     anchored_links += 1
     require(needed <= urls, "missing references: " + ", ".join(sorted(needed - urls)))
-    return {
+    result = {
         "distinct_citations": len(needed),
         "links_to_sections": anchored_links,
         "archived_not_cited": len(urls - needed),
         "registry": dict(Counter(r["kind"] for r in entries)),
     }
+    if history:
+        result["distinct_project_commits_in_history"] = check_ancestors(entries, ancestors())
+    return result
 
 
 if __name__ == "__main__":
-    print(json.dumps(review(), indent=2))
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument(
+        "--history", action="store_true", help="verify own cited revisions are reachable from HEAD"
+    )
+    print(json.dumps(review(history=parser.parse_args().history), indent=2))
