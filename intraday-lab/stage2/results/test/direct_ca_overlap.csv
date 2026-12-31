@@ -1,0 +1,11 @@
+rule,window,reference,direct,components,shared,union
+B.14,open,open,11,3,2,12
+B.14,open,delay,11,9,0,20
+B.3,open,open,11,3,2,12
+B.3,open,delay,11,9,3,17
+B.7,open,open,11,3,2,12
+B.7,open,delay,11,9,2,18
+B.XIU,open,open,11,3,2,12
+B.XIU,open,delay,11,9,4,16
+B.local,open,open,1,1,0,2
+B.local,open,delay,1,0,0,1
