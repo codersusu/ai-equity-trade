@@ -238,7 +238,8 @@ def run(root=OUT):
                     report.append(dict(**labels, scenario=case, **evaluate(book)))
                     if case == "base":
                         fills = book.trades.drop(columns=["notional", "liquidity", "score"])
-                        ledgers.append(label_rows(fills, pair, tags, w))
+                        if len(fills):
+                            ledgers.append(label_rows(fills, pair, tags, w))
                         if len(book.missed):
                             failed.append(label_rows(book.missed, pair, tags, w))
                         change = explain(base.trades, book.trades, base.daily.ret, book.daily.ret)

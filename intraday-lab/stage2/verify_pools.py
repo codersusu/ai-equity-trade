@@ -56,8 +56,9 @@ def check_frames(root, w, paths, grid, t, m, controls, rank, effects):
             filled, failed = take(t), take(m)
             assert len(filled) == summary.trades and len(failed) == summary.missed
             assert filled.date.nunique() == summary.active and filled.outage.sum() == summary.unresolved
-            rows = pd.concat([filled, failed], ignore_index=True)
-            assert not rows.duplicated(ITEMS).any() and rows.groupby("date").size().max() <= 3
+            keys = ITEMS+["cik", "member", "thin", "also_original"]
+            rows = pd.concat([filled[keys], failed[keys]], ignore_index=True)
+            assert not rows.duplicated(ITEMS).any() and rows.groupby("date").size().le(3).all()
             assert rows.cik.gt(0).all() and rows.member.isin([0, 1]).all() and rows.thin.isin([0, 1]).all()
             assert filled.event.notna().eq(name.startswith("N.")).all()
             assert rows.set_index(ITEMS).index.isin(plans).astype(int).tolist() == rows.also_original.to_list()

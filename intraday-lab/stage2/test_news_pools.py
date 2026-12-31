@@ -54,6 +54,19 @@ class Roster(unittest.TestCase):
         np.testing.assert_allclose([diff[f+"_bp"] for f in ["resized", "new", "removed", "difference"]],
                                    [50., 150., 100., 300.])
 
+    def test_empty_pool_keeps_cash_days(self):
+        data = self.names()
+        empty = [x for x in rank(data) if x[0] == ("N.down", "thin")]
+        self.assertEqual(len(empty), 1)
+        _, trades, counts = empty[0]
+        self.assertTrue(trades.empty)
+        self.assertEqual((counts["active"], counts["orders"], counts["candidates"]), (0, 0, 0))
+        prior = pd.DataFrame(dict(date=[0], symbol=["Z"], contribution=[.01]))
+        y = pd.Series([.01, 0.])
+        row = explain(prior, prior.iloc[:0], y, y*0.)
+        self.assertEqual((row["paired"], row["gained"], row["lost"]), (0, 0, 1))
+        self.assertAlmostEqual(row["difference_bp"], -50.)
+
 
 if __name__ == "__main__":
     unittest.main()

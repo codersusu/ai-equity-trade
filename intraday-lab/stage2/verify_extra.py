@@ -823,6 +823,74 @@ def check_managers(root):
     print("Verified reporting cutoffs and three-manager comparison")
 
 
+def check_morning(root):
+    """Check common source hashes, coverage and exact set identities."""
+    audit = read(HOME/"taq_open_inputs.csv").set_index("file")
+    trades = read(HOME/"taq_trade_inputs.csv").set_index("file")
+    cols = ["url", "bytes", "rows", "sha256"]
+    assert len(audit) == 2 and audit.index.is_unique
+    pd.testing.assert_frame_equal(audit[cols], trades.loc[audit.index, cols])
+    assert (audit.ex_I <= audit.regular).all() and (audit.ex_I <= audit.open_ex_I).all()
+    assert audit[["regular", "open_ex_I"]].max(axis=1).le(audit.open).all()
+    assert (audit.open <= audit.first15).all() and (audit.first15 < audit.rows).all()
+    assert (audit.fractional <= audit.open).all()
+    dest = root/"test"
+    market, picks = read(dest/"morning_bars.csv"), read(dest/"morning_ranks.csv")
+    vendor = read(dest/"summer_coverage.csv").iloc[:2].copy()
+    vendor["day"] = vendor.date.str.replace("-", "")
+    orders = read(dest/"summer_orders.csv")
+    flags = read(dest/"nbbo_events.csv")
+    flags = flags.loc[flags.pool.eq("original") & flags.seconds.eq(0)]
+    stamps = [*vendor.day, "both"]
+    filters = {"regular", "ex_I", "open", "open_ex_I"}
+    assert set(market.cohort) == {"X.65", "history"}
+    assert len(market) == 24 and len(picks) == 144
+    assert not market.duplicated(["day", "variant", "cohort"]).any()
+    assert not picks.duplicated(["day", "variant", "stage", "rule"]).any()
+    for data, labels, fields in [
+            (market, ["variant", "cohort"], None),
+            (picks, ["variant", "rule", "stage"], "vendor tape both either lost added".split())]:
+        assert set(data.day) == set(stamps) and set(data.variant) == filters
+        if fields is None:
+            fields = [c for c in market if c not in ("day", "variant", "cohort") and
+                      not any(tag in c for tag in ("_p10", "_p50", "_p90"))]
+        assert (data[fields] >= 0).all().all()
+        totals = data[data.day.ne("both")].groupby(labels)[fields].sum()
+        pd.testing.assert_frame_equal(totals, data[data.day.eq("both")].set_index(labels)[fields].sort_index())
+    assert (market.vendor+market.tape-market.matched <= market.pairs).all()
+    assert market.value_ratio_p10.le(market.value_ratio_p50).all()
+    assert market.value_ratio_p50.le(market.value_ratio_p90).all()
+    assert (market.within_5pct <= market.within_20pct).all()
+    for field in ("vendor", "tape"):
+        assert (market.matched <= market[field]).all() and (market[field] <= market.pairs).all()
+    for field in "within_20pct open_above_bp close_above_bp early_different break_different cap_different plan_different".split():
+        assert (market[field] <= market.matched).all()
+    assert (picks.both+picks.lost == picks.vendor).all()
+    assert (picks.both+picks.added == picks.tape).all() and (picks.tape+picks.lost == picks.either).all()
+    agree(picks.jaccard, picks.both/picks.either.replace(0, np.nan))
+    for stamp in stamps:
+        day = vendor if stamp == "both" else vendor[vendor.day.eq(stamp)]
+        t = market[market.day.eq(stamp)]
+        assert t.loc[t.cohort.eq("X.65"), "pairs"].eq(day.old_total.sum()).all()
+        assert t.loc[t.cohort.eq("history"), "pairs"].eq(day.liquid_total.sum()).all()
+        q = picks[picks.day.eq(stamp)]
+        for rule in ("N.up", "N.down", "N.break", "X.sec", "X.65", "shock", "eligible"):
+            group = q[q.rule.eq(rule)]
+            cand = group.loc[group.stage.eq("candidate")].set_index("variant").sort_index()
+            assert set(cand.index) == filters
+            if rule in ("shock", "eligible"):
+                base = flags.loc[flags.when.eq(stamp) & flags.signal.eq(rule), "pairs"].item()
+                assert len(group) == 4 and cand.vendor.eq(base).all()
+            else:
+                taken = group.loc[group.stage.eq("order")].set_index("variant").sort_index()
+                assert len(group) == 8 and cand.vendor.eq(day[rule].sum()).all()
+                assert taken.vendor.eq((orders.rule.eq(rule) & orders.date.isin(day.date)).sum()).all()
+                assert taken.tape.le(3*len(day)).all()
+                for k in ("vendor", "tape", "both"):
+                    assert taken[k].le(cand[k]).all()
+    print("SIP opening bars, vendor denominators, ranking overlap and execution inputs verified")
+
+
 def verify(root):
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -841,6 +909,7 @@ def verify(root):
     check_direct_quotes(root)
     check_conditional_quotes(root)
     check_trade_refs(root)
+    check_morning(root)
     check_inventory(root)
     check_managers(root)
 

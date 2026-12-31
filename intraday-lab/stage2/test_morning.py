@@ -4,13 +4,26 @@ import io
 import unittest
 
 import pandas as pd
+import numpy as np
 
 from morning_io import Collector
+from morning_check import intersections, sip_features
 from taq_io import NS, extract
 from test_taq import table
 
 
 class OpenBins(unittest.TestCase):
+    def test_absence_does_not_make_zero_volume(self):
+        x = pd.DataFrame(dict(symbol=list("AAABB"), part=[0, 1, 2, 0, 2], first=11.,
+                              high=13., last=[11., 12., 13., 11., 12.], volume=[100., 100., 199.5, 1., 102.]))
+        units = sip_features(x)
+        self.assertEqual(units.at["A", "cap15"], 1.)
+        self.assertEqual(units.at["A", "dv15"], 1100.+1200.+13.*199.5)
+        self.assertTrue(np.isnan(units.at["B", "dv15"]))
+        off = pd.Series([False, False, False])
+        self.assertTrue(np.isnan(intersections(off, off)["jaccard"]))
+        self.assertAlmostEqual(intersections(~off, pd.Series([True, False, True]))["jaccard"], 2/3)
+
     def test_compare_raw_screens_and_respect_cuts(self):
         def stamp(h, r, flag, cond="00"):
             return ("A", h*NS, r, flag, cond, "C", "N")

@@ -144,6 +144,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("summer.py", "--out", root)
     execute("gap_edges.py", "--out", root)
     execute("nbbo_events.py", "--out", root)
+    execute("morning_check.py", "--out", root)
     execute("taq_check.py", "--out", root)
     execute("venue_data.py", "--out", root, "--workers", min(workers, 2), "--also-season",
             *(["--resume"] if reuse_prints else []), *extra)
