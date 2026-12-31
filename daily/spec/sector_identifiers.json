@@ -1,0 +1,23 @@
+{
+  "id":"R1-sector-portfolio-alternative-identifiers",
+  "stage":"Post-inspection diagnostic, separate from the failed original keys. The first pass measured ticker coverage, principal names, EC counts, and syntactically valid keys. Found 505 EC lines but only 474 usable 9-character keys on each side, and only XLF met the first ETF sample-size requirement. The SPY XML has 505 distinct ISIN strings. Read three 13F managers' security descriptions before choosing the following exact mappings. No sector marks, portfolio results or concentration figures consulted for this follow-up. Never amend the primary results.",
+  "stock_link":"Require one valid ISIN per holding in both sources. Check length, characters and check digit. Require a unique ISIN within each portfolio and exact reconciliation for any link with another valid 9-character key. Report conflicting keys. No matching on abbreviated stock names. Compare underlying count, value per share and reported percentages. Use the same concentration checks as the first plan only when all constituents map. Disclose coverage and any conflict. Do not treat this linkage as identifying an issuer.",
+  "fund_link":"Exact 13F instrument descriptions below, by the fund categories in the July 2019 directory. Take positive non-option share lines only. Require one common syntactically valid identifier supported by at least two of these three managers. Never derive a name by guessing the ticker of an arbitrary issuer. Require any usable N-PORT ticker from the first check to agree. Use these keys, instead of ticker tags, to select N-PORT holders under the same date, unit, value and series conditions. Exclude duplicate holdings of the same key within one report, document disagreements and exclude explicit conflicting tickers. Count registrants and the distribution of marks. Do not infer independence from holder count.",
+  "other_managers_issuer":"SELECT SECTOR SPDR TR",
+  "jpmorgan_class":"FUND",
+  "other_managers_class_and_jpmorgan_issuer":{
+    "XLC":["COMMUNICATION","COMM SERV SELECT SECTOR SPDR"],
+    "XLY":["SBI CONS DISCR","CONSUMER DISCRETIONARY SELT"],
+    "XLP":["SBI CONS STPLS","CONSUMER STAPLES SPDR"],
+    "XLE":["ENERGY","ENERGY SELECT SECTOR SPDR"],
+    "XLF":["SBI INT-FINL","FINANCIAL SELECT SECTOR SPDR"],
+    "XLV":["SBI HEALTHCARE","HEALTH CARE SELECT SECTOR"],
+    "XLI":["SBI INT-INDS","INDUSTRIAL SELECT SECT SPDR"],
+    "XLB":["SBI MATERIALS","MATERIALS SELECT SECTOR SPDR"],
+    "XLRE":["RL EST SEL SEC","REAL ESTATE SELECT SECT SPDR"],
+    "XLK":["TECHNOLOGY","TECHNOLOGY SELECT SECTOR SPDR"],
+    "XLU":["SBI INT-UTILS","UTILITIES SELECT SECTOR SPDR"]
+  },
+  "precision":"For the alternative marks require at least three unaffiliated-by-CIK reporting registrants other than the family under review, and consistency with at least one of the pre-existing 13F aggregate intervals plus 0.01 USD as originally specified. Name mapping uses the same 13Fs, so this is not an independent security identity test. Include SPY under the existing audit.valuation.ANCHORS and the same conditions. No backfill on insufficient marks.",
+  "stop":"One cross-section, same statistics and budgets as sector_snapshot. Stop after this additional identification route. No new manager, return, historical selection, signal or ranking. Preserve missingness and inspect any failure before drawing conclusions. All identifiers and holdings local only."
+}
