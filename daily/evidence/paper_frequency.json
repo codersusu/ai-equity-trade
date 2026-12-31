@@ -1,0 +1,128 @@
+{
+  "doi": "10.1057/jam.2013.11",
+  "file_sha256": "3cbf8b83ba4956599ffdead775b5ff11366f00acc78270dcf08f814ccf29c502",
+  "moving_average_200_days_monthly_minus_daily": {
+    "annual_return_pp": 2.98,
+    "annual_volatility_pp": 0.37,
+    "sharpe": 0.24
+  },
+  "same_input_length_monthly_minus_daily_tables_2_1": {
+    "breakout": {
+      "annual_return_pp": {
+        "delta_min_median_max": [
+          -0.44,
+          0.35,
+          1.55
+        ],
+        "equal": 0,
+        "monthly_above": 6,
+        "monthly_below": 4
+      },
+      "annual_volatility_pp": {
+        "delta_min_median_max": [
+          0.02,
+          0.11,
+          1.11
+        ],
+        "equal": 0,
+        "monthly_above": 10,
+        "monthly_below": 0
+      },
+      "n": 10,
+      "only_daily": [
+        "10"
+      ],
+      "sharpe": {
+        "delta_min_median_max": [
+          -0.05,
+          0.025,
+          0.13
+        ],
+        "equal": 0,
+        "monthly_above": 6,
+        "monthly_below": 4
+      }
+    },
+    "crossover": {
+      "annual_return_pp": {
+        "delta_min_median_max": [
+          -0.54,
+          0.01,
+          3.43
+        ],
+        "equal": 0,
+        "monthly_above": 6,
+        "monthly_below": 5
+      },
+      "annual_volatility_pp": {
+        "delta_min_median_max": [
+          -0.04,
+          0.08,
+          0.46
+        ],
+        "equal": 0,
+        "monthly_above": 10,
+        "monthly_below": 1
+      },
+      "n": 11,
+      "only_daily": [],
+      "sharpe": {
+        "delta_min_median_max": [
+          -0.04,
+          0.0,
+          0.28
+        ],
+        "equal": 2,
+        "monthly_above": 4,
+        "monthly_below": 5
+      }
+    },
+    "moving_average": {
+      "annual_return_pp": {
+        "delta_min_median_max": [
+          0.24,
+          2.045,
+          4.79
+        ],
+        "equal": 0,
+        "monthly_above": 10,
+        "monthly_below": 0
+      },
+      "annual_volatility_pp": {
+        "delta_min_median_max": [
+          0.07,
+          0.415,
+          1.05
+        ],
+        "equal": 0,
+        "monthly_above": 10,
+        "monthly_below": 0
+      },
+      "n": 10,
+      "only_daily": [
+        "10"
+      ],
+      "sharpe": {
+        "delta_min_median_max": [
+          0.02,
+          0.16,
+          0.42
+        ],
+        "equal": 0,
+        "monthly_above": 10,
+        "monthly_below": 0
+      }
+    }
+  },
+  "scope": "After reading the paper. Descriptive paired differences at printed precision. No raw data replication, sampling tests, trading or selection.",
+  "table_2_450_minus_200_days": {
+    "annual_return_pp": 0.53,
+    "annual_volatility_pp": 0.64,
+    "sharpe": 0.01
+  },
+  "table_3_10_months_minus_passive": {
+    "annual_return_pp": -0.04,
+    "annual_volatility_pp": -4.08,
+    "sharpe": 0.15
+  }
+}
