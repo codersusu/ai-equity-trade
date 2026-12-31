@@ -48,6 +48,7 @@ def summarize(counts):
         "last_code_row": str(last),
         "code_rows": len(counts),
         "positive_rows": len(active),
+        "zero_dates": sorted(str(d) for d, v in counts.items() if not any(v)),
     }
     if not active:
         return {**result, "status": "no_positive_row"}

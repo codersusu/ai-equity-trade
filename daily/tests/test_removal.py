@@ -3,10 +3,12 @@ import unittest
 from datetime import date, datetime, time
 from pathlib import Path
 
-from audit import calendars, reading_clock
+from audit import calendars, reading_clock, removal
 from audit import removal_classes as cl
 from audit import removal_clock as rc
+from audit import removal_events as ev
 from audit import removal_inputs as tr
+from audit import removal_reports as rr
 from audit import removal_voluntary as v
 
 
@@ -156,3 +158,78 @@ class ClockTest(unittest.TestCase):
         self.assertEqual({v["coverage"] for v in r.values()}, {"outside_quarter"})
         with self.assertRaises(ValueError):
             rc.potential_receipt(datetime(2019, 10, 4), self.times, {})
+
+
+class EvidenceTest(unittest.TestCase):
+    def test_no_ordering_by_first_inline_code(self):
+        hint = {"context": "Common Stock ABC NYSE", "symbol": "ABC"}
+        heading = "Class A ABC-A NYSE. Common Stock ABC NYSE"
+        self.assertEqual(
+            rr.check_hint("p", "NYSE", heading, ["ABC-A", "ABC"], hint)["symbol"], "ABC"
+        )
+        for text, venue, tags in [
+            (heading, "Nasdaq", []),
+            (heading, "NYSE", ["XYZ"]),
+            (heading + heading, "NYSE", []),
+        ]:
+            with self.assertRaises(ValueError):
+                rr.check_hint("p", venue, text, tags, hint)
+
+    def test_unresolved_is_not_a_zero_trade_code(self):
+        linked = rr.check_hint(
+            "p",
+            "NYSE",
+            "Common Stock OTC",
+            [],
+            {"context": "Common Stock OTC", "symbol": None, "reason": "no_symbol_on_cover"},
+        )
+        self.assertIsNone(linked["symbol"])
+        self.assertNotEqual(linked["resolution"], rc.summarize({})["status"])
+
+    def test_no_implied_suspension_for_request(self):
+        actual = {date_in_october(1): (3, 10), date_in_october(2): (0, 0)}
+        status = {"status": "request_before_open", "trading_boundary": "2019-10-01"}
+        self.assertEqual(removal.event_comparison(status, actual), status)
+        metric = "positive_rows_during_or_after_reported_stop"
+        for label, count in [("reported_before_open", 1), ("reported_after_close", 0)]:
+            status["status"] = label
+            self.assertEqual(removal.event_comparison(status, actual)[metric], count)
+            self.assertNotIn(metric, removal.event_comparison(status, {}))
+
+    def test_nearest_report_subject_not_inferred_from_date(self):
+        s = "Common Stock ABC NASDAQ. " + ev.MANUAL["04"].phrase
+        r = ev.verify_report("04", "ABC", s, ["8.01"])
+        self.assertEqual(r["subject"], "earnings")
+        self.assertIsNone(r["status"])
+        for code, items in [("ABC", ["3.01"]), ("BCD", ["8.01"]), ("ABC", [])]:
+            with self.assertRaises(ValueError):
+                ev.verify_report("04", code, s, items)
+
+    def test_date_only_wrong_on_a_short_session(self):
+        dt = date(2019, 11, 29)
+        clock = {dt: (stamp(dt, 9, 30), stamp(dt, 13))}
+        dates = [dt, date(2019, 12, 2), date(2019, 12, 3)]
+        counts = {dt: (8, 11)}
+        a = rc.comparison(
+            stamp(dt, 13, 39), dt, clock, counts, reading_clock.timeline(dates, rc.CUT)
+        )
+        self.assertEqual(a["acceptance_relative_to_last_positive"], "at_or_after_close")
+        self.assertEqual(a["filed_date_minus_last_positive_days"], 0)
+
+    def test_intermittent_zeros_cannot_date_a_suspension(self):
+        t = {date_in_october(2): (0, 0), date_in_october(3): (0, 2)}
+        r = rc.summarize(t)
+        self.assertEqual(r["zero_dates"], ["2019-10-02"])
+        self.assertEqual(r["trailing_zero_rows"], 0)
+        self.assertEqual(r["last_positive"], "2019-10-03")
+
+    def test_end_of_window_and_no_mapping_out_of_denominator(self):
+        d = date(2019, 12, 31)
+        sched = reading_clock.timeline([d, date(2020, 1, 2), date(2020, 2, 3)], rc.CUT)
+        a = rc.comparison(stamp(d, 12), d, {d: (stamp(d, 9, 30), stamp(d, 16))}, {d: (1, 0)}, sched)
+        row = {"activity": rc.summarize({d: (1, 0)}), "notice_clock": a}
+        unknown = {"activity": {"status": "no_link"}}
+        out = rc.opportunity_summary({"1": row, "2": unknown}, "notice_clock")
+        self.assertEqual(out["observed"]["n"], 0)
+        self.assertEqual(out["right_censored"]["n"], 1)
+        self.assertEqual(out["right_censored"]["potential"]["daily"], {"outside_quarter": 1})

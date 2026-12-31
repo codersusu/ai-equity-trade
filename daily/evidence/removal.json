@@ -1,0 +1,1553 @@
+{
+  "cases": {
+    "01": {
+      "activity": {
+        "code_rows": 39,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-22",
+        "last_positive": "2019-11-22",
+        "positive_rows": 39,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001171843-19-007575",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "before_day",
+        "accepted_date_minus_last_positive_days": -7,
+        "accepted_et": "2019-11-15T10:43:34-05:00",
+        "filed": "2019-11-15",
+        "filed_date_minus_last_positive_days": -7,
+        "opportunities": {
+          "daily": {
+            "coverage": "positive_on_next",
+            "next": "2019-11-18"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "positive_on_next",
+            "next": "2019-11-18"
+          }
+        }
+      },
+      "notice": "0001354457-19-000619",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "at_or_after_close",
+        "accepted_date_minus_last_positive_days": 0,
+        "accepted_et": "2019-11-22T17:06:26-05:00",
+        "filed": "2019-11-22",
+        "filed_date_minus_last_positive_days": 0,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-25"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-25"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": null,
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "8.01",
+          "9.01"
+        ],
+        "status": null,
+        "subject": "pending",
+        "trading_boundary": null
+      },
+      "symbol": "OLBK"
+    },
+    "02": {
+      "activity": {
+        "code_rows": 38,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-21",
+        "last_positive": "2019-11-21",
+        "positive_rows": 38,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "notice": "0001354457-19-000666",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 26,
+        "accepted_et": "2019-12-17T13:39:25-05:00",
+        "filed": "2019-12-17",
+        "filed_date_minus_last_positive_days": 26,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-18"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "symbol": "NVTR"
+    },
+    "03": {
+      "activity": {
+        "status": "no_link"
+      },
+      "notice": "0000876661-19-001213",
+      "notice_clock": {
+        "accepted_et": "2019-12-04T10:51:10-05:00",
+        "filed": "2019-12-04",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-12-05"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-09"
+          }
+        }
+      },
+      "symbol": null
+    },
+    "04": {
+      "activity": {
+        "status": "no_link"
+      },
+      "event": "0001213900-19-022800",
+      "event_clock": {
+        "accepted_et": "2019-11-12T10:17:58-05:00",
+        "filed": "2019-11-12",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-11-13"
+          },
+          "month_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-11-18"
+          }
+        }
+      },
+      "notice": "0001354457-19-000590",
+      "notice_clock": {
+        "accepted_et": "2019-11-08T10:41:20-05:00",
+        "filed": "2019-11-08",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-11-11"
+          },
+          "month_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-11-11"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": null,
+        "cover_matches_prior_code": null,
+        "index_items": [
+          "8.01",
+          "9.01"
+        ],
+        "status": null,
+        "subject": "earnings",
+        "trading_boundary": null
+      },
+      "symbol": null
+    },
+    "05": {
+      "activity": {
+        "code_rows": 42,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-27",
+        "last_positive": "2019-11-27",
+        "positive_rows": 42,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-308638",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 12,
+        "accepted_et": "2019-12-09T06:31:02-05:00",
+        "filed": "2019-12-09",
+        "filed_date_minus_last_positive_days": 12,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-10"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-16"
+          }
+        }
+      },
+      "notice": "0000876661-19-001245",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 16,
+        "accepted_et": "2019-12-13T11:24:43-05:00",
+        "filed": "2019-12-13",
+        "filed_date_minus_last_positive_days": 16,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-16"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-16"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": null,
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.01",
+          "8.01",
+          "9.01"
+        ],
+        "status": null,
+        "subject": "forbearance",
+        "trading_boundary": null
+      },
+      "symbol": "KEG"
+    },
+    "06": {
+      "activity": {
+        "code_rows": 64,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-31",
+        "last_positive": "2019-12-30",
+        "positive_rows": 61,
+        "status": "observed",
+        "trailing_zero_rows": 1,
+        "zero_dates": [
+          "2019-11-11",
+          "2019-12-09",
+          "2019-12-31"
+        ]
+      },
+      "event": "0001140361-19-023520",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-31T16:12:57-05:00",
+        "filed": "2019-12-31",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-06"
+          }
+        }
+      },
+      "notice": "0001354457-19-000691",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-31T11:46:43-05:00",
+        "filed": "2019-12-31",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-06"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-31",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "8.01",
+          "9.01"
+        ],
+        "status": "request_after_close",
+        "subject": "completed",
+        "trading_boundary": "2019-12-31"
+      },
+      "symbol": "EEI"
+    },
+    "07": {
+      "activity": {
+        "code_rows": 37,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-20",
+        "last_positive": "2019-11-20",
+        "positive_rows": 37,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-297624",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-21T16:34:10-05:00",
+        "filed": "2019-11-21",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-22"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-25"
+          }
+        }
+      },
+      "notice": "0000876661-19-001163",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-21T10:02:58-05:00",
+        "filed": "2019-11-21",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-22"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-25"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-11-21",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "positive_rows_during_or_after_reported_stop": 0,
+        "status": "reported_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-11-21"
+      },
+      "symbol": "MCRN"
+    },
+    "08": {
+      "activity": {
+        "status": "no_link"
+      },
+      "notice": "0000876661-19-001256",
+      "notice_clock": {
+        "accepted_et": "2019-12-16T09:58:59-05:00",
+        "filed": "2019-12-16",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-12-17"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "symbol": null
+    },
+    "09": {
+      "activity": {
+        "status": "no_link"
+      },
+      "notice": "0001354457-19-000591",
+      "notice_clock": {
+        "accepted_et": "2019-11-08T10:41:34-05:00",
+        "filed": "2019-11-08",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-11-11"
+          },
+          "month_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-11-11"
+          }
+        }
+      },
+      "symbol": null
+    },
+    "10": {
+      "activity": {
+        "code_rows": 29,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-08",
+        "last_positive": "2019-11-07",
+        "positive_rows": 28,
+        "status": "observed",
+        "trailing_zero_rows": 1,
+        "zero_dates": [
+          "2019-11-08"
+        ]
+      },
+      "event": "0001104659-19-061746",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-08T16:45:50-05:00",
+        "filed": "2019-11-08",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-11"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-11"
+          }
+        }
+      },
+      "notice": "0001354457-19-000587",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-08T08:28:02-05:00",
+        "filed": "2019-11-08",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-11"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-11"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-11-08",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "positive_rows_during_or_after_reported_stop": 0,
+        "status": "reported_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-11-08"
+      },
+      "symbol": "GHDX"
+    },
+    "11": {
+      "activity": {
+        "code_rows": 19,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-10-25",
+        "last_positive": "2019-10-25",
+        "positive_rows": 19,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-275424",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-10-28T06:32:47-04:00",
+        "filed": "2019-10-28",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-29"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "notice": "0000876661-19-001073",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-10-28T15:09:21-04:00",
+        "filed": "2019-10-28",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-29"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-10-25",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": "request_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-10-28"
+      },
+      "symbol": "RTEC"
+    },
+    "12": {
+      "activity": {
+        "code_rows": 20,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-10-28",
+        "last_positive": "2019-10-28",
+        "positive_rows": 20,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001387131-19-007957",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-10-29T09:06:54-04:00",
+        "filed": "2019-10-29",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-30"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "notice": "0001143313-19-000067",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-10-29T09:39:38-04:00",
+        "filed": "2019-10-29",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-30"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-10-29",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": "request_no_boundary",
+        "subject": "completed",
+        "trading_boundary": null
+      },
+      "symbol": "CVRS"
+    },
+    "13": {
+      "activity": {
+        "code_rows": 15,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-10-21",
+        "last_positive": "2019-10-18",
+        "positive_rows": 14,
+        "status": "observed",
+        "trailing_zero_rows": 1,
+        "zero_dates": [
+          "2019-10-21"
+        ]
+      },
+      "event": "0001437749-19-020301",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-10-21T09:06:24-04:00",
+        "filed": "2019-10-21",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-22"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-28"
+          }
+        }
+      },
+      "notice": "0001354457-19-000536",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-10-21T09:12:20-04:00",
+        "filed": "2019-10-21",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-22"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-01"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-10-28"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-10-21",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": "already_halted_future_suspension",
+        "subject": "completed",
+        "trading_boundary": "2019-10-22"
+      },
+      "symbol": "MAMS"
+    },
+    "14": {
+      "activity": {
+        "status": "no_link"
+      },
+      "event": "0001043186-19-000021",
+      "event_clock": {
+        "accepted_et": "2019-12-11T10:13:51-05:00",
+        "filed": "2019-12-11",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-12-12"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-16"
+          }
+        }
+      },
+      "notice": "0001354457-19-000664",
+      "notice_clock": {
+        "accepted_et": "2019-12-17T13:38:59-05:00",
+        "filed": "2019-12-17",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-12-18"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": null,
+        "cover_matches_prior_code": null,
+        "index_items": [
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": null,
+        "subject": "incentive_plan_and_charter",
+        "trading_boundary": null
+      },
+      "symbol": null
+    },
+    "15": {
+      "activity": {
+        "code_rows": 45,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-03",
+        "last_positive": "2019-12-03",
+        "positive_rows": 45,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-306490",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-04T20:29:03-05:00",
+        "filed": "2019-12-05",
+        "filed_date_minus_last_positive_days": 2,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-05"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-09"
+          }
+        }
+      },
+      "notice": "0000876661-19-001217",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-04T13:03:51-05:00",
+        "filed": "2019-12-04",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-05"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-09"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-04",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "7.01",
+          "9.01"
+        ],
+        "positive_rows_during_or_after_reported_stop": 0,
+        "status": "reported_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-12-04"
+      },
+      "symbol": "CBM"
+    },
+    "16": {
+      "activity": {
+        "code_rows": 48,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-06",
+        "last_positive": "2019-12-06",
+        "positive_rows": 48,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-308629",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-12-09T06:19:54-05:00",
+        "filed": "2019-12-09",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-10"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-16"
+          }
+        }
+      },
+      "notice": "0000876661-19-001232",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-12-09T13:16:29-05:00",
+        "filed": "2019-12-09",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-10"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-16"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-06",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "8.01",
+          "9.01"
+        ],
+        "status": "request_no_boundary",
+        "subject": "completed",
+        "trading_boundary": null
+      },
+      "symbol": "STI"
+    },
+    "17": {
+      "activity": {
+        "code_rows": 58,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-20",
+        "last_positive": "2019-12-20",
+        "positive_rows": 58,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-320145",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "during_session",
+        "accepted_date_minus_last_positive_days": 0,
+        "accepted_et": "2019-12-20T11:39:09-05:00",
+        "filed": "2019-12-20",
+        "filed_date_minus_last_positive_days": 0,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "notice": "0001354457-19-000673",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "at_or_after_close",
+        "accepted_date_minus_last_positive_days": 0,
+        "accepted_et": "2019-12-20T16:29:24-05:00",
+        "filed": "2019-12-20",
+        "filed_date_minus_last_positive_days": 0,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": null,
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "5.07",
+          "7.01",
+          "9.01"
+        ],
+        "status": null,
+        "subject": "merger_vote",
+        "trading_boundary": null
+      },
+      "symbol": "CRZO"
+    },
+    "18": {
+      "activity": {
+        "code_rows": 57,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-19",
+        "last_positive": "2019-12-18",
+        "positive_rows": 56,
+        "status": "observed",
+        "trailing_zero_rows": 1,
+        "zero_dates": [
+          "2019-12-19"
+        ]
+      },
+      "event": "0001193125-19-318457",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-19T09:02:10-05:00",
+        "filed": "2019-12-19",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-20"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "notice": "0001354457-19-000668",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-19T08:49:43-05:00",
+        "filed": "2019-12-19",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-20"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-19",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "8.01",
+          "9.01"
+        ],
+        "positive_rows_during_or_after_reported_stop": 0,
+        "status": "reported_after_close",
+        "subject": "completed",
+        "trading_boundary": "2019-12-18"
+      },
+      "symbol": "PSDO"
+    },
+    "19": {
+      "activity": {
+        "code_rows": 43,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-11-29",
+        "last_positive": "2019-11-29",
+        "positive_rows": 43,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "notice": "0001354457-19-000627",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "at_or_after_close",
+        "accepted_date_minus_last_positive_days": 0,
+        "accepted_et": "2019-11-29T13:39:58-05:00",
+        "filed": "2019-11-29",
+        "filed_date_minus_last_positive_days": 0,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          }
+        }
+      },
+      "symbol": "ORIT"
+    },
+    "20": {
+      "activity": {
+        "code_rows": 55,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-17",
+        "last_positive": "2019-12-16",
+        "positive_rows": 54,
+        "status": "observed",
+        "trailing_zero_rows": 1,
+        "zero_dates": [
+          "2019-12-17"
+        ]
+      },
+      "event": "0001193125-19-315712",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-17T09:13:03-05:00",
+        "filed": "2019-12-17",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-18"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "notice": "0001354457-19-000652",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-12-17T09:19:50-05:00",
+        "filed": "2019-12-17",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-18"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-23"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-17",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "1.02",
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": "request_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-12-17"
+      },
+      "symbol": "ONCE"
+    },
+    "21": {
+      "activity": {
+        "status": "no_link"
+      },
+      "notice": "0000876661-19-001290",
+      "notice_clock": {
+        "accepted_et": "2019-12-23T10:16:05-05:00",
+        "filed": "2019-12-23",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-12-24"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-30"
+          }
+        }
+      },
+      "symbol": null
+    },
+    "22": {
+      "activity": {
+        "status": "no_link"
+      },
+      "notice": "0001354457-19-000621",
+      "notice_clock": {
+        "accepted_et": "2019-11-25T15:58:20-05:00",
+        "filed": "2019-11-25",
+        "opportunities": {
+          "daily": {
+            "coverage": "unobserved",
+            "next": "2019-11-26"
+          },
+          "month_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "unobserved",
+            "next": "2019-12-02"
+          }
+        }
+      },
+      "symbol": null
+    },
+    "23": {
+      "activity": {
+        "code_rows": 23,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-10-31",
+        "last_positive": "2019-10-31",
+        "positive_rows": 23,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-281296",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-01T09:11:03-04:00",
+        "filed": "2019-11-01",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "notice": "0001354457-19-000566",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 1,
+        "accepted_et": "2019-11-01T09:15:22-04:00",
+        "filed": "2019-11-01",
+        "filed_date_minus_last_positive_days": 1,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          },
+          "month_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-02"
+          },
+          "week_end": {
+            "coverage": "after_last_positive",
+            "next": "2019-11-04"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-11-01",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "9.01"
+        ],
+        "status": "request_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-11-01"
+      },
+      "symbol": "UBNK"
+    },
+    "24": {
+      "activity": {
+        "code_rows": 62,
+        "first_code_row": "2019-10-01",
+        "last_code_row": "2019-12-27",
+        "last_positive": "2019-12-27",
+        "positive_rows": 62,
+        "status": "observed",
+        "trailing_zero_rows": 0,
+        "zero_dates": []
+      },
+      "event": "0001193125-19-325513",
+      "event_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-12-30T09:16:03-05:00",
+        "filed": "2019-12-30",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-31"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-06"
+          }
+        }
+      },
+      "notice": "0000876661-19-001310",
+      "notice_clock": {
+        "acceptance_relative_to_last_positive": "later_day",
+        "accepted_date_minus_last_positive_days": 3,
+        "accepted_et": "2019-12-30T10:18:57-05:00",
+        "filed": "2019-12-30",
+        "filed_date_minus_last_positive_days": 3,
+        "opportunities": {
+          "daily": {
+            "coverage": "after_last_positive",
+            "next": "2019-12-31"
+          },
+          "month_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-02"
+          },
+          "week_end": {
+            "coverage": "outside_quarter",
+            "next": "2020-01-06"
+          }
+        }
+      },
+      "reading": {
+        "completed_or_effective": "2019-12-30",
+        "cover_matches_prior_code": true,
+        "index_items": [
+          "2.01",
+          "3.01",
+          "3.03",
+          "5.01",
+          "5.02",
+          "5.03",
+          "8.01",
+          "9.01"
+        ],
+        "positive_rows_during_or_after_reported_stop": 0,
+        "status": "reported_before_open",
+        "subject": "completed",
+        "trading_boundary": "2019-12-30"
+      },
+      "symbol": "GWR"
+    }
+  },
+  "mapping_sha256": "3e5f81d28db57bbd2f075e9a92f604b52c38c1f29af7221a52ff7c8a27ca2c4f",
+  "scope": "2019Q4 SEC MIDAS positive counts for the prior cover code. Not auction data, liquidity, an exit price, or evidence of first public notice.",
+  "summary": {
+    "activity": {
+      "no_link": 7,
+      "observed": 17
+    },
+    "all_nearby_clock": {
+      "observed": {
+        "accepted": {
+          "before_day": 1,
+          "during_session": 1,
+          "later_day": 13
+        },
+        "n": 15,
+        "potential": {
+          "daily": {
+            "after_last_positive": 13,
+            "outside_quarter": 1,
+            "positive_on_next": 1
+          },
+          "month_end": {
+            "after_last_positive": 7,
+            "outside_quarter": 8
+          },
+          "week_end": {
+            "after_last_positive": 12,
+            "outside_quarter": 2,
+            "positive_on_next": 1
+          }
+        }
+      },
+      "right_censored": {
+        "accepted": {},
+        "n": 0,
+        "potential": {
+          "daily": {},
+          "month_end": {},
+          "week_end": {}
+        }
+      }
+    },
+    "completed_clock": {
+      "observed": {
+        "accepted": {
+          "later_day": 12
+        },
+        "n": 12,
+        "potential": {
+          "daily": {
+            "after_last_positive": 11,
+            "outside_quarter": 1
+          },
+          "month_end": {
+            "after_last_positive": 6,
+            "outside_quarter": 6
+          },
+          "week_end": {
+            "after_last_positive": 10,
+            "outside_quarter": 2
+          }
+        }
+      },
+      "right_censored": {
+        "accepted": {},
+        "n": 0,
+        "potential": {
+          "daily": {},
+          "month_end": {},
+          "week_end": {}
+        }
+      }
+    },
+    "nearest_subjects": {
+      "completed": 12,
+      "earnings": 1,
+      "forbearance": 1,
+      "incentive_plan_and_charter": 1,
+      "merger_vote": 1,
+      "pending": 1
+    },
+    "notice_clock": {
+      "observed": {
+        "accepted": {
+          "at_or_after_close": 3,
+          "later_day": 14
+        },
+        "n": 17,
+        "potential": {
+          "daily": {
+            "after_last_positive": 16,
+            "outside_quarter": 1
+          },
+          "month_end": {
+            "after_last_positive": 8,
+            "outside_quarter": 9
+          },
+          "week_end": {
+            "after_last_positive": 15,
+            "outside_quarter": 2
+          }
+        }
+      },
+      "right_censored": {
+        "accepted": {},
+        "n": 0,
+        "potential": {
+          "daily": {},
+          "month_end": {},
+          "week_end": {}
+        }
+      }
+    },
+    "observed_code_days": 694,
+    "observed_count_of_trailing_zeros": 5,
+    "observed_count_with_trailing_zeros": 5,
+    "observed_notice_lags": {
+      "0": 3,
+      "1": 8,
+      "16": 1,
+      "26": 1,
+      "3": 4
+    },
+    "observed_positive_days": 687,
+    "trading_language": {
+      "already_halted_future_suspension": 1,
+      "reported_after_close": 1,
+      "reported_before_open": 4,
+      "request_after_close": 1,
+      "request_before_open": 3,
+      "request_no_boundary": 2
+    }
+  }
+}

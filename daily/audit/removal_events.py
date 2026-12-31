@@ -14,6 +14,8 @@ from lxml import html
 from . import removal_reports as rr
 from .sources import CACHE, require
 
+MONTH = {10: "October", 11: "November", 12: "December"}
+
 
 class Report(NamedTuple):
     subject: str
@@ -145,7 +147,9 @@ def verify_report(key, symbol, s, items):
     for value in (r.completed_or_effective, r.trading_boundary):
         if value:
             dt = date.fromisoformat(value)
-            require(f"{dt:%B} {dt.day}, {dt.year}" in s[1900:], "event date changed: " + key)
+            require(
+                f"{MONTH[dt.month]} {dt.day}, {dt.year}" in s[1900:], "event date changed: " + key
+            )
     if r.status:
         require(r.status_phrase in s and r.completed_or_effective, "trading language: " + key)
     return {
