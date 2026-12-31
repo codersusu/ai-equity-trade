@@ -1,0 +1,24 @@
+{
+  "id": "R1-asset-growth",
+  "status": "Descriptive data diagnostic. Precedes retrieval of the two outer Q1 FSD releases for this check and calculation of asset growth or lease balances. 2019Q1 and 2020Q1 were previously inspected for gross profitability, including FY2018 asset revisions. The 2000-2011 grouped Inv results are known. Not a new strategy, a paper replication or an independent validation of performance.",
+  "question": "Can simple year-on-year asset changes around the US operating lease transition safely be interpreted as changes in investment? Separate changes of the same balance across two statement vintages from sensitivity to a visible operating-lease line within one statement.",
+  "sources": [
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q1.zip",
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q1.zip",
+    "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q1.zip"
+  ],
+  "basis": [
+    "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf",
+    "https://storage.fasb.org/ASU%202018-11.pdf",
+    "https://xbrl.fasb.org/us-gaap/2019/elts/us-gaap-2019-01-31.xsd",
+    "https://doi.org/10.1111/j.1540-6261.2008.01370.x"
+  ],
+  "cohort": "Independently apply audit.profitability.filter_cohort in each filing quarter. Original 10-K, FY focus, SEC rounded period December of the previous calendar year. Only one registrant. Keep positive SIC up to 9999 outside 6000-6999, exclude multiple rows per CIK. Preserve failed links and counts. Check the filing quarter and report fiscal-label differences. Do not equate the rounded dates to exact fiscal ends or CIK to a security.",
+  "fields": ["Assets","OperatingLeaseRightOfUseAsset"],
+  "method": "Read exact standard us-gaap USD instant facts, no segments or co-registrant, on the primary balance sheet (PRE BS, inpth=0). Use nonblank values, reject ambiguous facts. Keep current and preceding rounded December labels separate. Total assets must be positive. Mark negative and implausible lease amounts separately. A usable explicit lease is nonnegative and strictly smaller than corresponding assets. Missing, blank or unusable is never zero.",
+  "growth": "Use the comparison year on the current filing as baseline. For 2018, 2019 and 2020 measure A_t/A_prev-1 from that filing and compare with A_t/A_first-1 using a chronologically earlier original for the same CIK in the prior Q1. Count changed comparatives, changes beyond 100 bp of the earlier balance, sign reversals and ties. Preserve missing original. All signs use exact values.",
+  "lease": "For each current filing with two usable asset totals report same-filing growth, how often a positive ROU_t is explicitly visible, size of ROU_t/A_t, and the change in reported growth in percentage points when removing only that endpoint, (A_t-ROU_t)/A_prev-1. Summarize separately when no prior usable amount is visible. When both explicit ROU amounts are usable also show (A_t-ROU_t)/(A_prev-ROU_prev)-1 and direction changes for this symmetric definition. Count exact up-to-down, down-to-up and ties. For 2019 give detail by the six SIC bands used for gross profitability. Compare like data for repeated companies eligible in all three windows. Use exact ratios, median and inclusive counts. Do not interpret endpoint subtraction as a restatement, previous missing as zero, or any result as the causal effect of ASC 842. No adjustment for business combinations, disposals, acquisitions, tax, short-term leases, reporting year lengths or other changes.",
+  "review": "Store the first four by ascending SHA-256 of UTF-8 'R1-asset-v1|' followed by the current accession in each of four groups. Require current and previous usable total assets within the current filing. FY2019 visible positive ROU with growth turning from up to down in the one-endpoint sensitivity, FY2019 visible positive ROU with unchanged sign, FY2019 no usable current ROU, FY2020 two usable ROU amounts with strict opposite signs of growth under the symmetric sensitivity. No replacement and no overlap within an accession. Attempt a separate source review of the current annual report and its instance, including actual dates, amounts and lease transition language. Word matches alone are not proof of cause. Record failures.",
+  "stop": "No prices, ranks, trading universes, portfolio weights, returns, additional cohorts, selection of an adjusted winner, claim that every issuer adopted in 2019, later validation window performance or extra strategy. Treat 2018 and 2020 as context, not causal controls."
+}
