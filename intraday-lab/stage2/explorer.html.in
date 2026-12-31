@@ -154,6 +154,14 @@ th,td{padding:10px 11px}td:first-child,th:first-child{padding-left:12px}
 <thead><tr><th>名单</th><th>开发</th><th>验证</th><th>留出</th><th>加压</th><th>加压并延迟</th><th>基准去五日</th><th>往返</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
 <p class="note">“往返”和“未确认退出”使用基准费用。若往返为零，账户保留全部现金。事后新增的资产池不能进入主策略筛选。</p>
 </details>
+<details class="panel audit" id="sizes" hidden><summary>同时遇上延迟、部分成交和较宽价差，账户规模有多大影响？</summary>
+<p class="note">每组仍用原先的三席位现金账户，09:50 买、15:57 卖。实际买入量再限制到当分钟成交量的 1%，卖出超过该比例额外扣 10 个基点。四种本金分别重算每次交易的整股数、费用和可用现金。</p>
+<div class="local"><label>规则<select id="sizeRule"></select></label><label>候选名单<select id="sizeRoster"></select></label><label>观察期间<select id="sizePeriod"></select></label></div>
+<p class="note" id="sizeNote" aria-live="polite"></p>
+<div class="hscroll" tabindex="0" aria-label="累计收益对账户大小和每侧成本的敏感度，窄屏可横向滚动"><table id="sizeResults">
+<thead><tr><th>本金（美元）</th><th>10 bp</th><th>15 bp</th><th>40 bp</th><th>10 bp 去五日</th><th>往返</th><th>减量买入</th><th>超量卖出</th><th>未确认退出</th></tr></thead><tbody></tbody></table></div>
+<p class="note">前三列百分数按买卖每侧摩擦分别计算，另收佣金和规费。40 bp 只作极端压力参考。其余各列按每侧 10 bp 计算。减量只统计有部分成交的买单，超量指卖出超过该分钟总量的 1%。这些总量事后才能知道，不代表实盘可成交的数量。</p>
+</details>
 <details class="panel audit" id="grids" hidden><summary>选股数据和买卖时刻，哪个改变了结果？</summary>
 <p class="note">前四行是同一份留出期行情。第一项是信号用的分钟数，第二项是成交时钟。1 分钟在 09:46 买入，5 分钟在 09:50 买入，均计划在 15:55 卖出。后两行来自 2026 年另一数据源，均为五分钟。每行独立投入 3 万美元。</p>
 <div class="local"><label>规则<select id="gridRule"></select></label><label>候选名单<select id="gridRoster"></select></label></div>
@@ -400,6 +408,21 @@ function auditTables(){
    }).join("");
   }
   $("rosterRule").onchange=showPools;$("rosterPeriod").onchange=showPools;showPools();
+ }
+ if(db.sizes&&Object.keys(db.sizes).length){
+  $("sizes").hidden=false;
+  const keys=Object.keys(db.sizes);
+  selector("sizeRule",Object.fromEntries(keys.map(k=>[k,tags[k]])),"N.up");
+  selector("sizeRoster",Object.fromEntries(["original","member","outside","thin","union"].map(k=>[k,rosters[k]])),"original");
+  selector("sizePeriod",periods,"test");
+  function showSizes(){
+   const k=$("sizeRule").value,p=$("sizeRoster").value,w=$("sizePeriod").value;
+   const rows=db.sizes[k][p][w],plans=rows[0][5]+rows[0][9];
+   $("sizeNote").textContent=plans?"每个账户都有 "+plans+" 笔计划。表中是各自的累计净收益率，未成交的部分不补单。":"这一期间没有交易计划，账户全程持有现金。";
+   tableBody("sizeResults").innerHTML=rows.map(r=>"<tr>"+html("td",r[0].toLocaleString("zh-CN"))+r.slice(1,5).map(currency).join("")+r.slice(5,9).map(v=>html("td",v)).join("")+"</tr>").join("");
+  }
+  for(const id of ["sizeRule","sizeRoster","sizePeriod"])$(id).onchange=showSizes;
+  showSizes();
  }
  if(db.grids&&Object.keys(db.grids).length){
   $("grids").hidden=false;

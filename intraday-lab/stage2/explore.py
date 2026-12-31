@@ -162,6 +162,24 @@ def stock_reports():
     return output
 
 
+def retail_sizes():
+    if "  test/joint_summary.csv\n" not in (HOME/"results.sha256").read_text():
+        return {}
+    source = pd.read_csv(RESULTS/"test"/"joint_summary.csv")
+    output = {}
+    for (name, pool, window), group in source.groupby(["rule", "pool", "window"]):
+        x = group.set_index(["capital", "side_bp"], verify_integrity=True)
+        assert len(group) == 12
+        rows = []
+        for cash in (3000, 10000, 30000, 100000):
+            returns = [float(x.at[(cash, side), "total_pct"]) for side in (10, 15, 40)]
+            r = x.loc[cash, 10]
+            counts = [int(r[k]) for k in ("trades", "reduced", "high_exit", "unresolved", "missed")]
+            rows.append([cash, *returns, float(r.ex_five_pct), *counts])
+        output.setdefault(name, {}).setdefault(pool, {})[window] = rows
+    return output
+
+
 def payload(upto=False):
     fits = pd.read_csv(RESULTS/"selection.csv").set_index("account").symbol.to_dict()
     ids = {k: label(k, fits) for k in RULES}
@@ -175,6 +193,7 @@ def payload(upto=False):
         result["grids"] = time_grids()
         if result["grids"]:
             result["stockReports"] = stock_reports()
+        result["sizes"] = retail_sizes()
         src = RESULTS/"test"/"test"
         gates = pd.read_csv(src/"admission.csv").set_index("rule")
         test = pd.read_csv(src/"inference.csv").query('family == "primary"').set_index("rule")
