@@ -5,6 +5,7 @@ is involved. To fetch public archives use --download explicitly. The optional
 historical SEC ZIP comparison is a separate, dated evidence audit.
 """
 import argparse
+from functools import lru_cache
 import hashlib
 import os
 from pathlib import Path
@@ -18,10 +19,30 @@ CACHE = HOME/".cache"
 OUT = HOME/"results"
 
 
+@lru_cache(maxsize=1)
+def portable_features():
+    """Keep the original NumPy double-precision log1p/expm1 kernels.
+
+    On AVX-512 hosts NumPy can switch to short-vector math. In validation
+    this changed the last printed decimal of 34 percentage fields without
+    changing the trades or daily returns. Preserve the pre-test digest.
+    """
+    import numpy as np
+    dispatch = np.lib.introspect.opt_func_info(func_name="^(log1p|expm1)$",
+                                              signature="float64")
+    if any(fn["dd"]["current"].startswith("AVX512") for fn in dispatch.values()):
+        features = os.getenv("NPY_DISABLE_CPU_FEATURES", "").strip()
+        return (features+"," if features else "")+"AVX512F"
+    return os.getenv("NPY_DISABLE_CPU_FEATURES")
+
+
 def execute(file, *args):
     print("\n==", file, *map(str, args), flush=True)
     env = {**os.environ, "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1",
            "MKL_NUM_THREADS": "1", "PYTHONHASHSEED": "0"}
+    disabled = portable_features()
+    if disabled:
+        env["NPY_DISABLE_CPU_FEATURES"] = disabled
     subprocess.run([sys.executable, "-u", file, *map(str, args)], cwd=HOME, env=env, check=True)
 
 
@@ -93,6 +114,22 @@ def compare_files(folder, reference):
     print("Output matches", len(found), "published files", flush=True)
 
 
+# Source audits, timestamp exceptions and vetted findings from the pinned
+# SEC snapshot are inputs. Full rebuilds must regenerate everything else.
+EVIDENCE = {"bulk_comparison.csv", "document_sample.csv", "filing_conflicts.csv",
+            "form4_cutoff.csv", "owner_coverage.csv", "owner_meta.json", "recovered.csv",
+            "reverse_filing_counts.csv", "reverse_issuers.csv", "sec_meta.json"}
+
+
+def compare_rebuild(root, reference):
+    expected = {p.relative_to(reference).as_posix()
+                for p in reference.rglob("*") if p.is_file()} - EVIDENCE
+    actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
+    if expected != actual:
+        raise ValueError(f"Missing files {sorted(expected-actual)}, extra files {sorted(actual-expected)}")
+    compare_files(root, reference)
+
+
 def primary(root):
     execute("train.py", "--out", root)
     compare_files(root, OUT)
@@ -134,6 +171,23 @@ def import_primary(source, root, reference):
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source/name, path)
     compare_files(root, reference)
+
+
+def require_local_run(folder, manifest):
+    """The public 55-file output deliberately omits quotes and raw fill sizes."""
+    required = {f"{part}/{kind}.parquet" for part in ("validate", "test")
+                for kind in ("primary", "single", "peers", "regimes")}
+    required.update({"validate/develop_ledger.parquet", "validate/validate_ledger.parquet",
+                     "test/test_ledger.parquet"})
+    pairs = [row.split("  ", 1) for row in manifest.read_text().splitlines()]
+    if len(pairs) != len(required) or {name for _, name in pairs} != required:
+        raise ValueError("Invalid private primary manifest")
+    for digest, name in pairs:
+        f = folder/name
+        if not f.is_file() or f.is_symlink() or sha(f) != digest:
+            raise ValueError(f"Missing or different local decision data: {name}. "
+                             "Rebuild without --from-primary.")
+    print("Verified", len(required), "local decision tables for --from-primary", flush=True)
 
 
 def supplements(root, download, workers, reuse_prints):
@@ -227,11 +281,7 @@ def supplements(root, download, workers, reuse_prints):
         execute("direct_open.py", "--out", root)
     if (HOME/"tse_relations.csv.gz").exists():
         execute("tse_prices.py", "--out", root)
-    compare_files(root, OUT)
-    # Archived evidence in the top-level results directory is excluded.
-    # Require both directions of equality for staged generated outputs.
-    compare_files(OUT/"test", root/"test")
-    compare_files(OUT/"validate", root/"validate")
+    compare_rebuild(root, OUT)
     execute("fill_bounds.py", "--out", root, "--verify")
     execute("verify_extra.py", "--out", root)
     execute("verify_windows.py", "--out", root)
@@ -331,7 +381,7 @@ def main():
     cli.add_argument("scope", nargs="?", choices=("verify", "primary", "full", "budget"), default="verify")
     cli.add_argument("--out", type=Path, help="empty output directory; default is private temporary folder")
     cli.add_argument("--from-primary", type=Path,
-                     help="full only: extend an exact earlier primary build in a new directory")
+                     help="full only: extend an exact earlier primary build with its local decision cache")
     cli.add_argument("--download", action="store_true", help="opt into free public data downloads")
     cli.add_argument("--workers", type=int, default=1, choices=[1, 2, 3])
     cli.add_argument("--reuse-prints", action="store_true", help="allow verified reduced monthly print cache")
@@ -389,6 +439,7 @@ def main():
         prior = args.from_primary.resolve()
         if prior in root.parents:
             cli.error("Use a new folder outside the primary build")
+        require_local_run(CACHE/"runs", HOME/"local_run.sha256")
         import_primary(prior, root, OUT)
     print("Writing fresh results to", root, flush=True)
     full = args.scope == "full"

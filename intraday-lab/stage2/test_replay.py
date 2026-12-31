@@ -5,7 +5,8 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from reproduce_stage import import_primary, primary_paths
+from reproduce_stage import (compare_rebuild, import_primary, primary_paths,
+                             require_local_run, sha)
 
 
 class ReplayInput(unittest.TestCase):
@@ -54,3 +55,35 @@ class ReplayInput(unittest.TestCase):
         with self.assertRaises(ValueError):
             import_primary(self.source, self.dest, self.ref)
         self.assertEqual(path.read_bytes(), b"unrelated")
+
+    def test_require_even_top_level_outputs_but_not_original_evidence(self):
+        (self.ref/"sec_meta.json").write_text("{}")
+        (self.source/"test/later.csv").write_bytes(b"not primary")
+        with redirect_stdout(io.StringIO()):
+            compare_rebuild(self.source, self.ref)
+        (self.ref/"another.csv").write_bytes(b"derived")
+        with self.assertRaisesRegex(ValueError, "another.csv"):
+            compare_rebuild(self.source, self.ref)
+        (self.source/"another.csv").write_bytes(b"changed")
+        with self.assertRaisesRegex(ValueError, "Result changed"):
+            compare_rebuild(self.source, self.ref)
+
+    def test_check_decision_inputs_before_reusing_public_summary(self):
+        folder = self.dest/"runs"
+        pin = self.dest/"manifest"
+        lines = []
+        for w, ledgers in [("validate", ["develop", "validate"]), ("test", ["test"])]:
+            (folder/w).mkdir(parents=True)
+            for key in ["primary", "single", "peers", "regimes"]+[n+"_ledger" for n in ledgers]:
+                f = folder/w/(key+".parquet")
+                f.write_text(key+w)
+                lines.append(sha(f)+"  "+f.relative_to(folder).as_posix())
+        pin.write_text("\n".join(lines))
+        with redirect_stdout(io.StringIO()):
+            require_local_run(folder, pin)
+        (folder/"test/test_ledger.parquet").write_text("different")
+        with self.assertRaisesRegex(ValueError, "without --from-primary"):
+            require_local_run(folder, pin)
+        pin.write_text("\n".join(lines[:-1]))
+        with self.assertRaisesRegex(ValueError, "Invalid"):
+            require_local_run(folder, pin)
