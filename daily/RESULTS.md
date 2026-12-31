@@ -650,6 +650,46 @@ Hertz [5 月 19 日受理的附件](https://www.sec.gov/Archives/edgar/data/1657
 - 联查 [2004 年第四季度](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2004q4.zip)、2011 年 3 月[前半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103a.zip)与[后半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201103b.zip)、[2012 年 1 月下半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201201b.zip)与[2 月上半](https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201202a.zip)的 SEC 历史文件。相应证券标识在各自期间匹配。共 99 个含目标证券的日期，其中 [LEAN 代码表](https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv)按结算标签日对应有 2 次差异，分别在 2004-12-01 与 2011-03-23。改用前一个股票交易日对应时差异为 0。2012 年所查的 17 条都是 QQQ。
 - SEC 说明价格栏在可得时是前一日收盘价。其中能与样例前一交易日价格比较的仅有 23 条，均相等。标签对齐结果与该定义相容，仍未独立证明第一笔新代码交易的时刻。**这些记录不能填补缺失的 1,588 根日线，更不能用作开盘价。**
 
+### 换一个历史文件会发生什么
+
+**判断。** 历史数据的版本足以影响每月只检查一次的账户。早期样例的变化集中在开、收盘，尤其需要说明是主市场竞价、综合市场的合格成交还是别的定义。版本差不能当作交易成本，也不代表较新文件一定正确。[方法与限制](DATA.md#历史版本和交割报价的范围) · [主检查](spec/vintage_prices.json) · [看到异常后追加的两项检查](spec/vintage_checks.json)。
+
+- [QQQ 的 7 次文件提交](spec/vintage_prices.json)中，压缩包按内容去重后有 5 个版本，缺口 1,588 日**一个也没有**。两份代码映射均给出相同的旧代码期间。四份因子表均有相同的 24 个缺口内事件参考日，两份有价格的表中仅 12 日价格完全一致。
+- 对比[2020 年 3 月版](https://github.com/QuantConnect/Lean/commit/499248fe125a7f8b5e158723498b01a3a7ac818f)和[项目固定版](https://github.com/QuantConnect/Lean/tree/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa)。每只在全文件各自的共同日期中比较同一字段。SPY 共 5,580 日，开盘价和收盘价分别有 135 和 216 日相差至少 5 bp。QQQ 为 123 和 134 日，分母 3,695。AAPL 为 1,114 和 331 日，分母 5,580。旧版三只都缺 2020-01-31。[2 月 3 日的交割标签](https://www.sec.gov/files/node/add/data_distribution/cnsfails202002a.zip)中，三只前收盘栏均与固定版当天收盘吻合。
+- [2018 年 7 月版](https://github.com/QuantConnect/Lean/commit/7eb452672459e2899ecf3eba346d9f1a6c998798)与固定版中，SPY 在 2000-12-18 的开盘差约 18.97%，同日收盘一致。另在 2017-06-29，三只的旧版收盘高出固定版约 87、176、150 bp，成交股数都少了五成以上。与固定版相邻两天也没有完全相同的四个价格，不足以解释差异。[次日交割档案](https://www.sec.gov/files/data/fails-deliver-data/cnsfails201706b.zip)的三项前收均与固定版相同。两次回查按已知问题挑选，不能用于估计准确率。
+- [上游 SPY 更新记录](https://github.com/QuantConnect/Lean/commit/2b0fd2e6078575fcfd70d4d5b2ff91342f37953c)及[另一批更新](https://github.com/QuantConnect/Lean/commit/5361f87dd168bc3bd1b796f560a7f9ed13974f97)涉及行情、因子和回归测试。上游测试变动不证明本项目的指标会怎样变动。
+
+**按复核日历拆分。** 以 2000 年起至 2020-03-09 的所有相邻交易日为基础，在 2020 年 3 月版和固定版中分别取前日收盘与次日开盘。每格为任一字段差异绝对值达到 5 bp 的组数除以双方均完整的组数，相对价差的分母为固定版对应字段价格。表中没有运行信号、选股或下单。
+
+| 标的 | 每个相邻日 | 跨 ISO 周 | 跨自然月 | 跨月缺组数，含双方都缺 | 跨月收盘差、开盘差、两者均有 |
+|---|---:|---:|---:|---:|---:|
+| SPY | 304 / 5,074 | 74 / 1,052 | 37 / 241 | 1 | 33、11、7 |
+| QQQ | 242 / 3,485 | 54 / 723 | 18 / 165 | 77 | 15、5、2 |
+| AAPL | 1,321 / 5,074 | 288 / 1,052 | 75 / 241 | 1 | 34、46、5 |
+
+正常日历分别有 5,076、1,053、242 组。QQQ 跨月双方共同缺 76 组。SPY 月界 37 / 241 约 15.35%，日界 304 / 5,074 约 5.99%。两组相互重叠。还用 2018 版按其覆盖区间核查，SPY 跨月 38 / 222。不能推断月频交易必然更贵。先锁定可复原版本，按不同日期和开收盘分别抽查。若有替代报价，记录受影响的决策数、委托、整股数量和净结果，不准按表现选文件。
+
+### 交割记录能补齐旧代码吗
+
+**不能。** 用[交割失败档案](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)从 2004 年第四季度至 2011 年 3 月后半月连续 61 个包核查，共 99 份文本、6,923,668 行，1,622 个不同结算标签。以每条标签的前一 XNYS 交易日为假设对应日，只保留对应日位于 2004-12-01 至 2011-03-22 的记录。
+
+1. **同代码也会换证券标识。** [2007 年 1 月 31 日](https://www.sec.gov/Archives/edgar/data/1067839/000120677407000279/nasdaq_485bpos.htm)和 [3 月 23 日](https://www.sec.gov/Archives/edgar/data/1067839/000120677407000760/nasdaq_485bpos.htm)所列 QQQQ 的标识与 2005 年相同。[3 月 21 日](https://www.sec.gov/Archives/edgar/data/1067839/000120677407000733/nasdaq_497.htm)发起人转移。[4 月 26 日补充文件](https://www.sec.gov/Archives/edgar/data/1067839/000120677407001154/nasdaq_497.htm)注明新标识 4 月 12 日生效，与 2011 年文件相符。这份补充文件在[美东时间 4 月 26 日 16:23:10](https://www.sec.gov/Archives/edgar/data/1067839/000120677407001154/0001206774-07-001154-index.html)受理，晚 14 个自然日。档案中旧标识最后一条标签为 4 月 12 日，新标识首条为 4 月 13 日。完整 61 包里共 1,560 条 QQQ 或 QQQQ 记录，按标签日查标识有一次不同，按前一交易日查则全对。不能说明投资者到 26 日才会知道，也不能把此文件提前 14 天喂给模型。
+2. **记录和价格分列。** 缺口内有 1,516 条 QQQQ 记录，映射到 1,515 个不同的先前交易日，73 个交易日没有对应记录。565 行缺价格，另有一个交易日对应两条标签，不做选择。仅 951 日能取得无歧义的参考价。24 个事件参考日中能配对 16 个，全部与固定因子表相同，[2018 年版](https://raw.githubusercontent.com/QuantConnect/Lean/57affafdc2d1b359ecf91cab902c87f7e74e8dee/Data/equity/usa/factor_files/qqq.csv)有 4 个相同、11 个相差不超过 1 美分。参考价不能替代其余价格、成交量或开盘竞价。
+3. **有完整日线的 SPY 也需要验收。** 相同缺口期 SPY 配对 952 日，固定版有 525 日完全相符、543 日在 1 美分内。2020 年 3 月版为 77 和 231 日。第一份有上述两只 ETF 价格的交割标签都是 2007-04-09。样本受未交割余额、当年披露下限、假日错位与缺失机制筛选。
+
+[见到总体差异后另行登记](spec/vintage_price_clock.json)，用 SPY [2009](https://www.sec.gov/Archives/edgar/data/884394/000095012309066888/b77788a1nv30d.txt)和 [2010 年报](https://www.sec.gov/Archives/edgar/data/884394/000095012310109631/b82994a1nv30d.htm)业绩表注 1 的分界，进一步核对固定版。差异为交割档案前收减样例收盘，除以样例收盘。另按交割披露政策和月末拆分，不合并不同分组的分母。
+
+| SPY 的 952 组 | 数量 | 完全相同 | 相差不超过 1 美分 | 绝对差至少 5 bp | 绝对差中位数，bp |
+|---|---:|---:|---:|---:|---:|
+| 收盘日截至 2008-11-28 | 381 | 11 | 27 | 289 | 10.95 |
+| 收盘日晚于 2008-11-28 | 571 | 514 | 516 | 49 | 0.00 |
+| 交割标签早于 2008-09-16 | 329 | 11 | 26 | 238 | 9.32 |
+| 当日及以后 | 623 | 514 | 517 | 100 | 0.00 |
+| 月末收盘 | 42 | 25 | 26 | 12 | 0.00 |
+| 非月末 | 910 | 500 | 517 | 326 | 0.00 |
+
+这两份年报描述的是买卖报价口径，不能解释全部成交价差异。交割披露下限、历史行情来源和金融危机也在相近期间变化。固定版按年份完全匹配数分别为 2007 年 6 / 178、2008 年 6 / 224、2009 年 213 / 247、2010 年 245 / 248、2011 年 55 / 55。首尾均为不完整年。**只核对近年可能漏掉早期的系统差异。** 保留未通过状态，按时期分别验证，停止寻找更契合的切点。
+
 ### 跨市场信号究竟赶得上哪一次开盘
 
 读取固定版本 [exchange_calendars 测试日历](https://github.com/gerrymanoim/exchange_calendars/tree/eb6e13dbd430ab3dfc9770d19a419defa99b626f/tests/resources)。纽约 2019 年 252 个日历标签、三次美东 13 时提前收市与公告核对，东京的 241 日与交易所年统计相符。多伦多、巴黎的测试文件在 2019-10-04、09-27 截止。统一取 **2019 年 1–8 月**，保留 9 月查找下一次开盘。数据是开源项目的历史测试样例，海外六个其他市场尚未逐日用交易所原件验证。

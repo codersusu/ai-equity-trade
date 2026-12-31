@@ -14,6 +14,8 @@ from urllib.request import Request, urlopen
 
 from lxml import html
 
+from .archive_sources import extra_cns, snapshots
+
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".cache"
 REFERENCE = ROOT / "evidence" / "round1.json"
@@ -359,6 +361,18 @@ URLS = {
     **{f"bars_{s}": f"{LEAN}/daily/{s}.zip" for s in ("spy", "qqq", "aapl")},
     **{f"factor_{s}": f"{LEAN}/factor_files/{s}.csv" for s in ("spy", "aapl", "qqq")},
     "qqq_map": f"{LEAN}/map_files/qqq.csv",
+    **snapshots(),
+    **extra_cns(),
+    "spot_201706b": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201706b.zip",
+    "spot_202002a": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202002a.zip",
+    "trust_20070426": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407001154/nasdaq_497.htm",
+    "trust_index_20070426": filing_index(1067839, "0001206774-07-001154"),
+    "trust_20070323": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000760/nasdaq_485bpos.htm",
+    "trust_index_20070323": filing_index(1067839, "0001206774-07-000760"),
+    "trust_20070321": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000733/nasdaq_497.htm",
+    "trust_index_20070321": filing_index(1067839, "0001206774-07-000733"),
+    "trust_20070131": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000279/nasdaq_485bpos.htm",
+    "trust_index_20070131": filing_index(1067839, "0001206774-07-000279"),
     "spy_distributions": f"{SSGA}/spdr-etf-historical-distributions.xlsx",
     "spy_nav": f"{SSGA}/navhist-us-en-spy.xlsx",
     **{
@@ -627,7 +641,7 @@ def fetch(key: str, cache: Path) -> dict:
         path = Path(d) / "download"
         with path.open("wb") as f:
             limit_mb = 12
-            if key in {"edgar_fsd", "edgar_fsd_next"}:
+            if key in {"edgar_fsd", "edgar_fsd_next"} or key.startswith("old_"):
                 limit_mb = 128
             elif key == "midas_2019q4" or key.endswith("_table"):
                 limit_mb = 24

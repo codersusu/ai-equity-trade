@@ -4,6 +4,1802 @@
       "first_split_adjusted_session": "2020-08-31",
       "shares_after_per_before": 4
     },
+    "archived_prices": {
+      "cns": {
+        "change": {
+          "acceptance_lag_calendar_days": 14,
+          "april_supplement_matches_later_key": true,
+          "archive_crosscheck": {
+            "mismatch_on_label": 1,
+            "mismatch_on_prior_xnys": 0,
+            "records": 1560
+          },
+          "identifier_effective": "2007-04-12",
+          "received_et": {
+            "20070131": "2007-01-31T16:48:39-05:00",
+            "20070321": "2007-03-21T17:18:26-04:00",
+            "20070323": "2007-03-23T10:29:01-04:00",
+            "20070426": "2007-04-26T16:23:10-04:00"
+          },
+          "sponsor_effective": "2007-03-21",
+          "two_early_reports_use_earlier_key": true,
+          "xnys_after_effective_through_receipt": 10
+        },
+        "extra_examples": {
+          "2017-06-29": {
+            "aapl": {
+              "499248fe1": "within_cent",
+              "7eb452672": "outside_cent",
+              "pinned": "equal"
+            },
+            "qqq": {
+              "499248fe1": "within_cent",
+              "7eb452672": "outside_cent",
+              "pinned": "equal"
+            },
+            "spy": {
+              "499248fe1": "outside_cent",
+              "7eb452672": "outside_cent",
+              "pinned": "equal"
+            }
+          },
+          "2020-01-31": {
+            "aapl": {
+              "499248fe1": "no_bar",
+              "7eb452672": "no_bar",
+              "pinned": "equal"
+            },
+            "qqq": {
+              "499248fe1": "no_bar",
+              "7eb452672": "no_bar",
+              "pinned": "equal"
+            },
+            "spy": {
+              "499248fe1": "no_bar",
+              "7eb452672": "no_bar",
+              "pinned": "equal"
+            }
+          }
+        },
+        "files": {
+          "archives": 61,
+          "extra_fields": 110,
+          "members": 99,
+          "records": 6923668,
+          "unique_settlement_labels": 1622,
+          "without_trailer": 10
+        },
+        "qqq": {
+          "counts": {
+            "absent_price": 565,
+            "ambiguous_prior_dates": 1,
+            "dates_with_unambiguous_price": 951,
+            "excluded_identity": 0,
+            "gap_trading_sessions": 1588,
+            "label_not_xnys": 1,
+            "label_rows": 1516,
+            "no_label_for_session": 73,
+            "over_calendar_gap": 325,
+            "prior_without_settlement_label": 12,
+            "unexpected_symbol": 0,
+            "unique_prior_dates": 1515
+          },
+          "daily_closes": {
+            "336caf985": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "499248fe1": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "5361f87dd": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "7eb452672": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "c3bce51b5": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "pinned": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            }
+          },
+          "factor_reference_prices": {
+            "2018": {
+              "exact": 4,
+              "over_one_cent": 5,
+              "paired": 16,
+              "within_one_cent_inclusive": 11
+            },
+            "pinned": {
+              "exact": 16,
+              "over_one_cent": 0,
+              "paired": 16,
+              "within_one_cent_inclusive": 16
+            }
+          },
+          "first_label_with_price": "2007-04-09",
+          "identity_spans": {
+            "2005_prospectus": {
+              "first_label": "2004-12-02",
+              "last_label": "2007-04-12",
+              "rows": 569
+            },
+            "2011_prospectus": {
+              "first_label": "2007-04-13",
+              "last_label": "2011-03-23",
+              "rows": 947
+            }
+          }
+        },
+        "spy": {
+          "counts": {
+            "absent_price": 555,
+            "ambiguous_prior_dates": 0,
+            "dates_with_unambiguous_price": 952,
+            "excluded_identity": 0,
+            "gap_trading_sessions": 1588,
+            "label_not_xnys": 1,
+            "label_rows": 1507,
+            "no_label_for_session": 81,
+            "over_calendar_gap": 316,
+            "prior_without_settlement_label": 12,
+            "unexpected_symbol": 0,
+            "unique_prior_dates": 1507
+          },
+          "daily_closes": {
+            "2b0fd2e60": {
+              "exact": 525,
+              "over_one_cent": 409,
+              "paired": 952,
+              "within_one_cent_inclusive": 543
+            },
+            "336caf985": {
+              "exact": 77,
+              "over_one_cent": 721,
+              "paired": 952,
+              "within_one_cent_inclusive": 231
+            },
+            "499248fe1": {
+              "exact": 77,
+              "over_one_cent": 721,
+              "paired": 952,
+              "within_one_cent_inclusive": 231
+            },
+            "5a810690b": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "7eb452672": {
+              "exact": 73,
+              "over_one_cent": 712,
+              "paired": 952,
+              "within_one_cent_inclusive": 240
+            },
+            "c087dd499": {
+              "exact": 0,
+              "over_one_cent": 0,
+              "paired": 0,
+              "within_one_cent_inclusive": 0
+            },
+            "c0e9d99df": {
+              "exact": 404,
+              "over_one_cent": 496,
+              "paired": 952,
+              "within_one_cent_inclusive": 456
+            },
+            "pinned": {
+              "exact": 525,
+              "over_one_cent": 409,
+              "paired": 952,
+              "within_one_cent_inclusive": 543
+            }
+          },
+          "first_label_with_price": "2007-04-09",
+          "identity_spans": {
+            "single_observed_id": {
+              "first_label": "2004-12-02",
+              "last_label": "2011-03-23",
+              "rows": 1507
+            }
+          }
+        },
+        "spy_clock": {
+          "by_version": {
+            "2b0fd2e60": {
+              "after_quote_cut": {
+                "exact": 514,
+                "ge_5bp": 49,
+                "mean_signed_bp": 0.3298,
+                "median_abs_bp": 0.0,
+                "n": 571,
+                "within_cent": 516
+              },
+              "before_threshold_change": {
+                "exact": 11,
+                "ge_5bp": 238,
+                "mean_signed_bp": 0.3144,
+                "median_abs_bp": 9.3215,
+                "n": 329,
+                "within_cent": 26
+              },
+              "from_threshold_change": {
+                "exact": 514,
+                "ge_5bp": 100,
+                "mean_signed_bp": -0.5893,
+                "median_abs_bp": 0.0,
+                "n": 623,
+                "within_cent": 517
+              },
+              "month_end": {
+                "exact": 25,
+                "ge_5bp": 12,
+                "mean_signed_bp": 0.1025,
+                "median_abs_bp": 0.0,
+                "n": 42,
+                "within_cent": 26
+              },
+              "other_days": {
+                "exact": 500,
+                "ge_5bp": 326,
+                "mean_signed_bp": -0.2945,
+                "median_abs_bp": 0.0,
+                "n": 910,
+                "within_cent": 517
+              },
+              "through_quote_cut": {
+                "exact": 11,
+                "ge_5bp": 289,
+                "mean_signed_bp": -1.1863,
+                "median_abs_bp": 10.9543,
+                "n": 381,
+                "within_cent": 27
+              },
+              "year_2007": {
+                "exact": 6,
+                "ge_5bp": 123,
+                "mean_signed_bp": 0.1312,
+                "median_abs_bp": 9.0791,
+                "n": 178,
+                "within_cent": 13
+              },
+              "year_2008": {
+                "exact": 6,
+                "ge_5bp": 184,
+                "mean_signed_bp": -2.5207,
+                "median_abs_bp": 14.4337,
+                "n": 224,
+                "within_cent": 15
+              },
+              "year_2009": {
+                "exact": 213,
+                "ge_5bp": 29,
+                "mean_signed_bp": 1.1385,
+                "median_abs_bp": 0.0,
+                "n": 247,
+                "within_cent": 214
+              },
+              "year_2010": {
+                "exact": 245,
+                "ge_5bp": 2,
+                "mean_signed_bp": -0.0147,
+                "median_abs_bp": 0.0,
+                "n": 248,
+                "within_cent": 246
+              },
+              "year_2011": {
+                "exact": 55,
+                "ge_5bp": 0,
+                "mean_signed_bp": 0.0,
+                "median_abs_bp": 0.0,
+                "n": 55,
+                "within_cent": 55
+              }
+            },
+            "336caf985": {
+              "after_quote_cut": {
+                "exact": 66,
+                "ge_5bp": 103,
+                "mean_signed_bp": -0.2188,
+                "median_abs_bp": 1.8947,
+                "n": 571,
+                "within_cent": 205
+              },
+              "before_threshold_change": {
+                "exact": 11,
+                "ge_5bp": 238,
+                "mean_signed_bp": 0.3144,
+                "median_abs_bp": 9.3215,
+                "n": 329,
+                "within_cent": 26
+              },
+              "from_threshold_change": {
+                "exact": 66,
+                "ge_5bp": 154,
+                "mean_signed_bp": -1.0767,
+                "median_abs_bp": 2.2769,
+                "n": 623,
+                "within_cent": 205
+              },
+              "month_end": {
+                "exact": 4,
+                "ge_5bp": 21,
+                "mean_signed_bp": -0.2023,
+                "median_abs_bp": 4.8594,
+                "n": 42,
+                "within_cent": 8
+              },
+              "other_days": {
+                "exact": 73,
+                "ge_5bp": 371,
+                "mean_signed_bp": -0.6141,
+                "median_abs_bp": 3.4644,
+                "n": 910,
+                "within_cent": 223
+              },
+              "through_quote_cut": {
+                "exact": 11,
+                "ge_5bp": 289,
+                "mean_signed_bp": -1.1611,
+                "median_abs_bp": 10.9543,
+                "n": 381,
+                "within_cent": 26
+              },
+              "year_2007": {
+                "exact": 6,
+                "ge_5bp": 123,
+                "mean_signed_bp": 0.1312,
+                "median_abs_bp": 9.0791,
+                "n": 178,
+                "within_cent": 13
+              },
+              "year_2008": {
+                "exact": 5,
+                "ge_5bp": 182,
+                "mean_signed_bp": -2.7471,
+                "median_abs_bp": 14.5022,
+                "n": 224,
+                "within_cent": 13
+              },
+              "year_2009": {
+                "exact": 21,
+                "ge_5bp": 70,
+                "mean_signed_bp": 0.0164,
+                "median_abs_bp": 2.648,
+                "n": 247,
+                "within_cent": 75
+              },
+              "year_2010": {
+                "exact": 33,
+                "ge_5bp": 16,
+                "mean_signed_bp": 0.0358,
+                "median_abs_bp": 1.6996,
+                "n": 248,
+                "within_cent": 107
+              },
+              "year_2011": {
+                "exact": 12,
+                "ge_5bp": 1,
+                "mean_signed_bp": 0.2134,
+                "median_abs_bp": 1.5266,
+                "n": 55,
+                "within_cent": 23
+              }
+            },
+            "499248fe1": {
+              "after_quote_cut": {
+                "exact": 66,
+                "ge_5bp": 103,
+                "mean_signed_bp": -0.2188,
+                "median_abs_bp": 1.8947,
+                "n": 571,
+                "within_cent": 205
+              },
+              "before_threshold_change": {
+                "exact": 11,
+                "ge_5bp": 238,
+                "mean_signed_bp": 0.3144,
+                "median_abs_bp": 9.3215,
+                "n": 329,
+                "within_cent": 26
+              },
+              "from_threshold_change": {
+                "exact": 66,
+                "ge_5bp": 154,
+                "mean_signed_bp": -1.0767,
+                "median_abs_bp": 2.2769,
+                "n": 623,
+                "within_cent": 205
+              },
+              "month_end": {
+                "exact": 4,
+                "ge_5bp": 21,
+                "mean_signed_bp": -0.2023,
+                "median_abs_bp": 4.8594,
+                "n": 42,
+                "within_cent": 8
+              },
+              "other_days": {
+                "exact": 73,
+                "ge_5bp": 371,
+                "mean_signed_bp": -0.6141,
+                "median_abs_bp": 3.4644,
+                "n": 910,
+                "within_cent": 223
+              },
+              "through_quote_cut": {
+                "exact": 11,
+                "ge_5bp": 289,
+                "mean_signed_bp": -1.1611,
+                "median_abs_bp": 10.9543,
+                "n": 381,
+                "within_cent": 26
+              },
+              "year_2007": {
+                "exact": 6,
+                "ge_5bp": 123,
+                "mean_signed_bp": 0.1312,
+                "median_abs_bp": 9.0791,
+                "n": 178,
+                "within_cent": 13
+              },
+              "year_2008": {
+                "exact": 5,
+                "ge_5bp": 182,
+                "mean_signed_bp": -2.7471,
+                "median_abs_bp": 14.5022,
+                "n": 224,
+                "within_cent": 13
+              },
+              "year_2009": {
+                "exact": 21,
+                "ge_5bp": 70,
+                "mean_signed_bp": 0.0164,
+                "median_abs_bp": 2.648,
+                "n": 247,
+                "within_cent": 75
+              },
+              "year_2010": {
+                "exact": 33,
+                "ge_5bp": 16,
+                "mean_signed_bp": 0.0358,
+                "median_abs_bp": 1.6996,
+                "n": 248,
+                "within_cent": 107
+              },
+              "year_2011": {
+                "exact": 12,
+                "ge_5bp": 1,
+                "mean_signed_bp": 0.2134,
+                "median_abs_bp": 1.5266,
+                "n": 55,
+                "within_cent": 23
+              }
+            },
+            "7eb452672": {
+              "after_quote_cut": {
+                "exact": 64,
+                "ge_5bp": 110,
+                "mean_signed_bp": -0.1601,
+                "median_abs_bp": 1.8797,
+                "n": 571,
+                "within_cent": 210
+              },
+              "before_threshold_change": {
+                "exact": 9,
+                "ge_5bp": 235,
+                "mean_signed_bp": 0.3583,
+                "median_abs_bp": 9.6905,
+                "n": 329,
+                "within_cent": 29
+              },
+              "from_threshold_change": {
+                "exact": 64,
+                "ge_5bp": 161,
+                "mean_signed_bp": -1.0616,
+                "median_abs_bp": 2.255,
+                "n": 623,
+                "within_cent": 211
+              },
+              "month_end": {
+                "exact": 3,
+                "ge_5bp": 23,
+                "mean_signed_bp": -0.9817,
+                "median_abs_bp": 5.4465,
+                "n": 42,
+                "within_cent": 6
+              },
+              "other_days": {
+                "exact": 70,
+                "ge_5bp": 373,
+                "mean_signed_bp": -0.5519,
+                "median_abs_bp": 3.5474,
+                "n": 910,
+                "within_cent": 234
+              },
+              "through_quote_cut": {
+                "exact": 9,
+                "ge_5bp": 286,
+                "mean_signed_bp": -1.1866,
+                "median_abs_bp": 10.9512,
+                "n": 381,
+                "within_cent": 30
+              },
+              "year_2007": {
+                "exact": 4,
+                "ge_5bp": 124,
+                "mean_signed_bp": 0.2483,
+                "median_abs_bp": 9.2318,
+                "n": 178,
+                "within_cent": 14
+              },
+              "year_2008": {
+                "exact": 5,
+                "ge_5bp": 179,
+                "mean_signed_bp": -2.8736,
+                "median_abs_bp": 14.6023,
+                "n": 224,
+                "within_cent": 16
+              },
+              "year_2009": {
+                "exact": 21,
+                "ge_5bp": 74,
+                "mean_signed_bp": -0.0171,
+                "median_abs_bp": 2.7307,
+                "n": 247,
+                "within_cent": 80
+              },
+              "year_2010": {
+                "exact": 30,
+                "ge_5bp": 18,
+                "mean_signed_bp": 0.2202,
+                "median_abs_bp": 1.7233,
+                "n": 248,
+                "within_cent": 104
+              },
+              "year_2011": {
+                "exact": 13,
+                "ge_5bp": 1,
+                "mean_signed_bp": 0.1016,
+                "median_abs_bp": 1.5152,
+                "n": 55,
+                "within_cent": 26
+              }
+            },
+            "c0e9d99df": {
+              "after_quote_cut": {
+                "exact": 402,
+                "ge_5bp": 59,
+                "mean_signed_bp": 0.468,
+                "median_abs_bp": 0.0,
+                "n": 571,
+                "within_cent": 435
+              },
+              "before_threshold_change": {
+                "exact": 2,
+                "ge_5bp": 237,
+                "mean_signed_bp": 0.3645,
+                "median_abs_bp": 9.3223,
+                "n": 329,
+                "within_cent": 19
+              },
+              "from_threshold_change": {
+                "exact": 402,
+                "ge_5bp": 109,
+                "mean_signed_bp": -0.4013,
+                "median_abs_bp": 0.0,
+                "n": 623,
+                "within_cent": 437
+              },
+              "month_end": {
+                "exact": 17,
+                "ge_5bp": 16,
+                "mean_signed_bp": 0.5348,
+                "median_abs_bp": 1.8236,
+                "n": 42,
+                "within_cent": 19
+              },
+              "other_days": {
+                "exact": 387,
+                "ge_5bp": 330,
+                "mean_signed_bp": -0.1676,
+                "median_abs_bp": 1.5257,
+                "n": 910,
+                "within_cent": 437
+              },
+              "through_quote_cut": {
+                "exact": 2,
+                "ge_5bp": 287,
+                "mean_signed_bp": -1.0429,
+                "median_abs_bp": 10.6277,
+                "n": 381,
+                "within_cent": 21
+              },
+              "year_2007": {
+                "exact": 2,
+                "ge_5bp": 125,
+                "mean_signed_bp": 0.2701,
+                "median_abs_bp": 8.712,
+                "n": 178,
+                "within_cent": 8
+              },
+              "year_2008": {
+                "exact": 1,
+                "ge_5bp": 181,
+                "mean_signed_bp": -2.4034,
+                "median_abs_bp": 13.8505,
+                "n": 224,
+                "within_cent": 14
+              },
+              "year_2009": {
+                "exact": 175,
+                "ge_5bp": 34,
+                "mean_signed_bp": 1.2159,
+                "median_abs_bp": 0.0,
+                "n": 247,
+                "within_cent": 187
+              },
+              "year_2010": {
+                "exact": 184,
+                "ge_5bp": 6,
+                "mean_signed_bp": 0.263,
+                "median_abs_bp": 0.0,
+                "n": 248,
+                "within_cent": 202
+              },
+              "year_2011": {
+                "exact": 42,
+                "ge_5bp": 0,
+                "mean_signed_bp": -0.0975,
+                "median_abs_bp": 0.0,
+                "n": 55,
+                "within_cent": 45
+              }
+            },
+            "pinned": {
+              "after_quote_cut": {
+                "exact": 514,
+                "ge_5bp": 49,
+                "mean_signed_bp": 0.3298,
+                "median_abs_bp": 0.0,
+                "n": 571,
+                "within_cent": 516
+              },
+              "before_threshold_change": {
+                "exact": 11,
+                "ge_5bp": 238,
+                "mean_signed_bp": 0.3144,
+                "median_abs_bp": 9.3215,
+                "n": 329,
+                "within_cent": 26
+              },
+              "from_threshold_change": {
+                "exact": 514,
+                "ge_5bp": 100,
+                "mean_signed_bp": -0.5893,
+                "median_abs_bp": 0.0,
+                "n": 623,
+                "within_cent": 517
+              },
+              "month_end": {
+                "exact": 25,
+                "ge_5bp": 12,
+                "mean_signed_bp": 0.1025,
+                "median_abs_bp": 0.0,
+                "n": 42,
+                "within_cent": 26
+              },
+              "other_days": {
+                "exact": 500,
+                "ge_5bp": 326,
+                "mean_signed_bp": -0.2945,
+                "median_abs_bp": 0.0,
+                "n": 910,
+                "within_cent": 517
+              },
+              "through_quote_cut": {
+                "exact": 11,
+                "ge_5bp": 289,
+                "mean_signed_bp": -1.1863,
+                "median_abs_bp": 10.9543,
+                "n": 381,
+                "within_cent": 27
+              },
+              "year_2007": {
+                "exact": 6,
+                "ge_5bp": 123,
+                "mean_signed_bp": 0.1312,
+                "median_abs_bp": 9.0791,
+                "n": 178,
+                "within_cent": 13
+              },
+              "year_2008": {
+                "exact": 6,
+                "ge_5bp": 184,
+                "mean_signed_bp": -2.5207,
+                "median_abs_bp": 14.4337,
+                "n": 224,
+                "within_cent": 15
+              },
+              "year_2009": {
+                "exact": 213,
+                "ge_5bp": 29,
+                "mean_signed_bp": 1.1385,
+                "median_abs_bp": 0.0,
+                "n": 247,
+                "within_cent": 214
+              },
+              "year_2010": {
+                "exact": 245,
+                "ge_5bp": 2,
+                "mean_signed_bp": -0.0147,
+                "median_abs_bp": 0.0,
+                "n": 248,
+                "within_cent": 246
+              },
+              "year_2011": {
+                "exact": 55,
+                "ge_5bp": 0,
+                "mean_signed_bp": 0.0,
+                "median_abs_bp": 0.0,
+                "n": 55,
+                "within_cent": 55
+              }
+            }
+          },
+          "difference": "CNS minus sample, relative to the pinned close",
+          "plan_sha256": "b34154999eeb06fdfbb3a81dad533718a7d1035321654febe0ddd61409f2870b"
+        }
+      },
+      "daily": {
+        "aapl": {
+          "distinct_zips": 5,
+          "files": {
+            "336caf985": {
+              "extras": 0,
+              "first": "2007-01-03",
+              "gap_sessions": 1063,
+              "invalid_or_duplicate": 0,
+              "last": "2020-02-03",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 3294,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2008-01-22",
+                  "ge_5bp": 324,
+                  "gt_1c": 1617,
+                  "largest_abs_bp": 119.5066
+                },
+                "different": {
+                  "close": 2424,
+                  "high": 117,
+                  "low": 148,
+                  "open": 2932,
+                  "volume": 3152
+                },
+                "open": {
+                  "first_max_date": "2008-09-19",
+                  "ge_5bp": 1105,
+                  "gt_1c": 2603,
+                  "largest_abs_bp": 138.5042
+                },
+                "overlap": 3294
+              }
+            },
+            "499248fe1": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 331,
+                  "either_ge_5bp": 1321,
+                  "incomplete": 2,
+                  "open_ge_5bp": 1113,
+                  "pairs": 5076
+                },
+                "month": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 34,
+                  "either_ge_5bp": 75,
+                  "incomplete": 1,
+                  "open_ge_5bp": 46,
+                  "pairs": 242
+                },
+                "week": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 88,
+                  "either_ge_5bp": 288,
+                  "incomplete": 1,
+                  "open_ge_5bp": 230,
+                  "pairs": 1053
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "2008-09-19": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    138.5042,
+                    0.0,
+                    0.0,
+                    -9.2257,
+                    -258.682
+                  ]
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    1.3819,
+                    0.0,
+                    0.0,
+                    -0.696,
+                    -366.9403
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2020-03-09",
+              "missing_inside": 1,
+              "other_missing": 1,
+              "other_missing_first_five": [
+                "2020-01-31"
+              ],
+              "valid_sessions": 5580,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2008-01-22",
+                  "ge_5bp": 331,
+                  "gt_1c": 1629,
+                  "largest_abs_bp": 119.5066
+                },
+                "different": {
+                  "close": 2450,
+                  "high": 142,
+                  "low": 168,
+                  "open": 2955,
+                  "volume": 3497
+                },
+                "open": {
+                  "first_max_date": "2008-09-19",
+                  "ge_5bp": 1114,
+                  "gt_1c": 2625,
+                  "largest_abs_bp": 138.5042
+                },
+                "overlap": 5580
+              }
+            },
+            "5361f87dd": {
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2021-03-31",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 5849,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "different": {
+                  "close": 0,
+                  "high": 0,
+                  "low": 0,
+                  "open": 0,
+                  "volume": 0
+                },
+                "open": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "overlap": 5849
+              }
+            },
+            "7eb452672": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 295,
+                  "either_ge_5bp": 1196,
+                  "incomplete": 2,
+                  "open_ge_5bp": 1015,
+                  "pairs": 4654
+                },
+                "month": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 27,
+                  "either_ge_5bp": 68,
+                  "incomplete": 0,
+                  "open_ge_5bp": 43,
+                  "pairs": 222
+                },
+                "week": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 87,
+                  "either_ge_5bp": 272,
+                  "incomplete": 0,
+                  "open_ge_5bp": 217,
+                  "pairs": 965
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    -7627.8333
+                  ]
+                },
+                "2008-09-19": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    138.5042,
+                    0.0,
+                    0.0,
+                    -9.2257,
+                    -2469.6918
+                  ]
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -16.5826,
+                    68.2194,
+                    62.5527,
+                    149.6381,
+                    -5913.1106
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2018-07-03",
+              "missing_inside": 1,
+              "other_missing": 1,
+              "other_missing_first_five": [
+                "2018-02-14"
+              ],
+              "valid_sessions": 5158,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2017-06-29",
+                  "ge_5bp": 298,
+                  "gt_1c": 1416,
+                  "largest_abs_bp": 149.6381
+                },
+                "different": {
+                  "close": 2147,
+                  "high": 501,
+                  "low": 537,
+                  "open": 2623,
+                  "volume": 5150
+                },
+                "open": {
+                  "first_max_date": "2000-10-23",
+                  "ge_5bp": 1015,
+                  "gt_1c": 2326,
+                  "largest_abs_bp": 256.4103
+                },
+                "overlap": 5158
+              }
+            },
+            "8cd8d206c": {
+              "same_zip_as": "7eb452672"
+            },
+            "c3bce51b5": {
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2015-11-13",
+              "missing_inside": 4,
+              "other_missing": 4,
+              "other_missing_first_five": [
+                "2014-08-14",
+                "2014-10-23",
+                "2014-10-28",
+                "2014-11-24"
+              ],
+              "valid_sessions": 4493,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2002-06-25",
+                  "ge_5bp": 803,
+                  "gt_1c": 1386,
+                  "largest_abs_bp": 100.1768
+                },
+                "different": {
+                  "close": 1900,
+                  "high": 427,
+                  "low": 450,
+                  "open": 2053,
+                  "volume": 4492
+                },
+                "open": {
+                  "first_max_date": "2000-10-23",
+                  "ge_5bp": 764,
+                  "gt_1c": 1841,
+                  "largest_abs_bp": 256.4103
+                },
+                "overlap": 4493
+              }
+            },
+            "d4bec86df": {
+              "same_zip_as": "499248fe1"
+            }
+          },
+          "revisions": 7
+        },
+        "qqq": {
+          "distinct_zips": 5,
+          "files": {
+            "336caf985": {
+              "extras": 0,
+              "first": "2011-03-23",
+              "gap_reference_dates_present": 0,
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2020-02-03",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 2231,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2018-10-29",
+                  "ge_5bp": 132,
+                  "gt_1c": 937,
+                  "largest_abs_bp": 30.019
+                },
+                "different": {
+                  "close": 1702,
+                  "high": 41,
+                  "low": 16,
+                  "open": 1807,
+                  "volume": 2165
+                },
+                "open": {
+                  "first_max_date": "2016-04-14",
+                  "ge_5bp": 115,
+                  "gt_1c": 1150,
+                  "largest_abs_bp": 83.8367
+                },
+                "overlap": 2231
+              }
+            },
+            "499248fe1": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 1589,
+                  "close_ge_5bp": 134,
+                  "either_ge_5bp": 242,
+                  "incomplete": 1591,
+                  "open_ge_5bp": 122,
+                  "pairs": 5076
+                },
+                "month": {
+                  "both_incomplete": 76,
+                  "close_ge_5bp": 15,
+                  "either_ge_5bp": 18,
+                  "incomplete": 77,
+                  "open_ge_5bp": 5,
+                  "pairs": 242
+                },
+                "week": {
+                  "both_incomplete": 329,
+                  "close_ge_5bp": 36,
+                  "either_ge_5bp": 54,
+                  "incomplete": 330,
+                  "open_ge_5bp": 21,
+                  "pairs": 1053
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "2008-09-19": {
+                  "pinned_available": false,
+                  "prior_available": false
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -2.8686,
+                    0.0,
+                    0.0,
+                    -0.7268,
+                    -41.2554
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1999-03-10",
+              "gap_reference_dates_present": 0,
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2020-03-09",
+              "missing_inside": 1589,
+              "other_missing": 1,
+              "other_missing_first_five": [
+                "2020-01-31"
+              ],
+              "valid_sessions": 3695,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2020-02-28",
+                  "ge_5bp": 134,
+                  "gt_1c": 955,
+                  "largest_abs_bp": 42.2741
+                },
+                "different": {
+                  "close": 1724,
+                  "high": 56,
+                  "low": 34,
+                  "open": 1830,
+                  "volume": 3079
+                },
+                "open": {
+                  "first_max_date": "1999-06-24",
+                  "ge_5bp": 123,
+                  "gt_1c": 1171,
+                  "largest_abs_bp": 89.5335
+                },
+                "overlap": 3695
+              }
+            },
+            "5361f87dd": {
+              "extras": 0,
+              "first": "1999-03-10",
+              "gap_reference_dates_present": 0,
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2021-03-31",
+              "missing_inside": 1588,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 3964,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "different": {
+                  "close": 0,
+                  "high": 0,
+                  "low": 0,
+                  "open": 0,
+                  "volume": 0
+                },
+                "open": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "overlap": 3964
+              }
+            },
+            "7eb452672": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 1589,
+                  "close_ge_5bp": 88,
+                  "either_ge_5bp": 188,
+                  "incomplete": 1593,
+                  "open_ge_5bp": 108,
+                  "pairs": 4654
+                },
+                "month": {
+                  "both_incomplete": 76,
+                  "close_ge_5bp": 14,
+                  "either_ge_5bp": 17,
+                  "incomplete": 76,
+                  "open_ge_5bp": 4,
+                  "pairs": 222
+                },
+                "week": {
+                  "both_incomplete": 329,
+                  "close_ge_5bp": 26,
+                  "either_ge_5bp": 42,
+                  "incomplete": 330,
+                  "open_ge_5bp": 18,
+                  "pairs": 965
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    -371.2175
+                  ]
+                },
+                "2008-09-19": {
+                  "pinned_available": false,
+                  "prior_available": false
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -64.5439,
+                    50.2008,
+                    109.3578,
+                    175.8849,
+                    -5773.254
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1999-03-10",
+              "gap_reference_dates_present": 0,
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2018-07-03",
+              "missing_inside": 1590,
+              "other_missing": 2,
+              "other_missing_first_five": [
+                "2015-11-27",
+                "2018-02-14"
+              ],
+              "valid_sessions": 3272,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2017-06-29",
+                  "ge_5bp": 90,
+                  "gt_1c": 665,
+                  "largest_abs_bp": 175.8849
+                },
+                "different": {
+                  "close": 1363,
+                  "high": 627,
+                  "low": 689,
+                  "open": 1545,
+                  "volume": 3269
+                },
+                "open": {
+                  "first_max_date": "2016-04-14",
+                  "ge_5bp": 109,
+                  "gt_1c": 881,
+                  "largest_abs_bp": 83.8367
+                },
+                "overlap": 3272
+              }
+            },
+            "8cd8d206c": {
+              "same_zip_as": "7eb452672"
+            },
+            "c3bce51b5": {
+              "extras": 0,
+              "first": "1999-03-10",
+              "gap_reference_dates_present": 0,
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2015-11-13",
+              "missing_inside": 1592,
+              "other_missing": 4,
+              "other_missing_first_five": [
+                "2014-08-14",
+                "2014-10-23",
+                "2014-10-28",
+                "2014-11-24"
+              ],
+              "valid_sessions": 2608,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2001-01-02",
+                  "ge_5bp": 307,
+                  "gt_1c": 446,
+                  "largest_abs_bp": 52.6019
+                },
+                "different": {
+                  "close": 931,
+                  "high": 553,
+                  "low": 629,
+                  "open": 999,
+                  "volume": 2605
+                },
+                "open": {
+                  "first_max_date": "1999-10-07",
+                  "ge_5bp": 79,
+                  "gt_1c": 497,
+                  "largest_abs_bp": 14.9383
+                },
+                "overlap": 2608
+              }
+            },
+            "d4bec86df": {
+              "same_zip_as": "499248fe1"
+            }
+          },
+          "revisions": 7
+        },
+        "spy": {
+          "distinct_zips": 7,
+          "files": {
+            "2b0fd2e60": {
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2021-03-31",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 5849,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "different": {
+                  "close": 0,
+                  "high": 0,
+                  "low": 0,
+                  "open": 0,
+                  "volume": 0
+                },
+                "open": {
+                  "first_max_date": null,
+                  "ge_5bp": 0,
+                  "gt_1c": 0,
+                  "largest_abs_bp": 0.0
+                },
+                "overlap": 5849
+              }
+            },
+            "336caf985": {
+              "extras": 0,
+              "first": "2007-01-03",
+              "gap_sessions": 1063,
+              "invalid_or_duplicate": 0,
+              "last": "2020-02-03",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 3294,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2008-11-13",
+                  "ge_5bp": 212,
+                  "gt_1c": 2016,
+                  "largest_abs_bp": 48.3251
+                },
+                "different": {
+                  "close": 2598,
+                  "high": 85,
+                  "low": 40,
+                  "open": 2597,
+                  "volume": 3229
+                },
+                "open": {
+                  "first_max_date": "2008-09-19",
+                  "ge_5bp": 133,
+                  "gt_1c": 1863,
+                  "largest_abs_bp": 53.2915
+                },
+                "overlap": 3294
+              }
+            },
+            "499248fe1": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 215,
+                  "either_ge_5bp": 304,
+                  "incomplete": 2,
+                  "open_ge_5bp": 135,
+                  "pairs": 5076
+                },
+                "month": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 33,
+                  "either_ge_5bp": 37,
+                  "incomplete": 1,
+                  "open_ge_5bp": 11,
+                  "pairs": 242
+                },
+                "week": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 58,
+                  "either_ge_5bp": 74,
+                  "incomplete": 1,
+                  "open_ge_5bp": 28,
+                  "pairs": 1053
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "2008-09-19": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -53.2915,
+                    0.0,
+                    0.0,
+                    -0.7997,
+                    18.881
+                  ]
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    1.6419,
+                    0.0,
+                    0.0,
+                    1.6573,
+                    -224.781
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2020-03-09",
+              "missing_inside": 1,
+              "other_missing": 1,
+              "other_missing_first_five": [
+                "2020-01-31"
+              ],
+              "valid_sessions": 5580,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2008-11-13",
+                  "ge_5bp": 216,
+                  "gt_1c": 2053,
+                  "largest_abs_bp": 48.3251
+                },
+                "different": {
+                  "close": 2664,
+                  "high": 186,
+                  "low": 159,
+                  "open": 2618,
+                  "volume": 4502
+                },
+                "open": {
+                  "first_max_date": "2008-09-19",
+                  "ge_5bp": 135,
+                  "gt_1c": 1880,
+                  "largest_abs_bp": 53.2915
+                },
+                "overlap": 5580
+              }
+            },
+            "5a810690b": {
+              "extras": 0,
+              "first": "2013-01-02",
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2013-12-31",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 252,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2013-06-28",
+                  "ge_5bp": 26,
+                  "gt_1c": 142,
+                  "largest_abs_bp": 25.6234
+                },
+                "different": {
+                  "close": 195,
+                  "high": 115,
+                  "low": 101,
+                  "open": 225,
+                  "volume": 252
+                },
+                "open": {
+                  "first_max_date": "2013-01-02",
+                  "ge_5bp": 3,
+                  "gt_1c": 142,
+                  "largest_abs_bp": 11.7015
+                },
+                "overlap": 252
+              }
+            },
+            "7eb452672": {
+              "calendar_pairs": {
+                "day": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 219,
+                  "either_ge_5bp": 319,
+                  "incomplete": 0,
+                  "open_ge_5bp": 145,
+                  "pairs": 4654
+                },
+                "month": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 34,
+                  "either_ge_5bp": 38,
+                  "incomplete": 0,
+                  "open_ge_5bp": 11,
+                  "pairs": 222
+                },
+                "week": {
+                  "both_incomplete": 0,
+                  "close_ge_5bp": 64,
+                  "either_ge_5bp": 81,
+                  "incomplete": 0,
+                  "open_ge_5bp": 28,
+                  "pairs": 965
+                }
+              },
+              "examples": {
+                "2000-12-18": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    1897.2973,
+                    0.0,
+                    1871.1712,
+                    0.0,
+                    -103.3869
+                  ]
+                },
+                "2008-09-19": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -53.2915,
+                    0.7813,
+                    0.0,
+                    -0.7997,
+                    -3220.7931
+                  ]
+                },
+                "2017-06-29": {
+                  "adjacent_pin_equal_ohlc": [],
+                  "older_minus_pin_bp": [
+                    -45.9732,
+                    -0.4103,
+                    94.5991,
+                    87.4249,
+                    -5932.984
+                  ]
+                },
+                "2020-01-31": {
+                  "pinned_available": true,
+                  "prior_available": false
+                }
+              },
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2018-07-03",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 5159,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2017-06-29",
+                  "ge_5bp": 222,
+                  "gt_1c": 1734,
+                  "largest_abs_bp": 87.4249
+                },
+                "different": {
+                  "close": 2384,
+                  "high": 930,
+                  "low": 1005,
+                  "open": 2465,
+                  "volume": 5137
+                },
+                "open": {
+                  "first_max_date": "2000-12-18",
+                  "ge_5bp": 146,
+                  "gt_1c": 1726,
+                  "largest_abs_bp": 1897.2973
+                },
+                "overlap": 5159
+              }
+            },
+            "8cd8d206c": {
+              "same_zip_as": "7eb452672"
+            },
+            "c087dd499": {
+              "extras": 0,
+              "first": "2013-10-01",
+              "gap_sessions": 0,
+              "invalid_or_duplicate": 0,
+              "last": "2013-10-31",
+              "missing_inside": 0,
+              "other_missing": 0,
+              "other_missing_first_five": [],
+              "valid_sessions": 23,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "2013-10-14",
+                  "ge_5bp": 0,
+                  "gt_1c": 7,
+                  "largest_abs_bp": 4.6773
+                },
+                "different": {
+                  "close": 11,
+                  "high": 3,
+                  "low": 2,
+                  "open": 19,
+                  "volume": 23
+                },
+                "open": {
+                  "first_max_date": "2013-10-08",
+                  "ge_5bp": 0,
+                  "gt_1c": 10,
+                  "largest_abs_bp": 2.986
+                },
+                "overlap": 23
+              }
+            },
+            "c0e9d99df": {
+              "extras": 0,
+              "first": "1998-01-02",
+              "gap_sessions": 1588,
+              "invalid_or_duplicate": 0,
+              "last": "2015-07-15",
+              "missing_inside": 4,
+              "other_missing": 4,
+              "other_missing_first_five": [
+                "2014-08-14",
+                "2014-10-23",
+                "2014-10-28",
+                "2014-11-24"
+              ],
+              "valid_sessions": 4407,
+              "vs_pin": {
+                "close": {
+                  "first_max_date": "1999-06-04",
+                  "ge_5bp": 129,
+                  "gt_1c": 865,
+                  "largest_abs_bp": 87.1608
+                },
+                "different": {
+                  "close": 1481,
+                  "high": 771,
+                  "low": 830,
+                  "open": 1798,
+                  "volume": 4389
+                },
+                "open": {
+                  "first_max_date": "2000-12-18",
+                  "ge_5bp": 137,
+                  "gt_1c": 1237,
+                  "largest_abs_bp": 1897.2973
+                },
+                "overlap": 4407
+              }
+            },
+            "d4bec86df": {
+              "same_zip_as": "499248fe1"
+            }
+          },
+          "revisions": 9
+        }
+      },
+      "factors": {
+        "sample_factor_5361f87dd": {
+          "equal_to_pinned_price": 24,
+          "gap_transitions": 24,
+          "same_dates": 24,
+          "with_reference_price": 24
+        },
+        "sample_factor_57affafdc": {
+          "equal_to_pinned_price": 12,
+          "gap_transitions": 24,
+          "same_dates": 24,
+          "with_reference_price": 24
+        },
+        "sample_factor_8402b6f01": {
+          "equal_to_pinned_price": 0,
+          "gap_transitions": 24,
+          "same_dates": 24,
+          "with_reference_price": 0
+        },
+        "sample_factor_c3bce51b5": {
+          "equal_to_pinned_price": 0,
+          "gap_transitions": 24,
+          "same_dates": 24,
+          "with_reference_price": 0
+        }
+      },
+      "followup_sha256": "c3a4f50f8fa96a2bc54b3986274893febf1f88d76d897fb3a8c1deb2164d30e8",
+      "maps": {
+        "sample_map_765f2cab3": {
+          "same_through_dates": true,
+          "venue_column": true
+        },
+        "sample_map_c3bce51b5": {
+          "same_through_dates": true,
+          "venue_column": false
+        }
+      },
+      "plan_sha256": "2a83f6c0c085ba13b5ffaca66f9794ad0d34a860a71913400e355d961326c170"
+    },
     "country_funds": {
       "fee_floor_scale": {
         "aud_500_usd": "339.20",
@@ -12149,6 +13945,354 @@
       "sha256": "6136774509dedb58d2ae0dca8b6a82a438c294b72b1728297bb3c8e6d4fbc2bd",
       "url": "https://www.sec.gov/Archives/edgar/data/36405/000175272420043566/0001752724-20-043566-index.html"
     },
+    "old_2005q1": {
+      "bytes": 3275688,
+      "retrieved_utc": "2026-12-31T00:42:46+00:00",
+      "sha256": "be1cfab10802554d98f46845c2bb5c3e76d02cce26c0ca88053651082935c206",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2005q1.zip"
+    },
+    "old_2005q2": {
+      "bytes": 3250448,
+      "retrieved_utc": "2026-12-31T00:42:49+00:00",
+      "sha256": "628da8aec42a7d56d17d13de8c17e88eb5bfd7b824daef05303620ef50360dd9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2005q2.zip"
+    },
+    "old_2005q3": {
+      "bytes": 3267640,
+      "retrieved_utc": "2026-12-31T00:42:52+00:00",
+      "sha256": "d5f5ed6d14db41b67ed720841ae38324d214c214fa820da4fbd2a56f285b69af",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2005q3.zip"
+    },
+    "old_2005q4": {
+      "bytes": 3083054,
+      "retrieved_utc": "2026-12-31T00:42:54+00:00",
+      "sha256": "2e62ba4cc86de6b8107c10825683ac855a0bfd4e09377981e9bb503fe6ee9e87",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2005q4.zip"
+    },
+    "old_2006q1": {
+      "bytes": 3423675,
+      "retrieved_utc": "2026-12-31T00:42:57+00:00",
+      "sha256": "1c29ce603d0b210eab2dca18d0f1123bfde4a3dabf1961028d15a8460aae4600",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2006q1.zip"
+    },
+    "old_2006q2": {
+      "bytes": 3733331,
+      "retrieved_utc": "2026-12-31T00:43:01+00:00",
+      "sha256": "7a27ac932fef4d99ca970273cf1cca2161fc568f4cb0b3f8afb852c7b26da2c6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2006q2.zip"
+    },
+    "old_2006q3": {
+      "bytes": 3354418,
+      "retrieved_utc": "2026-12-31T00:43:03+00:00",
+      "sha256": "ce515b2a8cad4a970e891d4bbfb7f4482d63420bf2f6730e447e6433e9285345",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2006q3.zip"
+    },
+    "old_2006q4": {
+      "bytes": 3444461,
+      "retrieved_utc": "2026-12-31T00:43:06+00:00",
+      "sha256": "2a8e2173842c5f2c3f80907c288caddc47d47febe36021a8e1dfcd70f1117394",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2006q4.zip"
+    },
+    "old_2007q1": {
+      "bytes": 3599191,
+      "retrieved_utc": "2026-12-31T00:43:09+00:00",
+      "sha256": "16350c80876cfb3bf650b734b3260b81ca17c001823b7581e0e403cefa6e211c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2007q1.zip"
+    },
+    "old_2007q2": {
+      "bytes": 4534080,
+      "retrieved_utc": "2026-12-31T00:43:12+00:00",
+      "sha256": "111dd826f3e8acfca5dbd8eed8ac283bd5b89b93d194f3786c9399183e3a7ec4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2007q2.zip"
+    },
+    "old_2007q3": {
+      "bytes": 4722604,
+      "retrieved_utc": "2026-12-31T00:43:16+00:00",
+      "sha256": "d7acf1e6da6e67a89da4a26a81f73c21b8f343833c0911f749a40a4d9e8d0b0c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2007q3.zip"
+    },
+    "old_2007q4": {
+      "bytes": 4597457,
+      "retrieved_utc": "2026-12-31T00:43:19+00:00",
+      "sha256": "4090276c26c51abf4c66a3cc866151531095e2a8d8c2513fd412952163f380fd",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2007q4.zip"
+    },
+    "old_2008q1": {
+      "bytes": 4847155,
+      "retrieved_utc": "2026-12-31T00:43:23+00:00",
+      "sha256": "88f354100bad6daf062233695ca56cff51f83b0094547279d1be92daa01529ed",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2008q1.zip"
+    },
+    "old_2008q2": {
+      "bytes": 5093848,
+      "retrieved_utc": "2026-12-31T00:43:26+00:00",
+      "sha256": "1168ca47414f184a509854b962b06a7bd45b4acfb70fb88abe9a2a6d0ccf13fc",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2008q2.zip"
+    },
+    "old_2008q3": {
+      "bytes": 5901160,
+      "retrieved_utc": "2026-12-31T00:43:30+00:00",
+      "sha256": "fbe86dd071674b90d0ca148217e1dcf1ebf5023eca73aee2a1480c614fdf11ea",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2008q3.zip"
+    },
+    "old_2008q4": {
+      "bytes": 5667652,
+      "retrieved_utc": "2026-12-31T00:43:33+00:00",
+      "sha256": "c3ba6e3ed028f508d41b2488162a6b6ae619f762b2209ff57dc80e0b946f9b33",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2008q4.zip"
+    },
+    "old_200907a": {
+      "bytes": 1330592,
+      "retrieved_utc": "2026-12-31T00:43:42+00:00",
+      "sha256": "e36ddd8d84a0bb4225f45d30aeab7fadcb0cc1d19437e65fa34a95bcb17080c0",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200907a.zip"
+    },
+    "old_200907b": {
+      "bytes": 1884029,
+      "retrieved_utc": "2026-12-31T00:43:44+00:00",
+      "sha256": "a4365e01890f2f756e0604df06475e59f962745e582c23443c91be3333139de3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200907b.zip"
+    },
+    "old_200908a": {
+      "bytes": 1479127,
+      "retrieved_utc": "2026-12-31T00:43:46+00:00",
+      "sha256": "14a31f2607096ff423c7791b87a688777359e23f81cbbae366b6bc48b4458bb9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200908a.zip"
+    },
+    "old_200908b": {
+      "bytes": 1600145,
+      "retrieved_utc": "2026-12-31T00:43:49+00:00",
+      "sha256": "0035bbf1b173884c7e5cfc4ae426d8c06363835d4641e20221b0ae130dfaa1a4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200908b.zip"
+    },
+    "old_200909a": {
+      "bytes": 1316041,
+      "retrieved_utc": "2026-12-31T00:43:50+00:00",
+      "sha256": "88466259bd1ebe641fa5c118fdfbf25e8bc726b0208e997c092fe193ea5ae9ec",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200909a.zip"
+    },
+    "old_200909b": {
+      "bytes": 1832256,
+      "retrieved_utc": "2026-12-31T00:43:52+00:00",
+      "sha256": "6bf1e201cfefad96c514181a270ef2a9041d702ff4b02dd398e994d784235aa7",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200909b.zip"
+    },
+    "old_200910a": {
+      "bytes": 1368740,
+      "retrieved_utc": "2026-12-31T00:43:54+00:00",
+      "sha256": "760d062e02b4d6de568f3dfd0204379067d38063eee4250b2e44d664707f580b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200910a.zip"
+    },
+    "old_200910b": {
+      "bytes": 1770236,
+      "retrieved_utc": "2026-12-31T00:43:57+00:00",
+      "sha256": "0f9e2fa6112e294ad9c69881764ff972b1589b6bc5404765e9dfc5f350bf6f5f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200910b.zip"
+    },
+    "old_200911a": {
+      "bytes": 1319474,
+      "retrieved_utc": "2026-12-31T00:43:58+00:00",
+      "sha256": "c7ee0f3fbaa376f795435c9c39336703fe757f313ecdc3124a23f568c44dcf39",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200911a.zip"
+    },
+    "old_200911b": {
+      "bytes": 1451810,
+      "retrieved_utc": "2026-12-31T00:44:00+00:00",
+      "sha256": "922fc054ef3d521b7e71fb527d7ee6fc940d5570486dfb8fb821572a145eb171",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200911b.zip"
+    },
+    "old_200912a": {
+      "bytes": 1470771,
+      "retrieved_utc": "2026-12-31T00:44:02+00:00",
+      "sha256": "650ac6f2b7ac5b4eb6d63cfe23343e942cec97e6799320df7fdaa18241be7fae",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200912a.zip"
+    },
+    "old_200912b": {
+      "bytes": 1772676,
+      "retrieved_utc": "2026-12-31T00:44:04+00:00",
+      "sha256": "b9620b707ee4d6681c866aea3b9e1e05ac8f6b20c4730a9721a9c6807bbd6533",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails200912b.zip"
+    },
+    "old_2009q1": {
+      "bytes": 4801841,
+      "retrieved_utc": "2026-12-31T00:43:37+00:00",
+      "sha256": "b1b1df4a89eb19a772ffbeae2c7cff05989d7e36ca01d2960ad25d7459d28e26",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2009q1.zip"
+    },
+    "old_2009q2": {
+      "bytes": 5043605,
+      "retrieved_utc": "2026-12-31T00:43:41+00:00",
+      "sha256": "8ee7559fff3dfc1e51ccaa0971bc00b0f1afc066001a45ca71077b7623df7ed7",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsp_sec_fails_2009q2.zip"
+    },
+    "old_201001a": {
+      "bytes": 1337743,
+      "retrieved_utc": "2026-12-31T00:44:06+00:00",
+      "sha256": "05996df45ec7fe6317c5149d4ba2ecd51baf0f1dfc17d59e62b9fc96adb72bfd",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201001a.zip"
+    },
+    "old_201001b": {
+      "bytes": 1484356,
+      "retrieved_utc": "2026-12-31T00:44:08+00:00",
+      "sha256": "32dc995204558c916cfbcdfd52ec177cac2b42e20c5f88d574b0e549952ef11c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201001b.zip"
+    },
+    "old_201002a": {
+      "bytes": 1446375,
+      "retrieved_utc": "2026-12-31T00:44:10+00:00",
+      "sha256": "4fa47fc15575e4f952f7c9d7087a01d4478e5b32a7f5af9151cf59edc2711348",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201002a.zip"
+    },
+    "old_201002b": {
+      "bytes": 1416298,
+      "retrieved_utc": "2026-12-31T00:44:12+00:00",
+      "sha256": "2f5a3b146e6a5ee876e0dda7b2c0a2bd4729707f5e0b12d57f491d640e300c9b",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201002b.zip"
+    },
+    "old_201003a": {
+      "bytes": 1464746,
+      "retrieved_utc": "2026-12-31T00:44:14+00:00",
+      "sha256": "e7ceab5ade60c38b3acffd322793a28f3652ecc02c134dd0b695c7563f7eba61",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201003a.zip"
+    },
+    "old_201003b": {
+      "bytes": 1912070,
+      "retrieved_utc": "2026-12-31T00:44:16+00:00",
+      "sha256": "a22896bc520cbad3ca22c9c238872099ceea68c2ec20d5f0843fc8f4248ff83e",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201003b.zip"
+    },
+    "old_201004a": {
+      "bytes": 1332194,
+      "retrieved_utc": "2026-12-31T00:44:18+00:00",
+      "sha256": "0f26ecd03b620698032d2d578a30937f877c48dc78d3dfb31bd279c009d3ae36",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201004a.zip"
+    },
+    "old_201004b": {
+      "bytes": 1779082,
+      "retrieved_utc": "2026-12-31T00:44:20+00:00",
+      "sha256": "268b203ca4086d3a7052fe024ce1fd44ec4c08f170ee05de5515e6a5e3adf198",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201004b.zip"
+    },
+    "old_201005a": {
+      "bytes": 1512583,
+      "retrieved_utc": "2026-12-31T00:44:22+00:00",
+      "sha256": "014e76eee99871effb391487808f7abc0e66af857f5ea6c87eace98e91065052",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201005a.zip"
+    },
+    "old_201005b": {
+      "bytes": 1480543,
+      "retrieved_utc": "2026-12-31T00:44:24+00:00",
+      "sha256": "9c41e45eabefbfb3795a40b952e34af9821eb5740391d2e2e3068cb77c8cda19",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201005b.zip"
+    },
+    "old_201006a": {
+      "bytes": 1437362,
+      "retrieved_utc": "2026-12-31T00:44:26+00:00",
+      "sha256": "4133f72bc58cb12d399c9b194adb6665a4a955b08e6ca46a13b131f1eab7c96f",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201006a.zip"
+    },
+    "old_201006b": {
+      "bytes": 1746005,
+      "retrieved_utc": "2026-12-31T00:44:28+00:00",
+      "sha256": "3a68d4373675df0ccbd22216714229ed2dd568755bab0324621b346154097f27",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201006b.zip"
+    },
+    "old_201007a": {
+      "bytes": 1283901,
+      "retrieved_utc": "2026-12-31T00:44:30+00:00",
+      "sha256": "98a85d3cab9a1100d34fbf4288033b6727236d10ab4ac8475da1e3c2b7bf05a6",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201007a.zip"
+    },
+    "old_201007b": {
+      "bytes": 1713015,
+      "retrieved_utc": "2026-12-31T00:44:32+00:00",
+      "sha256": "dbf0c291af3adb0e9b9b845d835816310a9a816e01f75f623660c36f085c42ec",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201007b.zip"
+    },
+    "old_201008a": {
+      "bytes": 1424279,
+      "retrieved_utc": "2026-12-31T00:44:33+00:00",
+      "sha256": "78112f15d511f787fee93a9edabc4ccefa78143b92043dcde3b051d984232c7c",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201008a.zip"
+    },
+    "old_201008b": {
+      "bytes": 1697847,
+      "retrieved_utc": "2026-12-31T00:44:36+00:00",
+      "sha256": "a5a06cd40819e12d4dfd394b1babef33af6c08d3f7efd76b08a9d0c98c4f270d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201008b.zip"
+    },
+    "old_201009a": {
+      "bytes": 1308856,
+      "retrieved_utc": "2026-12-31T00:44:38+00:00",
+      "sha256": "9d887323d709715a13639f386d6d703ccd83f12ec94e955d5ace9255a014bf09",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201009a.zip"
+    },
+    "old_201009b": {
+      "bytes": 1743135,
+      "retrieved_utc": "2026-12-31T00:44:40+00:00",
+      "sha256": "3aaef6fa7d7c2ad67118f1bbb8a7915964651bc94dd23e77b7fffa284560ed20",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201009b.zip"
+    },
+    "old_201010a": {
+      "bytes": 1359352,
+      "retrieved_utc": "2026-12-31T00:44:42+00:00",
+      "sha256": "02d7413821b836c178222f51d98f94ad5f8625badd3e44d3bfd70e365d9853f4",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201010a.zip"
+    },
+    "old_201010b": {
+      "bytes": 1698134,
+      "retrieved_utc": "2026-12-31T00:44:44+00:00",
+      "sha256": "67a34111bdf1cb00dd1a98b4afebf0c0a888f3379e8087cbcde32b15f064dac9",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201010b.zip"
+    },
+    "old_201011a": {
+      "bytes": 1406670,
+      "retrieved_utc": "2026-12-31T00:44:46+00:00",
+      "sha256": "280b2dd9eaa3cf2cb728bb511167cb654002f4282bfcfb7cf1709aa5da568230",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201011a.zip"
+    },
+    "old_201011b": {
+      "bytes": 1649570,
+      "retrieved_utc": "2026-12-31T00:44:48+00:00",
+      "sha256": "d9d5a1a57f39af0ccbaa3f7d44e7e862d08a34b26ab61e3a8572eef170e090bb",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201011b.zip"
+    },
+    "old_201012a": {
+      "bytes": 1433509,
+      "retrieved_utc": "2026-12-31T00:44:50+00:00",
+      "sha256": "c4e2d28002e507432b58935f2837a52296be3d78fa64b302e976fc4088ae0e3a",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201012a.zip"
+    },
+    "old_201012b": {
+      "bytes": 1723897,
+      "retrieved_utc": "2026-12-31T00:44:52+00:00",
+      "sha256": "4409a84b9b35f4eb5ff3003ab3ae9fb4dc4641f2d858798df921b3636a74169d",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201012b.zip"
+    },
+    "old_201101a": {
+      "bytes": 1504503,
+      "retrieved_utc": "2026-12-31T00:44:54+00:00",
+      "sha256": "272fb0474834a0a3190175a25bd112e023d17c25669bd3df7a0d2e36352dbea3",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201101a.zip"
+    },
+    "old_201101b": {
+      "bytes": 1531901,
+      "retrieved_utc": "2026-12-31T00:44:56+00:00",
+      "sha256": "925fc3d43a24efd18e01c8310cedfc7a0e437974a3c9133d1dcde67c4ebffc1e",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201101b.zip"
+    },
+    "old_201102a": {
+      "bytes": 1552364,
+      "retrieved_utc": "2026-12-31T00:44:57+00:00",
+      "sha256": "5e00c3cd0713ef7d3feb7ea2205a03327eac7420642e1f4e1d19f95dc1e22a49",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201102a.zip"
+    },
+    "old_201102b": {
+      "bytes": 1361015,
+      "retrieved_utc": "2026-12-31T00:44:59+00:00",
+      "sha256": "09fcfb71c8f17b5bc3bcbffe68812d181e077de2db9f6952b0784b1b2a0a1780",
+      "url": "https://www.sec.gov/files/data/frequently-requested-foia-document-fails-deliver-data/cnsfails201102b.zip"
+    },
     "penney_8k": {
       "bytes": 39549,
       "retrieved_utc": "2026-12-30T20:15:21+00:00",
@@ -12839,6 +14983,180 @@
       "sha256": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
       "url": "https://raw.githubusercontent.com/QuantConnect/Lean/ea76fb1daa8687c7ea61be6a4dbef8e83d1b4827/Data/equity/usa/map_files/qqq.csv"
     },
+    "sample_aapl_336caf985": {
+      "bytes": 62502,
+      "retrieved_utc": "2026-12-31T00:42:39+00:00",
+      "sha256": "fd0d8761c52676fdd7c2f005a968e7099bd8415ab2a2bdd9142b5e3f4eed31df",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/336caf9856ac642cff2b333b8819d3c71a559d2a/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_499248fe1": {
+      "bytes": 98876,
+      "retrieved_utc": "2026-12-31T00:42:38+00:00",
+      "sha256": "df25e143f5b7101e2fb84153a80262ed32e38bb967c0555b9c251d49d2786d36",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/499248fe125a7f8b5e158723498b01a3a7ac818f/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_5361f87dd": {
+      "bytes": 104115,
+      "retrieved_utc": "2026-12-31T00:42:37+00:00",
+      "sha256": "a6f609711a1f550252f95a4edfaa5ac2c6dd75ca9a1fbbb417e853d1516831fe",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/5361f87dd168bc3bd1b796f560a7f9ed13974f97/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_7eb452672": {
+      "bytes": 90416,
+      "retrieved_utc": "2026-12-31T00:42:39+00:00",
+      "sha256": "7b4185b9460191489f9ff9a9cc8363019aac4fe4652cbf4aef87353e3ae4964a",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/7eb452672459e2899ecf3eba346d9f1a6c998798/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_8cd8d206c": {
+      "bytes": 90416,
+      "retrieved_utc": "2026-12-31T00:42:38+00:00",
+      "sha256": "7b4185b9460191489f9ff9a9cc8363019aac4fe4652cbf4aef87353e3ae4964a",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/8cd8d206cafeb252f79985b3b2199eb50d8ee8a2/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_c3bce51b5": {
+      "bytes": 78708,
+      "retrieved_utc": "2026-12-31T00:42:40+00:00",
+      "sha256": "f905901bb8943111394e0ccaf5f146b3f951606f765b77a7e9813af963724164",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c3bce51b5ee9040e0a61360f5c26e360450ae0c6/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_aapl_d4bec86df": {
+      "bytes": 98876,
+      "retrieved_utc": "2026-12-31T00:42:38+00:00",
+      "sha256": "df25e143f5b7101e2fb84153a80262ed32e38bb967c0555b9c251d49d2786d36",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/d4bec86df03f4237216759f045275706c5615858/Data/equity/usa/daily/aapl.zip"
+    },
+    "sample_factor_5361f87dd": {
+      "bytes": 1871,
+      "retrieved_utc": "2026-12-31T00:42:40+00:00",
+      "sha256": "780ee5c6a9a4c3b3dbecd13f6a2faf4aa67c4802f08665b66e5e87960a77840b",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/5361f87dd168bc3bd1b796f560a7f9ed13974f97/Data/equity/usa/factor_files/qqq.csv"
+    },
+    "sample_factor_57affafdc": {
+      "bytes": 1541,
+      "retrieved_utc": "2026-12-31T00:42:40+00:00",
+      "sha256": "eab788e191260331fb7ac731002531dc34bfc6239e209f03622415ca245b0baf",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/57affafdc2d1b359ecf91cab902c87f7e74e8dee/Data/equity/usa/factor_files/qqq.csv"
+    },
+    "sample_factor_8402b6f01": {
+      "bytes": 1201,
+      "retrieved_utc": "2026-12-31T00:42:41+00:00",
+      "sha256": "f99b9eeadbbb5da6465813d1cc1fffd951421b66b84c694f1ee57b7125558650",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/8402b6f01e72fa945af50fae0a3ee369297e8933/Data/equity/usa/factor_files/qqq.csv"
+    },
+    "sample_factor_c3bce51b5": {
+      "bytes": 991,
+      "retrieved_utc": "2026-12-31T00:42:41+00:00",
+      "sha256": "08385513b348361cbbb53055bf259760d601e41051a9ba08cbdc8693d2c0d45d",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c3bce51b5ee9040e0a61360f5c26e360450ae0c6/Data/equity/usa/factor_files/qqq.csv"
+    },
+    "sample_map_765f2cab3": {
+      "bytes": 61,
+      "retrieved_utc": "2026-12-31T00:42:42+00:00",
+      "sha256": "b6d467841dd6f5e433cfc8b989f66550bc4c850b1e6f1d7e6ca243f2ab6ffe82",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/765f2cab3b892ad40d62eb8003dedb2fd607fd7d/Data/equity/usa/map_files/qqq.csv"
+    },
+    "sample_map_c3bce51b5": {
+      "bytes": 53,
+      "retrieved_utc": "2026-12-31T00:42:42+00:00",
+      "sha256": "3a6ca0082721b9d94ef42d6cc4f90f571e4059444e0534f6c4059ed3ea047b31",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c3bce51b5ee9040e0a61360f5c26e360450ae0c6/Data/equity/usa/map_files/qqq.csv"
+    },
+    "sample_qqq_336caf985": {
+      "bytes": 39834,
+      "retrieved_utc": "2026-12-31T00:42:31+00:00",
+      "sha256": "fbba74aa06e02b51eed6e69d0a4b0773db538738edca24e548474095bd891477",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/336caf9856ac642cff2b333b8819d3c71a559d2a/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_499248fe1": {
+      "bytes": 63839,
+      "retrieved_utc": "2026-12-31T00:42:29+00:00",
+      "sha256": "7c802a6bb925c4e53b42a25e3d10ab8e6f1a5cb795ce5727aaed53138a9b5e04",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/499248fe125a7f8b5e158723498b01a3a7ac818f/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_5361f87dd": {
+      "bytes": 68984,
+      "retrieved_utc": "2026-12-31T00:42:28+00:00",
+      "sha256": "09de2fda712d1d54f74b4bd2215c7df8787b7e2643b79c0c2ab531d188a5c056",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/5361f87dd168bc3bd1b796f560a7f9ed13974f97/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_7eb452672": {
+      "bytes": 55848,
+      "retrieved_utc": "2026-12-31T00:42:31+00:00",
+      "sha256": "f91afede026f59bbe754864cf47ebea2243fa911807aeaa266ba82df4a3e8ee8",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/7eb452672459e2899ecf3eba346d9f1a6c998798/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_8cd8d206c": {
+      "bytes": 55848,
+      "retrieved_utc": "2026-12-31T00:42:30+00:00",
+      "sha256": "f91afede026f59bbe754864cf47ebea2243fa911807aeaa266ba82df4a3e8ee8",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/8cd8d206cafeb252f79985b3b2199eb50d8ee8a2/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_c3bce51b5": {
+      "bytes": 44096,
+      "retrieved_utc": "2026-12-31T00:42:32+00:00",
+      "sha256": "845dbb4626c2824f6ac410c8ebdbdade424a22469142a5771584e39b2287f45a",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c3bce51b5ee9040e0a61360f5c26e360450ae0c6/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_qqq_d4bec86df": {
+      "bytes": 63839,
+      "retrieved_utc": "2026-12-31T00:42:30+00:00",
+      "sha256": "7c802a6bb925c4e53b42a25e3d10ab8e6f1a5cb795ce5727aaed53138a9b5e04",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/d4bec86df03f4237216759f045275706c5615858/Data/equity/usa/daily/qqq.zip"
+    },
+    "sample_spy_2b0fd2e60": {
+      "bytes": 103363,
+      "retrieved_utc": "2026-12-31T00:42:33+00:00",
+      "sha256": "aaa1febad0cb8f91011212c92ff7caac6d4d6415a3b7f73c4b98c438db4274ad",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/2b0fd2e6078575fcfd70d4d5b2ff91342f37953c/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_336caf985": {
+      "bytes": 60915,
+      "retrieved_utc": "2026-12-31T00:42:34+00:00",
+      "sha256": "d44abd338499c589b04e2226f44962e354ae73d7722f881e74dc16c7a1631f81",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/336caf9856ac642cff2b333b8819d3c71a559d2a/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_499248fe1": {
+      "bytes": 98202,
+      "retrieved_utc": "2026-12-31T00:42:33+00:00",
+      "sha256": "1350b7a0105737d10902aa1ac20a9525398348d53a49d2c28ffd88c87e6c2979",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/499248fe125a7f8b5e158723498b01a3a7ac818f/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_5a810690b": {
+      "bytes": 4527,
+      "retrieved_utc": "2026-12-31T00:42:37+00:00",
+      "sha256": "6d394f86b5339ebb463ebd4be7f831310def25066885c9c1e34e6246b4a48140",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/5a810690b41c0a117b67ee571f45a3fef0d40dfc/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_7eb452672": {
+      "bytes": 90063,
+      "retrieved_utc": "2026-12-31T00:42:35+00:00",
+      "sha256": "c70480aa59a83c3ff7a150637fa6173317a13f9f3f6e4e06d989af68d2294a4d",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/7eb452672459e2899ecf3eba346d9f1a6c998798/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_8cd8d206c": {
+      "bytes": 90063,
+      "retrieved_utc": "2026-12-31T00:42:33+00:00",
+      "sha256": "c70480aa59a83c3ff7a150637fa6173317a13f9f3f6e4e06d989af68d2294a4d",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/8cd8d206cafeb252f79985b3b2199eb50d8ee8a2/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_c087dd499": {
+      "bytes": 588,
+      "retrieved_utc": "2026-12-31T00:42:36+00:00",
+      "sha256": "70281e1424611d7ced44a6384b360d67d6a50a904773a21de9ee6fddd5a8d8e4",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c087dd499328a89739cd44b2a562adac6bc50685/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_c0e9d99df": {
+      "bytes": 76291,
+      "retrieved_utc": "2026-12-31T00:42:36+00:00",
+      "sha256": "699f79dafc219ffe06fd7e6b6fe716a68ba1e6571c7eb71ddc9cab693859af36",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/c0e9d99df7b3b3b2fc01dcc145763c7032ae7fe2/Data/equity/usa/daily/spy.zip"
+    },
+    "sample_spy_d4bec86df": {
+      "bytes": 98202,
+      "retrieved_utc": "2026-12-31T00:42:34+00:00",
+      "sha256": "1350b7a0105737d10902aa1ac20a9525398348d53a49d2c28ffd88c87e6c2979",
+      "url": "https://raw.githubusercontent.com/QuantConnect/Lean/d4bec86df03f4237216759f045275706c5615858/Data/equity/usa/daily/spy.zip"
+    },
     "saris_2019q4": {
       "bytes": 147893,
       "retrieved_utc": "2026-12-30T23:46:35+00:00",
@@ -12880,6 +15198,18 @@
       "retrieved_utc": "2026-12-30T22:03:59+00:00",
       "sha256": "f8b329e811197b36aabebe801041e5b5ad33a85b724b64c9b510e7775b833a92",
       "url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525245123/d272135d497.htm"
+    },
+    "spot_201706b": {
+      "bytes": 1214051,
+      "retrieved_utc": "2026-12-31T00:47:34+00:00",
+      "sha256": "b173cc791cff50b43266170a226065329196a9a6d57cccba61f2f8ac56f29738",
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201706b.zip"
+    },
+    "spot_202002a": {
+      "bytes": 872413,
+      "retrieved_utc": "2026-12-31T00:47:36+00:00",
+      "sha256": "fba709477d426a3fa858b4b44c5c041730e3e80a20e6615397f268b792fdc2d2",
+      "url": "https://www.sec.gov/files/node/add/data_distribution/cnsfails202002a.zip"
     },
     "spvm_2019_other_class": {
       "bytes": 9107,
@@ -13342,6 +15672,54 @@
       "retrieved_utc": "2026-12-30T22:19:42+00:00",
       "sha256": "8f5103ee5814bffd7bf6a8e0be3b544446119f6cc71c540f34195283b5fefa8a",
       "url": "https://www.sec.gov/Archives/edgar/data/1414040/000139834418013748/fp0035929_497.htm"
+    },
+    "trust_20070131": {
+      "bytes": 659794,
+      "retrieved_utc": "2026-12-31T00:47:46+00:00",
+      "sha256": "3f05184ebf8a03a7f778fd66507e2d90bb0d8f42e11e71ea1db6763e50461915",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000279/nasdaq_485bpos.htm"
+    },
+    "trust_20070321": {
+      "bytes": 2915,
+      "retrieved_utc": "2026-12-31T00:47:43+00:00",
+      "sha256": "d63f46d70ce65676e3b1ee5b92f4ffdcfc936050038eac65df8891bd0d8c0b65",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000733/nasdaq_497.htm"
+    },
+    "trust_20070323": {
+      "bytes": 562684,
+      "retrieved_utc": "2026-12-31T00:47:40+00:00",
+      "sha256": "4e5dfaaf891f792e8e9f8a2081d69394408090fa42379e9820c951eb3ea01d23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000760/nasdaq_485bpos.htm"
+    },
+    "trust_20070426": {
+      "bytes": 1221,
+      "retrieved_utc": "2026-12-31T00:47:37+00:00",
+      "sha256": "688d8e92dd18a9bf17faebb387cd979cb2535039f716ac352863a56d5a2734e1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407001154/nasdaq_497.htm"
+    },
+    "trust_index_20070131": {
+      "bytes": 8352,
+      "retrieved_utc": "2026-12-31T00:47:48+00:00",
+      "sha256": "ea520623659121781f2f830737491c43f20c51a699766c8d41374fe37b0b62bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000279/0001206774-07-000279-index.html"
+    },
+    "trust_index_20070321": {
+      "bytes": 6974,
+      "retrieved_utc": "2026-12-31T00:47:45+00:00",
+      "sha256": "7eec5d17a4c56061d20579ce260ca46db76b5be9c4ecb29eea8a70a13a8484e5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000733/0001206774-07-000733-index.html"
+    },
+    "trust_index_20070323": {
+      "bytes": 7314,
+      "retrieved_utc": "2026-12-31T00:47:42+00:00",
+      "sha256": "21163f28e66f325690711c61a92491e72bc231796a8582ac31ab1961b49fb306",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407000760/0001206774-07-000760-index.html"
+    },
+    "trust_index_20070426": {
+      "bytes": 6974,
+      "retrieved_utc": "2026-12-31T00:47:39+00:00",
+      "sha256": "90841fe36a1674c90a3711b8ef80d8791ef2614aba19816f8a9f967ea223bdfe",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067839/000120677407001154/0001206774-07-001154-index.html"
     },
     "tse_dec_1": {
       "bytes": 219544,
