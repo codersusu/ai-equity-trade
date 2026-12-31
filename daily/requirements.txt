@@ -4,3 +4,4 @@ et_xmlfile==2.0.0
 lxml==6.1.1
 pypdf==6.21.4
 numpy==2.3.5
+xlrd==2.0.2

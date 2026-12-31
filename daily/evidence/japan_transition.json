@@ -1,0 +1,253 @@
+{
+  "delistings": {
+    "also_in_quotes_and_date_agrees": 20,
+    "domestic_with_1000_printed": 27,
+    "october_12_cash_out_cases": 2,
+    "of_1000_removed_september": 3,
+    "of_these_matches_residual": 1,
+    "residual_1000": 1,
+    "september_missing_from_quotes_by_delisting_day": {
+      "3": 1
+    },
+    "september_removed": 21,
+    "unit_change_october_1": 23
+  },
+  "effective_october_1": {
+    "budget_jpy": {
+      "100000": {
+        "false_affordable": 86,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 115,
+        "newly_within": 19,
+        "old_lot_within": 10,
+        "rescaled_new_lot_within": 29
+      },
+      "300000": {
+        "false_affordable": 37,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 131,
+        "newly_within": 46,
+        "old_lot_within": 48,
+        "rescaled_new_lot_within": 94
+      },
+      "500000": {
+        "false_affordable": 8,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 132,
+        "newly_within": 38,
+        "old_lot_within": 86,
+        "rescaled_new_lot_within": 124
+      }
+    },
+    "exclude_truncated_name_budget_jpy": {
+      "100000": {
+        "false_affordable": 85,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 114,
+        "newly_within": 19,
+        "old_lot_within": 10,
+        "rescaled_new_lot_within": 29
+      },
+      "300000": {
+        "false_affordable": 37,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 130,
+        "newly_within": 45,
+        "old_lot_within": 48,
+        "rescaled_new_lot_within": 93
+      },
+      "500000": {
+        "false_affordable": 8,
+        "false_unaffordable": 0,
+        "ignoring_splits_within": 131,
+        "newly_within": 37,
+        "old_lot_within": 86,
+        "rescaled_new_lot_within": 123
+      }
+    },
+    "market_dates": {
+      "2018-09-26": 110,
+      "2018-10-01": 23
+    },
+    "matched_codes": 133,
+    "missing_codes": 0,
+    "names": {
+      "matches": 123,
+      "truncated_class": 9,
+      "truncated_name": 1
+    },
+    "numeric_factors_independently_printed_in_quotes": 0,
+    "post_merge_first_september_day": {
+      "26": 109,
+      "27": 1
+    },
+    "pre_merge_last_september_day": {
+      "20": 1,
+      "21": 1,
+      "25": 108
+    },
+    "printed_units_by_price_row": {
+      "100,100": 110,
+      "1000": 23
+    },
+    "unverified_first_date_after_september": 23,
+    "without_merge_last_september_day": {
+      "25": 1,
+      "28": 22
+    }
+  },
+  "scope": "Unit changes as reported by JPX. Static JPY per slot, no trade, return, calendar reconstruction or October price.",
+  "september": {
+    "domestic_including_removals": 3612,
+    "excluded": {
+      "equity_contribution": 2,
+      "foreign": 6,
+      "preferred": 1,
+      "professional_market": 28
+    },
+    "issue_codes": 3649,
+    "merge_flag": 115,
+    "two_price_rows": 138
+  },
+  "sources": {
+    "delisted": {
+      "bytes": 52935,
+      "retrieved_utc": "2026-12-31T03:36:23.731592+00:00",
+      "sha256": "f21f59d7e3143fd707b8a24e7e3136c99f46f2d41bda9165f0671322732a857e",
+      "url": "https://www.jpx.co.jp/english/listing/stocks/delisted/archives-08.html"
+    },
+    "list": {
+      "bytes": 238592,
+      "retrieved_utc": "2026-12-31T03:36:21.751660+00:00",
+      "sha256": "996a1f70161b0774f0e6ae7f2c7e9332238ab7be1860aa3d50c6ae7b924cfed9",
+      "url": "https://www.jpx.co.jp/english/equities/improvements/unit/p6b22i00000036ja-att/nlsgeu000001nx7a.xls"
+    },
+    "september_1": {
+      "bytes": 229481,
+      "retrieved_utc": "2026-12-31T03:36:26.266350+00:00",
+      "sha256": "66349e763729ff6695e6db1fd5ce381436229641fa8df0affcd01388cb796c1c",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st1_201809.pdf"
+    },
+    "september_2": {
+      "bytes": 348490,
+      "retrieved_utc": "2026-12-31T03:36:28.485128+00:00",
+      "sha256": "d51f25e9a65140838c61f107934770d8bf461665e0a8e5b5d9a7e8029683dfde",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st2_201809.pdf"
+    },
+    "september_3": {
+      "bytes": 483602,
+      "retrieved_utc": "2026-12-31T03:36:30.776023+00:00",
+      "sha256": "db99e24c4b53bcc42b2866f5fbb0638619b07eea82f9dafe5955caf3e300f3b9",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st3_201809.pdf"
+    },
+    "september_4": {
+      "bytes": 395825,
+      "retrieved_utc": "2026-12-31T03:36:32.662228+00:00",
+      "sha256": "862b6334e9c56eb86d5d678ee8761fa0c420678963841bcf9cd44aeb1871d72f",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st4_201809.pdf"
+    },
+    "september_5": {
+      "bytes": 260547,
+      "retrieved_utc": "2026-12-31T03:36:34.604941+00:00",
+      "sha256": "2bbfb1578b018c49c8c0fc9ccc3b911daf1c8bb3ffea6f0a1262025290598f27",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st5_201809.pdf"
+    },
+    "september_6": {
+      "bytes": 538582,
+      "retrieved_utc": "2026-12-31T03:36:36.742206+00:00",
+      "sha256": "f4cf506ffc9c95e464841aa6e300912c68bc02533170c60885aac572741db065",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st6_201809.pdf"
+    },
+    "september_7": {
+      "bytes": 421857,
+      "retrieved_utc": "2026-12-31T03:36:39.079234+00:00",
+      "sha256": "3a9157625d14069414f9ffa6b3daacde61d91b80f5a002a0f2b4392c269e304b",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st7_201809.pdf"
+    },
+    "september_8": {
+      "bytes": 371172,
+      "retrieved_utc": "2026-12-31T03:36:41.056477+00:00",
+      "sha256": "d645b47cac8911df38430716b65551aa85ba0b0629c3aa1652cf2a24cd14afda",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st8_201809.pdf"
+    },
+    "september_9": {
+      "bytes": 399810,
+      "retrieved_utc": "2026-12-31T03:36:42.967767+00:00",
+      "sha256": "135de781dddac87f1caec2de8f51739c94e98a3b9d7dd2e5d352ab4f273e3a5e",
+      "url": "https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj000002ijta-att/st9_201809.pdf"
+    }
+  },
+  "spec_sha256": "05a12b91c16b54a0194385daf15c01c0488fc0b7e0b893a45ef5781087df1326",
+  "workbook": {
+    "1000_to_100": {
+      "cases": 1133,
+      "exactly_one_tenth": 352,
+      "higher": 2,
+      "legal_year": {
+        "2013": 47,
+        "2014": 83,
+        "2015": 98,
+        "2016": 192,
+        "2017": 497,
+        "2018": 216
+      },
+      "lower": 683,
+      "market_date_precedes_legal": 781,
+      "new_to_old_lot_notional_ratio": {
+        "1": 448,
+        "1/10": 352,
+        "1/11": 1,
+        "1/13": 1,
+        "1/2": 245,
+        "1/4": 1,
+        "1/5": 83,
+        "10": 1,
+        "2": 1
+      },
+      "unchanged": 448,
+      "unknown": 0
+    },
+    "all_effective_october_1": {
+      "cases": 133,
+      "exactly_one_tenth": 23,
+      "higher": 0,
+      "legal_year": {
+        "2018": 133
+      },
+      "lower": 75,
+      "market_date_precedes_legal": 110,
+      "new_to_old_lot_notional_ratio": {
+        "1": 58,
+        "1/10": 23,
+        "1/2": 39,
+        "1/5": 13
+      },
+      "unchanged": 58,
+      "unknown": 0
+    },
+    "distinct_effective_dates": 101,
+    "distinct_trading_unit_dates": 147,
+    "effective_first_last": [
+      "2013-04-01",
+      "2018-10-01"
+    ],
+    "legal_year": {
+      "2013": 348,
+      "2014": 188,
+      "2015": 98,
+      "2016": 192,
+      "2017": 497,
+      "2018": 216
+    },
+    "market_date_precedes_legal": 1147,
+    "rows_and_unique_codes": 1539,
+    "units": {
+      "1->100": 334,
+      "10->100": 23,
+      "1000->100": 1133,
+      "2000->100": 1,
+      "50->100": 9,
+      "500->100": 39
+    }
+  }
+}

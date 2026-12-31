@@ -24,6 +24,7 @@ EXTRA = {
     "fund_horizons": ("fund_horizons",),
     "removal": ("removal_frame", "removal_links"),
     "market_horizons": ("market_horizons",),
+    "japan_transition": ("japan_transition",),
     "settlement_clock": ("settlement_clock",),
 }
 # These store only digests for files that are in the main manifest.
