@@ -1,0 +1,22 @@
+{
+  "id":"R1-public-catalogue",
+  "stage":"Small documentation check after inspecting the vendor's bundle headers, row examples and individual SPY and QQQ marketing pages but before running lookups of the 17 historical SEC symbols in either directory. The downloaded descriptions, including dates on current product pages, are used only for sourcing. No products obtained, no security prices, investment signals, prospective universe or coverage estimate.",
+  "question":"Can an investor credential-free establish the identity and historical coverage of a public US bars catalogue from the code and first listed date alone?",
+  "metadata":{
+    "attribution":"FirstRate Data. Public US stocks and ETFs product descriptions, retrieved 2026-12-31 UTC. No market data downloaded or redistributed.",
+    "stocks":{"url":"https://firstratedata.com/b/22/stock-complete-historical-intraday","sha256":"4c801a882f2a2dc6d5c9c82023056e38d77ff6b2cd47914dd39a4bd001494fb3"},
+    "etfs":{"url":"https://firstratedata.com/b/17/etf-complete-historical-intraday","sha256":"9aac17eaee306a3c48501e997f4cd596959ff97c2db60ee43409aa9c8838d8ae"}
+  },
+  "evidence":{"removal.json":"01b21556b529a621f9947a90eb1441aeafc48e359131f262b3489599f49ba42e","removal_links.json":"3e5f81d28db57bbd2f075e9a92f604b52c38c1f29af7221a52ff7c8a27ca2c4f"},
+  "plan":[
+    "Use all 17 prior-cover cases observed in the 2019Q4 MIDAS check and preserve the seven unresolved cases. No issuer or name searches, alphabetic expansion, fuzzy matching or alternative vendors to improve counts.",
+    "Parse visible text nodes carrying a Start Date label. Report unparsed lines and totals. Match uppercase full symbol in the stock directory, optionally stripping a single terminal -DELISTED tag. Keep all duplicates, both bare and tagged. Preserve punctuation.",
+    "For each observed code compare each advertised first date against the last positive day under the old code in this one quarter. Count zero, one and several matches, how often a tag is present, and how often the first date alone rules out a row. Do not equate any other result with validation of the issuer, share class, day, close, auction, history or payout. Report ETF same-code collisions separately.",
+    "Diagnostic controls only, no pooling with 17 cases. Exact same algorithm in the matching product for each symbol and date below. A removal of a name in a marketing page is not evidence that a data file is unavailable."
+  ],
+  "controls":{
+    "stocks":{"AAPL":"2020-08-28","GCI":"2019-11-18","CELG":"2019-11-19"},
+    "etfs":{"SPY":"2000-01-03","QQQ":"2000-01-03","QQQQ":"2004-12-01","SPLG":"2020-01-24","SPYM":"2020-01-24"}
+  },
+  "publication":"Only aggregate derivative checks, SEC identifiers and diagnostic flags, not source directories or product data. Reproduction requires separately obtained authorized copies. Never ingest vendor output for the reserved historical strategy window."
+}
