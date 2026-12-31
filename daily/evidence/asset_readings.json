@@ -1,0 +1,327 @@
+{
+  "0000054381-20-000008": {
+    "reading": "Reports modified retrospective application in January 2019. The comparative cell next to 15,159 is a dash; the instance uses zero.",
+    "windows": [
+      [
+        121022,
+        278,
+        "7b0b4445b8e1531cda9a4c47cc44f97478bc4a42b10fb573ea4a96825a65f17a"
+      ],
+      [
+        236874,
+        126,
+        "706034dccb8718a8fb5940c975d6aadfca425b2c7fdcbcf54fc31d6f4dfe75fd"
+      ]
+    ]
+  },
+  "0000070415-20-000036": {
+    "reading": "The cover identifies a 10-K annual report. The lease note identifies opening operating ROU assets of $31.1m and liabilities of $34.9m, with accrued rent reclassified. Both differ from an ending balance. DEI period focus Q4 conflicts with FY in the SEC compilation.",
+    "windows": [
+      [
+        0,
+        262,
+        "7cdd64d3ece034dff724ddf5d0aec902a75b098bf6cc52e113f31a3f23d46936"
+      ],
+      [
+        228209,
+        352,
+        "25cc7865968db2ab3d508121680e2877eb4d130a910a347ac3fa1608f55e7dad"
+      ]
+    ]
+  },
+  "0001104659-20-040309": {
+    "reading": "The transition table discloses a $163,007 adjustment within other assets. A missing separate line cannot establish absence of leases.",
+    "windows": [
+      [
+        89160,
+        542,
+        "95a621bd2e0957408b5ac2891ef154c36f1e95d21e30353bf983b0cbfe0fda62"
+      ]
+    ]
+  },
+  "0001104659-21-044437": {
+    "reading": "The note describes January 2019 adoption and a later building lease amendment. The $0.8m initial asset relates to that contract; do not treat it as the company-wide adoption increment.",
+    "windows": [
+      [
+        96892,
+        340,
+        "f18a57636834d10da4f2b1df3ce481bc0104f8544097a3784aa66e8c0894159a"
+      ]
+    ]
+  },
+  "0001213900-20-008016": {
+    "reading": "January 2019 modified retrospective adoption. Management also identifies amortization of lease assets. Amortization is not the opening asset.",
+    "windows": [
+      [
+        365378,
+        218,
+        "d935db546ff318992f91a8d364b255cea6731c744779ac3b3f7666b6c1d20f31"
+      ],
+      [
+        176676,
+        234,
+        "c7bd000328813be2e62f152a4ea74185ce6b2abc0c6f63d2040f671b27c9d16f"
+      ]
+    ]
+  },
+  "0001213900-20-008056": {
+    "reading": "The auditor describes a January 2019 change in accounting for leases under Topic 842 using the modified retrospective approach.",
+    "windows": [
+      [
+        327279,
+        279,
+        "91af1538f2352b8c018564c4d3dad2b2544e4a8b450fbe02c5762518682ab13f"
+      ]
+    ]
+  },
+  "0001213900-21-015763": {
+    "reading": "The statement separately lists operating lease assets of 817 and 1,243 in reported units. These rows alone cannot date adoption.",
+    "windows": [
+      [
+        454339,
+        220,
+        "a5e0cdd493771a4d83992aafcaef0b3edd909566049233220ff840b46bab324a"
+      ]
+    ]
+  },
+  "0001262463-20-000128": {
+    "reading": "The comparative position on the face of the statement is a dash. Management identifies a $195,476 initial asset on adoption of the standard on January 1, 2019. XML assigns the amount to January 2. Neither date is the previous December close.",
+    "windows": [
+      [
+        86567,
+        243,
+        "5621debc609a98f66e7de19cda25913c9fd248f7b810dd494dc78a38c233acc2"
+      ],
+      [
+        106855,
+        313,
+        "46cc7c6215e2296fe2ef5cb7d2cbc0765c6db4afa393a8f15e482419bcc462a7"
+      ]
+    ]
+  },
+  "0001357204-20-000015": {
+    "reading": "No restatement of comparison periods. The adoption bridge gives $388.811m in lease assets on December 30, 2018. Prior assets end December 29. The two dates are the first day of fiscal 2019 and last day of fiscal 2018.",
+    "windows": [
+      [
+        137472,
+        249,
+        "1913313ab65547ba18d252edc012535782c28cc4dfd2f92685518b38617a02cd"
+      ],
+      [
+        271165,
+        490,
+        "a4a41c66978cafbf4490f62cb01af44e0077d1d58e35f29d77ff054bdf788360"
+      ]
+    ]
+  },
+  "0001436126-20-000018": {
+    "reading": "Opening operating ROU of about $38m in January 2019. Year-end disclosure maps the ROU balance of 45,817 in reported units into other assets.",
+    "windows": [
+      [
+        210515,
+        340,
+        "0749480f28b0229f7e3f9f5cd32534ffec7aa27a1ec4d93e922d592d8e1453b3"
+      ],
+      [
+        272630,
+        191,
+        "0464619ce4f854138b144a3921b8406e82c1c7b2452035fc28a0a40c2166ad61"
+      ]
+    ]
+  },
+  "0001437749-20-004493": {
+    "reading": "The table clearly labels the two columns December 31 and January 1, 2019. The 2,287 amount in thousands belongs to the opening date.",
+    "windows": [
+      [
+        196855,
+        207,
+        "105996595dee0b0ce8d74d0fd862a3f139a7ceb6293b9d859fc6ba0b9304446a"
+      ]
+    ]
+  },
+  "0001437749-20-005044": {
+    "reading": "Note 3 dates adoption to January 1, 2019 and identifies a short-term lease election.",
+    "windows": [
+      [
+        247977,
+        212,
+        "374a411e92aee84556bd8e7552f43ee536857fc79a29b220c9e2c116d196e9e3"
+      ],
+      [
+        248684,
+        224,
+        "0cdaf67355c6e352ed79137e57ece5d5a342fdcc049a459ec05b1876170ef06d"
+      ]
+    ]
+  },
+  "0001493152-20-004918": {
+    "reading": "The $559,568 asset and liability are identified as recognition on adoption; the amount is not a December closing lease balance.",
+    "windows": [
+      [
+        109603,
+        641,
+        "3dc697005fdb6a8fb6ce732115dd09ccc2a1de94817d0c88d7a7ad610f0909c5"
+      ],
+      [
+        85584,
+        184,
+        "10481f495c3b6e86262f085ce92a4573137662ca935798927a25f024c570b8eb"
+      ]
+    ]
+  },
+  "0001493152-20-005503": {
+    "reading": "Management describes adoption on January 1, 2019 with a material effect on the balance sheets. The ending ROU asset is shown as 93,032 with a dash in the comparison column.",
+    "windows": [
+      [
+        319568,
+        624,
+        "90903930150ba41564c4612632c50135ce649965a2eca0189c4d9da8215442c1"
+      ],
+      [
+        281749,
+        185,
+        "dda6e3cdb494a4cae809315074946032dcd2f5c3dc9520a3269d379521381814"
+      ]
+    ]
+  },
+  "0001525287-20-000012": {
+    "reading": "The issuer reports January 2019 adoption and no comparative adjustment. The note includes an operating ROU asset of 18,270 in other assets, net. Finance ROU is classified separately.",
+    "windows": [
+      [
+        454461,
+        638,
+        "3d8cb9b286faec928680cef4a87c8e5c4df3bf18272095390302b1eaf26726c6"
+      ],
+      [
+        458197,
+        183,
+        "524fd682d40c97c79548c5d754e834e1d452da87b473e2d88b8be405b65ac693"
+      ]
+    ]
+  },
+  "0001564590-20-007393": {
+    "reading": "The issuer used simplified transition without recasting comparatives. The balance sheet has a dash next to operating ROU of 4,392,481 in the reported units. Numeric zero is not proof of no pre-existing obligations.",
+    "windows": [
+      [
+        158380,
+        239,
+        "e2cfd7be08546014756f22ec323080683eb9a15628017666a09273026f003064"
+      ],
+      [
+        248816,
+        187,
+        "28e332b6b27efa3e093d1d4b904958f4c11979870a87cbf8d6518de31e7b98a8"
+      ]
+    ]
+  },
+  "0001564590-20-011422": {
+    "reading": "The issuer describes a deferral and a planned adoption, with the new guidance effective for its fiscal year beginning after December 15, 2020. Do not assign a uniform 2019 adoption.",
+    "windows": [
+      [
+        573314,
+        260,
+        "fad954aa553a30e4794ce0e4999032d42a4ac108fd63b485ed42906effe6532c"
+      ],
+      [
+        574130,
+        573,
+        "8e21f449add560d9ed20f5587627df90dbce3af05ac981faaede6aaf6b36b008"
+      ]
+    ]
+  },
+  "0001564590-21-010511": {
+    "reading": "Lease commitments note dates adoption to December 31, 2018, before the two year-end balances examined.",
+    "windows": [
+      [
+        240663,
+        286,
+        "4e249cd3d4249eee47278a08f3f2bc87bfec68869660e48d2896a56ab3e0e16e"
+      ]
+    ]
+  },
+  "0001564590-21-010568": {
+    "reading": "The 2020 report describes $241.8m of operating lease assets recognized at the beginning of 2019, earlier than either closing balance examined.",
+    "windows": [
+      [
+        197275,
+        249,
+        "a09a940a4f2d25566ad088edbebe936e857bac08e369814d7f22d407c04b0d1e"
+      ]
+    ]
+  },
+  "0001572910-20-000007": {
+    "reading": "The January 2019 opening adjustment records operating lease ROU and a corresponding liability of $45m. The disclosure locates operating ROU under other assets.",
+    "windows": [
+      [
+        272020,
+        310,
+        "274d29db306db070487849ec8b050ceccd9458311eff0032227d8446c6e4ea19"
+      ],
+      [
+        272769,
+        380,
+        "24a73e4e055d4a1b0ec387fd426fb6d5846e52bd8c943dc3bd1c627498fcfa27"
+      ],
+      [
+        304846,
+        183,
+        "1edba583d1c20e08d545f3a54797b7a3cfb89234b24e053a6e3ae3c0557f8a42"
+      ]
+    ]
+  },
+  "0001596532-20-000024": {
+    "reading": "Issuer reports a distinct derecognition of an obligation for a build-to-suit finance lease with the January 2019 adoption. No assumption that the ending operating lease balance equals the net transition change.",
+    "windows": [
+      [
+        260714,
+        445,
+        "f0aa182b9d88dc490f6c1e3ac6752a0ce99afb2c7d4adb1b459a85a18f008272"
+      ]
+    ]
+  },
+  "0001655020-20-000031": {
+    "reading": "The company adopted in January 2019. The lease note classifies operating ROU of 29,186 in other non-current assets.",
+    "windows": [
+      [
+        315151,
+        231,
+        "2a0253941f333549327d68706a578f6ba1a79aa70491574e1b2a0d6e7f5a4751"
+      ],
+      [
+        499264,
+        231,
+        "983b766ebd7dc69ea527a900807c4950e76fa1406307a8b54b7040f383c589af"
+      ]
+    ]
+  },
+  "0001673985-20-000009": {
+    "reading": "Reported December assets were 1,034,626 and 1,235,969 thousand dollars. The January 1 adoption bridge increases opening total assets by 117,921 to 1,152,547. That new starting value is separate from the prior closing balance.",
+    "windows": [
+      [
+        250773,
+        600,
+        "6c652870707dd8d09f6b98cbf8956f3a6f5000aceb56d40203e3fdcda362ce6c"
+      ],
+      [
+        125538,
+        265,
+        "262e8368c31c3703502c21409f0fc7999a9370d15074bea1dc0f9cf090b6291b"
+      ]
+    ]
+  },
+  "0001677703-20-000010": {
+    "reading": "The company states it did not adjust comparative periods. The comparative cell next to 271 is a dash, represented as numeric zero in the data.",
+    "windows": [
+      [
+        201809,
+        343,
+        "3ff654fad8652aeab4ad22539d3943608db0a3a6fb86e914026dfd55333b6ec5"
+      ],
+      [
+        191583,
+        227,
+        "67e894d1283fcab820ea9fc74b1b082eef900ed4752923ea40d13022c8e1ce0f"
+      ]
+    ]
+  }
+}

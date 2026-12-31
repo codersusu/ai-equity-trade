@@ -1,0 +1,3701 @@
+{
+  "additional_frame": {
+    "at_or_above_total": 2,
+    "positive": 282,
+    "unavailable": 1746,
+    "zero": 487
+  },
+  "caution": "Deliberately stratified source review. Exact dates are necessary but do not establish equal accounting treatment. A zero is a numerical label, not evidence that no lease existed. Do not extrapolate.",
+  "exploratory_2019_split_after_date_check": {
+    "positive": {
+      "ending_only": {
+        "alternative_median_pct": 2.40301,
+        "alternative_minus_as_shown_median_pp": -4.38494,
+        "as_shown_median_pct": 8.94924,
+        "changed_value": 282,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 282,
+        "still_flat": 0,
+        "up_to_down": 24
+      },
+      "two_lines": {
+        "alternative_median_pct": 9.8682,
+        "alternative_minus_as_shown_median_pp": 0.2421,
+        "as_shown_median_pct": 8.94924,
+        "changed_value": 282,
+        "down_to_up": 1,
+        "flat_changed": 0,
+        "observations": 282,
+        "still_flat": 0,
+        "up_to_down": 1
+      }
+    },
+    "zero": {
+      "ending_only": {
+        "alternative_median_pct": 2.01772,
+        "alternative_minus_as_shown_median_pp": -4.04139,
+        "as_shown_median_pct": 7.84461,
+        "changed_value": 490,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 490,
+        "still_flat": 0,
+        "up_to_down": 71
+      },
+      "two_lines": {
+        "alternative_median_pct": 2.01772,
+        "alternative_minus_as_shown_median_pp": -4.04139,
+        "as_shown_median_pct": 7.84461,
+        "changed_value": 490,
+        "down_to_up": 0,
+        "flat_changed": 0,
+        "observations": 490,
+        "still_flat": 0,
+        "up_to_down": 71
+      }
+    }
+  },
+  "observations": {
+    "0000026058-20-000016": {
+      "accepted_et": "2020-02-20T11:55:45-05:00",
+      "amounts": {
+        "Assets": "643354000.0000",
+        "OperatingLeaseRightOfUseAsset": "24644000.0000",
+        "prior_Assets": "548341000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "22066.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 26058,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-20",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-20T11:56:00",
+      "fsd_minus_index_seconds": 15,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0c2403b256b7c302e9482dc4fc9d6ef3d749fed692c51696aa1ea820a92db415",
+      "source_key": "ag_000002605820000016"
+    },
+    "0000054381-20-000008": {
+      "accepted_et": "2020-02-24T16:40:51-05:00",
+      "amounts": {
+        "Assets": "1418943000.0000",
+        "OperatingLeaseRightOfUseAsset": "15159000.0000",
+        "prior_Assets": "1474062000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 54381,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-24",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-24T16:41:00",
+      "fsd_minus_index_seconds": 9,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "00023d00cbd4d478fab837c3926c72ad9ae513dec5a84180d1c239c8d5a9965e",
+      "source_key": "ag_000005438120000008"
+    },
+    "0000070415-20-000036": {
+      "accepted_et": "2020-03-10T15:37:58-04:00",
+      "amounts": {
+        "Assets": "448902000.0000",
+        "OperatingLeaseRightOfUseAsset": "27251000.0000",
+        "prior_Assets": "434738000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 70415,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-10",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-10T15:38:00",
+      "fsd_minus_index_seconds": 2,
+      "group": "endpoint_flip",
+      "issuer_period_focus": "Q4",
+      "paired_direction": {
+        "with": "up",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0167b96bdd419c36eefcd66c688c3ae1d95d6c1a8c714f48660dbb8321463109",
+      "source_key": "ag_000007041520000036"
+    },
+    "0000089439-20-000016": {
+      "accepted_et": "2020-02-26T16:29:41-05:00",
+      "amounts": {
+        "Assets": "1370940000.0000",
+        "OperatingLeaseRightOfUseAsset": "26922000.0000",
+        "prior_Assets": "1369549000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "29500000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 89439,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-28"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-28"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-28"
+        ]
+      },
+      "filed": "2020-02-26",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-26T16:30:00",
+      "fsd_minus_index_seconds": 19,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-28",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-29"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "other",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0782a0a138832dfb92c84869fc7215c65c48d4a32551df86a208028d788fd7d2",
+      "source_key": "ag_000008943920000016"
+    },
+    "0000793952-20-000008": {
+      "accepted_et": "2020-02-19T13:09:29-05:00",
+      "amounts": {
+        "Assets": "10528159000.0000",
+        "OperatingLeaseRightOfUseAsset": "61618000.0000",
+        "prior_Assets": "10665664000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 793952,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-19",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-19T13:09:00",
+      "fsd_minus_index_seconds": -29,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "00bc079d6e5a23b8eb6f0ec7789894b15df5667fd9442d48db03ab17cd6da9cc",
+      "source_key": "ag_000079395220000008"
+    },
+    "0000850261-20-000027": {
+      "accepted_et": "2020-03-02T21:57:52-05:00",
+      "amounts": {
+        "Assets": "557632000.0000",
+        "OperatingLeaseRightOfUseAsset": "46384000.0000",
+        "prior_Assets": "624087000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "44900000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 850261,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-03",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-02T21:58:00",
+      "fsd_minus_index_seconds": 8,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0dcc1182f970179bb1397a85a24622f48e6bab2f732e8374436420a2590640cd",
+      "source_key": "ag_000085026120000027"
+    },
+    "0000944075-20-000012": {
+      "accepted_et": "2020-03-26T12:37:08-04:00",
+      "amounts": {
+        "Assets": "19458487.0000",
+        "OperatingLeaseRightOfUseAsset": "936708.0000",
+        "prior_Assets": "18596715.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "1265648.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 944075,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-26",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-26T12:37:00",
+      "fsd_minus_index_seconds": -8,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "up"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "04786b9ac3e783ea01400f2329349f32c8da809c54ec42642552ddd6b5c03391",
+      "source_key": "ag_000094407520000012"
+    },
+    "0001000753-20-000013": {
+      "accepted_et": "2020-02-11T19:12:31-05:00",
+      "amounts": {
+        "Assets": "1394996000.0000",
+        "OperatingLeaseRightOfUseAsset": "56886000.0000",
+        "prior_Assets": "1191816000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1000753,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-12",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-11T19:13:00",
+      "fsd_minus_index_seconds": 29,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "up"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "01285506abd40cbd8806fd51a1b15c0844cf30b1095dafda0539611ad5fa5a54",
+      "source_key": "ag_000100075320000013"
+    },
+    "0001050797-20-000012": {
+      "accepted_et": "2020-02-27T16:09:07-05:00",
+      "amounts": {
+        "Assets": "2931591000.0000",
+        "OperatingLeaseRightOfUseAsset": "394501000.0000",
+        "prior_Assets": "2368721000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1050797,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-27T16:09:00",
+      "fsd_minus_index_seconds": -7,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "up"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 2,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0128cc0087452540c7e6deca861904cbfa451f4898cf8653e518bc21406243a5",
+      "source_key": "ag_000105079720000012"
+    },
+    "0001104659-20-040309": {
+      "accepted_et": "2020-03-30T15:42:08-04:00",
+      "amounts": {
+        "Assets": "39177730.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "36955026.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 946563,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-30",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-30T15:42:00",
+      "fsd_minus_index_seconds": -8,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "00359e845d31b8bd62a59d2fa68aea82251f1bb0c90abe32e738be13a003a23e",
+      "source_key": "ag_000110465920040309"
+    },
+    "0001104659-21-044437": {
+      "accepted_et": "2021-03-31T09:59:52-04:00",
+      "amounts": {
+        "Assets": "7028091.0000",
+        "OperatingLeaseRightOfUseAsset": "415377.0000",
+        "prior_Assets": "7135246.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "688746.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 719494,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2020-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2020-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2020-12-31"
+        ]
+      },
+      "filed": "2021-03-31",
+      "fiscal_label": 2020,
+      "fsd_accepted": "2021-03-31T10:00:00",
+      "fsd_minus_index_seconds": 8,
+      "group": "both_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "up"
+      },
+      "period_end": "2020-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "304a8e499622768169ab62e52d48d72baffc2b268a1ddc50baefdc6dd35c2b94",
+      "source_key": "ag_000110465921044437"
+    },
+    "0001171843-20-001304": {
+      "accepted_et": "2020-02-26T17:18:36-05:00",
+      "amounts": {
+        "Assets": "4182984.0000",
+        "OperatingLeaseRightOfUseAsset": "1103658.0000",
+        "prior_Assets": "6033519.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "1613038.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1684144,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-26",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-26T17:19:00",
+      "fsd_minus_index_seconds": 24,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0e9051e031cb433bf6ea3a0e168a04f49ab1117d51b70973d1694213b00b9b4f",
+      "source_key": "ag_000117184320001304"
+    },
+    "0001193125-20-070296": {
+      "accepted_et": "2020-03-11T16:03:06-04:00",
+      "amounts": {
+        "Assets": "41748000.0000",
+        "OperatingLeaseRightOfUseAsset": "2406000.0000",
+        "prior_Assets": "31737000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "907000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 749660,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-11",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-11T16:03:00",
+      "fsd_minus_index_seconds": -6,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0f3a695709a8c9edd45a2e1dc41b85d1bf7e80d3377c91f14b8279d631d8c073",
+      "source_key": "ag_000119312520070296"
+    },
+    "0001193125-20-070441": {
+      "accepted_et": "2020-03-11T17:23:05-04:00",
+      "amounts": {
+        "Assets": "408957362.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "403668983.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1720821,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "filed": "2020-03-11",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-11T17:23:00",
+      "fsd_minus_index_seconds": -5,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "00ba7c021e4ddb91963718769fdf5db4e4547b0117dbeee4031ccfebf4b8fc63",
+      "source_key": "ag_000119312520070441"
+    },
+    "0001213900-20-008016": {
+      "accepted_et": "2020-03-30T16:43:22-04:00",
+      "amounts": {
+        "Assets": "60828000.0000",
+        "OperatingLeaseRightOfUseAsset": "8695000.0000",
+        "prior_Assets": "60027000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1084577,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-30",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-30T16:43:00",
+      "fsd_minus_index_seconds": -22,
+      "group": "endpoint_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "024cb23c4a23168e3282060798aa8fd5647cfff348b80e984a125c515ae1d039",
+      "source_key": "ag_000121390020008016"
+    },
+    "0001213900-20-008056": {
+      "accepted_et": "2020-03-30T17:16:11-04:00",
+      "amounts": {
+        "Assets": "49991591.0000",
+        "OperatingLeaseRightOfUseAsset": "302602.0000",
+        "prior_Assets": "47382685.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1590496,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-30",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-30T17:16:00",
+      "fsd_minus_index_seconds": -11,
+      "group": "endpoint_same",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0022a21068f8c1d47ff752a59b78111ff1bf1fe0921991a27700a751500815a1",
+      "source_key": "ag_000121390020008056"
+    },
+    "0001213900-21-015763": {
+      "accepted_et": "2021-03-16T17:27:50-04:00",
+      "amounts": {
+        "Assets": "20896000.0000",
+        "OperatingLeaseRightOfUseAsset": "817000.0000",
+        "prior_Assets": "21280000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "1243000.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1638381,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2020-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2020-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2020-12-31"
+        ]
+      },
+      "filed": "2021-03-16",
+      "fiscal_label": 2020,
+      "fsd_accepted": "2021-03-16T17:28:00",
+      "fsd_minus_index_seconds": 10,
+      "group": "both_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "up"
+      },
+      "period_end": "2020-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "2609b61f667389126125bde127725980a10b9f50f7dc533cb1741e5bb3598b9e",
+      "source_key": "ag_000121390021015763"
+    },
+    "0001262463-20-000128": {
+      "accepted_et": "2020-03-30T14:37:34-04:00",
+      "amounts": {
+        "Assets": "299725.0000",
+        "OperatingLeaseRightOfUseAsset": "96310.0000",
+        "prior_Assets": "173259.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "195476.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1372184,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-30",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-30T14:38:00",
+      "fsd_minus_index_seconds": 26,
+      "group": "at_or_above_total",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-02"
+        ],
+        "lease_status": "other",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-02"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "aac53b8a2ebca6d8811c706bc5b1f582b5e926d0e53e0045ca56ca46100c7faa",
+      "source_key": "ag_000126246320000128"
+    },
+    "0001357204-20-000015": {
+      "accepted_et": "2020-02-24T16:17:53-05:00",
+      "amounts": {
+        "Assets": "3920024000.0000",
+        "OperatingLeaseRightOfUseAsset": "371264000.0000",
+        "prior_Assets": "3456581000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "388811000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1357204,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-28"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-28"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-28"
+        ]
+      },
+      "filed": "2020-02-24",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-24T16:18:00",
+      "fsd_minus_index_seconds": 7,
+      "group": "endpoint_same",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-28",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-29"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-30"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-29",
+          "2018-12-30"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0022a2e52e78bb9f00afe85f42e304ef6a9cfeea1fa9cb68d08df9f5b61c121a",
+      "source_key": "ag_000135720420000015"
+    },
+    "0001428875-20-000023": {
+      "accepted_et": "2020-02-28T16:19:49-05:00",
+      "amounts": {
+        "Assets": "5322000000.0000",
+        "OperatingLeaseRightOfUseAsset": "97000000.0000",
+        "prior_Assets": "5023000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "89000000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1428875,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-28",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-28T16:20:00",
+      "fsd_minus_index_seconds": 11,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0b278e299aaea7e7c4c169f334a1ec892004e159f74482642e1c958f3af9a516",
+      "source_key": "ag_000142887520000023"
+    },
+    "0001436126-20-000018": {
+      "accepted_et": "2020-03-27T17:20:33-04:00",
+      "amounts": {
+        "Assets": "719878000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "694037000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1436126,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-27T17:21:00",
+      "fsd_minus_index_seconds": 27,
+      "group": "no_usable_line",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "001c65bed71292cfc3892f4491c2c87b452494a31b169e4da489b1ec21e6a866",
+      "source_key": "ag_000143612620000018"
+    },
+    "0001437749-20-004493": {
+      "accepted_et": "2020-03-06T12:22:06-05:00",
+      "amounts": {
+        "Assets": "110685000.0000",
+        "OperatingLeaseRightOfUseAsset": "1628000.0000",
+        "prior_Assets": "108032000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "2287000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 70487,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-06",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-06T12:22:00",
+      "fsd_minus_index_seconds": -6,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "01c61c0b555ff3c51c8af8bc7fef72aae15a57ee4ec32f1ca67d59ec8a3baebf",
+      "source_key": "ag_000143774920004493"
+    },
+    "0001437749-20-005044": {
+      "accepted_et": "2020-03-13T07:31:25-04:00",
+      "amounts": {
+        "Assets": "18502746.0000",
+        "OperatingLeaseRightOfUseAsset": "618158.0000",
+        "prior_Assets": "18388376.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1497504,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-13",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-13T07:31:00",
+      "fsd_minus_index_seconds": -25,
+      "group": "endpoint_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "02aa1cd683178de6624999f21e1dadb1dfb58ef4099d7a50b2a18b6ee689a6eb",
+      "source_key": "ag_000143774920005044"
+    },
+    "0001439095-20-000015": {
+      "accepted_et": "2020-02-14T15:44:53-05:00",
+      "amounts": {
+        "Assets": "2325000000.0000",
+        "OperatingLeaseRightOfUseAsset": "186000000.0000",
+        "prior_Assets": "2434000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "192000000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1439095,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-14",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-14T15:45:00",
+      "fsd_minus_index_seconds": 7,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "085a03c5ce1267a01ec5c01a8d13a9b463cd62263e69d1c09fa3c93acb305e60",
+      "source_key": "ag_000143909520000015"
+    },
+    "0001493152-20-004918": {
+      "accepted_et": "2020-03-27T16:31:50-04:00",
+      "amounts": {
+        "Assets": "750850.0000",
+        "OperatingLeaseRightOfUseAsset": "473242.0000",
+        "prior_Assets": "71383.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "559568.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1413119,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-27T16:32:00",
+      "fsd_minus_index_seconds": 10,
+      "group": "at_or_above_total",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-02"
+        ],
+        "lease_status": "other",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-02"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "610e29776efbf3180e6036b24130566129f091c2b47094dddbe53b53357fc039",
+      "source_key": "ag_000149315220004918"
+    },
+    "0001493152-20-005503": {
+      "accepted_et": "2020-03-31T17:27:16-04:00",
+      "amounts": {
+        "Assets": "2797024.0000",
+        "OperatingLeaseRightOfUseAsset": "93032.0000",
+        "prior_Assets": "15319902.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1460702,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-31",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-31T17:27:00",
+      "fsd_minus_index_seconds": -16,
+      "group": "endpoint_same",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "000a8723ccfde7eb6f39939cc7bed42d2cc803e009f063c2f5fe3fce24432b68",
+      "source_key": "ag_000149315220005503"
+    },
+    "0001517413-20-000043": {
+      "accepted_et": "2020-03-03T20:17:46-05:00",
+      "amounts": {
+        "Assets": "320969000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "162754000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1517413,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "filed": "2020-03-04",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-03T20:18:00",
+      "fsd_minus_index_seconds": 14,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "00516af09d322a6d258cd8064e96d1da5328e29a6f5f72f53918122c32504a66",
+      "source_key": "ag_000151741320000043"
+    },
+    "0001524931-20-000023": {
+      "accepted_et": "2020-03-10T17:30:01-04:00",
+      "amounts": {
+        "Assets": "446069000.0000",
+        "OperatingLeaseRightOfUseAsset": "169299000.0000",
+        "prior_Assets": "277084000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "170316000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1524931,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-29"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-29"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-29"
+        ]
+      },
+      "filed": "2020-03-10",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-10T17:30:00",
+      "fsd_minus_index_seconds": -1,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-29",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-30"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-30",
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "03a881c48c6c85044e754bfe3d324045a1730f5a23f757761aa6245f85a81b46",
+      "source_key": "ag_000152493120000023"
+    },
+    "0001525287-20-000012": {
+      "accepted_et": "2020-03-05T16:44:08-05:00",
+      "amounts": {
+        "Assets": "1275543000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "1245240000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1525287,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-05",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-05T16:44:00",
+      "fsd_minus_index_seconds": -8,
+      "group": "no_usable_line",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0054e66f4d765ec9665161a768ad0931ea25819ba8519eab73865ae4ac967ba3",
+      "source_key": "ag_000152528720000012"
+    },
+    "0001558370-20-002774": {
+      "accepted_et": "2020-03-16T16:18:45-04:00",
+      "amounts": {
+        "Assets": "4662140000.0000",
+        "OperatingLeaseRightOfUseAsset": "2399505000.0000",
+        "prior_Assets": "4263623000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "500000000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1351051,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-16",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-16T16:19:00",
+      "fsd_minus_index_seconds": 15,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0bd604048d442b6ff514d5e4fa160ea4abdd2b80d1e57185444fa77c72471518",
+      "source_key": "ag_000155837020002774"
+    },
+    "0001558370-20-003189": {
+      "accepted_et": "2020-03-26T16:44:53-04:00",
+      "amounts": {
+        "Assets": "206585000.0000",
+        "OperatingLeaseRightOfUseAsset": "81097000.0000",
+        "prior_Assets": "55979000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "41868000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1399520,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-26",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-26T16:45:00",
+      "fsd_minus_index_seconds": 7,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "02e6b436e77f741e5272e5dac713be8f5277233f5ca4611a935f438cfd5be27c",
+      "source_key": "ag_000155837020003189"
+    },
+    "0001564590-20-004075": {
+      "accepted_et": "2020-02-10T17:07:36-05:00",
+      "amounts": {
+        "Assets": "774673000.0000",
+        "OperatingLeaseRightOfUseAsset": "75697000.0000",
+        "prior_Assets": "648827000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "77500000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1000229,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-10",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-10T17:08:00",
+      "fsd_minus_index_seconds": 24,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0687116d5297f5fa727ce7f942d581b36e768d2a3d90e1bf8fdb4b7c43147892",
+      "source_key": "ag_000156459020004075"
+    },
+    "0001564590-20-006402": {
+      "accepted_et": "2020-02-25T16:19:22-05:00",
+      "amounts": {
+        "Assets": "447339000.0000",
+        "OperatingLeaseRightOfUseAsset": "5855000.0000",
+        "prior_Assets": "375898000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "6418000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1294133,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-25",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-25T16:19:00",
+      "fsd_minus_index_seconds": -22,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "1025332adeb426419a67893166938286278d36a6b5723b82d91501d22566dcd9",
+      "source_key": "ag_000156459020006402"
+    },
+    "0001564590-20-007393": {
+      "accepted_et": "2020-02-27T16:25:40-05:00",
+      "amounts": {
+        "Assets": "33876356000.0000",
+        "OperatingLeaseRightOfUseAsset": "4392481000.0000",
+        "prior_Assets": "30210706000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 789570,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-27T16:26:00",
+      "fsd_minus_index_seconds": 20,
+      "group": "endpoint_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0118e26ac7d2f18afc2d287fd8c5947c85e3605223689881fa039db7355dada4",
+      "source_key": "ag_000156459020007393"
+    },
+    "0001564590-20-008179": {
+      "accepted_et": "2020-03-02T16:33:20-05:00",
+      "amounts": {
+        "Assets": "3665890000.0000",
+        "OperatingLeaseRightOfUseAsset": "69872000.0000",
+        "prior_Assets": "4352736000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "85000000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1723128,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-02",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-02T16:33:00",
+      "fsd_minus_index_seconds": -20,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0be6d061c3b7a4ffdd75e0c17b19aeac4067f3bce542179e14def78b3e04b53a",
+      "source_key": "ag_000156459020008179"
+    },
+    "0001564590-20-011422": {
+      "accepted_et": "2020-03-17T16:33:23-04:00",
+      "amounts": {
+        "Assets": "380403000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "246085000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1426332,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "filed": "2020-03-17",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-17T16:33:00",
+      "fsd_minus_index_seconds": -23,
+      "group": "no_usable_line",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0071e4e5fed1870dcd63956effd5dbbdb333e4d9917df8caf6c5e4acb2106017",
+      "source_key": "ag_000156459020011422"
+    },
+    "0001564590-21-010511": {
+      "accepted_et": "2021-03-03T13:25:05-05:00",
+      "amounts": {
+        "Assets": "699994000.0000",
+        "OperatingLeaseRightOfUseAsset": "278607000.0000",
+        "prior_Assets": "688800000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "262588000.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1156388,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2021-01-03"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2021-01-03"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2021-01-03"
+        ]
+      },
+      "filed": "2021-03-03",
+      "fiscal_label": 2020,
+      "fsd_accepted": "2021-03-03T13:25:00",
+      "fsd_minus_index_seconds": -5,
+      "group": "both_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "down"
+      },
+      "period_end": "2021-01-03",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-29"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-29"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-29"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0dd67e842bd170b4eefe4b015671036974cd7caef6a0e73655448ae01b95d369",
+      "source_key": "ag_000156459021010511"
+    },
+    "0001564590-21-010568": {
+      "accepted_et": "2021-03-03T16:06:05-05:00",
+      "amounts": {
+        "Assets": "2277391000.0000",
+        "OperatingLeaseRightOfUseAsset": "289173000.0000",
+        "prior_Assets": "2275609000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "268982000.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 877422,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2021-01-02"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2021-01-02"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2021-01-02"
+        ]
+      },
+      "filed": "2021-03-03",
+      "fiscal_label": 2020,
+      "fsd_accepted": "2021-03-03T16:06:00",
+      "fsd_minus_index_seconds": -5,
+      "group": "both_flip",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "down"
+      },
+      "period_end": "2021-01-02",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-28"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-28"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-28"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "202eb78e11e6e5e285514ad0c1378fcebd2e086a5456754bc26ea2ad0a1eaf7a",
+      "source_key": "ag_000156459021010568"
+    },
+    "0001572910-20-000007": {
+      "accepted_et": "2020-02-21T15:27:07-05:00",
+      "amounts": {
+        "Assets": "6961000000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "5819000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1572910,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-21",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-21T15:27:00",
+      "fsd_minus_index_seconds": -7,
+      "group": "no_usable_line",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0003df8a41ef0c99afacb699e9b4cb756756e86156fb1a524da166df9ea2d599",
+      "source_key": "ag_000157291020000007"
+    },
+    "0001596532-20-000024": {
+      "accepted_et": "2020-02-13T19:39:57-05:00",
+      "amounts": {
+        "Assets": "4185290000.0000",
+        "OperatingLeaseRightOfUseAsset": "87770000.0000",
+        "prior_Assets": "3081983000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1596532,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-14",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-13T19:40:00",
+      "fsd_minus_index_seconds": 3,
+      "group": "endpoint_same",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "up"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "original",
+      "selection_sha256": "0050f35a0a202c04d0a7d0690b9d9cdd1a553683451505033ec785daef07f4e2",
+      "source_key": "ag_000159653220000024"
+    },
+    "0001618755-20-000004": {
+      "accepted_et": "2020-02-21T15:26:11-05:00",
+      "amounts": {
+        "Assets": "22360000000.0000",
+        "OperatingLeaseRightOfUseAsset": "1176000000.0000",
+        "prior_Assets": "20141000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1618755,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-21",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-21T15:26:00",
+      "fsd_minus_index_seconds": -11,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "up",
+        "without": "up"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 2,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31",
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "00f24d848eb1fdcd857703231d6d6f58ae7f58b6d8f5038e83c1fe778e08092f",
+      "source_key": "ag_000161875520000004"
+    },
+    "0001628280-20-002354": {
+      "accepted_et": "2020-02-27T07:50:07-05:00",
+      "amounts": {
+        "Assets": "219151000.0000",
+        "OperatingLeaseRightOfUseAsset": "6704000.0000",
+        "prior_Assets": "286962000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "8289000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1428522,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-27T07:50:00",
+      "fsd_minus_index_seconds": -7,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0c732f0ea65898406a845368426e2f0e304c9bd2b37f60d30850a64a632915b3",
+      "source_key": "ag_000162828020002354"
+    },
+    "0001628280-20-002453": {
+      "accepted_et": "2020-02-27T17:14:25-05:00",
+      "amounts": {
+        "Assets": "3882819000.0000",
+        "OperatingLeaseRightOfUseAsset": "14168000.0000",
+        "prior_Assets": "6051036000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 874499,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-27T17:14:00",
+      "fsd_minus_index_seconds": -25,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "007b8dee45a26ee2c064f9345cbf5807198b014443d3c86a10bd154761a58822",
+      "source_key": "ag_000162828020002453"
+    },
+    "0001634997-20-000017": {
+      "accepted_et": "2020-03-02T16:25:15-05:00",
+      "amounts": {
+        "Assets": "34416000000.0000",
+        "OperatingLeaseRightOfUseAsset": "70000000.0000",
+        "prior_Assets": "32167000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "82000000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1634997,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-02",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-02T16:25:00",
+      "fsd_minus_index_seconds": -15,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "05dacc4939b5b75c0f7ea7c4b5f720fc2774b11c23fe8b908fe5f94dae68ee55",
+      "source_key": "ag_000163499720000017"
+    },
+    "0001635650-20-000007": {
+      "accepted_et": "2020-02-20T15:29:55-05:00",
+      "amounts": {
+        "Assets": "105653000.0000",
+        "OperatingLeaseRightOfUseAsset": "35456000.0000",
+        "prior_Assets": "81144000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "39685000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1635650,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-20",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-20T15:30:00",
+      "fsd_minus_index_seconds": 5,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 2,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "0da4d2eb9a6dead982aec14235b52ee3716fea23008b82bc59cd59aca23ac336",
+      "source_key": "ag_000163565020000007"
+    },
+    "0001655020-20-000031": {
+      "accepted_et": "2020-03-12T08:35:14-04:00",
+      "amounts": {
+        "Assets": "2926957000.0000",
+        "OperatingLeaseRightOfUseAsset": null,
+        "prior_Assets": "4166027000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1655020,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-03-12",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-03-12T08:35:00",
+      "fsd_minus_index_seconds": -14,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "000fc1d42f5282827aa9a86c98cf1977c0c33e2c0072ab4f9b04fa7692e570d2",
+      "source_key": "ag_000165502020000031"
+    },
+    "0001673985-20-000009": {
+      "accepted_et": "2020-02-21T16:38:14-05:00",
+      "amounts": {
+        "Assets": "1235969000.0000",
+        "OperatingLeaseRightOfUseAsset": "135985000.0000",
+        "prior_Assets": "1034626000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "117921000.0000"
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": true,
+      "cik": 1673985,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-21",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-21T16:38:00",
+      "fsd_minus_index_seconds": -14,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 2,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-01-01"
+        ],
+        "lease_status": "next_day",
+        "nonblank_lease_dates_in_xml": [
+          "2019-01-01"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "007388ce2ac55544cbdb5077fd0ef4ac615d8dd76743e59e328ae4c4d3943293",
+      "source_key": "ag_000167398520000009"
+    },
+    "0001677703-20-000010": {
+      "accepted_et": "2020-02-26T18:28:46-05:00",
+      "amounts": {
+        "Assets": "4514000000.0000",
+        "OperatingLeaseRightOfUseAsset": "271000000.0000",
+        "prior_Assets": "6680000000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "0.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1677703,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-26T18:29:00",
+      "fsd_minus_index_seconds": 14,
+      "group": "zero",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": true,
+      "sample": "additional",
+      "selection_sha256": "00563d2caed8192b52d08252c7378cfde620947e43717e14f4476198b797b46f",
+      "source_key": "ag_000167770320000010"
+    },
+    "0001710155-20-000010": {
+      "accepted_et": "2020-02-26T06:29:31-05:00",
+      "amounts": {
+        "Assets": "2032725000.0000",
+        "OperatingLeaseRightOfUseAsset": "348090000.0000",
+        "prior_Assets": "1661389000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": null
+      },
+      "both_lines_and_dates_usable": false,
+      "both_lines_valid_by_amount": false,
+      "cik": 1710155,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-28"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-28"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-28"
+        ]
+      },
+      "filed": "2020-02-26",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-26T06:30:00",
+      "fsd_minus_index_seconds": 29,
+      "group": "unavailable",
+      "issuer_period_focus": "FY",
+      "paired_direction": null,
+      "period_end": "2019-12-28",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-29"
+        ],
+        "lease_candidates": 0,
+        "lease_dates": [],
+        "lease_status": "not_in_fsd",
+        "nonblank_lease_dates_in_xml": []
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "009c7dc660bf87a4773ff19af7307f78a935779003a445993bef4d0f17c8145b",
+      "source_key": "ag_000171015520000010"
+    },
+    "0001737287-20-000012": {
+      "accepted_et": "2020-02-27T16:07:08-05:00",
+      "amounts": {
+        "Assets": "717802000.0000",
+        "OperatingLeaseRightOfUseAsset": "44495000.0000",
+        "prior_Assets": "773855000.0000",
+        "prior_OperatingLeaseRightOfUseAsset": "33015000.0000"
+      },
+      "both_lines_and_dates_usable": true,
+      "both_lines_valid_by_amount": true,
+      "cik": 1737287,
+      "closing_total_matches_cover": true,
+      "current": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2019-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2019-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2019-12-31"
+        ]
+      },
+      "filed": "2020-02-27",
+      "fiscal_label": 2019,
+      "fsd_accepted": "2020-02-27T16:07:00",
+      "fsd_minus_index_seconds": -8,
+      "group": "positive",
+      "issuer_period_focus": "FY",
+      "paired_direction": {
+        "with": "down",
+        "without": "down"
+      },
+      "period_end": "2019-12-31",
+      "previous": {
+        "asset_candidates": 1,
+        "asset_dates": [
+          "2018-12-31"
+        ],
+        "lease_candidates": 1,
+        "lease_dates": [
+          "2018-12-31"
+        ],
+        "lease_status": "same",
+        "nonblank_lease_dates_in_xml": [
+          "2018-12-31"
+        ]
+      },
+      "primary_reviewed": false,
+      "sample": "additional",
+      "selection_sha256": "06786634e0a132575db344890e89d9dc762486f9015117dd82d6ae17565b1f6f",
+      "source_key": "ag_000173728720000012"
+    }
+  },
+  "original_report_sha256": "4228b7ed56141cb185813450cbc658fe28e970469185d56e80757dd13b9c7359",
+  "primary_sha256": {
+    "edgar_fsd_next": "48ed9834c66d565c21130d087eae941b25770e2d7cc8351d17652612289fcd67"
+  },
+  "readings_sha256": "1ae0a347e9ef8661f5977ddf98630e4f567aac0466ce972584533563db2855bb",
+  "scope_sha256": "c4099f2f63faedbb09b3f090f9b5935f2c519b3ac71e80058af0b3567ea9bdae",
+  "sources": {
+    "ag_000002605820000016_idx": {
+      "bytes": 12749,
+      "retrieved_utc": "2026-12-31T05:49:42+00:00",
+      "sha256": "f407b51550a7c21dcf452ea92de1c306f97e4982f18e2f9663987d0fbeba09d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/26058/000002605820000016/0000026058-20-000016-index.html"
+    },
+    "ag_000002605820000016_xml": {
+      "bytes": 3129633,
+      "retrieved_utc": "2026-12-31T05:49:44+00:00",
+      "sha256": "b174fb00daff04e19d2d1af52ded82781fe2af8a471f8ca20251fafa13a05af0",
+      "url": "https://www.sec.gov/Archives/edgar/data/26058/000002605820000016/ctscorp-20191231x10xk_htm.xml"
+    },
+    "ag_000005438120000008_doc": {
+      "bytes": 4431916,
+      "retrieved_utc": "2026-12-31T05:49:54+00:00",
+      "sha256": "2e420a67c935dc7b552cf84fc52a648c563692c303aa8321a5eb721ef1f0d8d2",
+      "url": "https://www.sec.gov/Archives/edgar/data/54381/000005438120000008/kamn-12312019x10xk.htm"
+    },
+    "ag_000005438120000008_idx": {
+      "bytes": 14000,
+      "retrieved_utc": "2026-12-31T05:49:46+00:00",
+      "sha256": "4e2c41298cda4f31dfde5fbfd5e14d8f01450c16b1bb480bcb49e72f693edcd9",
+      "url": "https://www.sec.gov/Archives/edgar/data/54381/000005438120000008/0000054381-20-000008-index.html"
+    },
+    "ag_000005438120000008_xml": {
+      "bytes": 4224894,
+      "retrieved_utc": "2026-12-31T05:49:50+00:00",
+      "sha256": "805281bc5096a80dc83d647b680ee9e4542ea2202bd745f4e246aca7d8aa4693",
+      "url": "https://www.sec.gov/Archives/edgar/data/54381/000005438120000008/kamn-12312019x10xk_htm.xml"
+    },
+    "ag_000007041520000036_doc": {
+      "bytes": 2193692,
+      "retrieved_utc": "2026-12-31T05:47:54+00:00",
+      "sha256": "34c716575cb21baba55624162b4c35c93bb744df1d176bca77e06113eb3b3ff2",
+      "url": "https://www.sec.gov/Archives/edgar/data/70415/000007041520000036/gpx-2019123110k.htm"
+    },
+    "ag_000007041520000036_idx": {
+      "bytes": 14388,
+      "retrieved_utc": "2026-12-31T05:47:49+00:00",
+      "sha256": "b90b8d1e96aeef4be449c7d58a3da39493394fd9465c67a47c1fe9e43503eab2",
+      "url": "https://www.sec.gov/Archives/edgar/data/70415/000007041520000036/0000070415-20-000036-index.html"
+    },
+    "ag_000007041520000036_xml": {
+      "bytes": 2988437,
+      "retrieved_utc": "2026-12-31T05:47:52+00:00",
+      "sha256": "407df1531ce5c6db01d8147baf090220820d568a7e0be2b8605ec0a256ec004e",
+      "url": "https://www.sec.gov/Archives/edgar/data/70415/000007041520000036/gpx-20191231.xml"
+    },
+    "ag_000008943920000016_idx": {
+      "bytes": 14913,
+      "retrieved_utc": "2026-12-31T05:49:55+00:00",
+      "sha256": "b40ede8e23fa076b68e2c2f7f954b681209d84a4a584f21b5c772ab74216af07",
+      "url": "https://www.sec.gov/Archives/edgar/data/89439/000008943920000016/0000089439-20-000016-index.html"
+    },
+    "ag_000008943920000016_xml": {
+      "bytes": 4731950,
+      "retrieved_utc": "2026-12-31T05:49:58+00:00",
+      "sha256": "e766e3f982f65ff39892e54219843d40f40ffe4a572fd472a626f1d724585949",
+      "url": "https://www.sec.gov/Archives/edgar/data/89439/000008943920000016/mli12281910-k_htm.xml"
+    },
+    "ag_000079395220000008_idx": {
+      "bytes": 13920,
+      "retrieved_utc": "2026-12-31T05:50:00+00:00",
+      "sha256": "d88482b202fc139e859afde69687afb99985d172ba563007748f8d5d22a03fbf",
+      "url": "https://www.sec.gov/Archives/edgar/data/793952/000079395220000008/0000793952-20-000008-index.html"
+    },
+    "ag_000079395220000008_xml": {
+      "bytes": 8486675,
+      "retrieved_utc": "2026-12-31T05:50:03+00:00",
+      "sha256": "739fb3136c8891e954a322bda62adf8fc9384c4c309ef85c9a811b880b5b0a08",
+      "url": "https://www.sec.gov/Archives/edgar/data/793952/000079395220000008/hog10-k12x31x2019_htm.xml"
+    },
+    "ag_000085026120000027_idx": {
+      "bytes": 14504,
+      "retrieved_utc": "2026-12-31T05:50:05+00:00",
+      "sha256": "09ebde0763e80dd70fa7a2fb5716725ab13e14f7c32938b6c03aab8807120b7f",
+      "url": "https://www.sec.gov/Archives/edgar/data/850261/000085026120000027/0000850261-20-000027-index.html"
+    },
+    "ag_000085026120000027_xml": {
+      "bytes": 2822622,
+      "retrieved_utc": "2026-12-31T05:50:08+00:00",
+      "sha256": "1d04f58f7a64347e7509f1cb86064a2f6dcb40c552307f9f0a2bf9ecbf20166c",
+      "url": "https://www.sec.gov/Archives/edgar/data/850261/000085026120000027/srne-20191231_htm.xml"
+    },
+    "ag_000094407520000012_idx": {
+      "bytes": 12255,
+      "retrieved_utc": "2026-12-31T05:50:09+00:00",
+      "sha256": "6bc25833549c6a1b0bc781af2d4359fa9242e69cfae1f8a4634e468b761cfbc3",
+      "url": "https://www.sec.gov/Archives/edgar/data/944075/000094407520000012/0000944075-20-000012-index.html"
+    },
+    "ag_000094407520000012_xml": {
+      "bytes": 577876,
+      "retrieved_utc": "2026-12-31T05:50:11+00:00",
+      "sha256": "2ba133a067e44d6a4151ca04263443402ec1d2471d50fa9a695ab2582aada2b0",
+      "url": "https://www.sec.gov/Archives/edgar/data/944075/000094407520000012/sckt-20191231.xml"
+    },
+    "ag_000100075320000013_idx": {
+      "bytes": 19104,
+      "retrieved_utc": "2026-12-31T05:50:12+00:00",
+      "sha256": "9532e598dd03c018f5bf8d88f040e549dee5553164cea95bb76b14a289f0262e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000753/000100075320000013/0001000753-20-000013-index.html"
+    },
+    "ag_000100075320000013_xml": {
+      "bytes": 1355934,
+      "retrieved_utc": "2026-12-31T05:50:14+00:00",
+      "sha256": "2a505226eae34cf7ed37a937e6011f7fc7a1cce63dd2bddca0b105f8dca9276c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000753/000100075320000013/a12312019-documentx10k_htm.xml"
+    },
+    "ag_000105079720000012_idx": {
+      "bytes": 13341,
+      "retrieved_utc": "2026-12-31T05:50:16+00:00",
+      "sha256": "859edfbbfd7e1050ea3fbe63e6ec00da42613c352a5eb73c3d72f8219f40ef97",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079720000012/0001050797-20-000012-index.html"
+    },
+    "ag_000105079720000012_xml": {
+      "bytes": 3079359,
+      "retrieved_utc": "2026-12-31T05:50:18+00:00",
+      "sha256": "de74f4d716fa674cf1b4e2a265875888aaf68fe8af6bb4dd860a1ac0dd470d55",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079720000012/colm-20191231_htm.xml"
+    },
+    "ag_000110465920040309_doc": {
+      "bytes": 911714,
+      "retrieved_utc": "2026-12-31T05:50:24+00:00",
+      "sha256": "3a8b24b2829562e4330b59e179835ad7ae954bc25857d71ded60f3c6286999f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/946563/000110465920040309/tm2031080d1_10k.htm"
+    },
+    "ag_000110465920040309_idx": {
+      "bytes": 12074,
+      "retrieved_utc": "2026-12-31T05:50:20+00:00",
+      "sha256": "4b4d68d8ff632adf718d5c2c65ec2747973bfc87e277beed26e2f720f211493e",
+      "url": "https://www.sec.gov/Archives/edgar/data/946563/000110465920040309/0001104659-20-040309-index.html"
+    },
+    "ag_000110465920040309_xml": {
+      "bytes": 3200950,
+      "retrieved_utc": "2026-12-31T05:50:23+00:00",
+      "sha256": "319069c0a1d76df784b6a7dfa34a941601d3709471dee3a1599183a4f3a5b8ec",
+      "url": "https://www.sec.gov/Archives/edgar/data/946563/000110465920040309/rvp-20191231.xml"
+    },
+    "ag_000110465921044437_doc": {
+      "bytes": 590755,
+      "retrieved_utc": "2026-12-31T05:48:00+00:00",
+      "sha256": "4f0c2718f70c856bfa76434d7f57282759ed3af36b0b4c925c48e1428e3c7117",
+      "url": "https://www.sec.gov/Archives/edgar/data/719494/000110465921044437/tm214070d1_10k.htm"
+    },
+    "ag_000110465921044437_idx": {
+      "bytes": 12395,
+      "retrieved_utc": "2026-12-31T05:47:56+00:00",
+      "sha256": "f884cc8cd196f359caeb4b870d9fae5d4560effb04b30877031475fbc67eefca",
+      "url": "https://www.sec.gov/Archives/edgar/data/719494/000110465921044437/0001104659-21-044437-index.html"
+    },
+    "ag_000110465921044437_xml": {
+      "bytes": 1201692,
+      "retrieved_utc": "2026-12-31T05:47:59+00:00",
+      "sha256": "634ec8fa14d20ce59a6acf93e99e2eb31f8328922b528025e464d887e6eecf9f",
+      "url": "https://www.sec.gov/Archives/edgar/data/719494/000110465921044437/inrd-20201231.xml"
+    },
+    "ag_000117184320001304_idx": {
+      "bytes": 13247,
+      "retrieved_utc": "2026-12-31T05:50:26+00:00",
+      "sha256": "a61c50abad8d7e3723658fd59df057d4e6dd185556fad241fefa6650da73023a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1684144/000117184320001304/0001171843-20-001304-index.html"
+    },
+    "ag_000117184320001304_xml": {
+      "bytes": 1166168,
+      "retrieved_utc": "2026-12-31T05:50:28+00:00",
+      "sha256": "c6c42c5b6b6f0ff85d58bbee244ce39586ab5bd17db4f7f7b975c81e6884f1cd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1684144/000117184320001304/zom-20191231.xml"
+    },
+    "ag_000119312520070296_idx": {
+      "bytes": 12338,
+      "retrieved_utc": "2026-12-31T05:50:29+00:00",
+      "sha256": "52ee371e8bcb160fa4856ebff1b76998579ec034a36a99ef8c39b8ad67ef2e23",
+      "url": "https://www.sec.gov/Archives/edgar/data/749660/000119312520070296/0001193125-20-070296-index.html"
+    },
+    "ag_000119312520070296_xml": {
+      "bytes": 4532473,
+      "retrieved_utc": "2026-12-31T05:50:32+00:00",
+      "sha256": "7cde8fb5cbde364f5e6c4d42d8856f6cd9b65c8b4079e97578dbdc8e3d53f291",
+      "url": "https://www.sec.gov/Archives/edgar/data/749660/000119312520070296/icad-20191231.xml"
+    },
+    "ag_000119312520070441_idx": {
+      "bytes": 12137,
+      "retrieved_utc": "2026-12-31T05:50:33+00:00",
+      "sha256": "bbc82d14040822f140f22b85bc3058b7bd625a8cb465f8a0e13c961bec682aef",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720821/000119312520070441/0001193125-20-070441-index.html"
+    },
+    "ag_000119312520070441_xml": {
+      "bytes": 565860,
+      "retrieved_utc": "2026-12-31T05:50:35+00:00",
+      "sha256": "4a2b1e4b73e9f2efdb62e62607e2f17f6cfe2b7a8aaff02ceccecd538b294adf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720821/000119312520070441/pae-20191231.xml"
+    },
+    "ag_000121390020008016_doc": {
+      "bytes": 1468745,
+      "retrieved_utc": "2026-12-31T05:48:05+00:00",
+      "sha256": "26288d8977005bb97d5a36d14ca8707aa63fc06107f1ae46f41c6c8e6985bb9e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084577/000121390020008016/f10k2019_cyrenltd.htm"
+    },
+    "ag_000121390020008016_idx": {
+      "bytes": 14967,
+      "retrieved_utc": "2026-12-31T05:48:02+00:00",
+      "sha256": "70dc8a2093ce6aeeffc0538adb1519a811878addb4abd62354687a4be6202781",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084577/000121390020008016/0001213900-20-008016-index.html"
+    },
+    "ag_000121390020008016_xml": {
+      "bytes": 893431,
+      "retrieved_utc": "2026-12-31T05:48:03+00:00",
+      "sha256": "7415c1cc462471627090d494e73917813e104c4cef3987e43f0ebfa9007c6711",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084577/000121390020008016/cyrn-20191231.xml"
+    },
+    "ag_000121390020008056_doc": {
+      "bytes": 1305657,
+      "retrieved_utc": "2026-12-31T05:48:10+00:00",
+      "sha256": "329787e4cf41deec5c3600aa6418393938bb5ac6a311d86653527d117783ebe1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1590496/000121390020008056/f10k2019_aerkomminc.htm"
+    },
+    "ag_000121390020008056_idx": {
+      "bytes": 18677,
+      "retrieved_utc": "2026-12-31T05:48:07+00:00",
+      "sha256": "794a44b66b315f41954dfb1ea4555c03bfc7316c2c9c04f63aca10738350751c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1590496/000121390020008056/0001213900-20-008056-index.html"
+    },
+    "ag_000121390020008056_xml": {
+      "bytes": 974506,
+      "retrieved_utc": "2026-12-31T05:48:08+00:00",
+      "sha256": "11f2207f53be62afeb24ec00544b104fd811a6103e51d4fc82cff60891f01638",
+      "url": "https://www.sec.gov/Archives/edgar/data/1590496/000121390020008056/akom-20191231.xml"
+    },
+    "ag_000121390021015763_doc": {
+      "bytes": 2319735,
+      "retrieved_utc": "2026-12-31T05:48:16+00:00",
+      "sha256": "1a4c79ac570bdd7673d65b67144790560e8da6caf29b7716754436bcadffe9a1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638381/000121390021015763/f10k2020_intecpharma.htm"
+    },
+    "ag_000121390021015763_idx": {
+      "bytes": 18289,
+      "retrieved_utc": "2026-12-31T05:48:12+00:00",
+      "sha256": "a377b8edee418443404172550e2d56d41f28bf87e3802e083091abd11630bb95",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638381/000121390021015763/0001213900-21-015763-index.html"
+    },
+    "ag_000121390021015763_xml": {
+      "bytes": 761882,
+      "retrieved_utc": "2026-12-31T05:48:13+00:00",
+      "sha256": "4cc035eb4d6728664a9b0026680983acf19805ce5a985890d4e2fc62d4eef546",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638381/000121390021015763/f10k2020_intecpharma_htm.xml"
+    },
+    "ag_000126246320000128_doc": {
+      "bytes": 565558,
+      "retrieved_utc": "2026-12-31T05:50:40+00:00",
+      "sha256": "11adb34693428a0b4b25e949a24581e8bc4afb4e3167985634f1df8820564259",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372184/000126246320000128/nwyu12311910k.htm"
+    },
+    "ag_000126246320000128_idx": {
+      "bytes": 11040,
+      "retrieved_utc": "2026-12-31T05:50:36+00:00",
+      "sha256": "9cc24b9d749e21dfe61e453206c3b86f2835c423b9d9c7fec5fdb173ffff058e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372184/000126246320000128/0001262463-20-000128-index.html"
+    },
+    "ag_000126246320000128_xml": {
+      "bytes": 274073,
+      "retrieved_utc": "2026-12-31T05:50:38+00:00",
+      "sha256": "f18061e785de52740e588022b12de2fdb7eadaa15ca1fd750f55ae246479aff9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372184/000126246320000128/nwyu-20191231.xml"
+    },
+    "ag_000135720420000015_doc": {
+      "bytes": 4242919,
+      "retrieved_utc": "2026-12-31T05:48:22+00:00",
+      "sha256": "14946862ac4dd7def4e2b1e75e7ddb0f31ed9b35c5ca257ac6a9f02345d0f9ba",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357204/000135720420000015/dnkn-20191228x10k.htm"
+    },
+    "ag_000135720420000015_idx": {
+      "bytes": 22807,
+      "retrieved_utc": "2026-12-31T05:48:17+00:00",
+      "sha256": "d295f413e21a80d5e819fc97ed387bcc6b83c29c57c5defd524d4ac39b1adcb9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357204/000135720420000015/0001357204-20-000015-index.html"
+    },
+    "ag_000135720420000015_xml": {
+      "bytes": 4666118,
+      "retrieved_utc": "2026-12-31T05:48:20+00:00",
+      "sha256": "d4fb6c0a4a5766f7fb9b47c9fcffcb8f41f27b233b6975350279bb96065fa2c6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357204/000135720420000015/dnkn-20191228x10k_htm.xml"
+    },
+    "ag_000142887520000023_idx": {
+      "bytes": 13367,
+      "retrieved_utc": "2026-12-31T05:50:41+00:00",
+      "sha256": "b7e188dee10eee1e50e28db6b28aad2fb608cdf130bf47937ea087498763be20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428875/000142887520000023/0001428875-20-000023-index.html"
+    },
+    "ag_000142887520000023_xml": {
+      "bytes": 8478533,
+      "retrieved_utc": "2026-12-31T05:50:45+00:00",
+      "sha256": "99d01650e82f6194d7ed0249d1e69c5a62d0b8c493dbbafa19a8e05724769010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428875/000142887520000023/serv-20191231x10k_htm.xml"
+    },
+    "ag_000143612620000018_doc": {
+      "bytes": 3908542,
+      "retrieved_utc": "2026-12-31T05:48:29+00:00",
+      "sha256": "14b9303b5570e149732088c7ee0b79fd866c991b3ce18f3454e6fd7765eb1d05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1436126/000143612620000018/mg-20191231.htm"
+    },
+    "ag_000143612620000018_idx": {
+      "bytes": 13580,
+      "retrieved_utc": "2026-12-31T05:48:24+00:00",
+      "sha256": "7560322442800193e4d4683ef62b4e0880cec5142805be89cd0a3c4b2f84fead",
+      "url": "https://www.sec.gov/Archives/edgar/data/1436126/000143612620000018/0001436126-20-000018-index.html"
+    },
+    "ag_000143612620000018_xml": {
+      "bytes": 3712610,
+      "retrieved_utc": "2026-12-31T05:48:27+00:00",
+      "sha256": "e70be3a31c02707284f8468ba1f026d32f3be382d12a49eee5c31f5e882e7602",
+      "url": "https://www.sec.gov/Archives/edgar/data/1436126/000143612620000018/mg-20191231_htm.xml"
+    },
+    "ag_000143774920004493_doc": {
+      "bytes": 1754481,
+      "retrieved_utc": "2026-12-31T05:50:51+00:00",
+      "sha256": "f11bb55c0f96728aae0d5ef21499cf242b42258c782facc6139e624090753cb4",
+      "url": "https://www.sec.gov/Archives/edgar/data/70487/000143774920004493/nrc20191231_10k.htm"
+    },
+    "ag_000143774920004493_idx": {
+      "bytes": 13600,
+      "retrieved_utc": "2026-12-31T05:50:47+00:00",
+      "sha256": "f697f33a80d5841e82316e483bd89108fe97b89c4ebd759d2158d2255ae18a04",
+      "url": "https://www.sec.gov/Archives/edgar/data/70487/000143774920004493/0001437749-20-004493-index.html"
+    },
+    "ag_000143774920004493_xml": {
+      "bytes": 2124228,
+      "retrieved_utc": "2026-12-31T05:50:49+00:00",
+      "sha256": "dbd25c40f263e6444f878a76f9b7d5ecbd96015ddcbf281d9688466e2e609b55",
+      "url": "https://www.sec.gov/Archives/edgar/data/70487/000143774920004493/nrc-20191231.xml"
+    },
+    "ag_000143774920005044_doc": {
+      "bytes": 1222275,
+      "retrieved_utc": "2026-12-31T05:48:34+00:00",
+      "sha256": "5f7cf28167bbe08c720de44fc0883a2dc3361e2d82ffbd5ef017f2c5384d053a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1497504/000143774920005044/plxp20191231_10k.htm"
+    },
+    "ag_000143774920005044_idx": {
+      "bytes": 13079,
+      "retrieved_utc": "2026-12-31T05:48:31+00:00",
+      "sha256": "3e774b00f38dd67d4010e5e7882be8c231aa7aaf80ddc181ac3121f44bc1a4a0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1497504/000143774920005044/0001437749-20-005044-index.html"
+    },
+    "ag_000143774920005044_xml": {
+      "bytes": 761121,
+      "retrieved_utc": "2026-12-31T05:48:32+00:00",
+      "sha256": "d0540fbadd9751f253ec1b4ec73addeca80f498215c92a79da258c59270dade2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1497504/000143774920005044/plxp-20191231.xml"
+    },
+    "ag_000143909520000015_idx": {
+      "bytes": 12833,
+      "retrieved_utc": "2026-12-31T05:50:52+00:00",
+      "sha256": "5bbbae914376d8f4539159b7a80a03e3842e3ea28a069124f2e6737904c3a668",
+      "url": "https://www.sec.gov/Archives/edgar/data/1439095/000143909520000015/0001439095-20-000015-index.html"
+    },
+    "ag_000143909520000015_xml": {
+      "bytes": 4684406,
+      "retrieved_utc": "2026-12-31T05:50:55+00:00",
+      "sha256": "f935bdf9a56cf5271a8b4479e6745acaa1de5848f311499c707c439d884caf62",
+      "url": "https://www.sec.gov/Archives/edgar/data/1439095/000143909520000015/mrc-20191231x10k_htm.xml"
+    },
+    "ag_000149315220004918_doc": {
+      "bytes": 1100043,
+      "retrieved_utc": "2026-12-31T05:51:00+00:00",
+      "sha256": "506eb8af1112b8a5290de402d6da77d29e4268913a57cbe1fb4bcc8aa7c7a95a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413119/000149315220004918/form10-k.htm"
+    },
+    "ag_000149315220004918_idx": {
+      "bytes": 12880,
+      "retrieved_utc": "2026-12-31T05:50:57+00:00",
+      "sha256": "6867bca9d3cc0c6b22bebc83af485f3dc90fede1346423c32ba81f47a92d971b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413119/000149315220004918/0001493152-20-004918-index.html"
+    },
+    "ag_000149315220004918_xml": {
+      "bytes": 684313,
+      "retrieved_utc": "2026-12-31T05:50:59+00:00",
+      "sha256": "47c125f9aa600880970603c22984dab70bdecc66dc4d5d07ae47439612696ae5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1413119/000149315220004918/kblb-20191231.xml"
+    },
+    "ag_000149315220005503_doc": {
+      "bytes": 1770858,
+      "retrieved_utc": "2026-12-31T05:48:39+00:00",
+      "sha256": "f962e0d2a1473b7fc2d9298c90335e0866f3e271c70a1ca87a9f4fc4c60fdbc2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315220005503/form10-k.htm"
+    },
+    "ag_000149315220005503_idx": {
+      "bytes": 13713,
+      "retrieved_utc": "2026-12-31T05:48:35+00:00",
+      "sha256": "dfc5d6b33e19c9f88f43092b6ba454b3099b9386a06c994fc7debf69980d5ccd",
+      "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315220005503/0001493152-20-005503-index.html"
+    },
+    "ag_000149315220005503_xml": {
+      "bytes": 492053,
+      "retrieved_utc": "2026-12-31T05:48:37+00:00",
+      "sha256": "dca1a453c493383a905df5fad286cbab40d138d03bb1df8ec91f8184861d11b1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315220005503/rttr-20191231.xml"
+    },
+    "ag_000151741320000043_idx": {
+      "bytes": 14424,
+      "retrieved_utc": "2026-12-31T05:51:02+00:00",
+      "sha256": "02ec87bc61489cba214238215ffce7deee34737aa44f55ef1b1c86edeb1ff279",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517413/000151741320000043/0001517413-20-000043-index.html"
+    },
+    "ag_000151741320000043_xml": {
+      "bytes": 2788150,
+      "retrieved_utc": "2026-12-31T05:51:04+00:00",
+      "sha256": "a65dba5a50f31c234f0604fb121ca5245a2ccb1d5d5656486495369dd7184d08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517413/000151741320000043/fsly-10kx123119_htm.xml"
+    },
+    "ag_000152493120000023_idx": {
+      "bytes": 12745,
+      "retrieved_utc": "2026-12-31T05:51:06+00:00",
+      "sha256": "0b01fdc27c4871685f8f83d94be77ac9354498c274219642a9d5fef0aa666e28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1524931/000152493120000023/0001524931-20-000023-index.html"
+    },
+    "ag_000152493120000023_xml": {
+      "bytes": 1137601,
+      "retrieved_utc": "2026-12-31T05:51:07+00:00",
+      "sha256": "1413ddf775dee5e65a95094fdb7cf63748f801f2f035d08714aa654b37ab9074",
+      "url": "https://www.sec.gov/Archives/edgar/data/1524931/000152493120000023/chuy-20191229.xml"
+    },
+    "ag_000152528720000012_doc": {
+      "bytes": 3295742,
+      "retrieved_utc": "2026-12-31T05:48:45+00:00",
+      "sha256": "b26d0299918e055fea3aa85b2e377ab7cb07f298a2bf9f54dd414b5f650f3ad1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1525287/000152528720000012/srlp-20191231x10k.htm"
+    },
+    "ag_000152528720000012_idx": {
+      "bytes": 13224,
+      "retrieved_utc": "2026-12-31T05:48:41+00:00",
+      "sha256": "3ef6d7d8f3ed302c4d7409cb0567835934afed53bcd11b3bf6e35cffd83c4560",
+      "url": "https://www.sec.gov/Archives/edgar/data/1525287/000152528720000012/0001525287-20-000012-index.html"
+    },
+    "ag_000152528720000012_xml": {
+      "bytes": 3094120,
+      "retrieved_utc": "2026-12-31T05:48:43+00:00",
+      "sha256": "747d6794c92ba42e5d07c1473b0d3ecf7250258f6bf660fa722e7b283a35b50b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1525287/000152528720000012/srlp-20191231.xml"
+    },
+    "ag_000155837020002774_idx": {
+      "bytes": 12666,
+      "retrieved_utc": "2026-12-31T05:51:09+00:00",
+      "sha256": "66f46fb995db842374d9ade77574370c6cc3f2daeacd24fc87838dc9ba5e5eb7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1351051/000155837020002774/0001558370-20-002774-index.html"
+    },
+    "ag_000155837020002774_xml": {
+      "bytes": 4705255,
+      "retrieved_utc": "2026-12-31T05:51:12+00:00",
+      "sha256": "0da8265aaa5c73c1e7e7abf39ffefadde2e6720bd98a85517face3987aa988d8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1351051/000155837020002774/gen-20191231.xml"
+    },
+    "ag_000155837020003189_idx": {
+      "bytes": 13808,
+      "retrieved_utc": "2026-12-31T05:51:13+00:00",
+      "sha256": "19eda9f3459be3a1780a1e4261c03dbc8ae7466873b25a0c84c904c72d46ddd3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1399520/000155837020003189/0001558370-20-003189-index.html"
+    },
+    "ag_000155837020003189_xml": {
+      "bytes": 2428597,
+      "retrieved_utc": "2026-12-31T05:51:16+00:00",
+      "sha256": "b1f2bf1ee73f8bb01082e1d332c6d89d1ec5b7c16d932226a1ccde95a675c458",
+      "url": "https://www.sec.gov/Archives/edgar/data/1399520/000155837020003189/stks-20191231.xml"
+    },
+    "ag_000156459020004075_idx": {
+      "bytes": 15475,
+      "retrieved_utc": "2026-12-31T05:51:17+00:00",
+      "sha256": "54d020fa78e2d3ef54ef4792e7a3333a06e5872ff759053856b6336e7790a8f7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020004075/0001564590-20-004075-index.html"
+    },
+    "ag_000156459020004075_xml": {
+      "bytes": 4830099,
+      "retrieved_utc": "2026-12-31T05:51:20+00:00",
+      "sha256": "302d4406ec6d1f4c0869e08617c0244e2aabbe3a1c73105711beb9abe2d77dde",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020004075/clb-10k_20191231_htm.xml"
+    },
+    "ag_000156459020006402_idx": {
+      "bytes": 13446,
+      "retrieved_utc": "2026-12-31T05:51:21+00:00",
+      "sha256": "88a6e9b2eabb94c844a9a1a56e1414211138b62cc2f9579947b4eb12f8dd09bf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1294133/000156459020006402/0001564590-20-006402-index.html"
+    },
+    "ag_000156459020006402_xml": {
+      "bytes": 6364903,
+      "retrieved_utc": "2026-12-31T05:51:25+00:00",
+      "sha256": "8d2201a2867fce680629406e1f0c7b2d6892360335dc7c1c033e7e9b9450841b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1294133/000156459020006402/ingn-10k_20191231_htm.xml"
+    },
+    "ag_000156459020007393_doc": {
+      "bytes": 10271435,
+      "retrieved_utc": "2026-12-31T05:48:58+00:00",
+      "sha256": "a00e50b85198391bb218aab87343a2b8666dbd5a322c140e2a317186b3c67c62",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000156459020007393/mgm-10k_20191231.htm"
+    },
+    "ag_000156459020007393_idx": {
+      "bytes": 16075,
+      "retrieved_utc": "2026-12-31T05:48:47+00:00",
+      "sha256": "107487e99d842ec5090311a0ff05432bff946cd2a0f15a588781459de1954ac3",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000156459020007393/0001564590-20-007393-index.html"
+    },
+    "ag_000156459020007393_xml": {
+      "bytes": 12136312,
+      "retrieved_utc": "2026-12-31T05:48:52+00:00",
+      "sha256": "9da5af73f3fcb207cea5ffd7228c7a1f52abc1672a689b3176a9bed3dd3c1151",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000156459020007393/mgm-10k_20191231_htm.xml"
+    },
+    "ag_000156459020008179_idx": {
+      "bytes": 13934,
+      "retrieved_utc": "2026-12-31T05:51:27+00:00",
+      "sha256": "3e74ea41576992e7d2f3b1500e340f20b4a16e9233132025c91e462afc25b084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723128/000156459020008179/0001564590-20-008179-index.html"
+    },
+    "ag_000156459020008179_xml": {
+      "bytes": 6392725,
+      "retrieved_utc": "2026-12-31T05:51:31+00:00",
+      "sha256": "53a6611b6c64eee308b4fb26d3788ff6ae7c53930a621c4c711c76c0f6b21a30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723128/000156459020008179/amrx-10k_20191231_htm.xml"
+    },
+    "ag_000156459020011422_doc": {
+      "bytes": 4255959,
+      "retrieved_utc": "2026-12-31T05:49:04+00:00",
+      "sha256": "d67fbe53aa09dd810a7b60226885cdac8a3a261a1d216c5bdf38bfc96632f56f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1426332/000156459020011422/ngm-10k_20191231.htm"
+    },
+    "ag_000156459020011422_idx": {
+      "bytes": 18413,
+      "retrieved_utc": "2026-12-31T05:48:59+00:00",
+      "sha256": "438283fcc42c63c6f46db5fcc42ba5cbea79ad5f293c26e685819a90289bfdfb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1426332/000156459020011422/0001564590-20-011422-index.html"
+    },
+    "ag_000156459020011422_xml": {
+      "bytes": 3050062,
+      "retrieved_utc": "2026-12-31T05:49:02+00:00",
+      "sha256": "e9c3febca9bcf8c30d4eff7fafdf71d5dd2c9ffbd41b806ad6813503c4d95d48",
+      "url": "https://www.sec.gov/Archives/edgar/data/1426332/000156459020011422/ngm-20191231.xml"
+    },
+    "ag_000156459021010511_doc": {
+      "bytes": 2505169,
+      "retrieved_utc": "2026-12-31T05:49:10+00:00",
+      "sha256": "f75da7d9459608de0736dba74e5213947ebe0f25cc109516c5d5df0244c43481",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156388/000156459021010511/bgfv-10k_20210103.htm"
+    },
+    "ag_000156459021010511_idx": {
+      "bytes": 12413,
+      "retrieved_utc": "2026-12-31T05:49:06+00:00",
+      "sha256": "cb0c97ce96bf7bab5c16c00251acf0c4bd0fbe1f028c2bc7162762bf2f89337e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156388/000156459021010511/0001564590-21-010511-index.html"
+    },
+    "ag_000156459021010511_xml": {
+      "bytes": 1964257,
+      "retrieved_utc": "2026-12-31T05:49:08+00:00",
+      "sha256": "4157ea1d68e5a2baa47fe26aa70e115a6f8c758beb63959d67b1a6f59cba8e30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156388/000156459021010511/bgfv-20210103.xml"
+    },
+    "ag_000156459021010568_doc": {
+      "bytes": 8041796,
+      "retrieved_utc": "2026-12-31T05:49:21+00:00",
+      "sha256": "4874494d1d15cef2b223ee06ec6ad31d91abc3f961a76b109fbf32145b0ce599",
+      "url": "https://www.sec.gov/Archives/edgar/data/877422/000156459021010568/sptn-10k_20210102.htm"
+    },
+    "ag_000156459021010568_idx": {
+      "bytes": 15123,
+      "retrieved_utc": "2026-12-31T05:49:12+00:00",
+      "sha256": "30baeae43658e4a1aa00f4b8e9e86043c43b46678a82bea30be44452fd6ae07e",
+      "url": "https://www.sec.gov/Archives/edgar/data/877422/000156459021010568/0001564590-21-010568-index.html"
+    },
+    "ag_000156459021010568_xml": {
+      "bytes": 7913242,
+      "retrieved_utc": "2026-12-31T05:49:16+00:00",
+      "sha256": "552cc9e07d9f6f1c10a27be41174822830dc8d60a31c6b6f3a2743dc87a49b0f",
+      "url": "https://www.sec.gov/Archives/edgar/data/877422/000156459021010568/sptn-10k_20210102_htm.xml"
+    },
+    "ag_000157291020000007_doc": {
+      "bytes": 3633791,
+      "retrieved_utc": "2026-12-31T05:49:28+00:00",
+      "sha256": "1ac14a3361e037b78b80b47b7734990eae274e6e2977e2f0cb3097c68f4bc982",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572910/000157291020000007/mlp-2019123110xk.htm"
+    },
+    "ag_000157291020000007_idx": {
+      "bytes": 13635,
+      "retrieved_utc": "2026-12-31T05:49:23+00:00",
+      "sha256": "50ee81abffd801f8ec89f8e3d372c9ff0feccc46068cc75220ed411e0889fe8e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572910/000157291020000007/0001572910-20-000007-index.html"
+    },
+    "ag_000157291020000007_xml": {
+      "bytes": 1806683,
+      "retrieved_utc": "2026-12-31T05:49:25+00:00",
+      "sha256": "4301d9441c68d617bdfbed8e676d0832db31c620f4cb01fc0cee3cbe9e361886",
+      "url": "https://www.sec.gov/Archives/edgar/data/1572910/000157291020000007/mlp-2019123110xk_htm.xml"
+    },
+    "ag_000159653220000024_doc": {
+      "bytes": 3362733,
+      "retrieved_utc": "2026-12-31T05:49:34+00:00",
+      "sha256": "9e3a1269281b47f239e74ad809242ed4e23cdb10d1a478994bea9e7582060178",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653220000024/anet20191231-10k.htm"
+    },
+    "ag_000159653220000024_idx": {
+      "bytes": 13971,
+      "retrieved_utc": "2026-12-31T05:49:29+00:00",
+      "sha256": "18da347101a194c7641b021c654fd3beea5991ae7516668fce4170d9f59f3c0b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653220000024/0001596532-20-000024-index.html"
+    },
+    "ag_000159653220000024_xml": {
+      "bytes": 3000412,
+      "retrieved_utc": "2026-12-31T05:49:32+00:00",
+      "sha256": "dde475305b84217a346da218af9d24b41f31d23a47b03c2f06c68c1bf3ed0bb3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653220000024/anet20191231-10k_htm.xml"
+    },
+    "ag_000161875520000004_idx": {
+      "bytes": 12677,
+      "retrieved_utc": "2026-12-31T05:51:32+00:00",
+      "sha256": "de5e10415ae0eff1500fc6e479b7c2f6b07ddfe041a3e9b80975f1e47f590870",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618755/000161875520000004/0001618755-20-000004-index.html"
+    },
+    "ag_000161875520000004_xml": {
+      "bytes": 7319879,
+      "retrieved_utc": "2026-12-31T05:51:36+00:00",
+      "sha256": "f02ffc28308896e2a76f1cb6f4fe83ce29ba0530097c4f240edcb8b61de98c8c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618755/000161875520000004/qsp2019123110k_htm.xml"
+    },
+    "ag_000162828020002354_idx": {
+      "bytes": 14800,
+      "retrieved_utc": "2026-12-31T05:51:37+00:00",
+      "sha256": "5af629d4196fa9508bdd0c6fe52dce3b1683daf1103d31745322e23a13fe11c8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428522/000162828020002354/0001628280-20-002354-index.html"
+    },
+    "ag_000162828020002354_xml": {
+      "bytes": 2042299,
+      "retrieved_utc": "2026-12-31T05:51:39+00:00",
+      "sha256": "d14bbdc9c2db5a746671559e5b15b0a3d3e477d3d26166bac89bf782ada33f6d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428522/000162828020002354/rdus1231201910-k_htm.xml"
+    },
+    "ag_000162828020002453_idx": {
+      "bytes": 14373,
+      "retrieved_utc": "2026-12-31T05:51:41+00:00",
+      "sha256": "64fc26912edcc552de80f4f830459a1099e371ce579d9930d66aa261654fc792",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000162828020002453/0001628280-20-002453-index.html"
+    },
+    "ag_000162828020002453_xml": {
+      "bytes": 5174330,
+      "retrieved_utc": "2026-12-31T05:51:44+00:00",
+      "sha256": "c1119029253a4d8278d13e2e1dd23c1e48a2e9a924c6bd09db5a92ab07549cae",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000162828020002453/gpor-12312019x10k_htm.xml"
+    },
+    "ag_000163499720000017_idx": {
+      "bytes": 15512,
+      "retrieved_utc": "2026-12-31T05:51:46+00:00",
+      "sha256": "e9ecb085675946370caab725fb43e1a9100452a30b03c3f0ed126449f0e8c759",
+      "url": "https://www.sec.gov/Archives/edgar/data/1634997/000163499720000017/0001634997-20-000017-index.html"
+    },
+    "ag_000163499720000017_xml": {
+      "bytes": 8300779,
+      "retrieved_utc": "2026-12-31T05:51:50+00:00",
+      "sha256": "a043a04748f8aef49fa2c8a39fa4415de369c462aacca8eff4cb0b6e4896a261",
+      "url": "https://www.sec.gov/Archives/edgar/data/1634997/000163499720000017/agr201910-k_htm.xml"
+    },
+    "ag_000163565020000007_idx": {
+      "bytes": 13697,
+      "retrieved_utc": "2026-12-31T05:51:51+00:00",
+      "sha256": "5d18cb9e144b4ddc0d5c663141a609ba89e2f9d91a55959da89a73297ea80f58",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635650/000163565020000007/0001635650-20-000007-index.html"
+    },
+    "ag_000163565020000007_xml": {
+      "bytes": 3643804,
+      "retrieved_utc": "2026-12-31T05:51:54+00:00",
+      "sha256": "4f19e720f72b9b40ceef0a0a0ca5e399ad5bce9241a2cc5f8a11b546aa0ee073",
+      "url": "https://www.sec.gov/Archives/edgar/data/1635650/000163565020000007/gpp-20191231x10k_htm.xml"
+    },
+    "ag_000165502020000031_doc": {
+      "bytes": 5683977,
+      "retrieved_utc": "2026-12-31T05:52:01+00:00",
+      "sha256": "41d64bfe3efb26102dcd567eea936f4b0eeaf5b25ea1729b403e827a5c3227d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1655020/000165502020000031/xog-20191231.htm"
+    },
+    "ag_000165502020000031_idx": {
+      "bytes": 14932,
+      "retrieved_utc": "2026-12-31T05:51:55+00:00",
+      "sha256": "92e4eefb138a3bbd59fdcf6db6a94ec9906e5b5390ca4181ed8091ce154a3c0e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1655020/000165502020000031/0001655020-20-000031-index.html"
+    },
+    "ag_000165502020000031_xml": {
+      "bytes": 4229349,
+      "retrieved_utc": "2026-12-31T05:51:58+00:00",
+      "sha256": "82c6fb9266db664705315cdf740313e433a60de571fd2de1f4865691560cc3c3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1655020/000165502020000031/xog-20191231_htm.xml"
+    },
+    "ag_000167398520000009_doc": {
+      "bytes": 3226522,
+      "retrieved_utc": "2026-12-31T05:52:08+00:00",
+      "sha256": "13824a985d51570cb3f52d0016872679cc6daea8e9c5ce6b8720941c3653c1db",
+      "url": "https://www.sec.gov/Archives/edgar/data/1673985/000167398520000009/asix-20191231.htm"
+    },
+    "ag_000167398520000009_idx": {
+      "bytes": 14018,
+      "retrieved_utc": "2026-12-31T05:52:03+00:00",
+      "sha256": "0f678bd7fc2e6a21b8fae6e0bf589ef2273b4d9cc714c3699fcfac5ac58d3e91",
+      "url": "https://www.sec.gov/Archives/edgar/data/1673985/000167398520000009/0001673985-20-000009-index.html"
+    },
+    "ag_000167398520000009_xml": {
+      "bytes": 3118664,
+      "retrieved_utc": "2026-12-31T05:52:05+00:00",
+      "sha256": "6ffbee487a3a97762a132d8a2efc19df60f4df498dce5fc2834285f8e3d11cc2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1673985/000167398520000009/asix-20191231_htm.xml"
+    },
+    "ag_000167770320000010_doc": {
+      "bytes": 4390858,
+      "retrieved_utc": "2026-12-31T05:52:16+00:00",
+      "sha256": "752455eef929fdbdf1f51de28a11a1cae6eff1dfc16d64861c9e5f7a15696a89",
+      "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770320000010/cndt-20191231.htm"
+    },
+    "ag_000167770320000010_idx": {
+      "bytes": 14469,
+      "retrieved_utc": "2026-12-31T05:52:09+00:00",
+      "sha256": "44a376ddb4dcffa67d138807b6b6da006e9330803b7b0b13d90a6facf56d7a3b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770320000010/0001677703-20-000010-index.html"
+    },
+    "ag_000167770320000010_xml": {
+      "bytes": 4402179,
+      "retrieved_utc": "2026-12-31T05:52:13+00:00",
+      "sha256": "7e8dc3d662b6419f2d0bd72d3b85cdb6b532a929441d0e380e03e6a78fcf7e32",
+      "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770320000010/cndt-20191231_htm.xml"
+    },
+    "ag_000171015520000010_idx": {
+      "bytes": 17270,
+      "retrieved_utc": "2026-12-31T05:52:17+00:00",
+      "sha256": "3d428df893563e05f85b3a6a8d1f24205c1e7e9f9a722ca3589e014bc9fce3c7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1710155/000171015520000010/0001710155-20-000010-index.html"
+    },
+    "ag_000171015520000010_xml": {
+      "bytes": 3200738,
+      "retrieved_utc": "2026-12-31T05:52:20+00:00",
+      "sha256": "18332b89a82acb26ee9ef5de19011c3a4970ef700c134ece279f7cd644594b23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1710155/000171015520000010/nvhi201910-k_htm.xml"
+    },
+    "ag_000173728720000012_idx": {
+      "bytes": 20343,
+      "retrieved_utc": "2026-12-31T05:52:22+00:00",
+      "sha256": "d3534738fb70c2880c8bc3752f451aaeb757dc69a13b4b6efb947024ec903067",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737287/000173728720000012/0001737287-20-000012-index.html"
+    },
+    "ag_000173728720000012_xml": {
+      "bytes": 2275302,
+      "retrieved_utc": "2026-12-31T05:52:24+00:00",
+      "sha256": "b459b3516b4654e575b860d14f41c3d7f09b8298483c96a1d03adb949dcfd934",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737287/000173728720000012/allo-20191231_htm.xml"
+    }
+  },
+  "strata": {
+    "at_or_above_total": {
+      "acceptance_difference": 2,
+      "both_lines_and_dates_usable": 0,
+      "both_lines_valid_by_amount": 0,
+      "closing_total_matches_cover": 2,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 2
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 0,
+      "filings": 2,
+      "issuer_period_focus": {
+        "FY": 2
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "other": 2
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 2,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 2,
+      "up_to_down": 0
+    },
+    "both_flip": {
+      "acceptance_difference": 4,
+      "both_lines_and_dates_usable": 4,
+      "both_lines_valid_by_amount": 4,
+      "closing_total_matches_cover": 4,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 4
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 2,
+      "filings": 4,
+      "issuer_period_focus": {
+        "FY": 4
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "same": 4
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 4,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 4,
+      "up_to_down": 2
+    },
+    "endpoint_flip": {
+      "acceptance_difference": 4,
+      "both_lines_and_dates_usable": 2,
+      "both_lines_valid_by_amount": 2,
+      "closing_total_matches_cover": 4,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 4
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 0,
+      "filings": 4,
+      "issuer_period_focus": {
+        "FY": 3,
+        "Q4": 1
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "not_in_fsd": 2,
+          "same": 2
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 4,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 4,
+      "up_to_down": 2
+    },
+    "endpoint_same": {
+      "acceptance_difference": 4,
+      "both_lines_and_dates_usable": 1,
+      "both_lines_valid_by_amount": 2,
+      "closing_total_matches_cover": 4,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 4
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 0,
+      "filings": 4,
+      "issuer_period_focus": {
+        "FY": 4
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "next_day": 1,
+          "not_in_fsd": 2,
+          "same": 1
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 4,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 4,
+      "up_to_down": 0
+    },
+    "no_usable_line": {
+      "acceptance_difference": 4,
+      "both_lines_and_dates_usable": 0,
+      "both_lines_valid_by_amount": 0,
+      "closing_total_matches_cover": 4,
+      "current": {
+        "lease_dates_vs_assets": {
+          "not_in_fsd": 4
+        },
+        "not_in_fsd_but_xml_line": 3
+      },
+      "down_to_up": 0,
+      "filings": 4,
+      "issuer_period_focus": {
+        "FY": 4
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "not_in_fsd": 4
+        },
+        "not_in_fsd_but_xml_line": 2
+      },
+      "reviewed_primary": 4,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 4,
+      "up_to_down": 0
+    },
+    "positive": {
+      "acceptance_difference": 20,
+      "both_lines_and_dates_usable": 2,
+      "both_lines_valid_by_amount": 20,
+      "closing_total_matches_cover": 20,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 20
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 0,
+      "filings": 20,
+      "issuer_period_focus": {
+        "FY": 20
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "next_day": 17,
+          "other": 1,
+          "same": 2
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 2,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 20,
+      "up_to_down": 0
+    },
+    "unavailable": {
+      "acceptance_difference": 6,
+      "both_lines_and_dates_usable": 0,
+      "both_lines_valid_by_amount": 0,
+      "closing_total_matches_cover": 6,
+      "current": {
+        "lease_dates_vs_assets": {
+          "not_in_fsd": 4,
+          "same": 2
+        },
+        "not_in_fsd_but_xml_line": 2
+      },
+      "down_to_up": 0,
+      "filings": 6,
+      "issuer_period_focus": {
+        "FY": 6
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "not_in_fsd": 6
+        },
+        "not_in_fsd_but_xml_line": 1
+      },
+      "reviewed_primary": 2,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 6,
+      "up_to_down": 0
+    },
+    "zero": {
+      "acceptance_difference": 6,
+      "both_lines_and_dates_usable": 6,
+      "both_lines_valid_by_amount": 6,
+      "closing_total_matches_cover": 6,
+      "current": {
+        "lease_dates_vs_assets": {
+          "same": 6
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "down_to_up": 0,
+      "filings": 6,
+      "issuer_period_focus": {
+        "FY": 6
+      },
+      "previous": {
+        "lease_dates_vs_assets": {
+          "same": 6
+        },
+        "not_in_fsd_but_xml_line": 0
+      },
+      "reviewed_primary": 2,
+      "tie_changed": 0,
+      "two_distinct_unique_totals": 6,
+      "up_to_down": 0
+    }
+  },
+  "summary": {
+    "acceptance_difference": 50,
+    "both_lines_and_dates_usable": 15,
+    "both_lines_valid_by_amount": 34,
+    "closing_total_matches_cover": 50,
+    "current": {
+      "lease_dates_vs_assets": {
+        "not_in_fsd": 8,
+        "same": 42
+      },
+      "not_in_fsd_but_xml_line": 5
+    },
+    "down_to_up": 2,
+    "filings": 50,
+    "issuer_period_focus": {
+      "FY": 49,
+      "Q4": 1
+    },
+    "previous": {
+      "lease_dates_vs_assets": {
+        "next_day": 18,
+        "not_in_fsd": 14,
+        "other": 3,
+        "same": 15
+      },
+      "not_in_fsd_but_xml_line": 3
+    },
+    "reviewed_primary": 24,
+    "tie_changed": 0,
+    "two_distinct_unique_totals": 50,
+    "up_to_down": 4
+  }
+}
