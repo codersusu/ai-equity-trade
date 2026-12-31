@@ -138,6 +138,7 @@ def import_primary(source, root, reference):
 
 def supplements(root, download, workers, reuse_prints):
     extra = ["--download"] if download else []
+    execute("joint_inference.py", "--out", root)
     execute("daily_check.py", *extra)
     execute("midas_io.py", *extra)
     execute("midas.py", "--out", root)
@@ -236,6 +237,7 @@ def supplements(root, download, workers, reuse_prints):
     execute("verify_windows.py", "--out", root)
     execute("verify_dynamic.py", "--out", root)
     execute("verify_breadth.py", "--out", root)
+    execute("verify_joint_inference.py", "--out", root)
     execute("verify_pools.py", "--out", root)
     execute("verify_edges.py", "--out", root)
     execute("verify_capacity.py", "--out", root)
@@ -348,6 +350,7 @@ def main():
         execute("verify_windows.py")
         execute("verify_dynamic.py")
         execute("verify_breadth.py")
+        execute("verify_joint_inference.py")
         execute("verify_pools.py")
         execute("verify_edges.py")
         execute("verify_capacity.py")
