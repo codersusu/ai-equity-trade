@@ -16,6 +16,8 @@ import opening_capacity
 import pool_components
 from scoring import OUT
 
+INCLUDE_COMPONENTS = (OUT/"test/component_summary.csv").is_file()
+
 
 class Panels:
     def __init__(self):
@@ -24,7 +26,10 @@ class Panels:
 
     def visit(self, old, cal, grid, marks):
         self.calendar[old] = cal
-        for gate in (gap_edges.envelope, opening_capacity.broad, pool_components.disclosed):
+        gates = [gap_edges.envelope, opening_capacity.broad]
+        if INCLUDE_COMPONENTS:
+            gates.append(pool_components.disclosed)
+        for gate in gates:
             sample = gap_edges.sample_month(cal, grid, marks, gate)
             self.samples[gate, old].append(sample)
 
@@ -44,7 +49,8 @@ def run(root=OUT):
     streams = panels.streams(opening_capacity.broad)
     opening_capacity.run(root, streams)
     availability.run(root, streams)
-    pool_components.run(root, panels.streams(pool_components.disclosed))
+    if INCLUDE_COMPONENTS:
+        pool_components.run(root, panels.streams(pool_components.disclosed))
     assert not panels.samples
 
 
