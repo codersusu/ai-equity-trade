@@ -1,0 +1,12 @@
+{
+  "follows": "R1-qqqq-coverage",
+  "status": "Exploratory extension, no investment performance. After observing the missing intervals, max differences, counts of open changes and the anomalies below, before computing calendar-specific counts or fetching two additional comparison files.",
+  "coverage": "Use 499248fe1, the last pre-2021 LEAN daily revision for all three symbols, and 7eb452672, the prior multi-year 2018 update. Compare with the pinned sample. Known reverts are not additional votes.",
+  "schedule": "Beginning in calendar 2000, every adjacent XNYS pair through the earlier of the two files' observed end dates or March 2021. Within each, also show pairs crossing ISO week and calendar month. Signal side uses the older date's close. Execution side uses the next session open. Count incomplete pairs, pairs missing from both versions, one or both fields differing by at least 5 bp relative to the pin, and component counts. Never infer a decision, fill or next-session tradability from these counts.",
+  "known_examples": ["2000-12-18", "2008-09-19", "2017-06-29", "2020-01-31"],
+  "extra_sec": {
+    "2017-06-29": ["2017-06-30","https://www.sec.gov/files/data/fails-deliver-data/cnsfails201706b.zip"],
+    "2020-01-31": ["2020-02-03","https://www.sec.gov/files/node/add/data_distribution/cnsfails202002a.zip"]
+  },
+  "method": "2017-06-29 shows largely divergent closes across all three symbols in the 2018 sample. 2020-01-31 is absent in all three in the March 2020 sample. Test previous-session close against two extra SEC dates only, with the same caveats as the parent. Do not select or impute prices, treat a missing record as no evidence and report exact, within one cent or neither. Also report selected relative differences and checks for a possible one-session timestamp shift against the prior and next rows. The earlier SPY open anomalies have no claim to independent auction evidence."
+}
