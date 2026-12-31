@@ -21,8 +21,8 @@
 | [市值对得上就能还原股价吗](RESULTS.md#每股价格差了九成以上为什么市值和权重仍能对上) | 用三只美国证券查 1,649 组基金估值，1,647 组在 1 美分内。追查两笔异常后，同一家族两只基金的 69 笔权重均可复算，申报股数却全与同期年报不符 |
 | [为何暂缓用毛利选股](RESULTS.md#毛利和资产能否直接拿来选股) | 2,451 份年报中只有 40.4% 能直接构造指定指标。行业选择偏差、漏计费用及后来重分类都可能影响结论 |
 | [AI 先承担哪一环](RESULTS.md#ai-摘取业绩公告能提前几次用于日周月决策) | 文献对读、数据核验、复查规则分歧。小样本中 AI 摘对 27/29 份可评分公告，但按周或月检查，既正确又能早于季报使用的仅 4 份，简单规则同样摘对 |
-| [目标有多难](RESEARCH.md#1-先决定值得检验的问题) | 50% 和 100% 的十年年化复合回报分别意味着资产达到约 57.7 和 1,024 倍。尚无证据将其作为可持续预期。[QQQ 两个财年累计损失约 76.76% 后，需涨约 330% 才能恢复](RESULTS.md#十年区间只错开一年影响有多大) |
-| [进度](RESEARCH.md#6-研究日志与下一步) | 核验 637 个主输入、178 个公告实验输入、21 个持仓核对输入和 11 份本地成交报告，测算 9 个美股费用和 48 个海外交易税静态情景，另用六种基础及四种不利合成情景检验误报风险。**策略收益配置 0 个，终检 0 次，采购 0，实盘交易 0。** 等待总体方向确认后再启动大规模回测 |
+| [目标有多难](RESEARCH.md#1-先决定值得检验的问题) | 50% 和 100% 的十年年化复合回报分别意味着资产达到约 57.7 和 1,024 倍。[截至 2020 年底的 4,479 个十年记录](RESULTS.md#单年赚五成与十年年化五成有多远)中只有单日三倍的 TQQQ 达到 50%。不据此设定个人预期。[QQQ 两个财年累计损失约 76.76% 后，需涨约 330% 才能恢复](RESULTS.md#十年区间只错开一年影响有多大) |
+| [进度](RESEARCH.md#6-研究日志与下一步) | 核验 637 个主输入、178 个公告实验输入、21 个持仓核对输入、95 个基金业绩核对输入和 11 份本地成交报告，测算 9 个美股费用和 48 个海外交易税静态情景，另用六种基础及四种不利合成情景检验误报风险。**策略收益配置 0 个，终检 0 次，采购 0，实盘交易 0。** 等待总体方向确认后再启动大规模回测 |
 
 本轮回答的是“哪些问题值得花钱和时间验证”。示例月、历史截面和费用算术不能用于推算收益。长窗复核发现 QQQ 样本缺 1,588 日，SPY 有一笔付款日早于登记日，两者均阻止[相应正式核算](RESULTS.md#复核长窗口后单年通过的检查暴露了什么)。没有推荐仓位或实时信号。项目不读取其他市场的个人研究，不连接经纪商，不自动交易。
 
@@ -80,6 +80,15 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m audit.challenge --w
 - [市场时钟](audit/calendars.py)、[复核频率](audit/cadence.py)、[跨市场开盘](audit/overseas.py)、[行情与分派](audit/markets.py)、[长窗检查](audit/history.py)、[日线版本](audit/vintage_prices.py)、[旧代码与交割前收](audit/archive_closes.py)、[异常时段](audit/stress.py)、[趋势产品](audit/trend_fund.py)、[基金财年与分红应收](audit/distributions.py)、[净值核算](audit/nav_check.py)、[两只基准的年度回报](audit/benchmark_reports.py)与[独立应收账](audit/nav_boundary.py)、[自然年复核](audit/calendar_nav.py)、[交易和结算日期](audit/settlement.py)、[短债报价与到期](audit/bills.py)、[财报与退市](audit/filings.py)、[盈利字段](audit/profitability.py)及[原报复查](audit/profit_review.py)、[原始报表和可用时钟](audit/disclosures.py)、[历史代码和退市通知](audit/identity.py)、[退出条款](audit/exit_terms.py)与[重整核对](audit/reorganization.py)、[基金持仓](audit/holdings.py)、[年报、份额及同日估值](audit/fund_accounts.py)、[季度估值对账](audit/valuation.py)、[美国整股与跳空](audit/affordability.py)、[两只同指数 ETF 的单位对照](audit/fund_units.py)、[动量基金历史与佣金](audit/fund_benchmarks.py)、[动量与 AI 基金持仓](audit/momentum_holdings.py)、[八市场申报比较](audit/international.py)、[欧洲市场代码与修订](audit/europe.py)、[汇率与委托](audit/currency.py)、[交易税算例](audit/purchase_tax.py)、[日本整手](audit/japan.py)与[零股](audit/odd_lots.py)、[动量研究组合分解](audit/factor_audit.py)和[费用](audit/costs.py)分模块核算。原始文件不入库。JPX 退市页的归档编号会滚动，按年份解析并校验。
 
 **独立复取记录。** 对[初版](https://github.com/codersusu/ai-equity-trade/commit/1fda0cc6fee3d614e9413c67dfa4e4f5985182cc)在全新虚拟环境执行 `--fetch`，再续取本轮新增的 572 项。合计 637 项中 634 项逐字节相同。美联储 2019-11-25、2019-12-02 与 2019-12-23 三份 H.10 网页的样式和脚本引用标记变化，表格文本相同，所有统计和费用计算一致。保留首次指纹。此类复取通过数值核查，但在没有原始缓存时不能通过 `--frozen --strict`。
+
+### 基金披露的回报与挑战目标
+
+可选。[两个申报年份](DATA.md#基金历史回报的两个披露年度)单独复算，不需要先取主清单。首次约 447 MB，后续可离线。独立复取的全部 95 个对象与最初版本指纹一致。按冻结规则重选份额，核对表格、XML 和历史申报索引。两次回报截止日分别为 2010、2020 年末。[清单和核查结果](evidence/fund_horizons.json)。
+
+```bash
+.venv/bin/python -m audit.fund_horizons --fetch
+.venv/bin/python -m audit.fund_horizons
+```
 
 ### 加拿大和美国基金持仓核对
 
